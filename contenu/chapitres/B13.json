@@ -1,0 +1,918 @@
+{
+  "id": "B13",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 13,
+  "titre": "Le budget de trésorerie",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.3.5",
+      "libelle": "Budget de trésorerie",
+      "notions": "Encaissements, décaissements ; trésorerie ; budget de trésorerie"
+    }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Distinguer **produits et charges** (compte de résultat) et **encaissements et décaissements** (trésorerie).",
+    "Établir les **budgets des encaissements** et des **décaissements**, dont la **TVA à décaisser**.",
+    "Construire le **budget de trésorerie** mensuel et vérifier l'**encaisse disponible** à court terme.",
+    "Présenter ce budget lors d'une **négociation** avec un partenaire financier."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Résultat et trésorerie : deux logiques",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Pourquoi un projet rentable peut manquer d'argent",
+          "entetes": [
+            "Compte de résultat",
+            "Budget de trésorerie"
+          ],
+          "lignes": [
+            [
+              "Montants **HT**",
+              "Montants **TTC** (la TVA transite par la trésorerie)"
+            ],
+            [
+              "Charges et produits de l'**exercice** (date de la facture)",
+              "Sommes **encaissées** et **décaissées** (date du paiement)"
+            ],
+            [
+              "**Dotations aux amortissements** (charges sans sortie d'argent)",
+              "**Pas d'amortissements** ; mais les **achats d'investissement** et les **remboursements d'emprunt**"
+            ],
+            [
+              "Intérêts seulement",
+              "**Annuité ou mensualité complète** (intérêts + capital)"
+            ],
+            [
+              "Pas d'apports ni d'emprunts",
+              "**Apports**, **emprunts**, **subventions** encaissés"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Budget de trésorerie",
+          "md": "Tableau **mensuel** qui prévoit, mois par mois, les **encaissements**, les **décaissements** et la **trésorerie de fin de mois** :\n**Trésorerie de fin = trésorerie de début + encaissements − décaissements**.\nIl révèle les **mois difficiles** (saisonnalité, gros paiements) qu'un plan de financement annuel ne montre pas."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les budgets des encaissements et des décaissements",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Ce que l'on prévoit",
+          "entetes": [
+            "Encaissements (TTC)",
+            "Décaissements (TTC)"
+          ],
+          "lignes": [
+            [
+              "Ventes encaissées **comptant** (salle, comptoir, réception)",
+              "Achats de marchandises payés selon le **délai fournisseurs** (souvent le mois suivant)"
+            ],
+            [
+              "Ventes encaissées **à terme** (agences, entreprises) selon le délai clients",
+              "**Salaires nets** (mois même) et **cotisations sociales** (souvent mois suivant)"
+            ],
+            [
+              "Apports, emprunts, subventions encaissés",
+              "Loyer, énergie, assurances, abonnements (TTC)"
+            ],
+            [
+              "Cessions d'immobilisations",
+              "**TVA à décaisser**, **échéances d'emprunt**, investissements, impôts"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "TVA à décaisser",
+          "md": "Chaque mois (régime réel normal) : **TVA à décaisser = TVA collectée sur les ventes − TVA déductible sur les achats et frais** du mois. Elle est en général **payée le mois suivant**. Si le résultat est négatif, c'est un **crédit de TVA** reporté."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : TVA d'avril du restaurant « Les Halles », payée en mai",
+          "md": "Ventes d'avril : 40 000 € HT (TVA 10 %). Achats de denrées d'avril : 12 000 € HT (TVA 5,5 %). Loyer : 3 000 € HT (TVA 20 %).",
+          "variables": {
+            "CA": 40000,
+            "ACH": 12000,
+            "LOY": 3000
+          },
+          "etapes": [
+            {
+              "texte": "TVA collectée = 40 000 × 10 %",
+              "expr": "CA * 0.1",
+              "nom": "TC",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA déductible = 12 000 × 5,5 % + 3 000 × 20 %",
+              "expr": "ACH * 0.055 + LOY * 0.2",
+              "nom": "TD",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA à décaisser en mai = 4 000 − 1 260",
+              "expr": "TC - TD",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-tva-decaisser",
+          "titre": "Calculateur : TVA à décaisser",
+          "valeurs": {
+            "TC": 4000,
+            "TD": 1260
+          }
+        },
+        {
+          "type": "averifier",
+          "md": "Les taux utilisés (10 % sur place, 5,5 % sur les denrées achetées, 20 % sur le loyer et l'alcool) sont ceux vérifiés au chapitre A8. Un sujet peut simplifier (taux unique) : suivez l'énoncé."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Construire le budget de trésorerie",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Budget de trésorerie du restaurant « Les Halles », avril à juin (en euros)",
+          "entetes": [
+            "",
+            "Avril",
+            "Mai",
+            "Juin"
+          ],
+          "lignes": [
+            [
+              "Trésorerie de début de mois",
+              "5 000",
+              "14 122,50",
+              "34 622,50"
+            ],
+            [
+              "Ventes encaissées (TTC, comptant)",
+              "44 000",
+              "57 200",
+              "66 000"
+            ],
+            [
+              "**Total des encaissements**",
+              "**44 000**",
+              "**57 200**",
+              "**66 000**"
+            ],
+            [
+              "Fournisseurs (achats du mois précédent, TTC)",
+              "11 077,50",
+              "12 660",
+              "16 458"
+            ],
+            [
+              "Salaires nets",
+              "11 000",
+              "11 000",
+              "11 000"
+            ],
+            [
+              "Cotisations sociales (mois précédent)",
+              "5 000",
+              "5 000",
+              "5 000"
+            ],
+            [
+              "Loyer TTC",
+              "3 600",
+              "3 600",
+              "3 600"
+            ],
+            [
+              "Mensualité d'emprunt",
+              "1 700",
+              "1 700",
+              "1 700"
+            ],
+            [
+              "TVA à décaisser (mois précédent)",
+              "2 500",
+              "2 740",
+              "3 742"
+            ],
+            [
+              "**Total des décaissements**",
+              "**34 877,50**",
+              "**36 700**",
+              "**41 500**"
+            ],
+            [
+              "**Trésorerie de fin de mois**",
+              "**14 122,50**",
+              "**34 622,50**",
+              "**59 122,50**"
+            ]
+          ],
+          "note": "Hypothèses : CA HT 40 000, 52 000 et 60 000 € (TVA 10 %), encaissé comptant ; achats HT = 30 % du CA (TVA 5,5 %), payés le mois suivant (achats de mars : 10 500 € HT) ; TVA de mars payée en avril : 2 500 €."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : vérifier la trésorerie de fin d'avril",
+          "md": "Trésorerie début 5 000 € ; ventes 40 000 € HT encaissées TTC ; décaissements : achats de mars 10 500 € HT (TVA 5,5 %), salaires 11 000 €, cotisations 5 000 €, loyer 3 600 € TTC, mensualité 1 700 €, TVA de mars 2 500 €.",
+          "variables": {
+            "T0": 5000,
+            "CA": 40000,
+            "ACHM": 10500,
+            "SAL": 11000,
+            "CS": 5000,
+            "LOYT": 3600,
+            "MENS": 1700,
+            "TVAM": 2500
+          },
+          "etapes": [
+            {
+              "texte": "Encaissements = 40 000 × 1,10",
+              "expr": "CA * 1.1",
+              "nom": "ENC",
+              "unite": "€"
+            },
+            {
+              "texte": "Fournisseurs = 10 500 × 1,055",
+              "expr": "ACHM * 1.055",
+              "nom": "FOU",
+              "unite": "€"
+            },
+            {
+              "texte": "Décaissements = 11 077,50 + 11 000 + 5 000 + 3 600 + 1 700 + 2 500",
+              "expr": "FOU + SAL + CS + LOYT + MENS + TVAM",
+              "nom": "DEC",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie de fin = 5 000 + 44 000 − 34 877,50",
+              "expr": "T0 + ENC - DEC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-tresorerie-fin",
+          "titre": "Calculateur : trésorerie de fin de mois",
+          "valeurs": {
+            "T0": 5000,
+            "ENC": 44000,
+            "DEC": 34877.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Utiliser le budget de trésorerie",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Que faire si la trésorerie devient négative ?",
+          "entetes": [
+            "Solution",
+            "Pour quel besoin ?"
+          ],
+          "lignes": [
+            [
+              "**Facilité de caisse** (découvert autorisé quelques jours par mois)",
+              "Décalage ponctuel dans le mois"
+            ],
+            [
+              "**Découvert autorisé** négocié",
+              "Quelques mois de saison creuse"
+            ],
+            [
+              "**Report** ou étalement d'une dépense, **différé** d'échéance d'emprunt",
+              "Gros paiement mal placé"
+            ],
+            [
+              "**Acomptes** et **arrhes** demandés aux clients (groupes, séminaires)",
+              "Saisonnalité, gros événements"
+            ],
+            [
+              "**Apport** supplémentaire ou augmentation de la trésorerie de départ",
+              "Déficit durable : problème de **plan de financement** (chapitre B12)"
+            ]
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Négocier avec la banque** : présentez un budget **réaliste** (hypothèses expliquées), montrant les **mois tendus**, le **montant** et la **durée** du besoin, et la façon dont il sera **résorbé** (retour de la saison). Un banquier préfère un besoin **anticipé** à une demande de découvert en urgence."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi un hôtel saisonnier peut-il avoir un plan de financement équilibré et pourtant une trésorerie négative en mars ?",
+          "reponse": "Le plan de financement raisonne **par année** : l'excédent de l'été compense les mois creux. Mais en hiver et au printemps, les **charges fixes** (salaires, loyer, emprunt) continuent alors que les **recettes** sont faibles : la trésorerie peut devenir **négative** quelques mois. Seul le **budget mensuel** le révèle."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Le budget de trésorerie raisonne en **TTC** et en **dates de paiement**, mois par mois.",
+    "**Trésorerie de fin = trésorerie de début + encaissements − décaissements**.",
+    "Pas d'amortissements ; mais les **mensualités complètes** d'emprunt, les **investissements**, les **apports** et **emprunts** reçus.",
+    "**TVA à décaisser = TVA collectée − TVA déductible**, payée en général le **mois suivant**.",
+    "Il révèle les **mois tendus** (saisonnalité) ; solutions : facilité de caisse, découvert négocié, acomptes, report, apport.",
+    "C'est un outil de **négociation** avec la banque."
+  ],
+  "pieges": [
+    {
+      "piege": "Reprendre les montants HT du compte de résultat.",
+      "correction": "Les encaissements et décaissements sont **TTC** (sauf salaires et cotisations, sans TVA)."
+    },
+    {
+      "piege": "Inscrire les dotations aux amortissements dans les décaissements.",
+      "correction": "Elles ne sortent **jamais** de la trésorerie."
+    },
+    {
+      "piege": "Payer la TVA du mois dans le mois même.",
+      "correction": "En général, la TVA d'un mois est **payée le mois suivant** (et celle du mois précédent apparaît en début de budget)."
+    },
+    {
+      "piege": "Oublier les dettes du mois précédent le budget (fournisseurs, cotisations, TVA de mars en avril).",
+      "correction": "Elles sont **payées** au début de la période budgétée."
+    },
+    {
+      "piege": "Ne mettre que les intérêts de l'emprunt.",
+      "correction": "La **mensualité entière** (capital + intérêts) sort de la trésorerie."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Trésorerie de fin de mois",
+      "verso": "**Trésorerie de début + encaissements − décaissements**"
+    },
+    {
+      "id": "f2",
+      "recto": "TVA à décaisser",
+      "verso": "**TVA collectée − TVA déductible** du mois ; payée le mois suivant."
+    },
+    {
+      "id": "f3",
+      "recto": "HT ou TTC dans le budget de trésorerie ?",
+      "verso": "**TTC** (sauf salaires et cotisations, sans TVA)."
+    },
+    {
+      "id": "f4",
+      "recto": "Trois éléments du budget de trésorerie absents du compte de résultat",
+      "verso": "**Apports, emprunts reçus, remboursement du capital** (et investissements, TVA)."
+    },
+    {
+      "id": "f5",
+      "recto": "Un élément du compte de résultat absent du budget de trésorerie",
+      "verso": "Les **dotations aux amortissements**."
+    },
+    {
+      "id": "f6",
+      "recto": "Deux solutions à une trésorerie négative passagère",
+      "verso": "**Facilité de caisse ou découvert négocié** ; **acomptes** clients (ou report de dépenses)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Trésorerie début 8 000 € ; encaissements 30 000 € ; décaissements 41 000 €. Trésorerie fin ?",
+      "choix": [
+        "−3 000 €",
+        "3 000 €",
+        "79 000 €",
+        "−11 000 €"
+      ],
+      "bonne": 0,
+      "explication": "8 000 + 30 000 − 41 000 = **−3 000 €**."
+    },
+    {
+      "id": "q2",
+      "question": "TVA collectée 6 200 € ; TVA déductible 1 900 €. TVA à décaisser ?",
+      "choix": [
+        "8 100 €",
+        "4 300 €",
+        "1 900 €",
+        "6 200 €"
+      ],
+      "bonne": 1,
+      "explication": "6 200 − 1 900 = **4 300 €**."
+    },
+    {
+      "id": "q3",
+      "question": "Ventes de juin : 50 000 € HT, TVA 10 %, encaissées comptant. Encaissement de juin ?",
+      "choix": [
+        "50 000 €",
+        "55 000 €",
+        "45 000 €",
+        "60 000 €"
+      ],
+      "bonne": 1,
+      "explication": "50 000 × 1,10 = **55 000 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Laquelle n'est PAS un décaissement ?",
+      "choix": [
+        "La mensualité d'emprunt",
+        "La dotation aux amortissements",
+        "La TVA à décaisser",
+        "Les cotisations sociales"
+      ],
+      "bonne": 1,
+      "explication": "La dotation est une charge **calculée**."
+    },
+    {
+      "id": "q5",
+      "question": "Achats de mai : 8 000 € HT, TVA 5,5 %, payés à 30 jours. Décaissement en juin ?",
+      "choix": [
+        "8 000 €",
+        "8 440 €",
+        "8 800 €",
+        "9 600 €"
+      ],
+      "bonne": 1,
+      "explication": "8 000 × 1,055 = **8 440 €**, payés en juin."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "La TVA de juillet de la brasserie « Le Phare »",
+      "contexte": "Juillet : ventes de repas 62 000 € HT (TVA 10 %) et boissons alcoolisées 18 000 € HT (TVA 20 %). Achats de denrées 19 000 € HT (TVA 5,5 %) ; achats de boissons 6 000 € HT (TVA 20 %) ; frais généraux soumis à 20 % : 4 000 € HT.",
+      "variables": {
+        "REP": 62000,
+        "ALC": 18000,
+        "DEN": 19000,
+        "BOI": 6000,
+        "FG": 4000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la TVA collectée.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "REP * 0.1 + ALC * 0.2",
+          "etapes": [
+            {
+              "texte": "62 000 × 10 % + 18 000 × 20 %",
+              "expr": "REP * 0.1 + ALC * 0.2",
+              "nom": "TC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la TVA déductible.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "DEN * 0.055 + BOI * 0.2 + FG * 0.2",
+          "etapes": [
+            {
+              "texte": "19 000 × 5,5 % + 6 000 × 20 % + 4 000 × 20 %",
+              "expr": "DEN * 0.055 + BOI * 0.2 + FG * 0.2",
+              "nom": "TD",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la TVA à décaisser en août.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "REP * 0.1 + ALC * 0.2 - (DEN * 0.055 + BOI * 0.2 + FG * 0.2)",
+          "etapes": [
+            {
+              "texte": "9 800 − 3 045",
+              "expr": "TC - TD",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Budget de trésorerie de mai pour « Les Halles »",
+      "contexte": "Reprenez l'exemple du cours. Trésorerie au 1er mai : 14 122,50 €. Ventes de mai : 52 000 € HT (TVA 10 %), encaissées comptant. Décaissements : achats d'avril 12 000 € HT (TVA 5,5 %) ; salaires 11 000 € ; cotisations d'avril 5 000 € ; loyer 3 600 € TTC ; mensualité 1 700 € ; TVA d'avril 2 740 €.",
+      "variables": {
+        "T0": 14122.5,
+        "CA": 52000,
+        "ACH": 12000,
+        "SAL": 11000,
+        "CS": 5000,
+        "LOYT": 3600,
+        "MENS": 1700,
+        "TVAP": 2740
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez les encaissements de mai.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA * 1.1",
+          "etapes": [
+            {
+              "texte": "52 000 × 1,10",
+              "expr": "CA * 1.1",
+              "nom": "ENC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez les décaissements de mai.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ACH * 1.055 + SAL + CS + LOYT + MENS + TVAP",
+          "etapes": [
+            {
+              "texte": "Fournisseurs = 12 000 × 1,055",
+              "expr": "ACH * 1.055",
+              "nom": "FOU",
+              "unite": "€"
+            },
+            {
+              "texte": "Total = 12 660 + 11 000 + 5 000 + 3 600 + 1 700 + 2 740",
+              "expr": "FOU + SAL + CS + LOYT + MENS + TVAP",
+              "nom": "DEC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la trésorerie de fin de mai.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "T0 + CA * 1.1 - (ACH * 1.055 + SAL + CS + LOYT + MENS + TVAP)",
+          "etapes": [
+            {
+              "texte": "14 122,50 + 57 200 − 36 700",
+              "expr": "T0 + ENC - DEC",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : l'hiver de l'Hôtel des Embruns",
+      "contexte": "Hôtel de bord de mer. Trésorerie au 1er janvier : 8 000 €. CA HT : janvier 18 000 €, février 20 000 €, mars 30 000 € (TVA 10 %, encaissé comptant). Achats HT : 15 % du CA, TVA 5,5 %, payés le mois suivant (achats de décembre : 2 400 € HT). Salaires nets : 12 000 € par mois ; cotisations : 5 000 € payées le mois suivant (décembre : 5 000 €). Loyer : 4 000 € HT (TVA 20 %) par mois. Mensualité d'emprunt : 2 500 €. TVA de décembre payée en janvier : 1 000 €. TVA due au titre de janvier (payée en février) : 851,50 € ; de février (payée en mars) : 1 035 €.",
+      "variables": {
+        "T0": 8000,
+        "CJ": 18000,
+        "CF": 20000,
+        "CM": 30000,
+        "ACHD": 2400,
+        "SAL": 12000,
+        "CS": 5000,
+        "LOY": 4000,
+        "MENS": 2500,
+        "TVAD": 1000,
+        "TVAJ": 851.5,
+        "TVAF": 1035
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la trésorerie de fin janvier.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "T0 + CJ * 1.1 - (ACHD * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAD)",
+          "etapes": [
+            {
+              "texte": "Encaissements = 18 000 × 1,10",
+              "expr": "CJ * 1.1",
+              "nom": "E1",
+              "unite": "€"
+            },
+            {
+              "texte": "Décaissements = 2 400 × 1,055 + 12 000 + 5 000 + 4 000 × 1,20 + 2 500 + 1 000",
+              "expr": "ACHD * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAD",
+              "nom": "D1",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie fin janvier = 8 000 + 19 800 − 27 832",
+              "expr": "T0 + E1 - D1",
+              "nom": "TJ",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la trésorerie de fin février.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "T0 + CJ * 1.1 - (ACHD * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAD) + CF * 1.1 - (CJ * 0.15 * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAJ)",
+          "etapes": [
+            {
+              "texte": "Décaissements = 18 000 × 15 % × 1,055 + 12 000 + 5 000 + 4 800 + 2 500 + 851,50",
+              "expr": "CJ * 0.15 * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAJ",
+              "nom": "D2",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie fin février = −32 + 22 000 − 28 000",
+              "expr": "TJ + CF * 1.1 - D2",
+              "nom": "TF",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la trésorerie de fin mars.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "T0 + CJ * 1.1 - (ACHD * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAD) + CF * 1.1 - (CJ * 0.15 * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAJ) + CM * 1.1 - (CF * 0.15 * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAF)",
+          "etapes": [
+            {
+              "texte": "Décaissements = 20 000 × 15 % × 1,055 + 12 000 + 5 000 + 4 800 + 2 500 + 1 035",
+              "expr": "CF * 0.15 * 1.055 + SAL + CS + LOY * 1.2 + MENS + TVAF",
+              "nom": "D3",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie fin mars = −6 032 + 33 000 − 28 500",
+              "expr": "TF + CM * 1.1 - D3",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Analysez la situation et préparez l'entretien avec la banque.",
+          "type": "redaction",
+          "attendus": [
+            "La trésorerie devient négative dès fin janvier (−32 €) et atteint −6 032 € fin février, avant de remonter (−1 532 € fin mars) : le besoin est saisonnier et temporaire.",
+            "Les charges fixes (salaires, cotisations, loyer, emprunt : environ 24 300 € par mois) dépassent les recettes d'hiver.",
+            "Solutions : découvert autorisé d'environ 7 000 € sur 3 mois, différé de mensualités d'emprunt en hiver, acomptes sur les réservations d'été, fermeture partielle ou réduction des effectifs en basse saison.",
+            "Devant la banque : présenter le budget sur 12 mois montrant le retour à une trésorerie positive dès le printemps, avec des hypothèses justifiées."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-tresorerie-fin",
+      "nom": "Trésorerie de fin de mois",
+      "expression": "Trésorerie de fin = Trésorerie de début + Encaissements − Décaissements",
+      "termes": [
+        {
+          "symbole": "Trésorerie de début",
+          "sens": "Solde disponible au début du mois",
+          "unite": "€"
+        },
+        {
+          "symbole": "Encaissements",
+          "sens": "Entrées d'argent du mois (TTC)",
+          "unite": "€"
+        },
+        {
+          "symbole": "Décaissements",
+          "sens": "Sorties d'argent du mois (TTC)",
+          "unite": "€"
+        }
+      ],
+      "role": "Suivre l'argent disponible mois par mois.",
+      "decision": "Anticiper un découvert, négocier avec la banque, décaler une dépense, demander des acomptes.",
+      "quand": "Budget de trésorerie mensuel ; suivi réel de la trésorerie.",
+      "interpretation": "Une trésorerie de fin négative impose une solution de financement à court terme ou un ajustement.",
+      "exemple": {
+        "contexte": "Début 5 000 € ; encaissements 44 000 € ; décaissements 34 877,50 €.",
+        "variables": {
+          "T0": 5000,
+          "ENC": 44000,
+          "DEC": 34877.5
+        },
+        "etapes": [
+          {
+            "texte": "5 000 + 44 000 − 34 877,50",
+            "expr": "T0 + ENC - DEC",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Partir de la trésorerie de début du mois précédent.",
+        "Mélanger HT et TTC."
+      ],
+      "entrainement": {
+        "variables": {
+          "T0": {
+            "min": -10000,
+            "max": 50000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Trésorerie de début"
+          },
+          "ENC": {
+            "min": 5000,
+            "max": 150000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Encaissements"
+          },
+          "DEC": {
+            "min": 5000,
+            "max": 150000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Décaissements"
+          }
+        },
+        "enonce": "Trésorerie au début du mois : {T0}. Encaissements : {ENC}. Décaissements : {DEC}. Calculez la trésorerie de fin de mois.",
+        "etapes": [
+          {
+            "texte": "Fin = début + encaissements − décaissements",
+            "expr": "T0 + ENC - DEC",
+            "nom": "TF",
+            "unite": "€"
+          }
+        ],
+        "conclusions": [
+          {
+            "si": "TF < 0",
+            "texte": "Trésorerie négative : prévoir une facilité de caisse, un découvert négocié ou un ajustement."
+          },
+          {
+            "si": "TF >= 0",
+            "texte": "Trésorerie positive en fin de mois."
+          }
+        ],
+        "reponse": "T0 + ENC - DEC",
+        "unite": "€"
+      },
+      "sources": [
+        "Bpifrance Création, le plan de trésorerie (prévisions financières)",
+        "Propulse by CA et Agicap, construire un budget de trésorerie mensuel"
+      ]
+    },
+    {
+      "id": "f-tva-decaisser",
+      "nom": "TVA à décaisser",
+      "expression": "TVA à décaisser = TVA collectée sur les ventes − TVA déductible sur les achats et frais",
+      "termes": [
+        {
+          "symbole": "TVA collectée",
+          "sens": "TVA facturée aux clients sur les ventes du mois",
+          "unite": "€"
+        },
+        {
+          "symbole": "TVA déductible",
+          "sens": "TVA payée sur les achats et frais du mois",
+          "unite": "€"
+        }
+      ],
+      "role": "Calculer la TVA à reverser à l'État.",
+      "decision": "Prévoir le décaissement (en général le mois suivant) dans le budget de trésorerie.",
+      "quand": "Chaque mois au régime réel normal ; budget de trésorerie.",
+      "interpretation": "Si la TVA déductible dépasse la TVA collectée (gros investissement), on obtient un crédit de TVA.",
+      "exemple": {
+        "contexte": "TVA collectée 4 000 € ; TVA déductible 1 260 €.",
+        "variables": {
+          "TC": 4000,
+          "TD": 1260
+        },
+        "etapes": [
+          {
+            "texte": "4 000 − 1 260",
+            "expr": "TC - TD",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Payer la TVA dans le mois même alors que l'énoncé prévoit le mois suivant.",
+        "Appliquer 10 % aux achats de denrées (5,5 %)."
+      ],
+      "entrainement": {
+        "variables": {
+          "CA": {
+            "min": 10000,
+            "max": 150000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Ventes HT (TVA 10 %)"
+          },
+          "ACH": {
+            "min": 2000,
+            "max": 50000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Achats de denrées HT (TVA 5,5 %)"
+          },
+          "FG": {
+            "min": 500,
+            "max": 15000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Frais HT (TVA 20 %)"
+          }
+        },
+        "enonce": "Ce mois-ci : ventes {CA} HT (TVA 10 %), achats de denrées {ACH} HT (TVA 5,5 %), frais {FG} HT (TVA 20 %). Calculez la TVA à décaisser.",
+        "etapes": [
+          {
+            "texte": "TVA collectée = ventes × 10 %",
+            "expr": "CA * 0.1",
+            "nom": "TC",
+            "unite": "€"
+          },
+          {
+            "texte": "TVA déductible = achats × 5,5 % + frais × 20 %",
+            "expr": "ACH * 0.055 + FG * 0.2",
+            "nom": "TD",
+            "unite": "€"
+          },
+          {
+            "texte": "TVA à décaisser = collectée − déductible",
+            "expr": "TC - TD",
+            "unite": "€"
+          }
+        ],
+        "reponse": "CA * 0.1 - (ACH * 0.055 + FG * 0.2)",
+        "unite": "€"
+      },
+      "sources": [
+        "economie.gouv.fr et impots.gouv.fr : TVA collectée, TVA déductible, taux de la restauration (chapitre A8)",
+        "Bpifrance Création, la TVA dans le plan de trésorerie"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Budget de trésorerie",
+      "definition": "Prévision mensuelle des encaissements, décaissements et soldes de trésorerie."
+    },
+    {
+      "terme": "Encaissement",
+      "definition": "Entrée d'argent effective."
+    },
+    {
+      "terme": "Décaissement",
+      "definition": "Sortie d'argent effective."
+    },
+    {
+      "terme": "TVA à décaisser",
+      "definition": "Différence entre la TVA collectée et la TVA déductible, versée à l'État."
+    },
+    {
+      "terme": "Crédit de TVA",
+      "definition": "TVA déductible supérieure à la TVA collectée, reportable ou remboursable."
+    },
+    {
+      "terme": "Facilité de caisse",
+      "definition": "Découvert bancaire de courte durée pour couvrir un décalage dans le mois."
+    },
+    {
+      "terme": "Découvert autorisé",
+      "definition": "Possibilité négociée avec la banque d'avoir un solde négatif pendant une période."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.3.5",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, établir ses prévisions financières",
+      "url": "https://bpifrance-creation.fr/entrepreneur/temoignage-invite/etablir-ses-previsions-financieres-etape-cle-votre-business-plan"
+    },
+    {
+      "titre": "Propulse by CA, tous les tableaux financiers du business plan",
+      "url": "https://propulsebyca.fr/business-plan/finance"
+    },
+    {
+      "titre": "Agicap, calcul de la variation du BFR et suivi de trésorerie",
+      "url": "https://agicap.com/fr/article/calcul-variation-bfr/"
+    },
+    {
+      "titre": "Service-public, réglementation dans un bar ou un restaurant (taux de TVA, rappel)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34287"
+    }
+  ]
+}

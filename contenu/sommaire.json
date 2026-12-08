@@ -1,0 +1,320 @@
+{
+  "matiere": "Entrepreneuriat et pilotage de l'entreprise hôtelière (EPEH)",
+  "diplome": "BTS Management en hôtellerie-restauration – option A – session 2027",
+  "versionContenu": "2026-12-08 (programme complet : A1 à A15, B1 à B14, B3 bis, C1)",
+  "epreuves": [
+    {
+      "code": "E4",
+      "titre": "Pilotage de la production de services en hôtellerie restauration",
+      "forme": "Écrit ponctuel, étude de cas",
+      "duree": "3 h",
+      "coefficient": 5,
+      "competences": "C4.1, C4.2 (pôle 4)"
+    },
+    {
+      "code": "E5",
+      "titre": "Projet d'entrepreneuriat en hôtellerie restauration",
+      "forme": "CCF (conduite 60 % + soutenance 40 %) ou oral ponctuel de 1 h",
+      "duree": "CCF : 15 min + 30 min ; ponctuel : 20 min + 40 min",
+      "coefficient": 3,
+      "competences": "C5.1, C5.2 (pôle 5)"
+    },
+    {
+      "code": "E6",
+      "titre": "Management de la production de services en hôtellerie restauration",
+      "forme": "Écrit ponctuel de 2 h ou CCF (2 écrits de 1 h)",
+      "duree": "2 h",
+      "coefficient": 3,
+      "competences": "C3.1, C3.2 (pôle 3)"
+    }
+  ],
+  "examens": [
+    {
+      "id": "e4-blanc-1",
+      "fichier": "examens/e4-blanc-1.json"
+    },
+    {
+      "id": "e4-entrainement-1",
+      "fichier": "examens/e4-entrainement-1.json"
+    }
+  ],
+  "livres": [
+    {
+      "id": "A",
+      "titre": "Livre A – Management et pilotage",
+      "themes": [
+        {
+          "numero": 1,
+          "titre": "Gérer et animer l'équipe",
+          "annee": "1re année",
+          "epreuve": "E6",
+          "chapitres": [
+            {
+              "id": "A1",
+              "numero": 1,
+              "titre": "La diversité des relations contractuelles",
+              "referentiel": "S3.2.1.2",
+              "fichier": "chapitres/A1.json"
+            },
+            {
+              "id": "A2",
+              "numero": 2,
+              "titre": "L'environnement économique du travail",
+              "referentiel": "S3.2.2.1",
+              "fichier": "chapitres/A2.json"
+            },
+            {
+              "id": "A3",
+              "numero": 3,
+              "titre": "Les sources du droit du travail",
+              "referentiel": "S3.2.2.2",
+              "fichier": "chapitres/A3.json"
+            },
+            {
+              "id": "A4",
+              "numero": 4,
+              "titre": "Les relations contractuelles de travail",
+              "referentiel": "S3.2.2.3",
+              "fichier": "chapitres/A4.json"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "titre": "Pilotage de l'unité de production de services",
+          "annee": "1re année",
+          "epreuve": "E4",
+          "chapitres": [
+            {
+              "id": "A5",
+              "numero": 5,
+              "titre": "Les processus managériaux",
+              "referentiel": "S4.1.1.1",
+              "fichier": "chapitres/A5.json"
+            },
+            {
+              "id": "A6",
+              "numero": 6,
+              "titre": "La gestion de l'information",
+              "referentiel": "S4.1.1.2",
+              "fichier": "chapitres/A6.json"
+            },
+            {
+              "id": "A7",
+              "numero": 7,
+              "titre": "La démarche budgétaire",
+              "referentiel": "S4.1.1.3",
+              "fichier": "chapitres/A7.json"
+            },
+            {
+              "id": "A8",
+              "numero": 8,
+              "titre": "Le cycle des ventes",
+              "referentiel": "S4.2.1.1",
+              "fichier": "chapitres/A8.json"
+            },
+            {
+              "id": "A9",
+              "numero": 9,
+              "titre": "Le cycle des approvisionnements",
+              "referentiel": "S4.2.1.2",
+              "fichier": "chapitres/A9.json"
+            },
+            {
+              "id": "A10",
+              "numero": 10,
+              "titre": "Le cycle social",
+              "referentiel": "S4.2.1.3",
+              "fichier": "chapitres/A10.json"
+            },
+            {
+              "id": "A11",
+              "numero": 11,
+              "titre": "Les frais généraux",
+              "referentiel": "S4.2.1.4",
+              "fichier": "chapitres/A11.json"
+            },
+            {
+              "id": "A12",
+              "numero": 12,
+              "titre": "La mesure et l'analyse de la performance d'exploitation",
+              "referentiel": "S4.2.2.1",
+              "fichier": "chapitres/A12.json"
+            },
+            {
+              "id": "A13",
+              "numero": 13,
+              "titre": "Le cycle d'investissement",
+              "referentiel": "S4.2.2.2",
+              "fichier": "chapitres/A13.json"
+            },
+            {
+              "id": "A14",
+              "numero": 14,
+              "titre": "La mesure et l'analyse de la performance de l'entreprise",
+              "referentiel": "S4.2.2.2",
+              "fichier": "chapitres/A14.json"
+            },
+            {
+              "id": "A15",
+              "numero": 15,
+              "titre": "La mesure et l'analyse de la performance globale de l'entreprise",
+              "referentiel": "S4.2.2.2",
+              "fichier": "chapitres/A15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "titre": "Livre B – Pôle 5, entrepreneuriat en hôtellerie-restauration",
+      "themes": [
+        {
+          "numero": 1,
+          "titre": "Formaliser un projet entrepreneurial",
+          "annee": "2e année",
+          "epreuve": "E5",
+          "chapitres": [
+            {
+              "id": "B1",
+              "numero": 1,
+              "titre": "La dynamique entrepreneuriale",
+              "referentiel": "S5.1.1.1",
+              "fichier": "chapitres/B1.json"
+            },
+            {
+              "id": "B2",
+              "numero": 2,
+              "titre": "La démarche entrepreneuriale",
+              "referentiel": "S5.1.1.2",
+              "fichier": "chapitres/B2.json"
+            },
+            {
+              "id": "B3",
+              "numero": 3,
+              "titre": "Évaluer un fonds de commerce",
+              "referentiel": "S5.1.2.1",
+              "fichier": "chapitres/B3.json"
+            },
+            {
+              "id": "B3bis",
+              "numero": "3 bis",
+              "titre": "Fiche complémentaire : obligations déclaratives et licences",
+              "referentiel": "S5.1.2.3",
+              "complement": true,
+              "fichier": "chapitres/B3bis.json"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "titre": "Évaluer la faisabilité du projet entrepreneurial",
+          "annee": "2e année",
+          "epreuve": "E5",
+          "chapitres": [
+            {
+              "id": "B4",
+              "numero": 4,
+              "titre": "Les principaux modes de gestion",
+              "referentiel": "S5.2.1.1",
+              "fichier": "chapitres/B4.json"
+            },
+            {
+              "id": "B5",
+              "numero": 5,
+              "titre": "Les formes juridiques",
+              "referentiel": "S5.2.1.2",
+              "fichier": "chapitres/B5.json"
+            },
+            {
+              "id": "B6",
+              "numero": 6,
+              "titre": "Ingénierie financière, fiscale et sociale",
+              "referentiel": "S5.2.1.3",
+              "fichier": "chapitres/B6.json"
+            },
+            {
+              "id": "B7",
+              "numero": 7,
+              "titre": "Les opportunités du projet",
+              "referentiel": "S5.2.2.1",
+              "fichier": "chapitres/B7.json"
+            },
+            {
+              "id": "B8",
+              "numero": 8,
+              "titre": "L'entreprise en difficulté",
+              "referentiel": "S5.2.2.2",
+              "fichier": "chapitres/B8.json"
+            },
+            {
+              "id": "B9",
+              "numero": 9,
+              "titre": "Déterminer le montage financier initial du projet",
+              "referentiel": "S5.2.3.1",
+              "fichier": "chapitres/B9.json"
+            },
+            {
+              "id": "B10",
+              "numero": 10,
+              "titre": "Le budget d'exploitation prévisionnel du projet",
+              "referentiel": "S5.2.3.2",
+              "fichier": "chapitres/B10.json"
+            },
+            {
+              "id": "B11",
+              "numero": 11,
+              "titre": "Déterminer le BFR prévisionnel",
+              "referentiel": "S5.2.3.3",
+              "fichier": "chapitres/B11.json"
+            },
+            {
+              "id": "B12",
+              "numero": 12,
+              "titre": "L'élaboration du plan de financement",
+              "referentiel": "S5.2.3.4",
+              "fichier": "chapitres/B12.json"
+            },
+            {
+              "id": "B13",
+              "numero": 13,
+              "titre": "Le budget de trésorerie",
+              "referentiel": "S5.2.3.5",
+              "fichier": "chapitres/B13.json"
+            },
+            {
+              "id": "B14",
+              "numero": 14,
+              "titre": "La rentabilité du projet",
+              "referentiel": "S5.2.3.6",
+              "fichier": "chapitres/B14.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "titre": "Fiches complémentaires",
+      "themes": [
+        {
+          "numero": 1,
+          "titre": "Hors numérotation des manuels",
+          "annee": "1re année",
+          "epreuve": "E4",
+          "chapitres": [
+            {
+              "id": "C1",
+              "numero": 1,
+              "titre": "Fiche complémentaire : la démarche RSE (facultative)",
+              "referentiel": "S4.1.1.4",
+              "complement": true,
+              "fichier": "chapitres/C1.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

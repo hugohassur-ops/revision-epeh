@@ -1,0 +1,880 @@
+{
+  "id": "B14",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 14,
+  "titre": "La rentabilité du projet",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.3.6",
+      "libelle": "Rentabilité du projet",
+      "notions": "Flux monétaires ; délai de récupération du capital investi ; taux d'actualisation ; valeur actuelle nette ; taux interne de rentabilité ; seuil de rentabilité ; marge et indice de sécurité"
+    }
+  ],
+  "dureeEstimee": "3 h 30 de travail",
+  "objectifs": [
+    "Évaluer la **rentabilité** du projet en se limitant aux **flux d'exploitation**.",
+    "Calculer et interpréter la **VAN**, le **TRI** et le **délai de récupération** (simple et actualisé).",
+    "Apprécier la **marge** et l'**indice de sécurité** à partir du **seuil de rentabilité**.",
+    "Montrer l'impact du **choix de financement** sur la **rentabilité financière** (**effet de levier**).",
+    "**Conclure** sur la faisabilité du projet."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Les flux du projet",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Pour juger un investissement, on compare l'argent **investi** à l'argent qu'il **rapportera** :\n- **investissement initial** : immobilisations + **BFR** de départ ;\n- **flux nets de trésorerie d'exploitation** (FNT) de chaque année : en pratique, la **CAF d'exploitation après impôt** (résultat d'exploitation après IS + dotations aux amortissements), **sans** tenir compte du financement (les intérêts ne sont pas déduits) ;\n- en dernière année : la **valeur résiduelle** des biens et la **récupération du BFR**."
+        },
+        {
+          "type": "definition",
+          "terme": "Actualisation",
+          "md": "Un euro reçu dans plusieurs années vaut **moins** qu'un euro aujourd'hui (on pourrait le placer, il y a un risque). Pour comparer, on **actualise** chaque flux : **valeur actuelle = flux × (1 + t)^−n**, où **t** est le **taux d'actualisation** (rentabilité minimale exigée par l'investisseur) et **n** le rang de l'année."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. VAN, TRI et délai de récupération",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Les trois critères",
+          "entetes": [
+            "Critère",
+            "Définition",
+            "Règle de décision"
+          ],
+          "lignes": [
+            [
+              "**VAN** (valeur actuelle nette)",
+              "**Somme des flux actualisés − investissement initial**",
+              "**VAN > 0** : le projet rapporte plus que le taux exigé ; on retient le projet de VAN la plus élevée"
+            ],
+            [
+              "**TRI** (taux interne de rentabilité)",
+              "Taux d'actualisation pour lequel la **VAN = 0**",
+              "**TRI > taux exigé** : projet acceptable"
+            ],
+            [
+              "**Délai de récupération** (DR)",
+              "Temps nécessaire pour que les flux **cumulés** remboursent l'investissement ; **actualisé** si l'on cumule des flux actualisés",
+              "Plus il est **court**, moins le projet est risqué ; il doit être inférieur à la durée de vie et à la norme de l'investisseur"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : rentabilité de L'Atelier sur 5 ans, taux d'actualisation 8 %",
+          "md": "Investissement initial : 147 000 € (143 000 € d'immobilisations + 4 000 € de BFR). Flux nets d'exploitation : 52 000 € (année 1), 56 000 € (année 2), 60 000 € (années 3 et 4), 64 000 € (année 5), auxquels s'ajoutent en année 5 une valeur résiduelle de 26 000 € et la récupération du BFR (4 000 €).",
+          "variables": {
+            "I": 147000,
+            "F1": 52000,
+            "F2": 56000,
+            "F3": 60000,
+            "F4": 60000,
+            "F5": 64000,
+            "VR": 26000,
+            "BFR": 4000,
+            "T": 0.08
+          },
+          "etapes": [
+            {
+              "texte": "Flux 1 actualisé = 52 000 × 1,08^−1",
+              "expr": "F1 * (1 + T) ^ -1",
+              "nom": "A1",
+              "unite": "€"
+            },
+            {
+              "texte": "Flux 2 actualisé = 56 000 × 1,08^−2",
+              "expr": "F2 * (1 + T) ^ -2",
+              "nom": "A2",
+              "unite": "€"
+            },
+            {
+              "texte": "Flux 3 actualisé = 60 000 × 1,08^−3",
+              "expr": "F3 * (1 + T) ^ -3",
+              "nom": "A3",
+              "unite": "€"
+            },
+            {
+              "texte": "Flux 4 actualisé = 60 000 × 1,08^−4",
+              "expr": "F4 * (1 + T) ^ -4",
+              "nom": "A4",
+              "unite": "€"
+            },
+            {
+              "texte": "Flux 5 actualisé = (64 000 + 26 000 + 4 000) × 1,08^−5",
+              "expr": "(F5 + VR + BFR) * (1 + T) ^ -5",
+              "nom": "A5",
+              "unite": "€"
+            },
+            {
+              "texte": "VAN = somme des flux actualisés − 147 000",
+              "expr": "A1 + A2 + A3 + A4 + A5 - I",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Délai de récupération : cumul des flux (en euros)",
+          "entetes": [
+            "Année",
+            "Flux",
+            "Cumul simple",
+            "Flux actualisé à 8 %",
+            "Cumul actualisé"
+          ],
+          "lignes": [
+            [
+              "0",
+              "−147 000",
+              "−147 000",
+              "−147 000",
+              "−147 000"
+            ],
+            [
+              "1",
+              "52 000",
+              "−95 000",
+              "48 148,15",
+              "−98 851,85"
+            ],
+            [
+              "2",
+              "56 000",
+              "−39 000",
+              "48 010,97",
+              "−50 840,88"
+            ],
+            [
+              "3",
+              "60 000",
+              "21 000",
+              "47 629,93",
+              "−3 210,94"
+            ],
+            [
+              "4",
+              "60 000",
+              "81 000",
+              "44 101,79",
+              "40 890,85"
+            ],
+            [
+              "5",
+              "94 000",
+              "175 000",
+              "63 974,82",
+              "104 865,67"
+            ]
+          ],
+          "note": "Délai simple : 2 ans + 39 000 ÷ 60 000 = 2,65 ans. Délai actualisé : 3 ans + 3 210,94 ÷ 44 101,79 ≈ 3,07 ans (environ 3 ans et 1 mois). TRI : environ 29,9 % (calculé par essais successifs)."
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-van-constants",
+          "titre": "Calculateur : VAN avec des flux constants",
+          "valeurs": {
+            "I": 147000,
+            "F": 58000,
+            "N": 5,
+            "TX": 8
+          }
+        },
+        {
+          "type": "texte",
+          "md": "**Conclusion pour L'Atelier** : VAN largement positive (104 865,67 €), TRI (environ 29,9 %) très supérieur au taux exigé de 8 %, délai de récupération actualisé d'un peu plus de 3 ans : le projet est **rentable**, sous réserve que les **hypothèses** d'activité se réalisent."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Seuil de rentabilité, marge et indice de sécurité",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **seuil de rentabilité** (chapitre A12) est le CA pour lequel le résultat est nul : **SR = charges fixes ÷ taux de marge sur coût variable**. Il permet de mesurer la **sécurité** du projet face à une baisse d'activité."
+        },
+        {
+          "type": "definition",
+          "terme": "Marge et indice de sécurité",
+          "md": "**Marge de sécurité = CA prévu − seuil de rentabilité** : baisse de CA que le projet peut supporter avant de perdre de l'argent.\n**Indice de sécurité = marge de sécurité ÷ CA prévu × 100** : la même chose en pourcentage."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : sécurité de L'Atelier en année 1",
+          "md": "CA HT prévu : 520 000 €. Charges variables : 35 % du CA. Charges fixes : 263 700 €.",
+          "variables": {
+            "CA": 520000,
+            "TCV": 0.35,
+            "CF": 263700
+          },
+          "etapes": [
+            {
+              "texte": "Taux de marge sur coût variable = 1 − 0,35",
+              "expr": "1 - TCV",
+              "nom": "TM",
+              "unite": ""
+            },
+            {
+              "texte": "Seuil de rentabilité = 263 700 ÷ 0,65",
+              "expr": "CF / TM",
+              "nom": "SR",
+              "unite": "€"
+            },
+            {
+              "texte": "Marge de sécurité = 520 000 − 405 692,31",
+              "expr": "CA - SR",
+              "nom": "MS",
+              "unite": "€"
+            },
+            {
+              "texte": "Indice de sécurité = 114 307,69 ÷ 520 000 × 100",
+              "expr": "MS / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Entraînement** : les fiches formules « Marge de sécurité » et « Indice de sécurité » du chapitre A12 proposent un calculateur et des exercices à valeurs aléatoires (menu Règles et formules)."
+        },
+        {
+          "type": "texte",
+          "md": "**Lecture** : le CA peut baisser d'environ **22 %** avant que L'Atelier ne perde de l'argent. Un indice faible (moins de 10 %) signale un projet **fragile** ; il faut alors réduire les charges fixes ou revoir le concept."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Le choix du financement et l'effet de levier",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "La **rentabilité économique** (RE) mesure ce que rapportent les capitaux investis, **quel que soit leur financement** : résultat d'exploitation ÷ capitaux investis. La **rentabilité financière** (RF) mesure ce que rapportent les **capitaux propres** des associés : résultat net ÷ capitaux propres (chapitre A14).\n**Effet de levier** : si la rentabilité économique est **supérieure** au taux d'intérêt de l'emprunt, **s'endetter augmente** la rentabilité financière. Après impôt au taux τ : **RF = [RE + (RE − i) × D ÷ CP] × (1 − τ)**."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : deux montages pour un projet de 200 000 €",
+          "md": "Capitaux investis 200 000 € ; résultat d'exploitation 30 000 € (RE = 15 %). Montage A : 200 000 € de capitaux propres. Montage B : 80 000 € de capitaux propres et 120 000 € d'emprunt à 4 %. IS au taux réduit de 15 % (bénéfice inférieur à 42 500 €).",
+          "variables": {
+            "CI": 200000,
+            "REX": 30000,
+            "CPB": 80000,
+            "D": 120000,
+            "I": 0.04,
+            "TIS": 0.15
+          },
+          "etapes": [
+            {
+              "texte": "Montage A : résultat net = 30 000 × (1 − 15 %)",
+              "expr": "REX * (1 - TIS)",
+              "nom": "RNA",
+              "unite": "€"
+            },
+            {
+              "texte": "Montage A : RF = 25 500 ÷ 200 000 × 100",
+              "expr": "RNA / CI * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Montage B : intérêts = 120 000 × 4 %",
+              "expr": "D * I",
+              "nom": "INT",
+              "unite": "€"
+            },
+            {
+              "texte": "Montage B : résultat net = (30 000 − 4 800) × (1 − 15 %)",
+              "expr": "(REX - INT) * (1 - TIS)",
+              "nom": "RNB",
+              "unite": "€"
+            },
+            {
+              "texte": "Montage B : RF = 21 420 ÷ 80 000 × 100",
+              "expr": "RNB / CPB * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "**L'effet de levier joue dans les deux sens (effet massue)** : si l'activité baisse et que la rentabilité économique devient **inférieure** au taux d'intérêt, l'endettement **réduit** la rentabilité financière et augmente le **risque** (annuités à payer quoi qu'il arrive)."
+        },
+        {
+          "type": "question",
+          "question": "Le projet est rentable (VAN positive) mais l'indice de sécurité n'est que de 6 %. Que conclure ?",
+          "reponse": "Le projet crée de la valeur **si les prévisions se réalisent**, mais une baisse de CA de seulement 6 % le ferait passer en perte : il est **fragile**. Il faut réduire les **charges fixes**, revoir le **montage** (moins de dettes, donc moins de charges financières et de risque) ou sécuriser le **CA** avant de conclure à sa faisabilité."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "On juge la rentabilité sur les **flux d'exploitation** : investissement initial (dont **BFR**), **flux nets annuels** (CAF d'exploitation), **valeur résiduelle** et **récupération du BFR**.",
+    "**Actualisation** : valeur actuelle = flux × (1 + t)^−n.",
+    "**VAN = Σ flux actualisés − investissement** ; **VAN > 0** : projet rentable.",
+    "**TRI** : taux qui annule la VAN ; projet acceptable si **TRI > taux exigé**.",
+    "**Délai de récupération** : quand le cumul des flux (simples ou actualisés) couvre l'investissement.",
+    "**Marge de sécurité = CA − SR** ; **indice de sécurité = marge ÷ CA × 100**.",
+    "**Effet de levier** : si RE > taux d'intérêt, l'endettement augmente la RF ; sinon **effet massue**."
+  ],
+  "pieges": [
+    {
+      "piege": "Déduire les intérêts d'emprunt des flux du projet.",
+      "correction": "Les flux d'exploitation sont calculés **indépendamment du financement** ; le financement est analysé à part (effet de levier)."
+    },
+    {
+      "piege": "Oublier le BFR dans l'investissement initial et sa récupération finale.",
+      "correction": "Le BFR est **investi** au départ et **récupéré** en fin de période."
+    },
+    {
+      "piege": "Additionner des flux d'années différentes sans les actualiser pour la VAN.",
+      "correction": "Chaque flux est multiplié par **(1 + t)^−n**."
+    },
+    {
+      "piege": "Conclure sur la seule VAN.",
+      "correction": "Compléter par le **TRI**, le **délai de récupération**, l'**indice de sécurité** et le réalisme des **hypothèses**."
+    },
+    {
+      "piege": "Croire que l'endettement améliore toujours la rentabilité.",
+      "correction": "Seulement si **RE > taux d'intérêt** ; sinon effet massue."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Valeur actuelle d'un flux F reçu dans n années au taux t",
+      "verso": "**F × (1 + t)^−n**"
+    },
+    {
+      "id": "f2",
+      "recto": "VAN",
+      "verso": "**Somme des flux actualisés − investissement initial** ; projet rentable si **VAN > 0**."
+    },
+    {
+      "id": "f3",
+      "recto": "TRI",
+      "verso": "Taux d'actualisation qui **annule la VAN** ; projet acceptable si **TRI > taux exigé**."
+    },
+    {
+      "id": "f4",
+      "recto": "Délai de récupération actualisé",
+      "verso": "Durée au bout de laquelle le **cumul des flux actualisés** couvre l'investissement."
+    },
+    {
+      "id": "f5",
+      "recto": "Marge de sécurité",
+      "verso": "**CA prévu − seuil de rentabilité**"
+    },
+    {
+      "id": "f6",
+      "recto": "Indice de sécurité",
+      "verso": "**Marge de sécurité ÷ CA × 100**"
+    },
+    {
+      "id": "f7",
+      "recto": "Effet de levier : condition",
+      "verso": "**Rentabilité économique > taux d'intérêt** : l'endettement augmente la rentabilité financière."
+    },
+    {
+      "id": "f8",
+      "recto": "Composantes de l'investissement initial",
+      "verso": "**Immobilisations + BFR** de départ."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Flux de 10 000 € reçu dans 2 ans, taux 10 %. Valeur actuelle ?",
+      "choix": [
+        "8 264,46 €",
+        "9 090,91 €",
+        "12 100 €",
+        "8 000 €"
+      ],
+      "bonne": 0,
+      "explication": "10 000 × 1,10^−2 = **8 264,46 €**."
+    },
+    {
+      "id": "q2",
+      "question": "Un projet a une VAN de −5 000 € au taux de 8 %. Son TRI est :",
+      "choix": [
+        "supérieur à 8 %",
+        "inférieur à 8 %",
+        "égal à 8 %",
+        "nul"
+      ],
+      "bonne": 1,
+      "explication": "VAN négative à 8 % : le taux qui l'annule est **plus faible**."
+    },
+    {
+      "id": "q3",
+      "question": "CA prévu 400 000 € ; seuil de rentabilité 340 000 €. Indice de sécurité ?",
+      "choix": [
+        "15 %",
+        "17,6 %",
+        "60 %",
+        "85 %"
+      ],
+      "bonne": 0,
+      "explication": "60 000 ÷ 400 000 = **15 %**."
+    },
+    {
+      "id": "q4",
+      "question": "Investissement 90 000 € ; flux constants de 30 000 € par an. Délai de récupération simple ?",
+      "choix": [
+        "2 ans",
+        "3 ans",
+        "4 ans",
+        "30 ans"
+      ],
+      "bonne": 1,
+      "explication": "90 000 ÷ 30 000 = **3 ans**."
+    },
+    {
+      "id": "q5",
+      "question": "RE = 6 % ; taux d'intérêt = 8 %. S'endetter davantage :",
+      "choix": [
+        "augmente la RF",
+        "diminue la RF (effet massue)",
+        "n'a aucun effet",
+        "augmente la RE"
+      ],
+      "bonne": 1,
+      "explication": "RE < i : **effet massue**."
+    },
+    {
+      "id": "q6",
+      "question": "Les intérêts de l'emprunt figurent-ils dans les flux nets d'exploitation servant au calcul de la VAN ?",
+      "choix": [
+        "Oui",
+        "Non",
+        "Seulement l'année 1",
+        "Seulement s'ils sont élevés"
+      ],
+      "bonne": 1,
+      "explication": "Les flux d'exploitation sont **indépendants du financement**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "L'indice de sécurité du bar « Le Narval »",
+      "contexte": "CA HT prévu : 240 000 €. Charges variables : 30 % du CA. Charges fixes : 151 200 €.",
+      "variables": {
+        "CA": 240000,
+        "TCV": 0.3,
+        "CF": 151200
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le seuil de rentabilité.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CF / (1 - TCV)",
+          "etapes": [
+            {
+              "texte": "151 200 ÷ (1 − 0,30)",
+              "expr": "CF / (1 - TCV)",
+              "nom": "SR",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la marge de sécurité.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA - CF / (1 - TCV)",
+          "etapes": [
+            {
+              "texte": "240 000 − 216 000",
+              "expr": "CA - SR",
+              "nom": "MS",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'indice de sécurité et commentez.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(CA - CF / (1 - TCV)) / CA * 100",
+          "etapes": [
+            {
+              "texte": "24 000 ÷ 240 000 × 100",
+              "expr": "MS / CA * 100",
+              "unite": "%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "VAN et délai de récupération d'une terrasse couverte",
+      "contexte": "Un restaurant étudie une terrasse couverte et chauffée : investissement 60 000 €, durée 4 ans, sans valeur résiduelle. Flux nets d'exploitation supplémentaires : 20 000 € par an. Taux d'actualisation : 6 %.",
+      "variables": {
+        "I": 60000,
+        "F": 20000,
+        "N": 4,
+        "T": 0.06
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la VAN.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "F * (1 - (1 + T) ^ (-N)) / T - I",
+          "etapes": [
+            {
+              "texte": "Somme des flux actualisés = 20 000 × (1 − 1,06^−4) ÷ 0,06",
+              "expr": "F * (1 - (1 + T) ^ (-N)) / T",
+              "nom": "SA",
+              "unite": "€"
+            },
+            {
+              "texte": "VAN = 69 302,11 − 60 000",
+              "expr": "SA - I",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le délai de récupération simple.",
+          "type": "nombre",
+          "unite": "ans",
+          "reponse": "I / F",
+          "etapes": [
+            {
+              "texte": "60 000 ÷ 20 000",
+              "expr": "I / F",
+              "unite": "ans"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le cumul des flux actualisés à la fin de l'année 3.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "F * (1 - (1 + T) ^ (-3)) / T",
+          "etapes": [
+            {
+              "texte": "20 000 × (1 − 1,06^−3) ÷ 0,06",
+              "expr": "F * (1 - (1 + T) ^ (-3)) / T",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Concluez.",
+          "type": "redaction",
+          "attendus": [
+            "VAN positive (9 302,11 €) : l'investissement rapporte plus que 6 % par an.",
+            "Délai simple de 3 ans ; délai actualisé supérieur à 3 ans (cumul actualisé de 53 460,24 € fin d'année 3) et inférieur à 4 ans : récupération juste avant la fin de vie.",
+            "Projet acceptable mais à marge réduite : sensible à la météo et à la fréquentation ; vérifier les hypothèses de flux."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : conclure sur la faisabilité de l'Hôtel de la Gare",
+      "contexte": "Investissement initial : 320 000 € (fonds, travaux, frais, BFR). Flux nets d'exploitation prévus : 72 000 € par an pendant 6 ans ; en année 6, valeur résiduelle et récupération du BFR : 150 000 €. Taux d'actualisation exigé : 9 %. Année 1 : CA 620 000 €, charges variables 30 % du CA, charges fixes (hors intérêts) 365 400 €. Capitaux propres 100 000 € ; dettes financières 240 000 € à 4,5 % ; rentabilité économique avant impôt prévue : 12 % ; IS : taux moyen retenu 20 %.",
+      "variables": {
+        "I": 320000,
+        "F": 72000,
+        "N": 6,
+        "VR": 150000,
+        "T": 0.09,
+        "CA": 620000,
+        "TCV": 0.3,
+        "CF": 365400,
+        "CP": 100000,
+        "D": 240000,
+        "TI": 0.045,
+        "RE": 0.12,
+        "TIS": 0.2
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la VAN.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "F * (1 - (1 + T) ^ (-N)) / T + VR * (1 + T) ^ (-N) - I",
+          "etapes": [
+            {
+              "texte": "Flux actualisés = 72 000 × (1 − 1,09^−6) ÷ 0,09",
+              "expr": "F * (1 - (1 + T) ^ (-N)) / T",
+              "nom": "SA",
+              "unite": "€"
+            },
+            {
+              "texte": "Valeur résiduelle actualisée = 150 000 × 1,09^−6",
+              "expr": "VR * (1 + T) ^ (-N)",
+              "nom": "VRA",
+              "unite": "€"
+            },
+            {
+              "texte": "VAN = 322 986,14 + 89 440,10 − 320 000",
+              "expr": "SA + VRA - I",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'indice de sécurité de l'année 1.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(CA - CF / (1 - TCV)) / CA * 100",
+          "etapes": [
+            {
+              "texte": "Seuil = 365 400 ÷ 0,70",
+              "expr": "CF / (1 - TCV)",
+              "nom": "SR",
+              "unite": "€"
+            },
+            {
+              "texte": "Indice = (620 000 − 522 000) ÷ 620 000 × 100",
+              "expr": "(CA - SR) / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la rentabilité financière après impôt (formule de l'effet de levier).",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(RE + (RE - TI) * D / CP) * (1 - TIS) * 100",
+          "etapes": [
+            {
+              "texte": "Avant impôt : 12 % + (12 % − 4,5 %) × 240 000 ÷ 100 000",
+              "expr": "(RE + (RE - TI) * D / CP) * 100",
+              "nom": "RFAV",
+              "unite": "%"
+            },
+            {
+              "texte": "Après impôt : 30 % × (1 − 20 %)",
+              "expr": "RFAV * (1 - TIS)",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Concluez sur la faisabilité du projet.",
+          "type": "redaction",
+          "attendus": [
+            "VAN positive (92 426,24 €) au taux exigé de 9 % : le projet crée de la valeur ; le TRI est donc supérieur à 9 %.",
+            "Indice de sécurité de 15,8 % : le CA peut baisser d'environ 16 % avant la perte ; sécurité correcte mais à surveiller (saisonnalité, ouverture d'un concurrent).",
+            "Effet de levier favorable (RE 12 % > taux 4,5 %) : RF après impôt de 24 % ; mais l'endettement élevé (2,4 fois les capitaux propres) rend le projet sensible à une baisse d'activité (effet massue).",
+            "Conclusion : projet faisable, à condition de vérifier les hypothèses (scénario prudent), de conserver une trésorerie de sécurité et éventuellement de réduire l'emprunt grâce à un apport complémentaire."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-van-constants",
+      "nom": "VAN d'un investissement à flux constants",
+      "expression": "VAN = F × (1 − (1 + t)^−n) ÷ t − I",
+      "termes": [
+        {
+          "symbole": "F",
+          "sens": "Flux net de trésorerie annuel constant",
+          "unite": "€"
+        },
+        {
+          "symbole": "t",
+          "sens": "Taux d'actualisation (rentabilité exigée)",
+          "unite": "% (en décimal)"
+        },
+        {
+          "symbole": "n",
+          "sens": "Durée du projet",
+          "unite": "années"
+        },
+        {
+          "symbole": "I",
+          "sens": "Investissement initial (immobilisations + BFR)",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer la valeur créée par un investissement en tenant compte du temps.",
+      "decision": "Accepter le projet si la VAN est positive ; choisir entre projets.",
+      "quand": "Évaluation de la rentabilité du projet ; investissements de modernisation.",
+      "interpretation": "VAN positive : le projet rapporte plus que le taux exigé ; plus elle est grande, plus il crée de valeur.",
+      "exemple": {
+        "contexte": "I = 147 000 € ; F = 58 000 € pendant 5 ans ; t = 8 %.",
+        "variables": {
+          "I": 147000,
+          "F": 58000,
+          "N": 5,
+          "TX": 8
+        },
+        "etapes": [
+          {
+            "texte": "58 000 × (1 − 1,08^−5) ÷ 0,08 − 147 000",
+            "expr": "F * (1 - (1 + TX / 100) ^ (-N)) / (TX / 100) - I",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier de retirer l'investissement initial.",
+        "Utiliser 8 au lieu de 0,08."
+      ],
+      "entrainement": {
+        "variables": {
+          "I": {
+            "min": 20000,
+            "max": 500000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Investissement initial"
+          },
+          "F": {
+            "min": 5000,
+            "max": 150000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Flux annuel"
+          },
+          "N": {
+            "min": 3,
+            "max": 10,
+            "pas": 1,
+            "libelle": "Durée (années)"
+          },
+          "TX": {
+            "min": 3,
+            "max": 12,
+            "pas": 0.5,
+            "unite": "%",
+            "libelle": "Taux d'actualisation"
+          }
+        },
+        "enonce": "Un investissement de {I} rapporte un flux net constant de {F} par an pendant {N} ans. Taux d'actualisation : {TX}. Calculez la VAN.",
+        "etapes": [
+          {
+            "texte": "Taux en décimal",
+            "expr": "TX / 100",
+            "nom": "t",
+            "unite": ""
+          },
+          {
+            "texte": "Somme des flux actualisés = F × (1 − (1 + t)^−n) ÷ t",
+            "expr": "F * (1 - (1 + t) ^ (-N)) / t",
+            "nom": "SA",
+            "unite": "€"
+          },
+          {
+            "texte": "VAN = somme actualisée − investissement",
+            "expr": "SA - I",
+            "nom": "VAN",
+            "unite": "€"
+          }
+        ],
+        "conclusions": [
+          {
+            "si": "VAN > 0",
+            "texte": "VAN positive : le projet rapporte plus que le taux exigé."
+          },
+          {
+            "si": "VAN <= 0",
+            "texte": "VAN négative ou nulle : le projet ne rapporte pas le taux exigé."
+          }
+        ],
+        "reponse": "F * (1 - (1 + TX / 100) ^ (-N)) / (TX / 100) - I",
+        "unite": "€"
+      },
+      "sources": [
+        "AUNEGe, leçon 5 « La politique d'investissement » (VAN, TRI, délai de récupération)",
+        "Université Paris-Nanterre et université de Béjaïa : évaluation des projets, actualisation (1 + t)^−n"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Flux net de trésorerie",
+      "definition": "Argent dégagé chaque année par le projet (CAF d'exploitation après impôt)."
+    },
+    {
+      "terme": "Actualisation",
+      "definition": "Calcul de la valeur aujourd'hui d'une somme future : flux × (1 + t)^−n."
+    },
+    {
+      "terme": "Taux d'actualisation",
+      "definition": "Rentabilité minimale exigée par l'investisseur."
+    },
+    {
+      "terme": "VAN",
+      "definition": "Valeur actuelle nette : somme des flux actualisés moins l'investissement initial."
+    },
+    {
+      "terme": "TRI",
+      "definition": "Taux interne de rentabilité : taux qui annule la VAN."
+    },
+    {
+      "terme": "Délai de récupération actualisé",
+      "definition": "Temps nécessaire pour que le cumul des flux actualisés couvre l'investissement."
+    },
+    {
+      "terme": "Valeur résiduelle",
+      "definition": "Valeur estimée des investissements à la fin de la période étudiée."
+    },
+    {
+      "terme": "Indice de sécurité",
+      "definition": "Marge de sécurité rapportée au CA, en pourcentage."
+    },
+    {
+      "terme": "Effet massue",
+      "definition": "Effet de levier négatif : l'endettement réduit la rentabilité financière quand la rentabilité économique est inférieure au taux d'intérêt."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.3.6",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "AUNEGe, leçon 5 : la politique d'investissement",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/4241/mod_resource/content/0/Lecon_5_AUNEGE_La_politique_dinvestissement.pdf"
+    },
+    {
+      "titre": "Université Paris-Nanterre, cours d'évaluation des investissements (délai de récupération actualisé)",
+      "url": "https://ufr-segmi.parisnanterre.fr/medias/fichier/ege-c_1613472677872-pdf"
+    },
+    {
+      "titre": "Université de Béjaïa, évaluation des projets en avenir certain",
+      "url": "https://elearning.univ-bejaia.dz/pluginfile.php/1015011/mod_resource/content/1/co/section2.html"
+    },
+    {
+      "titre": "Nomad Education, la rentabilité du projet (BTS MHR)",
+      "url": "https://www.nomadeducation.fr/revisions/bts-management-hotellerie-restauration-mhr-2eme-lb5c5168/la-rentabilite-du-projet-cy81e666"
+    },
+    {
+      "titre": "AUNEGe, finance d'entreprise ch. 4 leçon 4 (effet de levier)",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/57798/mod_folder/content/0/introduction-a-la-finance-d-entreprise-chap-4-lecon-4-cours-final.pdf"
+    }
+  ]
+}

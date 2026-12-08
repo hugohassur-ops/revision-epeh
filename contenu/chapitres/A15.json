@@ -1,0 +1,223 @@
+{
+  "id": "A15",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 15,
+  "titre": "La mesure et l'analyse de la performance globale de l'entreprise",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    { "code": "S4.2.2.2", "libelle": "Analyse de la performance globale", "notions": "Performance globale : performance d'exploitation, solvabilité, performance sociale, performance environnementale" }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Définir la **performance globale** et la relier à la **responsabilité sociétale des entreprises (RSE)** et aux **parties prenantes**.",
+    "Identifier les éléments qui y contribuent : **performance d'exploitation**, **solvabilité**, **performance sociale**, **performance environnementale**.",
+    "Calculer des **indicateurs environnementaux** rapportés à l'activité (énergie, eau, déchets par nuitée ou par couvert).",
+    "Connaître les principales **obligations** et **labels** environnementaux du secteur.",
+    "Construire un **tableau de bord prospectif** (quatre axes) pour un établissement.",
+    "Évaluer un **investissement environnemental** par son délai de récupération."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. De la performance financière à la performance globale",
+      "blocs": [
+        { "type": "definition", "terme": "Performance globale", "md": "Une entreprise responsable réalise une **performance globale** quand elle atteint les objectifs qu'elle s'est fixés **en concertation avec ses parties prenantes**, en tenant compte de **l'ensemble de ses impacts**, positifs ou négatifs, sur la société et l'environnement. Elle ne s'arrête donc pas à la performance économique." },
+        { "type": "definition", "terme": "Parties prenantes", "md": "Personnes et groupes concernés par l'activité de l'entreprise : **clients**, **salariés**, **associés**, **fournisseurs**, **banques**, **collectivités locales**, riverains, associations, administration." },
+        { "type": "cascade", "titre": "Schéma cliquable : les composantes de la performance globale (référentiel)", "niveaux": [
+          { "libelle": "Performance d'exploitation", "signe": "1", "explication": "Marges, RBE, profitabilité, seuil de rentabilité (chapitre 12) : l'activité dégage-t-elle un surplus ?" },
+          { "libelle": "Solvabilité et équilibre financier", "signe": "2", "explication": "FRNG, BFR, trésorerie, endettement, capacité de remboursement, rentabilités (chapitre 14) : l'entreprise peut-elle faire face à ses engagements et durer ?" },
+          { "libelle": "Performance sociale", "signe": "3", "explication": "Absentéisme, rotation du personnel, accidents du travail, formation, climat social (chapitre 10) : l'entreprise est-elle un employeur attractif et responsable ?" },
+          { "libelle": "Performance environnementale", "signe": "4", "explication": "Consommations d'énergie et d'eau, déchets, gaspillage alimentaire, achats responsables : l'entreprise limite-t-elle son empreinte écologique ?" }
+        ] },
+        { "type": "texte", "md": "Ces volets sont **liés** : une équipe stable et formée sert mieux les clients (performance commerciale et d'exploitation) ; des économies d'énergie améliorent le RBE ; une bonne réputation environnementale attire des clients et des salariés. La **RSE** (responsabilité sociétale des entreprises) est un **facteur de performance globale**." },
+        { "type": "question", "question": "Un hôtel affiche un excellent RBE mais une rotation du personnel de 80 % par an et de nombreux avis négatifs sur le service. Sa performance globale est-elle bonne ?", "reponse": "Non : la performance d'exploitation est bonne **à court terme**, mais la performance **sociale** est mauvaise et menace la qualité, la réputation et donc les résultats futurs (coûts cachés, perte de clients). La performance globale suppose l'**équilibre** des différents volets." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. La performance environnementale",
+      "blocs": [
+        { "type": "texte", "md": "Comme les frais généraux (chapitre 11), les consommations s'analysent **rapportées à l'activité** : une hausse de la consommation totale peut simplement venir d'une hausse de fréquentation. On suit donc des **indicateurs d'intensité** : kWh par chambre louée, litres d'eau par nuitée, kg de déchets par couvert, grammes de nourriture jetée par couvert." },
+        { "type": "exemple", "titre": "Exemple : indicateurs environnementaux de l'Hôtel des Cèdres", "md": "N-1 : 11 000 chambres louées, 418 000 kWh, 2 860 m³ d'eau. N : 11 600 chambres louées, 406 000 kWh, 2 784 m³ d'eau.", "variables": { "CH1": 11000, "E1": 418000, "W1": 2860, "CH": 11600, "E": 406000, "W": 2784 }, "etapes": [
+          { "texte": "Énergie par chambre louée N-1 = 418 000 ÷ 11 000", "expr": "E1 / CH1", "nom": "I1", "unite": "kWh" },
+          { "texte": "Énergie par chambre louée N = 406 000 ÷ 11 600", "expr": "E / CH", "nom": "I", "unite": "kWh" },
+          { "texte": "Variation de l'intensité énergétique = (35 − 38) ÷ 38 × 100", "expr": "(I - I1) / I1 * 100", "unite": "%" },
+          { "texte": "Eau par chambre louée N-1 (en litres) = 2 860 × 1 000 ÷ 11 000", "expr": "W1 * 1000 / CH1", "unite": "litres" },
+          { "texte": "Eau par chambre louée N (en litres) = 2 784 × 1 000 ÷ 11 600", "expr": "W * 1000 / CH", "unite": "litres" }
+        ] },
+        { "type": "tableau", "titre": "Obligations et démarches volontaires (vérifiées en décembre 2026)", "entetes": ["Type", "Exemple", "Ce que cela implique"], "lignes": [
+          ["**Obligation** : tri à la source des biodéchets", "Depuis le **1er janvier 2024**, tous les professionnels, restaurants compris et **sans seuil**, doivent trier leurs biodéchets (loi anti-gaspillage pour une économie circulaire, dite AGEC)", "Organisation du tri en cuisine et en salle, contrat de collecte ou compostage"],
+          ["**Droit du client**", "Le client peut demander un contenant (« doggy-bag ») pour emporter les aliments et boissons non consommés ; le restaurateur peut facturer le contenant", "Lutte contre le gaspillage, information du personnel"],
+          ["**Démarche volontaire** : labels", "**Clef Verte** (label privé, hôtels depuis 2005, restaurants depuis 2011) ; **Écolabel européen** pour les hébergements touristiques (label public)", "Critères sur l'énergie, l'eau, les déchets, les achats, la sensibilisation ; valorisation commerciale"]
+        ], "note": "Sources : Service-public.fr et info.gouv.fr (biodéchets) ; DGCCRF, fiche Restaurants (février 2025) ; ADEME (labels)." },
+        { "type": "averifier", "md": "Les obligations de publication d'informations de durabilité des grandes entreprises (directive européenne dite CSRD) ont vu leur calendrier modifié en 2025 ; elles concernent surtout les grands groupes. Vérifiez la situation à jour si un sujet les évoque." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Évaluer un investissement environnemental",
+      "blocs": [
+        { "type": "texte", "md": "Beaucoup d'actions environnementales sont aussi **rentables** : éclairage basse consommation, détecteurs de présence, régulation du chauffage, mousseurs sur les robinets, lutte contre le gaspillage alimentaire. Un premier critère simple est le **délai de récupération** : combien d'années d'économies faut-il pour rembourser l'investissement ?" },
+        { "type": "definition", "terme": "Délai de récupération simple", "md": "**Délai de récupération = montant investi ÷ économie (ou flux) annuelle**, si l'économie est constante. C'est un critère de **liquidité** plus que de rentabilité : il ne tient pas compte de ce qui se passe après la récupération ni de la valeur du temps (le délai actualisé est vu au chapitre B14)." },
+        { "type": "exemple", "titre": "Exemple : rénovation de l'éclairage de l'Hôtel des Cèdres", "md": "Investissement : 24 000 € HT (éclairage LED et détecteurs de présence dans les couloirs). Économie d'électricité attendue : 6 400 € par an.", "variables": { "INV": 24000, "ECO": 6400 }, "etapes": [
+          { "texte": "Délai de récupération = 24 000 ÷ 6 400", "expr": "INV / ECO", "unite": "ans" },
+          { "texte": "Gain cumulé sur 8 ans (durée de vie estimée) = 8 × 6 400 − 24 000", "expr": "8 * ECO - INV", "unite": "€" }
+        ] },
+        { "type": "calculateur", "formule": "f-recuperation", "titre": "Calculateur : délai de récupération", "valeurs": { "INV": 24000, "ECO": 6400 } }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Piloter la performance globale : le tableau de bord prospectif",
+      "blocs": [
+        { "type": "definition", "terme": "Tableau de bord prospectif (Kaplan et Norton, 1992)", "md": "Outil qui traduit la stratégie en indicateurs répartis sur **quatre axes** liés entre eux :\n- **financier** : les résultats attendus par les associés ;\n- **clients** : satisfaction, fidélité, part de marché ;\n- **processus internes** : qualité, délais, productivité, environnement ;\n- **apprentissage et croissance** : compétences, motivation, systèmes d'information.\nIl sert surtout à **mettre en œuvre** la stratégie, pas à la définir." },
+        { "type": "tableau", "titre": "Exemple de tableau de bord prospectif pour un hôtel-restaurant", "entetes": ["Axe", "Objectif", "Indicateur"], "lignes": [
+          ["Financier", "Améliorer la rentabilité", "RBE en % du CA ; RevPAR ; capacité de remboursement"],
+          ["Clients", "Fidéliser une clientèle satisfaite", "Note moyenne des avis en ligne ; taux de clients qui reviennent ; part de la vente directe"],
+          ["Processus internes", "Maîtriser les coûts et l'empreinte écologique", "Ratio matières ; kWh par chambre louée ; kg de déchets par couvert ; délai d'attente à la réception"],
+          ["Apprentissage", "Stabiliser et former les équipes", "Taux de rotation du personnel ; heures de formation par salarié ; absentéisme"]
+        ] },
+        { "type": "texte", "md": "**Logique de cause à effet** : des équipes formées et stables (apprentissage) améliorent la qualité et l'efficacité (processus), donc la satisfaction et la fidélité (clients), donc le RevPAR et le RBE (financier). Le tableau de bord rend ces liens visibles et évite de piloter uniquement sur les chiffres financiers, qui arrivent **trop tard**." },
+        { "type": "question", "question": "Pourquoi un tableau de bord uniquement financier ne suffit-il pas pour piloter un restaurant ?", "reponse": "Les indicateurs financiers sont des **résultats** qui arrivent **après coup** ; ils n'expliquent pas les **causes** (qualité perçue, compétences, organisation, gaspillage). Des indicateurs non financiers **avancés** (avis clients, rotation du personnel, déchets par couvert) permettent d'agir avant que le résultat ne se dégrade." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Performance globale** : atteindre ses objectifs avec ses **parties prenantes**, en tenant compte de tous ses impacts (pas seulement économiques).",
+    "Composantes (référentiel) : **performance d'exploitation**, **solvabilité**, **performance sociale**, **performance environnementale**.",
+    "La **RSE** est un facteur de performance globale ; les volets sont liés (équipes, clients, coûts, réputation).",
+    "Indicateurs environnementaux **rapportés à l'activité** : kWh par chambre louée, litres d'eau par nuitée, kg de déchets par couvert.",
+    "Obligations : **tri à la source des biodéchets pour tous les professionnels depuis le 1er janvier 2024** ; droit du client au contenant pour emporter les restes.",
+    "Labels : **Clef Verte** (privé), **Écolabel européen** (public).",
+    "**Délai de récupération = investissement ÷ économie annuelle** (critère de liquidité).",
+    "**Tableau de bord prospectif** : axes **financier, clients, processus internes, apprentissage**, liés par des relations de cause à effet."
+  ],
+  "pieges": [
+    { "piege": "Réduire la performance à la rentabilité financière.", "correction": "La performance globale intègre aussi les volets **social** et **environnemental** et les **parties prenantes**." },
+    { "piege": "Comparer des consommations totales d'une année à l'autre sans tenir compte de l'activité.", "correction": "Utiliser des **indicateurs d'intensité** (par chambre louée, par couvert)." },
+    { "piege": "Présenter le tri des biodéchets comme facultatif pour les petits restaurants.", "correction": "Depuis le **1er janvier 2024**, il s'applique à **tous** les professionnels, **sans seuil**." },
+    { "piege": "Choisir un investissement sur le seul délai de récupération.", "correction": "C'est un critère de **liquidité** : compléter par la rentabilité sur toute la durée de vie (chapitre B14)." },
+    { "piege": "Mettre uniquement des indicateurs financiers dans un tableau de bord prospectif.", "correction": "Il comporte **quatre axes**, dont trois non financiers." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Définition de la performance globale", "verso": "Atteinte des objectifs fixés **avec les parties prenantes**, en tenant compte de **tous les impacts** sur la société et l'environnement." },
+    { "id": "f2", "recto": "Les quatre composantes de la performance globale (référentiel)", "verso": "**Exploitation, solvabilité, sociale, environnementale.**" },
+    { "id": "f3", "recto": "Parties prenantes : exemples", "verso": "**Clients, salariés, associés, fournisseurs, banques, collectivités, riverains, administration.**" },
+    { "id": "f4", "recto": "Indicateur d'intensité énergétique d'un hôtel", "verso": "**kWh ÷ chambres louées** (ou par nuitée)." },
+    { "id": "f5", "recto": "Tri des biodéchets : depuis quand, pour qui ?", "verso": "Depuis le **1er janvier 2024**, pour **tous les professionnels**, sans seuil (loi AGEC)." },
+    { "id": "f6", "recto": "Deux labels environnementaux de l'hébergement", "verso": "**Clef Verte** (privé) et **Écolabel européen** (public)." },
+    { "id": "f7", "recto": "Délai de récupération simple", "verso": "**Investissement ÷ économie (flux) annuelle**" },
+    { "id": "f8", "recto": "Les quatre axes du tableau de bord prospectif", "verso": "**Financier, clients, processus internes, apprentissage et croissance.**" },
+    { "id": "f9", "recto": "Pourquoi des indicateurs non financiers ?", "verso": "Ils sont **avancés** : ils signalent les causes avant que le résultat financier ne se dégrade." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "La performance globale d'une entreprise :", "choix": ["se limite à sa rentabilité financière", "intègre les dimensions économique, sociale et environnementale", "se mesure uniquement par le chiffre d'affaires", "ne concerne que les grandes entreprises"], "bonne": 1, "explication": "Elle intègre **tous** les volets et les attentes des parties prenantes." },
+    { "id": "q2", "question": "Lequel n'est PAS une partie prenante d'un hôtel ?", "choix": ["Les clients", "Les salariés", "La banque", "Aucun : tous sont des parties prenantes"], "bonne": 3, "explication": "Clients, salariés et banque sont tous des **parties prenantes**." },
+    { "id": "q3", "question": "Un hôtel consomme 396 000 kWh pour 12 000 chambres louées. Intensité énergétique ?", "choix": ["33 kWh par chambre", "30,3 kWh par chambre", "396 kWh par chambre", "3,3 kWh par chambre"], "bonne": 0, "explication": "396 000 ÷ 12 000 = **33 kWh** par chambre louée." },
+    { "id": "q4", "question": "Depuis le 1er janvier 2024, le tri à la source des biodéchets s'impose :", "choix": ["aux restaurants de plus de 50 salariés", "aux seuls producteurs de plus de 5 tonnes", "à tous les professionnels, sans seuil", "uniquement aux collectivités"], "bonne": 2, "explication": "Généralisation à **tous** les professionnels, sans seuil." },
+    { "id": "q5", "question": "Investissement de 18 000 € ; économie annuelle de 4 500 €. Délai de récupération ?", "choix": ["4 ans", "0,25 an", "81 000 ans", "2 ans"], "bonne": 0, "explication": "18 000 ÷ 4 500 = **4 ans**." },
+    { "id": "q6", "question": "« Heures de formation par salarié » relève de l'axe du tableau de bord prospectif :", "choix": ["financier", "clients", "processus internes", "apprentissage et croissance"], "bonne": 3, "explication": "Compétences et développement des équipes : **apprentissage**." },
+    { "id": "q7", "question": "« Note moyenne des avis en ligne » relève de l'axe :", "choix": ["financier", "clients", "processus internes", "apprentissage"], "bonne": 1, "explication": "Satisfaction des clients : axe **clients**." },
+    { "id": "q8", "question": "Le délai de récupération est surtout un critère :", "choix": ["de liquidité", "de rentabilité sur toute la durée de vie", "de solvabilité", "fiscal"], "bonne": 0, "explication": "Il mesure la **vitesse de récupération** des fonds, pas la rentabilité totale." },
+    { "id": "q9", "question": "La consommation d'eau totale d'un hôtel augmente de 5 % et son nombre de nuitées de 10 %. L'intensité (litres par nuitée) :", "choix": ["augmente", "diminue", "reste stable", "on ne peut pas savoir"], "bonne": 1, "explication": "1,05 ÷ 1,10 ≈ 0,955 : l'intensité **baisse** d'environ 4,5 %." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Les déchets du restaurant « Le Potager »",
+      "contexte": "Le Potager a servi 18 500 couverts en N-1 et 21 000 en N. Les déchets alimentaires jetés (pesés) sont passés de 2 405 kg à 2 310 kg.",
+      "variables": { "C1": 18500, "C": 21000, "D1": 2405, "D": 2310 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez les déchets alimentaires par couvert en N-1 (en grammes).", "type": "nombre", "unite": "", "reponse": "D1 * 1000 / C1", "etapes": [ { "texte": "2 405 kg × 1 000 ÷ 18 500 couverts", "expr": "D1 * 1000 / C1", "nom": "G1", "unite": "g" } ] },
+        { "id": "b", "enonce": "Calculez les déchets alimentaires par couvert en N (en grammes).", "type": "nombre", "unite": "", "reponse": "D * 1000 / C", "etapes": [ { "texte": "2 310 kg × 1 000 ÷ 21 000 couverts", "expr": "D * 1000 / C", "nom": "G", "unite": "g" } ] },
+        { "id": "c", "enonce": "Calculez la variation en pourcentage des déchets par couvert.", "type": "nombre", "unite": "%", "reponse": "(D * 1000 / C - D1 * 1000 / C1) / (D1 * 1000 / C1) * 100", "etapes": [ { "texte": "(110 − 130) ÷ 130 × 100", "expr": "(G - G1) / G1 * 100", "unite": "%" } ] },
+        { "id": "d", "enonce": "Commentez ce résultat.", "type": "redaction", "attendus": [ "Le poids total de déchets baisse légèrement alors que l'activité progresse de plus de 13 % : les déchets par couvert passent de 130 g à 110 g (−15,4 %).", "C'est un progrès réel de performance environnementale (et économique : moins de matières perdues).", "Pistes pour continuer : portions adaptées, plats du jour avec les surplus, contenants pour emporter les restes, suivi hebdomadaire de la pesée, tri des biodéchets (obligatoire)." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Une chaudière plus économe pour l'Hôtel du Lac ?",
+      "contexte": "L'Hôtel du Lac étudie le remplacement de sa chaudière au fioul par une pompe à chaleur. Investissement : 96 000 € HT (aides publiques déduites). Économie annuelle d'énergie attendue : 15 000 €, plus 1 000 € de maintenance en moins. Durée de vie estimée : 15 ans. La direction exige un délai de récupération inférieur à 8 ans.",
+      "variables": { "INV": 96000, "ECO": 15000, "MAINT": 1000, "VIE": 15, "MAX": 8 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez l'économie annuelle totale.", "type": "nombre", "unite": "€", "reponse": "ECO + MAINT", "etapes": [ { "texte": "15 000 + 1 000", "expr": "ECO + MAINT", "nom": "E", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le délai de récupération.", "type": "nombre", "unite": "ans", "reponse": "INV / (ECO + MAINT)", "etapes": [ { "texte": "96 000 ÷ 16 000", "expr": "INV / E", "unite": "ans" } ] },
+        { "id": "c", "enonce": "Calculez le gain cumulé sur la durée de vie (sans actualisation).", "type": "nombre", "unite": "€", "reponse": "VIE * (ECO + MAINT) - INV", "etapes": [ { "texte": "15 × 16 000 − 96 000", "expr": "VIE * E - INV", "unite": "€" } ] },
+        { "id": "d", "enonce": "Conseillez la direction en intégrant la performance globale.", "type": "redaction", "attendus": [ "Délai de 6 ans, inférieur à l'exigence de 8 ans : projet acceptable sur le plan financier ; gain cumulé de 144 000 € sur 15 ans (sans actualisation, à affiner au chapitre B14).", "Gain environnemental : suppression du fioul, baisse des émissions, cohérence avec un label (Clef Verte).", "Gains d'image et commerciaux possibles ; vérifier le financement (trésorerie, emprunt, aides) et le confort des clients." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : construire le tableau de bord de l'Hôtel-Restaurant des Remparts",
+      "contexte": "La directrice veut piloter la performance globale. Données N-1 et N :\n- CA HT : 1 230 000 € puis 1 291 500 € ; RBE : 321 600 € puis 309 960 € ;\n- chambres louées : 11 600 puis 11 900 (14 600 chambres disponibles chaque année) ; CA hébergement HT : 852 600 € puis 880 600 € ;\n- effectif moyen 24 ; entrées et sorties : 20 puis 30 au total ;\n- énergie : 452 400 kWh puis 440 300 kWh ;\n- note moyenne des avis clients sur 10 : 8,6 puis 8,1.",
+      "variables": { "CA1": 1230000, "CA": 1291500, "RBE1": 321600, "RBE": 309960, "CH1": 11600, "CH": 11900, "DISPO": 14600, "CAH1": 852600, "CAH": 880600, "EFF": 24, "MV1": 20, "MV": 30, "E1": 452400, "E": 440300 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le taux de RBE de N.", "type": "nombre", "unite": "%", "reponse": "RBE / CA * 100", "etapes": [ { "texte": "N-1 : 321 600 ÷ 1 230 000 × 100", "expr": "RBE1 / CA1 * 100", "unite": "%" }, { "texte": "N : 309 960 ÷ 1 291 500 × 100", "expr": "RBE / CA * 100", "unite": "%" } ] },
+        { "id": "b", "enonce": "Calculez le RevPAR de N.", "type": "nombre", "unite": "€", "reponse": "CAH / DISPO", "etapes": [ { "texte": "RevPAR N-1 = 852 600 ÷ 14 600", "expr": "CAH1 / DISPO", "unite": "€" }, { "texte": "RevPAR N = 880 600 ÷ 14 600", "expr": "CAH / DISPO", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le taux de rotation du personnel de N.", "type": "nombre", "unite": "%", "reponse": "MV / 2 / EFF * 100", "etapes": [ { "texte": "N-1 : (20 ÷ 2) ÷ 24 × 100", "expr": "MV1 / 2 / EFF * 100", "unite": "%" }, { "texte": "N : (30 ÷ 2) ÷ 24 × 100", "expr": "MV / 2 / EFF * 100", "unite": "%" } ] },
+        { "id": "d", "enonce": "Calculez l'énergie consommée par chambre louée en N.", "type": "nombre", "unite": "", "reponse": "E / CH", "etapes": [ { "texte": "N-1 : 452 400 ÷ 11 600", "expr": "E1 / CH1", "unite": "kWh" }, { "texte": "N : 440 300 ÷ 11 900", "expr": "E / CH", "unite": "kWh" } ] },
+        { "id": "e", "enonce": "Présentez un tableau de bord prospectif et analysez la performance globale.", "type": "redaction", "attendus": [ "Axe financier : CA +5 %, RevPAR de 58,40 € à 60,32 €, mais taux de RBE en baisse (26,1 % à 24 %) : les coûts progressent plus vite que le CA.", "Axe processus internes : intensité énergétique en baisse (39 à 37 kWh par chambre louée) : progrès environnemental.", "Axe apprentissage : rotation du personnel de 41,7 % à 62,5 % : forte dégradation sociale, sources de coûts cachés.", "Axe clients : note des avis de 8,6 à 8,1 : la qualité perçue baisse, sans doute liée à l'instabilité des équipes.", "Conclusion : performance globale contrastée ; priorité à la stabilisation des équipes (intégration, formation, conditions de travail), qui conditionne la satisfaction des clients et le RBE futur." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-intensite",
+      "nom": "Indicateur d'intensité environnementale",
+      "expression": "Intensité = Consommation (ou déchets) ÷ Unités d'activité (chambres louées, nuitées, couverts)",
+      "termes": [ { "symbole": "Consommation", "sens": "kWh d'énergie, m³ ou litres d'eau, kg de déchets de la période", "unite": "kWh, litres, kg" }, { "symbole": "Unités d'activité", "sens": "Chambres louées, nuitées ou couverts de la même période", "unite": "nombre" } ],
+      "role": "Mesurer la performance environnementale indépendamment du niveau d'activité.",
+      "decision": "Fixer des objectifs de réduction, évaluer une action (régulation, sensibilisation), préparer un label.",
+      "quand": "Tableau de bord mensuel ou annuel, démarche RSE.",
+      "interpretation": "Une intensité en baisse traduit un vrai progrès, même si la consommation totale augmente avec l'activité.",
+      "exemple": { "contexte": "406 000 kWh pour 11 600 chambres louées.", "variables": { "CONSO": 406000, "UNITES": 11600 }, "etapes": [ { "texte": "406 000 ÷ 11 600", "expr": "CONSO / UNITES", "unite": "kWh" } ] },
+      "pieges": [ "Comparer des consommations totales sans tenir compte de l'activité.", "Mélanger kg et grammes ou m³ et litres." ],
+      "entrainement": { "variables": { "UNITES": { "min": 4000, "max": 30000, "pas": 100, "libelle": "Chambres louées" }, "k": { "min": 20, "max": 60, "pas": 0.5, "cache": true }, "CONSO": { "expr": "arrondi(UNITES * k, -2)", "unite": "kWh", "libelle": "Consommation d'énergie" } }, "enonce": "Un hôtel a consommé {CONSO} pour {UNITES} chambres louées. Calculez l'énergie consommée par chambre louée.", "etapes": [ { "texte": "Intensité = consommation ÷ chambres louées", "expr": "CONSO / UNITES", "unite": "kWh" } ], "reponse": "CONSO / UNITES", "unite": "" },
+      "sources": ["L'Hôtellerie-Restauration, budgets et reporting (charges rapportées aux chambres louées ou aux couverts)", "ADEME, labels environnementaux de l'hébergement (critères énergie, eau, déchets)"]
+    },
+    {
+      "id": "f-recuperation",
+      "nom": "Délai de récupération simple d'un investissement",
+      "expression": "Délai de récupération = Montant investi ÷ Économie (ou flux de trésorerie) annuelle",
+      "termes": [ { "symbole": "Montant investi", "sens": "Coût de l'investissement (aides déduites)", "unite": "€" }, { "symbole": "Économie annuelle", "sens": "Économie ou flux de trésorerie supplémentaire par an, supposé constant", "unite": "€ par an" } ],
+      "role": "Savoir en combien de temps un investissement « se rembourse ».",
+      "decision": "Accepter ou refuser un investissement d'économie d'énergie ou de modernisation, classer des projets.",
+      "quand": "Premier tri des projets ; analyse plus complète au chapitre B14 (VAN, délai actualisé).",
+      "interpretation": "Plus le délai est court, plus le projet est liquide et peu risqué ; il doit être inférieur à la durée de vie de l'équipement et à la norme fixée par la direction.",
+      "exemple": { "contexte": "Investissement 24 000 € ; économie 6 400 € par an.", "variables": { "INV": 24000, "ECO": 6400 }, "etapes": [ { "texte": "24 000 ÷ 6 400", "expr": "INV / ECO", "unite": "ans" } ] },
+      "pieges": [ "Oublier de déduire les aides de l'investissement.", "Juger la rentabilité totale sur ce seul critère." ],
+      "entrainement": { "variables": { "INV": { "min": 5000, "max": 200000, "pas": 500, "unite": "€", "libelle": "Montant investi" }, "ECO": { "min": 1000, "max": 40000, "pas": 100, "unite": "€", "libelle": "Économie annuelle" } }, "contraintes": [ "INV / ECO <= 25" ], "enonce": "Un investissement de {INV} doit permettre d'économiser {ECO} par an. Calculez son délai de récupération.", "etapes": [ { "texte": "Délai = investissement ÷ économie annuelle", "expr": "INV / ECO", "unite": "ans" } ], "reponse": "INV / ECO", "unite": "" },
+      "sources": ["OQLF, fiche « délai de récupération »", "Nomad Education, « La rentabilité du projet » (BTS MHR, délai de récupération du capital investi)"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Performance globale", "definition": "Atteinte des objectifs fixés avec les parties prenantes, en tenant compte de tous les impacts économiques, sociaux et environnementaux." },
+    { "terme": "Parties prenantes", "definition": "Acteurs concernés par l'activité de l'entreprise : clients, salariés, associés, fournisseurs, banques, collectivités…" },
+    { "terme": "RSE", "definition": "Responsabilité sociétale des entreprises : prise en compte des enjeux sociaux, environnementaux et éthiques dans la stratégie et l'activité." },
+    { "terme": "Performance sociale", "definition": "Qualité de la relation avec les salariés : emploi, conditions de travail, formation, climat social." },
+    { "terme": "Performance environnementale", "definition": "Capacité à limiter l'empreinte écologique : énergie, eau, déchets, gaspillage, achats." },
+    { "terme": "Intensité énergétique", "definition": "Énergie consommée rapportée à l'activité (kWh par chambre louée, par couvert)." },
+    { "terme": "Biodéchets", "definition": "Déchets alimentaires et biodégradables, dont le tri à la source est obligatoire pour tous les professionnels depuis 2024." },
+    { "terme": "Clef Verte", "definition": "Label environnemental privé pour l'hébergement touristique et la restauration." },
+    { "terme": "Écolabel européen", "definition": "Label écologique officiel de l'Union européenne, notamment pour les hébergements touristiques." },
+    { "terme": "Délai de récupération", "definition": "Temps nécessaire pour que les flux cumulés remboursent l'investissement." },
+    { "terme": "Tableau de bord prospectif", "definition": "Outil de Kaplan et Norton qui traduit la stratégie en indicateurs sur quatre axes : financier, clients, processus internes, apprentissage." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.2.2 (performance globale)", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "Plateforme RSE, « Impacts, responsabilité et performance globale » (vie-publique.fr)", "url": "https://www.vie-publique.fr/rapport/288410-impacts-responsabilite-et-performance-globale" },
+    { "titre": "Service-public.fr, tri à la source des biodéchets", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15940" },
+    { "titre": "info.gouv.fr, « Biodéchets : le tri devient obligatoire »", "url": "https://www.info.gouv.fr/actualite/biodechets-le-tri-devient-obligatoire" },
+    { "titre": "DGCCRF, « Restaurants : droits et obligations des professionnels » (doggy-bag)", "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/restaurants-droits-et-obligations-des-professionnels" },
+    { "titre": "ADEME, label Clef Verte (hôtels)", "url": "https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/mieux-choisir/labels-environnementaux/hebergement/hotel-la-clef-verte" },
+    { "titre": "ADEME, Écolabel européen (hôtels)", "url": "https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/mieux-choisir/labels-environnementaux/hebergement/hotel-ecolabel-europeen" },
+    { "titre": "HubSpot, tableau de bord prospectif (Kaplan et Norton, 1992)", "url": "https://blog.hubspot.fr/sales/tableau-de-bord-prospectif" },
+    { "titre": "OQLF, délai de récupération", "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8378003/delai-de-recuperation" },
+    { "titre": "Nomad Education, la rentabilité du projet (BTS MHR)", "url": "https://www.nomadeducation.fr/revisions/bts-management-hotellerie-restauration-mhr-2eme-lb5c5168/la-rentabilite-du-projet-cy81e666" }
+  ]
+}

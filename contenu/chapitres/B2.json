@@ -1,0 +1,887 @@
+{
+  "id": "B2",
+  "livre": "B",
+  "theme": "Thème 1 – Formaliser un projet entrepreneurial",
+  "numero": 2,
+  "titre": "La démarche entrepreneuriale",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.1.1.2",
+      "libelle": "Démarche entrepreneuriale",
+      "notions": "Parcours entrepreneurial ; démarche d'audit d'acquisition ; diagnostics ; plan d'affaires"
+    }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Identifier les **trois moments clés** de la démarche entrepreneuriale : élaboration du projet, lancement des opérations, démarrage de l'activité.",
+    "Réaliser les **diagnostics** externe et interne d'un projet (marché, concurrence, forces et faiblesses).",
+    "Estimer un **chiffre d'affaires prévisionnel** de restaurant ou d'hôtel à partir de la capacité.",
+    "Connaître le contenu d'un **plan d'affaires** (business plan).",
+    "Étudier les spécificités de la **reprise** : **audit d'acquisition** et transmission."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le parcours entrepreneurial en trois étapes",
+      "blocs": [
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : les trois moments clés (référentiel)",
+          "niveaux": [
+            {
+              "libelle": "Élaboration du projet",
+              "signe": "1",
+              "explication": "De l'idée au projet : études commerciales (marché, concurrence, emplacement), juridiques (forme, bail, licences), financières (prévisionnel, financement) et techniques (locaux, matériel). Elle aboutit au **plan d'affaires**."
+            },
+            {
+              "libelle": "Lancement des opérations",
+              "signe": "2",
+              "explication": "Négociation avec la banque, le bailleur, le cédant ou le franchiseur ; signature des actes ; **formalités** de création (guichet unique), licences, assurances, recrutement."
+            },
+            {
+              "libelle": "Démarrage de l'activité",
+              "signe": "3",
+              "explication": "Ouverture, communication de lancement, suivi des premiers résultats par un **tableau de bord**, ajustements (carte, prix, horaires, effectifs)."
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "La démarche n'est pas linéaire : une étude peut remettre en cause le concept (emplacement trop cher, concurrence trop forte) et obliger à **revenir en arrière**. Mieux vaut abandonner ou modifier un projet sur le papier qu'après l'ouverture."
+        },
+        {
+          "type": "definition",
+          "terme": "Formalités de création",
+          "md": "Depuis le **1er janvier 2023**, toutes les formalités d'entreprise (création, modification, cessation) se font **en ligne** sur le **guichet unique** formalites.entreprises.gouv.fr, géré par l'**INPI** (loi PACTE de 2019). Il a remplacé les centres de formalités des entreprises (CFE). L'entreprise est inscrite au **registre national des entreprises (RNE)**."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les diagnostics du projet",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Diagnostic externe et diagnostic interne",
+          "entetes": [
+            "Diagnostic",
+            "Questions",
+            "Outils"
+          ],
+          "lignes": [
+            [
+              "**Externe** : l'environnement",
+              "Le marché existe-t-il ? Qui sont les clients et les concurrents ? Quelles tendances et quelles règles ?",
+              "Étude de marché, zone de chalandise, analyse de la concurrence, analyse PESTEL (politique, économique, socioculturel, technologique, écologique, légal)"
+            ],
+            [
+              "**Interne** : le créateur et le projet",
+              "Le porteur a-t-il les compétences, l'expérience, l'argent, le soutien familial ? Le projet est-il cohérent ?",
+              "Bilan personnel, compétences de l'équipe, ressources financières"
+            ],
+            [
+              "**Synthèse**",
+              "Le projet est-il faisable et dans quelles conditions ?",
+              "Matrice **SWOT** : forces et faiblesses (interne), opportunités et menaces (externe)"
+            ]
+          ]
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : SWOT d'un projet de restaurant de quartier",
+          "categories": [
+            "Force",
+            "Faiblesse",
+            "Opportunité",
+            "Menace"
+          ],
+          "elements": [
+            {
+              "texte": "Le porteur a 8 ans d'expérience comme chef de cuisine.",
+              "bonne": 0,
+              "explication": "Atout **interne** du porteur."
+            },
+            {
+              "texte": "Le porteur n'a jamais géré de personnel ni de comptabilité.",
+              "bonne": 1,
+              "explication": "Limite **interne** : à compenser par une formation ou un associé."
+            },
+            {
+              "texte": "Un nouvel immeuble de bureaux de 600 salariés ouvre dans la rue.",
+              "bonne": 2,
+              "explication": "Évolution **externe** favorable : nouvelle clientèle du midi."
+            },
+            {
+              "texte": "Deux enseignes de restauration rapide s'installent à proximité.",
+              "bonne": 3,
+              "explication": "Évolution **externe** défavorable : concurrence."
+            },
+            {
+              "texte": "L'apport personnel ne couvre que 10 % du besoin.",
+              "bonne": 1,
+              "explication": "Faiblesse **interne** financière."
+            },
+            {
+              "texte": "La demande de produits locaux et de saison progresse.",
+              "bonne": 2,
+              "explication": "Tendance **externe** favorable."
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Zone de chalandise",
+          "md": "Zone géographique d'où vient l'essentiel de la clientèle d'un établissement. On l'évalue par le **temps d'accès** (à pied, en voiture) et on y mesure la **demande** (habitants, salariés, touristes) et l'**offre concurrente**."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Estimer le chiffre d'affaires prévisionnel",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "L'étude de marché aboutit à un **chiffre d'affaires prévisionnel**, point de départ de tout le prévisionnel financier (chapitre B10). En restauration, on part souvent de la **capacité** :\n- **couverts par jour = places × nombre de services × taux de remplissage** ;\n- **CA annuel HT = couverts par jour × jours d'ouverture × ticket moyen HT**.\nEn hôtellerie : **CA hébergement = chambres × jours d'ouverture × taux d'occupation × prix moyen HT** (chapitre A12)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : le bistrot « Chez Lison »",
+          "md": "48 places, 2 services par jour (midi et soir), taux de remplissage moyen prévu de 70 %, 300 jours d'ouverture, ticket moyen 26 € HT.",
+          "variables": {
+            "PL": 48,
+            "SERV": 2,
+            "TR": 0.7,
+            "J": 300,
+            "TM": 26
+          },
+          "etapes": [
+            {
+              "texte": "Couverts par jour = 48 × 2 × 0,70",
+              "expr": "PL * SERV * TR",
+              "nom": "CJ",
+              "unite": "couverts"
+            },
+            {
+              "texte": "Couverts par an = 67,2 × 300",
+              "expr": "CJ * J",
+              "nom": "CA_COUV",
+              "unite": "couverts"
+            },
+            {
+              "texte": "CA annuel HT = 20 160 × 26",
+              "expr": "CA_COUV * TM",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-ca-capacite",
+          "titre": "Calculateur : chiffre d'affaires prévisionnel d'un restaurant",
+          "valeurs": {
+            "PL": 48,
+            "SERV": 2,
+            "TR": 0.7,
+            "J": 300,
+            "TM": 26
+          }
+        },
+        {
+          "type": "attention",
+          "md": "**Soyez prudent** : la première année, le remplissage est souvent plus faible. Les banques apprécient **plusieurs scénarios** (prudent, central, favorable) et des hypothèses **justifiées** par l'étude de marché (comptages de passants, concurrents, enquête)."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Le plan d'affaires (business plan)",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Plan d'affaires",
+          "md": "Document qui **présente le projet** et démontre sa **faisabilité** : il sert à **convaincre** (banques, associés, bailleur, franchiseur, jury de prêt d'honneur) et à **piloter** (référence pour comparer le réel au prévu). Il réunit une partie **rédigée** et une partie **chiffrée** (prévisionnel sur trois ans en général)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Contenu habituel d'un plan d'affaires",
+          "entetes": [
+            "Partie",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Résumé",
+              "Le projet en une page : concept, marché, besoin de financement, rentabilité attendue"
+            ],
+            [
+              "Porteur(s) du projet",
+              "Parcours, compétences, motivations, répartition des rôles"
+            ],
+            [
+              "Offre et concept",
+              "Produits et services, positionnement, prix"
+            ],
+            [
+              "Étude de marché",
+              "Clientèle cible, zone de chalandise, concurrence, tendances"
+            ],
+            [
+              "Stratégie commerciale",
+              "Communication, distribution (vente directe, plateformes), fidélisation"
+            ],
+            [
+              "Moyens",
+              "Local et emplacement, matériel, personnel, fournisseurs"
+            ],
+            [
+              "Choix juridiques",
+              "Mode de gestion, forme juridique, régime fiscal et social (chapitres B4 à B6)"
+            ],
+            [
+              "Prévisionnel financier",
+              "Plan de financement initial, compte de résultat prévisionnel, BFR, plan de financement sur 3 ans, budget de trésorerie, seuil de rentabilité (chapitres B9 à B14)"
+            ]
+          ]
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi dit-on que le plan d'affaires sert aussi après l'ouverture ?",
+          "reponse": "Il fixe des **objectifs chiffrés** (couverts, ticket moyen, marges, trésorerie). Après l'ouverture, on compare le **réalisé** au **prévu** (comme dans la démarche budgétaire, chapitre A7) pour repérer les écarts et réagir vite."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Les spécificités de la reprise et de la transmission",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Pour une reprise, le **diagnostic** de l'entreprise cible (à partir des documents du cédant) permet d'estimer sa valeur et de faire une offre. L'**audit d'acquisition** vient ensuite vérifier, avec des spécialistes (expert-comptable, avocat), qu'il n'y a **pas d'écart** entre ce diagnostic et la réalité."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les volets de l'audit d'acquisition d'un hôtel ou d'un restaurant",
+          "entetes": [
+            "Volet",
+            "Points à vérifier"
+          ],
+          "lignes": [
+            [
+              "**Financier et comptable**",
+              "Comptes des derniers exercices, réalité du chiffre d'affaires (caisse, relevés bancaires), marges, dettes"
+            ],
+            [
+              "**Juridique**",
+              "**Bail commercial** (durée restante, loyer, activités autorisées, destination des locaux), licences, litiges en cours, contrats en cours"
+            ],
+            [
+              "**Social**",
+              "Contrats de travail, ancienneté, congés dus, litiges prud'homaux : les **contrats de travail sont transférés** au repreneur (comme le bail et les assurances)"
+            ],
+            [
+              "**Commercial**",
+              "Clientèle, réputation et avis en ligne, dépendance à l'ancien exploitant ou à quelques clients"
+            ],
+            [
+              "**Technique et réglementaire**",
+              "État des locaux et du matériel, conformité **hygiène**, **sécurité incendie**, **accessibilité** : travaux à prévoir"
+            ]
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "La **reprise d'un fonds de commerce** limite l'audit (on n'achète pas les dettes de la société) ; la **reprise des titres d'une société** reprend toute son histoire, dettes comprises : l'audit doit être beaucoup plus approfondi, et le repreneur demande une **garantie d'actif et de passif** au cédant."
+        },
+        {
+          "type": "texte",
+          "md": "**Transmission** : le cédant doit l'**anticiper** (plusieurs années parfois) pour préparer l'entreprise, trouver un repreneur et organiser une période d'**accompagnement** (présentation aux clients, aux fournisseurs et à l'équipe), très utile dans les CHR où la relation personnelle compte beaucoup."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Trois moments clés : **élaboration du projet** (études), **lancement des opérations** (négociations, formalités), **démarrage de l'activité**.",
+    "Formalités en ligne sur le **guichet unique** de l'**INPI** depuis le **1er janvier 2023** ; inscription au **RNE**.",
+    "Diagnostic **externe** (marché, concurrence, PESTEL, zone de chalandise) et **interne** (porteur, ressources) ; synthèse **SWOT**.",
+    "**Couverts par jour = places × services × taux de remplissage** ; **CA HT = couverts par jour × jours × ticket moyen HT**.",
+    "Le **plan d'affaires** sert à **convaincre** et à **piloter** ; il contient une partie rédigée et un prévisionnel chiffré sur 3 ans.",
+    "Reprise : **diagnostic**, puis **audit d'acquisition** (financier, juridique, social, commercial, technique) ; contrats de travail, bail et assurances sont **transférés**.",
+    "Reprise des **titres** : audit plus poussé et **garantie d'actif et de passif**."
+  ],
+  "pieges": [
+    {
+      "piege": "Présenter un chiffre d'affaires sans hypothèses ni source.",
+      "correction": "Expliquer **places, services, remplissage, jours, ticket moyen**, et les justifier par l'étude de marché."
+    },
+    {
+      "piege": "Oublier les jours de fermeture et le démarrage progressif.",
+      "correction": "Retenir des **jours d'ouverture réels** et un remplissage **prudent** la première année."
+    },
+    {
+      "piege": "Croire qu'en reprenant un fonds on peut licencier librement le personnel.",
+      "correction": "Les **contrats de travail** sont **transférés** de plein droit au repreneur."
+    },
+    {
+      "piege": "Confondre diagnostic et audit d'acquisition.",
+      "correction": "Le diagnostic sert à évaluer et faire une offre ; l'audit **vérifie** ensuite la réalité des informations, avec des spécialistes."
+    },
+    {
+      "piege": "Parler du CFE pour les formalités.",
+      "correction": "Depuis **2023**, c'est le **guichet unique** en ligne (INPI)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Les trois moments clés de la démarche entrepreneuriale",
+      "verso": "**Élaboration du projet, lancement des opérations, démarrage de l'activité.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Où fait-on les formalités de création depuis 2023 ?",
+      "verso": "Sur le **guichet unique** en ligne (formalites.entreprises.gouv.fr), géré par l'**INPI**."
+    },
+    {
+      "id": "f3",
+      "recto": "SWOT",
+      "verso": "**Forces et faiblesses** (interne), **opportunités et menaces** (externe)."
+    },
+    {
+      "id": "f4",
+      "recto": "Couverts par jour d'un restaurant (prévision)",
+      "verso": "**Places × services par jour × taux de remplissage**"
+    },
+    {
+      "id": "f5",
+      "recto": "CA annuel HT prévisionnel d'un restaurant",
+      "verso": "**Couverts par jour × jours d'ouverture × ticket moyen HT**"
+    },
+    {
+      "id": "f6",
+      "recto": "Deux rôles du plan d'affaires",
+      "verso": "**Convaincre** les partenaires et **piloter** l'activité après l'ouverture."
+    },
+    {
+      "id": "f7",
+      "recto": "Les volets de l'audit d'acquisition",
+      "verso": "**Financier, juridique, social, commercial, technique et réglementaire.**"
+    },
+    {
+      "id": "f8",
+      "recto": "Contrats transférés au repreneur d'un fonds",
+      "verso": "**Contrats de travail, bail commercial, contrats d'assurance.**"
+    },
+    {
+      "id": "f9",
+      "recto": "Zone de chalandise",
+      "verso": "Zone d'où vient l'essentiel de la clientèle, définie par le **temps d'accès**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "La négociation avec la banque et la signature du bail relèvent de :",
+      "choix": [
+        "l'élaboration du projet",
+        "le lancement des opérations",
+        "le démarrage de l'activité",
+        "l'audit d'acquisition"
+      ],
+      "bonne": 1,
+      "explication": "Négociations, formalités et signatures : **lancement des opérations**."
+    },
+    {
+      "id": "q2",
+      "question": "Un restaurant de 40 places fait 2 services par jour avec 75 % de remplissage. Couverts par jour ?",
+      "choix": [
+        "30",
+        "60",
+        "80",
+        "53"
+      ],
+      "bonne": 1,
+      "explication": "40 × 2 × 0,75 = **60 couverts**."
+    },
+    {
+      "id": "q3",
+      "question": "60 couverts par jour, 280 jours, ticket moyen 30 € HT. CA annuel HT ?",
+      "choix": [
+        "504 000 €",
+        "50 400 €",
+        "16 800 €",
+        "840 000 €"
+      ],
+      "bonne": 0,
+      "explication": "60 × 280 × 30 = **504 000 €**."
+    },
+    {
+      "id": "q4",
+      "question": "« Un concurrent ouvre en face » est, dans une SWOT :",
+      "choix": [
+        "une faiblesse",
+        "une menace",
+        "une force",
+        "une opportunité"
+      ],
+      "bonne": 1,
+      "explication": "Élément **externe** défavorable : **menace**."
+    },
+    {
+      "id": "q5",
+      "question": "Depuis le 1er janvier 2023, les formalités de création se font :",
+      "choix": [
+        "au CFE de la CCI",
+        "au greffe uniquement sur papier",
+        "sur le guichet unique en ligne de l'INPI",
+        "à la mairie"
+      ],
+      "bonne": 2,
+      "explication": "Guichet unique **en ligne**, géré par l'INPI."
+    },
+    {
+      "id": "q6",
+      "question": "Lors du rachat d'un fonds de commerce de restaurant, les contrats de travail :",
+      "choix": [
+        "prennent fin automatiquement",
+        "sont transférés au repreneur",
+        "doivent être renégociés",
+        "sont suspendus 6 mois"
+      ],
+      "bonne": 1,
+      "explication": "Ils sont **transférés** de plein droit."
+    },
+    {
+      "id": "q7",
+      "question": "L'audit d'acquisition sert à :",
+      "choix": [
+        "calculer la TVA",
+        "vérifier que le diagnostic correspond à la réalité de l'entreprise",
+        "obtenir l'ACRE",
+        "rédiger les statuts"
+      ],
+      "bonne": 1,
+      "explication": "Il **vérifie** les informations avant la signature."
+    },
+    {
+      "id": "q8",
+      "question": "En rachetant les titres (parts ou actions) d'une société, le repreneur :",
+      "choix": [
+        "ne reprend aucune dette",
+        "reprend la société avec ses dettes et doit demander une garantie d'actif et de passif",
+        "devient locataire-gérant",
+        "n'a pas besoin d'audit"
+      ],
+      "bonne": 1,
+      "explication": "La société continue avec **tout son passé**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le chiffre d'affaires de la pizzeria « Bella Notte »",
+      "contexte": "Projet de pizzeria : 36 places, 2 services par jour, remplissage prévu de 65 %, ouverture 310 jours par an, ticket moyen 18 € HT.",
+      "variables": {
+        "PL": 36,
+        "SERV": 2,
+        "TR": 0.65,
+        "J": 310,
+        "TM": 18
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le nombre de couverts par jour.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "PL * SERV * TR",
+          "etapes": [
+            {
+              "texte": "36 × 2 × 0,65",
+              "expr": "PL * SERV * TR",
+              "nom": "CJ",
+              "unite": "couverts"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le nombre de couverts par an.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "PL * SERV * TR * J",
+          "etapes": [
+            {
+              "texte": "46,8 × 310",
+              "expr": "CJ * J",
+              "nom": "CA_C",
+              "unite": "couverts"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le chiffre d'affaires annuel HT.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "PL * SERV * TR * J * TM",
+          "etapes": [
+            {
+              "texte": "14 508 × 18",
+              "expr": "CA_C * TM",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Comment rendre cette prévision plus crédible pour la banque ?",
+          "type": "redaction",
+          "attendus": [
+            "Justifier les hypothèses par l'étude de marché : concurrents comparables, comptages, enquête, fréquentation de la zone.",
+            "Présenter plusieurs scénarios (prudent, central, favorable) et une montée en charge progressive la première année.",
+            "Ajouter la vente à emporter ou la livraison si elles sont prévues, en les chiffrant à part."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Deux scénarios pour l'hôtel « Le Relais des Vignes »",
+      "contexte": "Création d'un hôtel de 22 chambres ouvert 330 jours par an. Prix moyen prévu : 94 € HT. Scénario prudent : taux d'occupation de 55 % ; scénario central : 68 %.",
+      "variables": {
+        "CH": 22,
+        "J": 330,
+        "PM": 94,
+        "TO1": 0.55,
+        "TO2": 0.68
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le nombre de chambres disponibles sur l'année.",
+          "type": "nombre",
+          "unite": "chambres",
+          "reponse": "CH * J",
+          "etapes": [
+            {
+              "texte": "22 × 330",
+              "expr": "CH * J",
+              "nom": "DISPO",
+              "unite": "chambres"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le CA hébergement HT du scénario prudent.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * TO1 * PM",
+          "etapes": [
+            {
+              "texte": "Chambres louées = 7 260 × 0,55",
+              "expr": "DISPO * TO1",
+              "nom": "L1",
+              "unite": "chambres"
+            },
+            {
+              "texte": "CA = 3 993 × 94",
+              "expr": "L1 * PM",
+              "nom": "CA1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le CA hébergement HT du scénario central.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * TO2 * PM",
+          "etapes": [
+            {
+              "texte": "Chambres louées = 7 260 × 0,68",
+              "expr": "DISPO * TO2",
+              "nom": "L2",
+              "unite": "chambres"
+            },
+            {
+              "texte": "CA = 4 936,8 × 94",
+              "expr": "L2 * PM",
+              "nom": "CA2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez l'écart entre les deux scénarios et expliquez l'intérêt de les présenter.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * (TO2 - TO1) * PM",
+          "etapes": [
+            {
+              "texte": "464 059,20 − 375 342",
+              "expr": "CA2 - CA1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Pourquoi présenter ces deux scénarios dans le plan d'affaires ?",
+          "type": "redaction",
+          "attendus": [
+            "Le scénario prudent montre si le projet reste viable (charges couvertes, emprunt remboursé) même si l'activité démarre lentement.",
+            "L'écart de 88 717,20 € montre la sensibilité du projet au taux d'occupation : c'est un risque majeur à surveiller.",
+            "La banque juge le sérieux du porteur sur le réalisme de ses hypothèses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : reprendre la brasserie « Le Cadran »",
+      "contexte": "Mehdi veut racheter le fonds de commerce de la brasserie Le Cadran (70 places, 6 salariés). Le cédant lui annonce un CA HT de 720 000 € et lui remet les trois derniers bilans. Le bail commercial expire dans 2 ans. La cuisine n'a pas été rénovée depuis 15 ans.",
+      "variables": {
+        "CA": 720000,
+        "PL": 70,
+        "SAL": 6
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Distinguez diagnostic et audit d'acquisition dans ce projet.",
+          "type": "redaction",
+          "attendus": [
+            "Diagnostic : à partir des documents du cédant (bilans, CA annoncé), Mehdi évalue la brasserie et prépare son offre de prix.",
+            "Audit d'acquisition : avant de signer, un expert-comptable et un avocat vérifient que les informations correspondent à la réalité."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Listez les points à auditer en priorité, volet par volet.",
+          "type": "redaction",
+          "attendus": [
+            "Financier : réalité du CA de 720 000 € (caisse certifiée, relevés bancaires, TVA déclarée), marges, évolution sur 3 ans.",
+            "Juridique : bail expirant dans 2 ans (renouvellement, loyer, destination), licence de débit de boissons, litiges.",
+            "Social : 6 contrats de travail transférés (ancienneté, salaires, congés dus, litiges).",
+            "Technique : cuisine de 15 ans (hygiène, sécurité incendie, extraction, accessibilité) : chiffrer les travaux et les déduire du prix.",
+            "Commercial : réputation, avis en ligne, dépendance à la personnalité du cédant."
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Quelles sont les étapes suivantes de la démarche de Mehdi ?",
+          "type": "redaction",
+          "attendus": [
+            "Finaliser le plan d'affaires (prévisionnel avec travaux et financement) et négocier avec les banques et le cédant (prix, accompagnement, garanties).",
+            "Lancement : signature de l'acte de cession, formalités sur le guichet unique, transfert de la licence, assurances.",
+            "Démarrage : présentation à la clientèle et à l'équipe, suivi des premiers résultats par un tableau de bord."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-ca-capacite",
+      "nom": "Chiffre d'affaires prévisionnel d'un restaurant par la capacité",
+      "expression": "CA annuel HT = Places × Services par jour × Taux de remplissage × Jours d'ouverture × Ticket moyen HT",
+      "termes": [
+        {
+          "symbole": "Places",
+          "sens": "Nombre de places assises",
+          "unite": "places"
+        },
+        {
+          "symbole": "Services par jour",
+          "sens": "Midi, soir… (ou rotations des places par jour)",
+          "unite": "nombre"
+        },
+        {
+          "symbole": "Taux de remplissage",
+          "sens": "Part moyenne des places occupées à chaque service",
+          "unite": "% (en décimal)"
+        },
+        {
+          "symbole": "Jours d'ouverture",
+          "sens": "Jours réellement ouverts dans l'année",
+          "unite": "jours"
+        },
+        {
+          "symbole": "Ticket moyen HT",
+          "sens": "Dépense moyenne par couvert, hors taxes",
+          "unite": "€"
+        }
+      ],
+      "role": "Traduire l'étude de marché en un chiffre d'affaires prévisionnel cohérent avec la capacité de l'établissement.",
+      "decision": "Juger si le projet peut atteindre son seuil de rentabilité, dimensionner le personnel et les achats, convaincre la banque.",
+      "quand": "Plan d'affaires d'une création ; contrôle de vraisemblance du CA annoncé par un cédant.",
+      "interpretation": "Un CA qui suppose un remplissage irréaliste (proche de 100 % tous les jours) n'est pas crédible ; présenter plusieurs scénarios.",
+      "exemple": {
+        "contexte": "48 places, 2 services, remplissage 70 %, 300 jours, ticket moyen 26 € HT.",
+        "variables": {
+          "PL": 48,
+          "SERV": 2,
+          "TR": 0.7,
+          "J": 300,
+          "TM": 26
+        },
+        "etapes": [
+          {
+            "texte": "48 × 2 × 0,70 × 300 × 26",
+            "expr": "PL * SERV * TR * J * TM",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Compter deux fois la même chose en mélangeant services et rotations.",
+        "Utiliser un ticket moyen TTC.",
+        "Oublier les jours de fermeture."
+      ],
+      "entrainement": {
+        "variables": {
+          "PL": {
+            "min": 20,
+            "max": 120,
+            "pas": 2,
+            "libelle": "Places"
+          },
+          "SERV": {
+            "min": 1,
+            "max": 2,
+            "pas": 1,
+            "libelle": "Services par jour"
+          },
+          "TRP": {
+            "min": 40,
+            "max": 85,
+            "pas": 5,
+            "unite": "%",
+            "libelle": "Taux de remplissage"
+          },
+          "J": {
+            "min": 250,
+            "max": 340,
+            "pas": 5,
+            "libelle": "Jours d'ouverture"
+          },
+          "TM": {
+            "min": 12,
+            "max": 60,
+            "pas": 0.5,
+            "unite": "€",
+            "libelle": "Ticket moyen HT"
+          }
+        },
+        "enonce": "Un restaurant de {PL} places fait {SERV} service(s) par jour avec un remplissage moyen de {TRP}, ouvert {J} jours, ticket moyen {TM} HT. Calculez son CA annuel HT prévisionnel.",
+        "etapes": [
+          {
+            "texte": "Couverts par jour = places × services × remplissage",
+            "expr": "PL * SERV * TRP / 100",
+            "nom": "CJ",
+            "unite": "couverts"
+          },
+          {
+            "texte": "CA = couverts par jour × jours × ticket moyen",
+            "expr": "CJ * J * TM",
+            "unite": "€"
+          }
+        ],
+        "reponse": "PL * SERV * TRP / 100 * J * TM",
+        "unite": "€"
+      },
+      "sources": [
+        "Keobiz, « Estimer le CA d'un restaurant : couverts et rotation »",
+        "Mews et Walter Learning, estimation du chiffre d'affaires d'un restaurant (jours d'ouverture, ticket moyen)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Parcours entrepreneurial",
+      "definition": "Succession des étapes qui mènent de l'idée au démarrage de l'activité."
+    },
+    {
+      "terme": "Plan d'affaires",
+      "definition": "Document rédigé et chiffré qui présente un projet et démontre sa faisabilité (business plan)."
+    },
+    {
+      "terme": "Étude de marché",
+      "definition": "Analyse de la demande, de l'offre concurrente et de l'environnement d'un projet."
+    },
+    {
+      "terme": "SWOT",
+      "definition": "Matrice de synthèse : forces, faiblesses (interne), opportunités, menaces (externe)."
+    },
+    {
+      "terme": "PESTEL",
+      "definition": "Analyse de l'environnement : politique, économique, socioculturel, technologique, écologique, légal."
+    },
+    {
+      "terme": "Zone de chalandise",
+      "definition": "Zone géographique d'où provient l'essentiel de la clientèle."
+    },
+    {
+      "terme": "Audit d'acquisition",
+      "definition": "Vérification approfondie, par des spécialistes, de la situation réelle d'une entreprise avant son rachat."
+    },
+    {
+      "terme": "Garantie d'actif et de passif",
+      "definition": "Engagement du cédant de titres d'indemniser le repreneur si des dettes antérieures à la cession apparaissent."
+    },
+    {
+      "terme": "Guichet unique",
+      "definition": "Site en ligne de l'INPI où se font toutes les formalités d'entreprise depuis 2023."
+    },
+    {
+      "terme": "RNE",
+      "definition": "Registre national des entreprises, tenu par l'INPI."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.1.1.2 (trois étapes de la démarche)",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "info.gouv.fr, « Un guichet unique pour effectuer les formalités des entreprises »",
+      "url": "https://www.info.gouv.fr/actualite/un-guichet-unique-pour-effectuer-les-formalites-des-entreprises"
+    },
+    {
+      "titre": "Direction générale des entreprises, guichet unique : toutes les formalités disponibles",
+      "url": "https://www.entreprises.gouv.fr/la-dge/actualites/guichet-unique-toutes-les-formalites-disponibles-et-une-gouvernance-reformee"
+    },
+    {
+      "titre": "Service-public, concevoir un business plan (F35965)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35965"
+    },
+    {
+      "titre": "Bpifrance Création, faire son business plan",
+      "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/business-plan/faire-son-business-plan"
+    },
+    {
+      "titre": "Bpifrance Création, audit d'acquisition : ce qu'il faut savoir",
+      "url": "https://bpifrance-creation.fr/moment-de-vie/audit-dacquisition-ce-quil-faut-savoir"
+    },
+    {
+      "titre": "Service-public, réaliser un audit de l'entreprise à reprendre (F36119)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36119"
+    },
+    {
+      "titre": "Keobiz, estimer le CA d'un restaurant (couverts et rotation)",
+      "url": "https://www.keobiz.fr/fiches-pratiques/estimer-ca-restaurant-couverts-rotation/"
+    },
+    {
+      "titre": "Mews, calculer le chiffre d'affaires d'un restaurant",
+      "url": "https://www.mews.com/fr/blog/chiffre-affaire-restaurant"
+    }
+  ]
+}

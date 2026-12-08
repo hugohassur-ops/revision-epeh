@@ -1,0 +1,762 @@
+{
+  "id": "B10",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 10,
+  "titre": "Le budget d'exploitation prévisionnel du projet",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.3.2",
+      "libelle": "Budget d'exploitation prévisionnel",
+      "notions": "Compte de résultat prévisionnel ; capacité d'autofinancement (CAF) prévisionnelle"
+    }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Déterminer le **chiffre d'affaires** prévisionnel à partir de la prévision des ventes.",
+    "Évaluer les **charges d'exploitation** et les **coûts d'occupation** résultant du montage financier.",
+    "Construire le **compte de résultat prévisionnel** (sur 3 ans).",
+    "Déterminer la **capacité d'autofinancement (CAF)** prévisionnelle et vérifier qu'elle couvre le remboursement des emprunts."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. De la prévision des ventes au chiffre d'affaires",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le budget d'exploitation part toujours du **chiffre d'affaires** prévisionnel, issu de l'étude de marché (chapitre B2) : **couverts × ticket moyen HT** en restauration, **chambres louées × prix moyen HT** en hébergement. On le prévoit **mois par mois** (saisonnalité) puis **sur 3 ans**, avec une **montée en charge** les premières années."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : chiffre d'affaires des trois premières années de L'Atelier",
+          "md": "Année 1 : 20 000 couverts à 26 € HT. Années 2 et 3 : couverts en hausse de 8 % par an, ticket moyen stable.",
+          "variables": {
+            "COUV": 20000,
+            "TM": 26,
+            "G": 0.08
+          },
+          "etapes": [
+            {
+              "texte": "CA année 1 = 20 000 × 26",
+              "expr": "COUV * TM",
+              "nom": "CA1",
+              "unite": "€"
+            },
+            {
+              "texte": "CA année 2 = 520 000 × 1,08",
+              "expr": "CA1 * (1 + G)",
+              "nom": "CA2",
+              "unite": "€"
+            },
+            {
+              "texte": "CA année 3 = 561 600 × 1,08",
+              "expr": "CA2 * (1 + G)",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Le compte de résultat prévisionnel",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "En hôtellerie-restauration, on présente souvent le résultat prévisionnel comme le **tableau de gestion** (chapitre A12) : on calcule d'abord le **RBE** (ce que dégage l'exploitation), puis on retire les **coûts d'occupation**, qui dépendent du **montage financier** (loyer, amortissements, intérêts, assurances)."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : compte de résultat prévisionnel de L'Atelier, année 1",
+          "niveaux": [
+            {
+              "libelle": "Chiffre d'affaires HT",
+              "signe": "",
+              "valeur": 520000,
+              "explication": "20 000 couverts × 26 € HT."
+            },
+            {
+              "libelle": "Coût des matières (28 %)",
+              "signe": "−",
+              "valeur": 145600,
+              "explication": "Ratio matières prévu : 28 % du CA (chapitre A9)."
+            },
+            {
+              "libelle": "Charges de personnel (38 %), dirigeant compris",
+              "signe": "−",
+              "valeur": 197600,
+              "explication": "Salaires et cotisations (chapitre A10)."
+            },
+            {
+              "libelle": "Frais généraux (9 %)",
+              "signe": "−",
+              "valeur": 46800,
+              "explication": "Énergie, entretien, communication, honoraires (chapitre A11)."
+            },
+            {
+              "libelle": "RBE",
+              "signe": "=",
+              "valeur": 130000,
+              "explication": "25 % du CA : ce que l'exploitation dégage avant les coûts d'occupation."
+            },
+            {
+              "libelle": "Loyer et assurances",
+              "signe": "−",
+              "valeur": 40000,
+              "explication": "Loyer 36 000 € + assurances 4 000 €."
+            },
+            {
+              "libelle": "Dotations aux amortissements",
+              "signe": "−",
+              "valeur": 12100,
+              "explication": "Travaux 45 000 € sur 10 ans (4 500 €) + matériel 38 000 € sur 5 ans (7 600 €). Le droit au bail n'est pas amorti."
+            },
+            {
+              "libelle": "Intérêts de l'emprunt",
+              "signe": "−",
+              "valeur": 3600,
+              "explication": "Année 1 du tableau d'amortissement (chapitre B9)."
+            },
+            {
+              "libelle": "Résultat avant impôt",
+              "signe": "=",
+              "valeur": 74300,
+              "explication": "Résultat courant avant impôt."
+            },
+            {
+              "libelle": "Impôt sur les sociétés",
+              "signe": "−",
+              "valeur": 14325,
+              "explication": "42 500 × 15 % + 31 800 × 25 % (chapitre B6)."
+            },
+            {
+              "libelle": "Résultat net",
+              "signe": "=",
+              "valeur": 59975,
+              "explication": "Bénéfice après impôt."
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "**Coûts d'occupation** : ils viennent des choix de financement. Acheter le matériel (amortissements + intérêts) ou le prendre en **crédit-bail** (loyers) ne donne pas les mêmes charges : simulez les hypothèses."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. La capacité d'autofinancement prévisionnelle",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "CAF prévisionnelle",
+          "md": "Ressource **interne** dégagée par l'activité, disponible pour **rembourser les emprunts**, **investir** ou **distribuer** des dividendes. Dans un prévisionnel simple :\n**CAF = résultat net + dotations aux amortissements et provisions** (− reprises ; ± résultat sur cessions).\nLes dotations sont des charges **qui ne sortent pas de trésorerie** : on les rajoute."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : CAF de L'Atelier en année 1",
+          "md": "Résultat net 59 975 € ; dotations 12 100 € ; annuité de l'emprunt 20 216,44 € dont 16 616,44 € de capital remboursé.",
+          "variables": {
+            "RN": 59975,
+            "DOT": 12100,
+            "ANN": 20216.44,
+            "REMB": 16616.44
+          },
+          "etapes": [
+            {
+              "texte": "CAF = 59 975 + 12 100",
+              "expr": "RN + DOT",
+              "nom": "CAF",
+              "unite": "€"
+            },
+            {
+              "texte": "CAF restante après remboursement du capital = 72 075 − 16 616,44",
+              "expr": "CAF - REMB",
+              "unite": "€"
+            },
+            {
+              "texte": "Taux de couverture de l'annuité = 72 075 ÷ 20 216,44",
+              "expr": "CAF / ANN",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-caf-prev",
+          "titre": "Calculateur : CAF prévisionnelle",
+          "valeurs": {
+            "RN": 59975,
+            "DOT": 12100
+          }
+        },
+        {
+          "type": "texte",
+          "md": "**Lecture** : la CAF couvre **3,6 fois** l'annuité ; il reste plus de 55 000 € pour constituer une réserve de trésorerie, financer le BFR, rémunérer les associés ou préparer de futurs investissements. Une banque vérifie que la CAF couvre **largement** les remboursements, y compris dans un **scénario prudent**."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi ajoute-t-on les dotations aux amortissements au résultat pour obtenir la CAF ?",
+          "reponse": "Parce que ce sont des **charges calculées** : elles diminuent le résultat mais **ne provoquent aucune sortie d'argent** pendant l'exercice (le matériel a été payé lors de l'achat). La CAF mesure l'argent **réellement** dégagé."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Le budget d'exploitation part du **CA prévisionnel** (couverts × ticket moyen ; chambres louées × prix moyen), mois par mois puis sur 3 ans.",
+    "**RBE** = CA − matières − personnel − frais généraux ; puis **coûts d'occupation** (loyer, assurances, **amortissements**, **intérêts**) qui dépendent du montage financier.",
+    "**Résultat net** = résultat avant impôt − IS.",
+    "**CAF prévisionnelle = résultat net + dotations aux amortissements** (− reprises).",
+    "La CAF doit **couvrir le remboursement du capital** des emprunts avec une marge de sécurité ; **taux de couverture = CAF ÷ annuité**."
+  ],
+  "pieges": [
+    {
+      "piege": "Mettre le remboursement du capital de l'emprunt dans le compte de résultat.",
+      "correction": "Seuls les **intérêts** y figurent ; le capital remboursé est couvert par la **CAF**."
+    },
+    {
+      "piege": "Oublier les amortissements dans les charges prévisionnelles.",
+      "correction": "Ce sont des **coûts d'occupation** à part entière, même sans sortie d'argent."
+    },
+    {
+      "piege": "Prévoir un CA de croisière dès la première année.",
+      "correction": "Prévoir une **montée en charge** et des scénarios."
+    },
+    {
+      "piege": "Calculer la CAF en ajoutant l'annuité au résultat.",
+      "correction": "On ajoute les **dotations**, pas les remboursements."
+    },
+    {
+      "piege": "Amortir le droit au bail ou le fonds commercial comme du matériel.",
+      "correction": "En principe **non amortis** (chapitre B3)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Point de départ du budget d'exploitation",
+      "verso": "Le **chiffre d'affaires** prévisionnel (prévision des ventes)."
+    },
+    {
+      "id": "f2",
+      "recto": "Coûts d'occupation",
+      "verso": "**Loyer, assurances, amortissements, intérêts** : ils dépendent du montage financier."
+    },
+    {
+      "id": "f3",
+      "recto": "CAF prévisionnelle (méthode simple)",
+      "verso": "**Résultat net + dotations aux amortissements** (− reprises)."
+    },
+    {
+      "id": "f4",
+      "recto": "Taux de couverture de l'annuité",
+      "verso": "**CAF ÷ annuité de l'emprunt** (doit être nettement supérieur à 1)."
+    },
+    {
+      "id": "f5",
+      "recto": "Pourquoi ajouter les dotations au résultat ?",
+      "verso": "Ce sont des charges **sans sortie de trésorerie**."
+    },
+    {
+      "id": "f6",
+      "recto": "Horizon habituel du prévisionnel",
+      "verso": "**3 ans** (référentiel : trois premières années d'existence)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Résultat net 40 000 € ; dotations aux amortissements 15 000 €. CAF ?",
+      "choix": [
+        "25 000 €",
+        "40 000 €",
+        "55 000 €",
+        "15 000 €"
+      ],
+      "bonne": 2,
+      "explication": "40 000 + 15 000 = **55 000 €**."
+    },
+    {
+      "id": "q2",
+      "question": "Lequel n'est PAS un coût d'occupation ?",
+      "choix": [
+        "Le loyer",
+        "Les dotations aux amortissements",
+        "Les intérêts d'emprunt",
+        "Le coût des matières"
+      ],
+      "bonne": 3,
+      "explication": "Les matières sont une charge d'exploitation **variable**, avant le RBE."
+    },
+    {
+      "id": "q3",
+      "question": "CAF 60 000 € ; annuité d'emprunt 24 000 €. Taux de couverture ?",
+      "choix": [
+        "0,4",
+        "2,5",
+        "36 000",
+        "1,4"
+      ],
+      "bonne": 1,
+      "explication": "60 000 ÷ 24 000 = **2,5**."
+    },
+    {
+      "id": "q4",
+      "question": "Matériel 50 000 € amorti sur 5 ans : dotation annuelle ?",
+      "choix": [
+        "5 000 €",
+        "10 000 €",
+        "25 000 €",
+        "50 000 €"
+      ],
+      "bonne": 1,
+      "explication": "50 000 ÷ 5 = **10 000 €** (amortissement linéaire)."
+    },
+    {
+      "id": "q5",
+      "question": "Le remboursement du capital d'un emprunt est financé par :",
+      "choix": [
+        "les charges financières",
+        "la CAF",
+        "le chiffre d'affaires TTC",
+        "les dotations"
+      ],
+      "bonne": 1,
+      "explication": "La **CAF** sert à rembourser les emprunts."
+    },
+    {
+      "id": "q6",
+      "question": "CA année 1 : 400 000 € ; croissance prévue de 10 % par an. CA année 3 ?",
+      "choix": [
+        "480 000 €",
+        "484 000 €",
+        "440 000 €",
+        "520 000 €"
+      ],
+      "bonne": 1,
+      "explication": "400 000 × 1,1 × 1,1 = **484 000 €**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le résultat prévisionnel de la crêperie « Ty Gwen »",
+      "contexte": "Année 1 : CA HT 260 000 € ; matières 26 % du CA ; personnel 36 % du CA ; frais généraux 24 700 € ; loyer et assurances 24 000 € ; dotations aux amortissements 9 000 € ; intérêts 2 100 €. La crêperie est une entreprise individuelle (pas d'IS ; l'exploitant est imposé à l'IR).",
+      "variables": {
+        "CA": 260000,
+        "TMAT": 0.26,
+        "TPER": 0.36,
+        "FG": 24700,
+        "LOY": 24000,
+        "DOT": 9000,
+        "INT": 2100
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le RBE.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA - CA * TMAT - CA * TPER - FG",
+          "etapes": [
+            {
+              "texte": "Matières = 260 000 × 26 %",
+              "expr": "CA * TMAT",
+              "nom": "MAT",
+              "unite": "€"
+            },
+            {
+              "texte": "Personnel = 260 000 × 36 %",
+              "expr": "CA * TPER",
+              "nom": "PER",
+              "unite": "€"
+            },
+            {
+              "texte": "RBE = 260 000 − 67 600 − 93 600 − 24 700",
+              "expr": "CA - MAT - PER - FG",
+              "nom": "RBE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le résultat de l'exercice.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA - CA * TMAT - CA * TPER - FG - LOY - DOT - INT",
+          "etapes": [
+            {
+              "texte": "74 100 − 24 000 − 9 000 − 2 100",
+              "expr": "RBE - LOY - DOT - INT",
+              "nom": "RES",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la CAF.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA - CA * TMAT - CA * TPER - FG - LOY - INT",
+          "etapes": [
+            {
+              "texte": "39 000 + 9 000",
+              "expr": "RES + DOT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Ce résultat est-il un « salaire » pour l'exploitante ?",
+          "type": "redaction",
+          "attendus": [
+            "En entreprise individuelle, le résultat (39 000 €) n'est pas diminué de la rémunération de l'exploitante : c'est ce qui lui reste pour vivre.",
+            "Elle devra payer sur ce montant ses cotisations sociales de TNS et l'impôt sur le revenu (BIC).",
+            "Il faut aussi que la CAF (48 000 €) couvre le remboursement du capital de l'emprunt avant les prélèvements personnels."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Trois ans de prévisions pour l'hôtel « Les Mouettes »",
+      "contexte": "Hôtel de 20 chambres ouvert 330 jours (SAS à l'IS, taux réduit). Prix moyen 88 € HT. Taux d'occupation prévu : 55 % en année 1, 62 % en année 2, 68 % en année 3. Charges d'exploitation (personnel, achats, frais généraux) : 62 % du CA. Coûts d'occupation fixes : 98 000 € par an, dont 30 000 € de dotations aux amortissements.",
+      "variables": {
+        "CH": 20,
+        "J": 330,
+        "PM": 88,
+        "TO1": 0.55,
+        "TO2": 0.62,
+        "TO3": 0.68,
+        "TCH": 0.62,
+        "OCC": 98000,
+        "DOT": 30000,
+        "PLAF": 42500
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le CA HT de l'année 1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * TO1 * PM",
+          "etapes": [
+            {
+              "texte": "20 × 330 × 0,55 × 88",
+              "expr": "CH * J * TO1 * PM",
+              "nom": "CA1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le résultat avant impôt de l'année 1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * TO1 * PM * (1 - TCH) - OCC",
+          "etapes": [
+            {
+              "texte": "RBE = 319 440 × (1 − 62 %)",
+              "expr": "CA1 * (1 - TCH)",
+              "nom": "RBE1",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat = 121 387,20 − 98 000",
+              "expr": "RBE1 - OCC",
+              "nom": "R1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le résultat avant impôt de l'année 3.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * TO3 * PM * (1 - TCH) - OCC",
+          "etapes": [
+            {
+              "texte": "CA année 3 = 20 × 330 × 0,68 × 88",
+              "expr": "CH * J * TO3 * PM",
+              "nom": "CA3",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat = 394 944 × 38 % − 98 000",
+              "expr": "CA3 * (1 - TCH) - OCC",
+              "nom": "R3",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez la CAF de l'année 3 (IS par tranches : 15 % jusqu'à 42 500 €, 25 % au-delà).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CH * J * TO3 * PM * (1 - TCH) - OCC - (42500 * 0.15 + (CH * J * TO3 * PM * (1 - TCH) - OCC - 42500) * 0.25) + DOT",
+          "etapes": [
+            {
+              "texte": "IS = 42 500 × 15 % + (52 078,72 − 42 500) × 25 %",
+              "expr": "42500 * 0.15 + (R3 - 42500) * 0.25",
+              "nom": "IS3",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat net = 52 078,72 − 8 769,68",
+              "expr": "R3 - IS3",
+              "nom": "RN3",
+              "unite": "€"
+            },
+            {
+              "texte": "CAF = 43 309,04 + 30 000",
+              "expr": "RN3 + DOT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Commentez l'évolution.",
+          "type": "redaction",
+          "attendus": [
+            "Le résultat progresse fortement avec le taux d'occupation (de 23 387,20 € à 52 078,72 €) : les coûts d'occupation sont fixes, chaque nuitée supplémentaire améliore le résultat (effet de levier opérationnel).",
+            "Le résultat de l'année 3 dépasse 42 500 € : l'IS se calcule par tranches (15 % puis 25 %), soit 8 769,68 € ; la CAF atteint 73 309,04 €.",
+            "Le projet dépend fortement des hypothèses d'occupation : présenter un scénario prudent à la banque."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : la CAF couvre-t-elle l'emprunt de l'Hôtel de la Gare ?",
+      "contexte": "Prévisions de l'année 1 de l'Hôtel de la Gare (SARL à l'IS, taux réduit) : CA HT 620 000 € ; RBE 24 % du CA ; loyer 48 000 € ; assurances 6 000 € ; dotations aux amortissements 14 000 € ; intérêts 10 800 €. Annuité de l'emprunt : 40 728,35 €, dont 29 928,35 € de capital remboursé.",
+      "variables": {
+        "CA": 620000,
+        "TRBE": 0.24,
+        "LOY": 48000,
+        "ASS": 6000,
+        "DOT": 14000,
+        "INT": 10800,
+        "ANN": 40728.35,
+        "REMB": 29928.35,
+        "PLAF": 42500
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le résultat avant impôt.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA * TRBE - LOY - ASS - DOT - INT",
+          "etapes": [
+            {
+              "texte": "RBE = 620 000 × 24 %",
+              "expr": "CA * TRBE",
+              "nom": "RBE",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat = 148 800 − 48 000 − 6 000 − 14 000 − 10 800",
+              "expr": "RBE - LOY - ASS - DOT - INT",
+              "nom": "RAI",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'IS et le résultat net.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA * TRBE - LOY - ASS - DOT - INT - (42500 * 0.15 + (CA * TRBE - LOY - ASS - DOT - INT - 42500) * 0.25)",
+          "etapes": [
+            {
+              "texte": "IS = 42 500 × 15 % + (70 000 − 42 500) × 25 %",
+              "expr": "42500 * 0.15 + (RAI - 42500) * 0.25",
+              "nom": "IS",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat net = 70 000 − 13 250",
+              "expr": "RAI - IS",
+              "nom": "RN",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la CAF et le taux de couverture de l'annuité.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "(CA * TRBE - LOY - ASS - DOT - INT - (42500 * 0.15 + (CA * TRBE - LOY - ASS - DOT - INT - 42500) * 0.25) + DOT) / ANN",
+          "etapes": [
+            {
+              "texte": "CAF = 56 750 + 14 000",
+              "expr": "RN + DOT",
+              "nom": "CAF",
+              "unite": "€"
+            },
+            {
+              "texte": "Taux de couverture = 70 750 ÷ 40 728,35",
+              "expr": "CAF / ANN",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Concluez pour la banque.",
+          "type": "redaction",
+          "attendus": [
+            "La CAF (70 750 €) couvre 1,7 fois l'annuité et largement le capital remboursé (29 928,35 €) : le projet peut rembourser son emprunt.",
+            "Il reste environ 40 800 € après remboursement du capital pour financer le BFR, constituer une réserve ou rémunérer les associés.",
+            "Marge de sécurité à tester : si le RBE tombait à 18 % du CA, le résultat avant impôt chuterait à 32 800 € : simuler ce scénario prudent."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-caf-prev",
+      "nom": "CAF prévisionnelle (méthode simplifiée)",
+      "expression": "CAF = Résultat net + Dotations aux amortissements et provisions − Reprises",
+      "termes": [
+        {
+          "symbole": "Résultat net",
+          "sens": "Bénéfice prévisionnel après impôt",
+          "unite": "€"
+        },
+        {
+          "symbole": "Dotations",
+          "sens": "Charges calculées sans sortie de trésorerie",
+          "unite": "€"
+        },
+        {
+          "symbole": "Reprises",
+          "sens": "Produits calculés sans entrée de trésorerie",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer l'argent dégagé par l'activité, disponible pour rembourser, investir ou distribuer.",
+      "decision": "Vérifier la capacité à rembourser l'emprunt ; construire le plan de financement (chapitre B12).",
+      "quand": "Prévisionnel sur 3 ans ; dossier bancaire.",
+      "interpretation": "La CAF doit couvrir nettement le remboursement du capital des emprunts ; sinon, le projet manquera de trésorerie.",
+      "exemple": {
+        "contexte": "Résultat net 59 975 € ; dotations 12 100 €.",
+        "variables": {
+          "RN": 59975,
+          "DOT": 12100
+        },
+        "etapes": [
+          {
+            "texte": "59 975 + 12 100",
+            "expr": "RN + DOT",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Ajouter l'annuité ou le remboursement d'emprunt.",
+        "Partir du résultat avant impôt."
+      ],
+      "entrainement": {
+        "variables": {
+          "RN": {
+            "min": -20000,
+            "max": 200000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Résultat net"
+          },
+          "DOT": {
+            "min": 2000,
+            "max": 60000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Dotations aux amortissements"
+          }
+        },
+        "enonce": "Le résultat net prévisionnel est de {RN} et les dotations aux amortissements de {DOT}. Calculez la CAF prévisionnelle.",
+        "etapes": [
+          {
+            "texte": "CAF = résultat net + dotations",
+            "expr": "RN + DOT",
+            "unite": "€"
+          }
+        ],
+        "reponse": "RN + DOT",
+        "unite": "€"
+      },
+      "sources": [
+        "Bpifrance Création, la capacité d'autofinancement dans le prévisionnel ; ADCF, calculer la CAF (2025)",
+        "AUNEGe, diagnostic financier (CAF additive), déjà utilisé au chapitre A14"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Budget d'exploitation",
+      "definition": "Prévision des produits et charges d'exploitation d'une période."
+    },
+    {
+      "terme": "Compte de résultat prévisionnel",
+      "definition": "Estimation des produits et des charges des prochains exercices, aboutissant au résultat prévu."
+    },
+    {
+      "terme": "Coûts d'occupation",
+      "definition": "Loyer, assurances, amortissements et intérêts : charges liées aux locaux et au financement."
+    },
+    {
+      "terme": "CAF",
+      "definition": "Capacité d'autofinancement : ressource interne dégagée par l'activité."
+    },
+    {
+      "terme": "Dotation aux amortissements",
+      "definition": "Charge calculée qui constate la dépréciation d'une immobilisation, sans sortie de trésorerie."
+    },
+    {
+      "terme": "Montée en charge",
+      "definition": "Progression de l'activité pendant les premières années, avant le niveau de croisière."
+    },
+    {
+      "terme": "Taux de couverture de l'annuité",
+      "definition": "Rapport entre la CAF et l'annuité d'emprunt."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.3.2",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, établir ses prévisions financières",
+      "url": "https://bpifrance-creation.fr/entrepreneur/temoignage-invite/etablir-ses-previsions-financieres-etape-cle-votre-business-plan"
+    },
+    {
+      "titre": "ADCF, calculer la capacité d'autofinancement (2025)",
+      "url": "https://www.adcf.org/calculer-capacite-dautofinancement-methodes/"
+    },
+    {
+      "titre": "AUNEGe, analyse financière de l'exploitation",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/4233/mod_resource/content/0/Lecon2_Analyse_Financiere_de_l_Exploitation.pdf"
+    },
+    {
+      "titre": "Keobiz, business plan d'un restaurant ou d'un hôtel : le chiffrage",
+      "url": "https://www.keobiz.fr/fiches-pratiques/ouvrir-restaurant-hotel/jai-un-projet-de-restaurant-ou-hotel-le-chiffrage/"
+    }
+  ]
+}

@@ -1,0 +1,1719 @@
+{
+  "id": "A9",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 9,
+  "titre": "Le cycle des approvisionnements",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    {
+      "code": "S4.2.1.2",
+      "libelle": "Analyse du cycle approvisionnement",
+      "notions": "Contrôle matériel de l'économat ; procédures d'inventaire et de contrôle ; ratio matières (contrôle nourriture et boissons)"
+    }
+  ],
+  "dureeEstimee": "3 h 30 de travail",
+  "objectifs": [
+    "Décrire la **circulation des denrées et boissons**, de la commande à la consommation, et l'organisation de l'**économat**.",
+    "Valoriser les sorties de stock par le **CMUP** et par la méthode **PEPS**.",
+    "Distinguer **inventaire permanent** et **inventaire intermittent**, calculer un **écart d'inventaire** et en chercher les causes.",
+    "Calculer un **ratio matières** et un **ratio boissons** corrects (variation de stocks, repas du personnel, offerts, factures non parvenues).",
+    "Comparer **consommation théorique** (fiches techniques × ventes) et **consommation réelle** : c'est le **contrôle nourriture et boissons**.",
+    "Calculer la **rotation des stocks** et la **durée moyenne de stockage**, et proposer des procédures de contrôle interne."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. La circulation des denrées et l'économat",
+      "blocs": [
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : le circuit des marchandises",
+          "niveaux": [
+            {
+              "libelle": "Prévision et commande",
+              "signe": "1",
+              "explication": "À partir des prévisions de fréquentation et des **fiches techniques**, le responsable calcule les quantités nécessaires et passe un **bon de commande** auprès de fournisseurs sélectionnés (prix, qualité, délais)."
+            },
+            {
+              "libelle": "Réception",
+              "signe": "2",
+              "explication": "Contrôle **quantitatif** (poids, nombre) et **qualitatif** (fraîcheur, températures, dates), comparaison du **bon de livraison** au bon de commande, réserves écrites en cas d'anomalie. Idéalement, la personne qui réceptionne n'est pas celle qui a commandé."
+            },
+            {
+              "libelle": "Stockage à l'économat",
+              "signe": "3",
+              "explication": "Rangement par catégorie (réserve sèche, chambres froides, cave), respect du **premier entré, premier sorti** pour la rotation sanitaire, accès limité (clés), mise à jour de la **fiche de stock**."
+            },
+            {
+              "libelle": "Sorties",
+              "signe": "4",
+              "explication": "Chaque sortie vers la cuisine ou le bar se fait sur **bon de sortie** (bon d'économat) signé : quantités, date, service demandeur. Les sorties sont valorisées au **CMUP** ou en **PEPS**."
+            },
+            {
+              "libelle": "Production et vente",
+              "signe": "5",
+              "explication": "Les matières sont transformées selon les fiches techniques puis vendues. Le contrôle compare ce qui **aurait dû** être consommé (ventes × fiches techniques) à ce qui l'a **réellement** été."
+            },
+            {
+              "libelle": "Facture et paiement",
+              "signe": "6",
+              "explication": "La facture du fournisseur est rapprochée du bon de commande et du bon de livraison (**rapprochement à trois documents**) avant paiement."
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "Le **premier entré, premier sorti** (rotation physique des produits) est d'abord une règle d'**hygiène** : on utilise les produits les plus anciens avant leur date limite. Il ne faut pas le confondre avec la méthode **comptable** PEPS de valorisation des sorties, même si elles portent le même nom."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi rapprocher la facture du fournisseur du bon de commande et du bon de livraison avant de la payer ?",
+          "reponse": "Pour vérifier qu'on paie **ce qui a été commandé** (prix négociés) et **ce qui a été réellement livré** (quantités, produits refusés à la réception) : on évite de payer des erreurs ou des livraisons incomplètes."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Valoriser les stocks : CMUP et PEPS",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Les sorties de stock doivent être **valorisées** (en euros) pour connaître le coût des matières consommées. Pour des articles interchangeables, le plan comptable général admet deux méthodes ; la méthode « dernier entré, premier sorti » (LIFO) n'est **pas admise** en France."
+        },
+        {
+          "type": "definition",
+          "terme": "CMUP (coût moyen unitaire pondéré)",
+          "md": "**CMUP = (valeur du stock existant + valeur de l'entrée) ÷ (quantité en stock + quantité entrée)**. Il peut être calculé **après chaque entrée** (les sorties suivantes sont valorisées à ce coût) ou **en fin de période** (sur une durée qui ne dépasse pas la durée moyenne de stockage)."
+        },
+        {
+          "type": "definition",
+          "terme": "PEPS (premier entré, premier sorti), en anglais FIFO",
+          "md": "Les sorties sont valorisées au coût des **lots les plus anciens**, jusqu'à leur épuisement ; le stock restant est donc valorisé aux **prix les plus récents**."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : saumon frais à l'économat du « Grand Large »",
+          "md": "Stock : 20 kg à 12,40 €/kg. Entrée : 30 kg à 13,20 €/kg. Sortie vers la cuisine : 35 kg.",
+          "variables": {
+            "Q0": 20,
+            "P0": 12.4,
+            "QE": 30,
+            "PE": 13.2,
+            "QS": 35
+          },
+          "etapes": [
+            {
+              "texte": "Valeur du stock + entrée = 20 × 12,40 + 30 × 13,20",
+              "expr": "Q0 * P0 + QE * PE",
+              "nom": "V",
+              "unite": "€"
+            },
+            {
+              "texte": "CMUP = 644 ÷ 50 kg",
+              "expr": "V / (Q0 + QE)",
+              "nom": "CMUP",
+              "unite": "€"
+            },
+            {
+              "texte": "Sortie au CMUP = 35 × 12,88",
+              "expr": "QS * CMUP",
+              "unite": "€"
+            },
+            {
+              "texte": "Stock restant au CMUP = 15 × 12,88",
+              "expr": "(Q0 + QE - QS) * CMUP",
+              "unite": "€"
+            },
+            {
+              "texte": "Sortie en PEPS = 20 × 12,40 + 15 × 13,20 (le lot ancien d'abord)",
+              "expr": "Q0 * P0 + (QS - Q0) * PE",
+              "unite": "€"
+            },
+            {
+              "texte": "Stock restant en PEPS = 15 × 13,20 (prix les plus récents)",
+              "expr": "(Q0 + QE - QS) * PE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Interprétation** : quand les prix **montent**, le PEPS donne un coût des sorties plus **faible** et un stock final plus **élevé** que le CMUP (donc un résultat un peu plus élevé). Le CMUP lisse les variations de prix."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Inventaires et écarts",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Inventaire permanent ou intermittent ?",
+          "entetes": [
+            "",
+            "Inventaire permanent",
+            "Inventaire intermittent"
+          ],
+          "lignes": [
+            [
+              "Principe",
+              "Le stock est mis à jour à **chaque entrée et chaque sortie** (fiche de stock, logiciel)",
+              "Le stock n'est connu qu'au moment de l'**inventaire physique** (fin de mois, fin d'exercice)"
+            ],
+            [
+              "Avantage",
+              "Stock **théorique** connu à tout moment ; écarts détectables",
+              "Simple, peu de saisie"
+            ],
+            [
+              "Limite",
+              "Demande de la rigueur dans l'enregistrement des bons de sortie",
+              "Impossible de savoir où partent les pertes entre deux inventaires"
+            ],
+            [
+              "Usage fréquent",
+              "Cave, boissons, produits coûteux",
+              "Petits établissements, produits de faible valeur"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Écart d'inventaire",
+          "md": "**Stock théorique = stock initial + entrées − sorties enregistrées**.\n**Écart = stock réel (compté) − stock théorique**. Un écart négatif (il manque des produits) peut venir d'erreurs de saisie, de sorties sans bon, de pertes (casse, produits périmés, gaspillage) ou de vols. Comme pour un écart de caisse, on l'**explique** et on le **suit** dans le temps."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : contrôle d'une bouteille de whisky au bar",
+          "md": "Stock initial : 6 bouteilles de 70 cl. Entrées : 12 bouteilles. Ventes enregistrées en caisse : 238 doses de 4 cl (dose fixée par l'établissement). Stock compté : 3,2 bouteilles.",
+          "variables": {
+            "SI": 6,
+            "E": 12,
+            "DOSES": 238,
+            "CL": 4,
+            "BT": 70,
+            "REEL": 3.2
+          },
+          "etapes": [
+            {
+              "texte": "Consommation théorique = 238 × 4 cl ÷ 70 cl par bouteille",
+              "expr": "DOSES * CL / BT",
+              "nom": "CONSO",
+              "unite": "bouteilles"
+            },
+            {
+              "texte": "Stock théorique = 6 + 12 − 13,6",
+              "expr": "SI + E - CONSO",
+              "nom": "TH",
+              "unite": "bouteilles"
+            },
+            {
+              "texte": "Écart = 3,2 − 4,4",
+              "expr": "REEL - TH",
+              "nom": "EC",
+              "unite": "bouteilles"
+            },
+            {
+              "texte": "Soit en doses non vendues = 1,2 × 70 ÷ 4",
+              "expr": "-EC * BT / CL",
+              "unite": "doses"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "21 doses ont « disparu » : doses trop généreuses, consommations offertes non saisies, casse, erreurs ou vol. Les remèdes : **doseurs**, saisie obligatoire de toutes les consommations, offerts autorisés, inventaire du bar par une autre personne que le barman (séparation des fonctions)."
+        },
+        {
+          "type": "averifier",
+          "md": "La dose servie (2 cl, 4 cl, 5 cl…) dépend de chaque établissement et du produit : utilisez toujours la dose donnée dans le sujet."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Calculer correctement le ratio matières",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le ratio matières (chapitre 12) n'a de sens que si le coût des matières est calculé avec soin. Les achats du mois ne suffisent pas : il faut tenir compte des **stocks**, des factures **pas encore reçues** et des matières qui n'ont pas servi à des clients payants."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : des achats au coût des denrées vendues aux clients",
+          "niveaux": [
+            {
+              "libelle": "Achats comptabilisés du mois",
+              "signe": "",
+              "valeur": 41200,
+              "explication": "Factures de denrées enregistrées en comptabilité pendant le mois."
+            },
+            {
+              "libelle": "Stock initial",
+              "signe": "+",
+              "valeur": 6300,
+              "explication": "Denrées en stock au début du mois (inventaire du mois précédent)."
+            },
+            {
+              "libelle": "Stock final",
+              "signe": "−",
+              "valeur": 5800,
+              "explication": "Denrées comptées en fin de mois : non consommées."
+            },
+            {
+              "libelle": "Factures non parvenues en fin de mois",
+              "signe": "+",
+              "valeur": 900,
+              "explication": "Marchandises **reçues et utilisées** dont la facture n'est pas encore arrivée : il faut les ajouter."
+            },
+            {
+              "libelle": "Factures non parvenues en début de mois",
+              "signe": "−",
+              "valeur": 600,
+              "explication": "Marchandises du mois précédent dont la facture, arrivée ce mois-ci, est comptée dans les achats : il faut les retirer."
+            },
+            {
+              "libelle": "Consommations totales",
+              "signe": "=",
+              "valeur": 42000,
+              "total": true,
+              "explication": "Tout ce qui a été consommé dans le mois."
+            },
+            {
+              "libelle": "Repas du personnel",
+              "signe": "−",
+              "valeur": 1450,
+              "explication": "Coût matières des repas servis au personnel : ce n'est pas une vente aux clients."
+            },
+            {
+              "libelle": "Offerts",
+              "signe": "−",
+              "valeur": 380,
+              "explication": "Coût matières des prestations offertes."
+            },
+            {
+              "libelle": "Denrées consommées par les clients payants",
+              "signe": "=",
+              "valeur": 40170,
+              "total": true,
+              "explication": "C'est ce montant qu'on rapporte au chiffre d'affaires HT des denrées pour obtenir le ratio matières."
+            }
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : ratio matières du mois",
+          "md": "Chiffre d'affaires HT des denrées : 128 000 €.",
+          "variables": {
+            "ACH": 41200,
+            "SI": 6300,
+            "SF": 5800,
+            "FNPF": 900,
+            "FNPD": 600,
+            "PERS": 1450,
+            "OFF": 380,
+            "CA": 128000
+          },
+          "etapes": [
+            {
+              "texte": "Consommations totales = 41 200 + 6 300 − 5 800 + 900 − 600",
+              "expr": "ACH + SI - SF + FNPF - FNPD",
+              "nom": "CT",
+              "unite": "€"
+            },
+            {
+              "texte": "Denrées consommées par les clients = 42 000 − 1 450 − 380",
+              "expr": "CT - PERS - OFF",
+              "nom": "DC",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio matières = 40 170 ÷ 128 000 × 100",
+              "expr": "DC / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "On calcule de la même façon un **ratio boissons** (coût des boissons consommées ÷ CA HT des boissons), en général plus faible que le ratio des denrées. Séparer les deux ratios permet de savoir où se trouve un problème."
+        },
+        {
+          "type": "averifier",
+          "md": "Cette présentation (factures non parvenues, repas du personnel et offerts déduits) suit le modèle de contrôle des ratios de L'Hôtellerie-Restauration. Votre cours peut présenter un calcul simplifié (achats + stock initial − stock final) : suivez les données du sujet."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Le contrôle nourriture et boissons",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **contrôle nourriture et boissons** compare :\n- la **consommation théorique** : pour chaque plat vendu, le coût matières prévu par sa **fiche technique** × le nombre de plats vendus ;\n- la **consommation réelle** : celle qui ressort des inventaires et des achats.\nL'écart révèle les pertes, les portions non respectées, le gaspillage, les vols ou des fiches techniques à mettre à jour (hausse des prix d'achat)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : brasserie « Le Grand Large », semaine 12",
+          "md": "Ventes : 420 entrecôtes à 26 € HT (coût fiche technique 7,80 €) ; 310 saumons à 23 € (6,40 €) ; 260 risottos à 18 € (3,10 €). Consommation réelle de denrées d'après l'inventaire : 6 820 €.",
+          "variables": {
+            "N1": 420,
+            "P1": 26,
+            "C1": 7.8,
+            "N2": 310,
+            "P2": 23,
+            "C2": 6.4,
+            "N3": 260,
+            "P3": 18,
+            "C3": 3.1,
+            "REEL": 6820
+          },
+          "etapes": [
+            {
+              "texte": "CA HT = 420 × 26 + 310 × 23 + 260 × 18",
+              "expr": "N1 * P1 + N2 * P2 + N3 * P3",
+              "nom": "CA",
+              "unite": "€"
+            },
+            {
+              "texte": "Consommation théorique = 420 × 7,80 + 310 × 6,40 + 260 × 3,10",
+              "expr": "N1 * C1 + N2 * C2 + N3 * C3",
+              "nom": "TH",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio théorique = 6 066 ÷ 22 730 × 100",
+              "expr": "TH / CA * 100",
+              "nom": "RT",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio réel = 6 820 ÷ 22 730 × 100",
+              "expr": "REEL / CA * 100",
+              "nom": "RR",
+              "unite": "%"
+            },
+            {
+              "texte": "Écart de consommation = 6 820 − 6 066 (défavorable)",
+              "expr": "REEL - TH",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart en points de ratio",
+              "expr": "RR - RT",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "Le ratio théorique dépend du **mix des ventes** : si les clients choisissent davantage de plats à fort coût matières, le ratio monte sans qu'il y ait de faute en cuisine. C'est pourquoi on compare le réel au **théorique calculé sur les ventes réelles**, et pas seulement au ratio objectif du budget."
+        },
+        {
+          "type": "question",
+          "question": "Le ratio réel dépasse le ratio théorique de 3,3 points. Citez quatre pistes de recherche.",
+          "reponse": "Portions supérieures aux fiches techniques ; fiches techniques non mises à jour après une hausse des prix d'achat ; pertes (produits périmés, mauvaise conservation, gaspillage) ; repas du personnel ou offerts non enregistrés ; erreurs de réception (quantités facturées non livrées) ; vols."
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "titre": "6. Rotation des stocks et procédures de contrôle",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Stock moyen, rotation et durée moyenne de stockage",
+          "md": "**Stock moyen = (stock initial + stock final) ÷ 2**\n**Rotation des stocks = coût des matières consommées ÷ stock moyen** (nombre de fois où le stock est renouvelé sur la période)\n**Durée moyenne de stockage = stock moyen ÷ coût des matières consommées × 360** (en jours, sur une année)"
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : stock de denrées d'un restaurant sur l'année",
+          "md": "Coût des denrées consommées sur l'année : 168 000 €. Stock initial : 7 200 € ; stock final : 6 800 €.",
+          "variables": {
+            "CONSO": 168000,
+            "SI": 7200,
+            "SF": 6800
+          },
+          "etapes": [
+            {
+              "texte": "Stock moyen = (7 200 + 6 800) ÷ 2",
+              "expr": "(SI + SF) / 2",
+              "nom": "SM",
+              "unite": "€"
+            },
+            {
+              "texte": "Rotation = 168 000 ÷ 7 000",
+              "expr": "CONSO / SM",
+              "nom": "ROT",
+              "unite": "coef"
+            },
+            {
+              "texte": "Durée moyenne de stockage = 360 ÷ 24",
+              "expr": "SM / CONSO * 360",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "Pour des **produits frais**, une rotation **rapide** (durée courte) est recherchée : moins de pertes, moins d'argent immobilisé. Un stock trop faible expose toutefois aux **ruptures** ; un stock trop important immobilise de la trésorerie et augmente les risques de perte."
+        },
+        {
+          "type": "tableau",
+          "titre": "Procédures de contrôle interne de l'économat",
+          "entetes": [
+            "Risque",
+            "Procédure"
+          ],
+          "lignes": [
+            [
+              "Payer des marchandises non livrées",
+              "Réception contrôlée, rapprochement commande / livraison / facture"
+            ],
+            [
+              "Sorties non tracées",
+              "Bons de sortie signés, accès limité à l'économat et à la cave"
+            ],
+            [
+              "Pertes et produits périmés",
+              "Premier entré premier sorti, étiquetage des dates, suivi des pertes"
+            ],
+            [
+              "Vols, dérives des portions",
+              "Inventaires réguliers et inopinés par une personne indépendante, comparaison théorique / réel"
+            ],
+            [
+              "Achats trop chers",
+              "Mise en concurrence des fournisseurs, prix négociés, achats autorisés"
+            ]
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Certaines sources calculent la rotation avec le **chiffre d'affaires** au numérateur. En gestion des matières, on utilise le **coût des matières consommées** (même base que le stock, au coût d'achat) : précisez toujours la base retenue."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Circuit : **commande → réception (contrôlée) → stockage à l'économat → sorties sur bon → production → vente** ; facture rapprochée de la commande et de la livraison.",
+    "Valorisation admise par le PCG : **CMUP** (après chaque entrée ou sur une période courte) ou **PEPS** ; le LIFO n'est pas admis.",
+    "**CMUP = (valeur du stock + valeur de l'entrée) ÷ (quantités totales)**.",
+    "**Stock théorique = SI + entrées − sorties** ; **écart = réel − théorique** : à expliquer et à suivre.",
+    "Consommations = achats + SI − SF + factures non parvenues fin − début ; on retire **repas du personnel** et **offerts** pour le ratio matières.",
+    "**Contrôle nourriture et boissons** : consommation **théorique** (ventes × fiches techniques) comparée à la consommation **réelle**.",
+    "**Stock moyen = (SI + SF) ÷ 2** ; **rotation = consommation ÷ stock moyen** ; **durée = stock moyen ÷ consommation × 360**.",
+    "Contrôle interne : réception par une autre personne que l'acheteur, bons de sortie, accès limité, inventaires inopinés, mise en concurrence des fournisseurs."
+  ],
+  "pieges": [
+    {
+      "piege": "Calculer le ratio matières avec les seuls achats du mois.",
+      "correction": "Ajouter le stock initial, retirer le stock final, tenir compte des **factures non parvenues**, retirer **repas du personnel** et **offerts**."
+    },
+    {
+      "piege": "Confondre PEPS (méthode comptable) et premier entré premier sorti (règle d'hygiène).",
+      "correction": "Même nom, mais l'un **valorise** les sorties, l'autre organise la **rotation physique** des produits."
+    },
+    {
+      "piege": "Utiliser la méthode LIFO.",
+      "correction": "Elle n'est **pas admise** en France : CMUP ou PEPS."
+    },
+    {
+      "piege": "Calculer l'écart d'inventaire dans le sens théorique − réel sans le dire.",
+      "correction": "Convention retenue ici : **réel − théorique** (négatif = il manque des produits)."
+    },
+    {
+      "piege": "Comparer le ratio réel au ratio budgété sans tenir compte du mix des ventes.",
+      "correction": "Calculer le **ratio théorique** à partir des **ventes réelles** et des fiches techniques."
+    },
+    {
+      "piege": "Calculer la durée de stockage en divisant 360 par le stock moyen.",
+      "correction": "**Durée = stock moyen ÷ consommation × 360** (ou 360 ÷ rotation)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Les étapes du circuit des marchandises",
+      "verso": "**Commande, réception, stockage, sorties (bons), production, vente** ; puis facture rapprochée."
+    },
+    {
+      "id": "f2",
+      "recto": "Rapprochement à trois documents",
+      "verso": "**Bon de commande, bon de livraison, facture** avant paiement."
+    },
+    {
+      "id": "f3",
+      "recto": "Méthodes de valorisation admises par le PCG",
+      "verso": "**CMUP** et **PEPS** (FIFO) ; pas de LIFO."
+    },
+    {
+      "id": "f4",
+      "recto": "Formule du CMUP",
+      "verso": "**(Valeur du stock + valeur de l'entrée) ÷ (quantité en stock + quantité entrée)**"
+    },
+    {
+      "id": "f5",
+      "recto": "En période de hausse des prix, le PEPS donne un stock final…",
+      "verso": "**Plus élevé** que le CMUP (valorisé aux prix récents) et un coût des sorties plus faible."
+    },
+    {
+      "id": "f6",
+      "recto": "Inventaire permanent",
+      "verso": "Stock mis à jour à **chaque mouvement** : stock théorique connu à tout moment."
+    },
+    {
+      "id": "f7",
+      "recto": "Stock théorique",
+      "verso": "**Stock initial + entrées − sorties enregistrées**"
+    },
+    {
+      "id": "f8",
+      "recto": "Écart d'inventaire",
+      "verso": "**Stock réel − stock théorique** ; négatif = produits manquants à expliquer."
+    },
+    {
+      "id": "f9",
+      "recto": "Facture non parvenue en fin de mois",
+      "verso": "Marchandise reçue et consommée sans facture : on l'**ajoute** à la consommation du mois."
+    },
+    {
+      "id": "f10",
+      "recto": "Que retire-t-on pour obtenir les denrées consommées par les clients ?",
+      "verso": "**Repas du personnel** et **offerts**."
+    },
+    {
+      "id": "f11",
+      "recto": "Consommation théorique",
+      "verso": "**Σ (nombre de plats vendus × coût matières de la fiche technique)**"
+    },
+    {
+      "id": "f12",
+      "recto": "Stock moyen",
+      "verso": "**(Stock initial + stock final) ÷ 2**"
+    },
+    {
+      "id": "f13",
+      "recto": "Rotation des stocks (matières)",
+      "verso": "**Coût des matières consommées ÷ stock moyen**"
+    },
+    {
+      "id": "f14",
+      "recto": "Durée moyenne de stockage",
+      "verso": "**Stock moyen ÷ consommation × 360** jours (= 360 ÷ rotation)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Stock : 10 kg à 8 € ; entrée : 30 kg à 10 €. CMUP ?",
+      "choix": [
+        "9 €",
+        "9,50 €",
+        "10 €",
+        "8,50 €"
+      ],
+      "bonne": 1,
+      "explication": "(80 + 300) ÷ 40 = **9,50 €**."
+    },
+    {
+      "id": "q2",
+      "question": "Même cas, sortie de 15 kg en PEPS. Coût de la sortie ?",
+      "choix": [
+        "142,50 €",
+        "130 €",
+        "150 €",
+        "120 €"
+      ],
+      "bonne": 1,
+      "explication": "10 kg à 8 € + 5 kg à 10 € = 80 + 50 = **130 €**."
+    },
+    {
+      "id": "q3",
+      "question": "Quelle méthode de valorisation n'est pas admise en France ?",
+      "choix": [
+        "CMUP après chaque entrée",
+        "CMUP de période",
+        "PEPS",
+        "LIFO (dernier entré, premier sorti)"
+      ],
+      "bonne": 3,
+      "explication": "Le **LIFO** n'est pas admis par le PCG."
+    },
+    {
+      "id": "q4",
+      "question": "SI 6 bouteilles, entrées 24, sorties enregistrées 22, stock compté 7. Écart ?",
+      "choix": [
+        "+1",
+        "−1",
+        "−2",
+        "0"
+      ],
+      "bonne": 1,
+      "explication": "Théorique = 6 + 24 − 22 = 8 ; écart = 7 − 8 = **−1** bouteille."
+    },
+    {
+      "id": "q5",
+      "question": "Une facture de livraison du 30 avril arrive le 5 mai. Pour le ratio d'avril :",
+      "choix": [
+        "on l'ignore",
+        "on l'ajoute comme facture non parvenue de fin d'avril",
+        "on la retire en avril",
+        "on l'ajoute au stock final"
+      ],
+      "bonne": 1,
+      "explication": "Marchandise consommée en avril : **facture non parvenue** à ajouter en fin d'avril (et à retirer en mai)."
+    },
+    {
+      "id": "q6",
+      "question": "Les repas du personnel doivent être :",
+      "choix": [
+        "ajoutés au coût matières des clients",
+        "retirés pour calculer le ratio matières des clients",
+        "comptés dans le CA",
+        "ignorés"
+      ],
+      "bonne": 1,
+      "explication": "Ce ne sont pas des ventes aux clients : on les **retire**."
+    },
+    {
+      "id": "q7",
+      "question": "La consommation théorique se calcule à partir :",
+      "choix": [
+        "des achats du mois",
+        "des ventes et des fiches techniques",
+        "du stock final",
+        "du budget annuel"
+      ],
+      "bonne": 1,
+      "explication": "**Plats vendus × coût de la fiche technique.**"
+    },
+    {
+      "id": "q8",
+      "question": "SI 4 000 €, SF 6 000 €. Stock moyen ?",
+      "choix": [
+        "10 000 €",
+        "5 000 €",
+        "2 000 €",
+        "6 000 €"
+      ],
+      "bonne": 1,
+      "explication": "(4 000 + 6 000) ÷ 2 = **5 000 €**."
+    },
+    {
+      "id": "q9",
+      "question": "Consommation annuelle 120 000 € ; stock moyen 5 000 €. Rotation ?",
+      "choix": [
+        "24",
+        "15",
+        "600",
+        "0,04"
+      ],
+      "bonne": 0,
+      "explication": "120 000 ÷ 5 000 = **24** fois par an."
+    },
+    {
+      "id": "q10",
+      "question": "Rotation de 24 par an. Durée moyenne de stockage (base 360) ?",
+      "choix": [
+        "24 jours",
+        "15 jours",
+        "30 jours",
+        "360 jours"
+      ],
+      "bonne": 1,
+      "explication": "360 ÷ 24 = **15 jours**."
+    },
+    {
+      "id": "q11",
+      "question": "Le ratio théorique augmente parce que les clients choisissent plus de homard. C'est dû :",
+      "choix": [
+        "à des vols",
+        "au mix des ventes",
+        "à une erreur d'inventaire",
+        "aux repas du personnel"
+      ],
+      "bonne": 1,
+      "explication": "Le **mix des ventes** modifie le ratio sans faute de gestion."
+    },
+    {
+      "id": "q12",
+      "question": "Quelle procédure limite le mieux le risque de payer des marchandises non livrées ?",
+      "choix": [
+        "Payer à réception de la facture",
+        "Rapprocher facture, bon de commande et bon de livraison",
+        "Faire un inventaire par an",
+        "Augmenter le stock"
+      ],
+      "bonne": 1,
+      "explication": "**Rapprochement à trois documents.**"
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Valoriser les sorties de beurre",
+      "contexte": "À l'économat du restaurant « Le Moulin », le stock de beurre est de 15 kg à 9,20 €/kg. On reçoit 25 kg à 9,80 €/kg, puis on sort 28 kg pour la cuisine.",
+      "variables": {
+        "Q0": 15,
+        "P0": 9.2,
+        "QE": 25,
+        "PE": 9.8,
+        "QS": 28
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le CMUP après l'entrée.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(Q0 * P0 + QE * PE) / (Q0 + QE)",
+          "etapes": [
+            {
+              "texte": "Valeur totale = 15 × 9,20 + 25 × 9,80",
+              "expr": "Q0 * P0 + QE * PE",
+              "nom": "V",
+              "unite": "€"
+            },
+            {
+              "texte": "CMUP = 383 ÷ 40",
+              "expr": "V / (Q0 + QE)",
+              "nom": "CMUP",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Valorisez la sortie de 28 kg au CMUP.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "QS * (Q0 * P0 + QE * PE) / (Q0 + QE)",
+          "etapes": [
+            {
+              "texte": "Sortie = 28 × 9,575",
+              "expr": "QS * CMUP",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Valorisez la même sortie en PEPS.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "Q0 * P0 + (QS - Q0) * PE",
+          "etapes": [
+            {
+              "texte": "Sortie = 15 × 9,20 + 13 × 9,80",
+              "expr": "Q0 * P0 + (QS - Q0) * PE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Valorisez le stock restant en PEPS.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(Q0 + QE - QS) * PE",
+          "etapes": [
+            {
+              "texte": "Stock restant = 12 kg × 9,80 (prix les plus récents)",
+              "expr": "(Q0 + QE - QS) * PE",
+              "unite": "€"
+            },
+            {
+              "texte": "Pour comparaison, stock au CMUP = 12 × 9,575",
+              "expr": "(Q0 + QE - QS) * CMUP",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Le vrai ratio matières de la Brasserie de l'Opéra",
+      "contexte": "Données du mois de mars :\n- achats de denrées comptabilisés : 52 400 € ;\n- stock initial : 8 100 € ; stock final : 9 300 € ;\n- marchandises livrées fin mars dont la facture n'est pas arrivée : 1 150 € ;\n- factures reçues en mars concernant des livraisons de février : 870 € ;\n- coût matières des repas du personnel : 1 980 € ; des offerts : 520 € ;\n- chiffre d'affaires HT des denrées : 162 000 €.\nLe chef annonce un ratio de 32,3 % (achats ÷ CA).",
+      "variables": {
+        "ACH": 52400,
+        "SI": 8100,
+        "SF": 9300,
+        "FNPF": 1150,
+        "FNPD": 870,
+        "PERS": 1980,
+        "OFF": 520,
+        "CA": 162000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez les consommations totales du mois.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ACH + SI - SF + FNPF - FNPD",
+          "etapes": [
+            {
+              "texte": "Consommations = 52 400 + 8 100 − 9 300 + 1 150 − 870",
+              "expr": "ACH + SI - SF + FNPF - FNPD",
+              "nom": "CT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le coût des denrées consommées par les clients.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ACH + SI - SF + FNPF - FNPD - PERS - OFF",
+          "etapes": [
+            {
+              "texte": "Denrées clients = 51 480 − 1 980 − 520",
+              "expr": "CT - PERS - OFF",
+              "nom": "DC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le ratio matières correct.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(ACH + SI - SF + FNPF - FNPD - PERS - OFF) / CA * 100",
+          "etapes": [
+            {
+              "texte": "Ratio = 48 980 ÷ 162 000 × 100",
+              "expr": "DC / CA * 100",
+              "nom": "R",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio annoncé par le chef = 52 400 ÷ 162 000 × 100",
+              "expr": "ACH / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Expliquez au chef pourquoi son calcul est inexact.",
+          "type": "redaction",
+          "attendus": [
+            "Les achats ne sont pas les consommations : le stock a augmenté de 1 200 €, ces denrées n'ont pas été consommées.",
+            "Il faut ajouter les factures non parvenues de fin de mois et retirer celles du mois précédent.",
+            "Les repas du personnel et les offerts ne sont pas vendus aux clients : on les retire.",
+            "Le ratio réel des clients est de 30,23 %, et non 32,3 %."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Contrôle du rhum au bar de l'Hôtel des Iles",
+      "contexte": "Le bar suit le rhum ambré en inventaire permanent (bouteilles de 70 cl, dose de 4 cl fixée par la direction).\n- Stock initial : 5 bouteilles ; entrées : 18 bouteilles.\n- Ventes enregistrées en caisse : 280 doses.\n- Stock compté en fin de mois : 4,5 bouteilles.\n- Prix d'achat d'une bouteille : 21 € HT ; prix de vente d'une dose : 8 € HT.",
+      "variables": {
+        "SI": 5,
+        "E": 18,
+        "DOSES": 280,
+        "CL": 4,
+        "BT": 70,
+        "REEL": 4.5,
+        "PA": 21,
+        "PV": 8
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la consommation théorique en bouteilles.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "DOSES * CL / BT",
+          "etapes": [
+            {
+              "texte": "Consommation = 280 × 4 ÷ 70",
+              "expr": "DOSES * CL / BT",
+              "nom": "CONSO",
+              "unite": "bouteilles"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le stock théorique et l'écart d'inventaire (en bouteilles).",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "REEL - (SI + E - DOSES * CL / BT)",
+          "etapes": [
+            {
+              "texte": "Stock théorique = 5 + 18 − 16",
+              "expr": "SI + E - CONSO",
+              "nom": "TH",
+              "unite": "bouteilles"
+            },
+            {
+              "texte": "Écart = 4,5 − 7",
+              "expr": "REEL - TH",
+              "nom": "EC",
+              "unite": "bouteilles"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le chiffre d'affaires HT manquant correspondant à cet écart.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "-(REEL - (SI + E - DOSES * CL / BT)) * BT / CL * PV",
+          "etapes": [
+            {
+              "texte": "Doses manquantes = 2,5 × 70 ÷ 4",
+              "expr": "-EC * BT / CL",
+              "nom": "DM",
+              "unite": "doses"
+            },
+            {
+              "texte": "CA HT manquant = 43,75 × 8",
+              "expr": "DM * PV",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût d'achat de l'écart = 2,5 × 21",
+              "expr": "-EC * PA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Proposez des mesures de contrôle.",
+          "type": "redaction",
+          "attendus": [
+            "Utiliser des doseurs et rappeler la dose fixée.",
+            "Saisir en caisse toutes les consommations, y compris les offerts, validés par un responsable.",
+            "Faire réaliser l'inventaire du bar par une autre personne que le barman, à date non annoncée.",
+            "Analyser l'écart chaque mois par produit et par barman."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : dérive du coût matières au restaurant « Le Grand Large »",
+      "contexte": "La brasserie « Le Grand Large » (cuisine de la mer) constate une hausse de son ratio matières. Pour la semaine 12 :\n- ventes : 420 entrecôtes à 26 € HT (coût fiche technique 7,80 €), 310 dos de saumon à 23 € HT (6,40 €), 260 risottos à 18 € HT (3,10 €) ;\n- consommation réelle de denrées (achats et inventaires) : 6 820 € ;\n- sur l'année précédente, coût des denrées consommées : 312 000 € ; stock initial 11 400 € ; stock final 14 600 €.\nLe chef est seul à commander, réceptionner et ranger les marchandises ; l'inventaire est fait une fois par an.",
+      "variables": {
+        "N1": 420,
+        "P1": 26,
+        "C1": 7.8,
+        "N2": 310,
+        "P2": 23,
+        "C2": 6.4,
+        "N3": 260,
+        "P3": 18,
+        "C3": 3.1,
+        "REEL": 6820,
+        "CONSOA": 312000,
+        "SIA": 11400,
+        "SFA": 14600
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le ratio matières théorique de la semaine.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(N1 * C1 + N2 * C2 + N3 * C3) / (N1 * P1 + N2 * P2 + N3 * P3) * 100",
+          "etapes": [
+            {
+              "texte": "CA HT = 10 920 + 7 130 + 4 680",
+              "expr": "N1 * P1 + N2 * P2 + N3 * P3",
+              "nom": "CA",
+              "unite": "€"
+            },
+            {
+              "texte": "Consommation théorique = 3 276 + 1 984 + 806",
+              "expr": "N1 * C1 + N2 * C2 + N3 * C3",
+              "nom": "TH",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio théorique = 6 066 ÷ 22 730 × 100",
+              "expr": "TH / CA * 100",
+              "nom": "RT",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le ratio réel et l'écart de consommation en euros.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "REEL - (N1 * C1 + N2 * C2 + N3 * C3)",
+          "etapes": [
+            {
+              "texte": "Ratio réel = 6 820 ÷ 22 730 × 100",
+              "expr": "REEL / CA * 100",
+              "nom": "RR",
+              "unite": "%"
+            },
+            {
+              "texte": "Écart = 6 820 − 6 066",
+              "expr": "REEL - TH",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart en points",
+              "expr": "RR - RT",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la rotation des stocks de l'année précédente.",
+          "type": "nombre",
+          "unite": "coef",
+          "reponse": "CONSOA / ((SIA + SFA) / 2)",
+          "etapes": [
+            {
+              "texte": "Stock moyen = (11 400 + 14 600) ÷ 2",
+              "expr": "(SIA + SFA) / 2",
+              "nom": "SM",
+              "unite": "€"
+            },
+            {
+              "texte": "Rotation = 312 000 ÷ 13 000",
+              "expr": "CONSOA / SM",
+              "nom": "ROT",
+              "unite": "coef"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez la durée moyenne de stockage (base 360 jours).",
+          "type": "nombre",
+          "unite": "jours",
+          "reponse": "(SIA + SFA) / 2 / CONSOA * 360",
+          "etapes": [
+            {
+              "texte": "Durée = 13 000 ÷ 312 000 × 360",
+              "expr": "SM / CONSOA * 360",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Analysez la situation et proposez une organisation de l'économat et des contrôles.",
+          "type": "redaction",
+          "attendus": [
+            "Le ratio réel (30 %) dépasse le théorique (26,7 %) de 3,3 points : 754 € de surconsommation sur la semaine, soit environ 39 000 € sur 52 semaines si la dérive persiste.",
+            "Causes possibles : portions non respectées, fiches techniques à mettre à jour (prix du poisson), pertes sur produits frais, offerts ou repas du personnel non saisis, erreurs de réception, vols.",
+            "Durée de stockage de 15 jours : élevée pour une cuisine de produits frais de la mer, risque de pertes ; viser des commandes plus fréquentes et des stocks plus faibles.",
+            "Organisation : séparer commande, réception et stockage ; bons de sortie ; inventaire mensuel (voire hebdomadaire des produits coûteux) par une personne indépendante ; contrôle théorique / réel chaque semaine ; mise en concurrence des fournisseurs."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-cmup",
+      "nom": "Coût moyen unitaire pondéré (CMUP)",
+      "expression": "CMUP = (Valeur du stock + Valeur de l'entrée) ÷ (Quantité en stock + Quantité entrée)",
+      "termes": [
+        {
+          "symbole": "Valeur du stock",
+          "sens": "Quantité en stock × son coût unitaire",
+          "unite": "€"
+        },
+        {
+          "symbole": "Valeur de l'entrée",
+          "sens": "Quantité reçue × coût d'achat unitaire",
+          "unite": "€"
+        },
+        {
+          "symbole": "Quantités",
+          "sens": "Quantités en stock et reçues",
+          "unite": "kg, litres, unités"
+        }
+      ],
+      "role": "Valoriser les sorties et le stock restant à un coût moyen.",
+      "decision": "Connaître le coût réel des matières consommées, actualiser les fiches techniques.",
+      "quand": "À chaque entrée en stock (CMUP après chaque entrée) ou en fin de période courte.",
+      "interpretation": "Le CMUP lisse les variations de prix ; en période de hausse, il donne un coût de sortie plus élevé que le PEPS.",
+      "exemple": {
+        "contexte": "Stock 20 kg à 12,40 € ; entrée 30 kg à 13,20 €.",
+        "variables": {
+          "Q0": 20,
+          "P0": 12.4,
+          "QE": 30,
+          "PE": 13.2
+        },
+        "etapes": [
+          {
+            "texte": "Valeur totale = 248 + 396",
+            "expr": "Q0 * P0 + QE * PE",
+            "nom": "V",
+            "unite": "€"
+          },
+          {
+            "texte": "CMUP = 644 ÷ 50",
+            "expr": "V / (Q0 + QE)",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Faire la moyenne simple des deux prix sans pondérer par les quantités.",
+        "Oublier le stock existant."
+      ],
+      "entrainement": {
+        "variables": {
+          "Q0": {
+            "min": 5,
+            "max": 60,
+            "pas": 1,
+            "libelle": "Quantité en stock (kg)"
+          },
+          "P0": {
+            "min": 2,
+            "max": 40,
+            "pas": 0.1,
+            "unite": "€",
+            "libelle": "Coût unitaire du stock"
+          },
+          "QE": {
+            "min": 5,
+            "max": 80,
+            "pas": 1,
+            "libelle": "Quantité entrée (kg)"
+          },
+          "d": {
+            "min": -2,
+            "max": 3,
+            "pas": 0.1,
+            "cache": true
+          },
+          "PE": {
+            "expr": "arrondi(P0 + d, 2)",
+            "unite": "€",
+            "libelle": "Coût unitaire de l'entrée"
+          }
+        },
+        "contraintes": [
+          "P0 + d > 1"
+        ],
+        "enonce": "Stock : {Q0} kg à {P0} le kg. Entrée : {QE} kg à {PE} le kg. Calculez le CMUP après l'entrée.",
+        "etapes": [
+          {
+            "texte": "Valeur totale = stock + entrée",
+            "expr": "Q0 * P0 + QE * PE",
+            "nom": "V",
+            "unite": "€"
+          },
+          {
+            "texte": "CMUP = valeur totale ÷ quantité totale",
+            "expr": "V / (Q0 + QE)",
+            "unite": "€"
+          }
+        ],
+        "reponse": "(Q0 * P0 + QE * PE) / (Q0 + QE)",
+        "unite": "€"
+      },
+      "sources": [
+        "Plan comptable général 2026, article 213-34 (coût moyen pondéré ou PEPS)",
+        "CERPEG (académie de Versailles), fiche « Les stocks » (CMUP après chaque entrée, CMUP de période, PEPS)"
+      ]
+    },
+    {
+      "id": "f-ratio-matieres-controle",
+      "nom": "Ratio matières (contrôle mensuel)",
+      "expression": "Ratio = (Achats + SI − SF + Factures non parvenues fin − début − Repas du personnel − Offerts) ÷ CA HT × 100",
+      "termes": [
+        {
+          "symbole": "Achats, SI, SF",
+          "sens": "Achats comptabilisés, stocks initial et final",
+          "unite": "€"
+        },
+        {
+          "symbole": "Factures non parvenues",
+          "sens": "Livraisons consommées dont la facture n'est pas encore comptabilisée",
+          "unite": "€"
+        },
+        {
+          "symbole": "Repas du personnel, offerts",
+          "sens": "Matières qui n'ont pas servi à des ventes",
+          "unite": "€"
+        },
+        {
+          "symbole": "CA HT",
+          "sens": "Chiffre d'affaires hors taxes correspondant (denrées ou boissons)",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer avec précision la part du CA absorbée par les matières vendues aux clients.",
+      "decision": "Détecter une dérive et déclencher le contrôle nourriture et boissons.",
+      "quand": "Chaque mois, séparément pour les denrées et pour les boissons.",
+      "interpretation": "À comparer au ratio théorique (ventes × fiches techniques) et au ratio objectif du budget.",
+      "exemple": {
+        "contexte": "Achats 41 200 € ; SI 6 300 € ; SF 5 800 € ; FNP fin 900 € ; FNP début 600 € ; repas du personnel 1 450 € ; offerts 380 € ; CA HT 128 000 €.",
+        "variables": {
+          "ACH": 41200,
+          "SI": 6300,
+          "SF": 5800,
+          "FNPF": 900,
+          "FNPD": 600,
+          "PERS": 1450,
+          "OFF": 380,
+          "CA": 128000
+        },
+        "etapes": [
+          {
+            "texte": "Denrées clients",
+            "expr": "ACH + SI - SF + FNPF - FNPD - PERS - OFF",
+            "nom": "DC",
+            "unite": "€"
+          },
+          {
+            "texte": "Ratio",
+            "expr": "DC / CA * 100",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Prendre les achats pour la consommation.",
+        "Oublier de retirer les factures non parvenues du mois précédent."
+      ],
+      "entrainement": {
+        "variables": {
+          "CA": {
+            "min": 40000,
+            "max": 250000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "CA HT des denrées"
+          },
+          "t": {
+            "min": 25,
+            "max": 36,
+            "pas": 1,
+            "cache": true
+          },
+          "ACH": {
+            "expr": "arrondi(CA * t / 100, -2)",
+            "unite": "€",
+            "libelle": "Achats"
+          },
+          "SI": {
+            "min": 3000,
+            "max": 12000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Stock initial"
+          },
+          "SF": {
+            "min": 3000,
+            "max": 12000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Stock final"
+          },
+          "FNPF": {
+            "min": 0,
+            "max": 1500,
+            "pas": 50,
+            "unite": "€",
+            "libelle": "Factures non parvenues fin"
+          },
+          "FNPD": {
+            "min": 0,
+            "max": 1500,
+            "pas": 50,
+            "unite": "€",
+            "libelle": "Factures non parvenues début"
+          },
+          "PERS": {
+            "min": 300,
+            "max": 2500,
+            "pas": 10,
+            "unite": "€",
+            "libelle": "Repas du personnel"
+          },
+          "OFF": {
+            "min": 0,
+            "max": 800,
+            "pas": 10,
+            "unite": "€",
+            "libelle": "Offerts"
+          }
+        },
+        "enonce": "Achats {ACH} ; stock initial {SI} ; stock final {SF} ; factures non parvenues fin {FNPF}, début {FNPD} ; repas du personnel {PERS} ; offerts {OFF} ; CA HT {CA}. Calculez le ratio matières.",
+        "etapes": [
+          {
+            "texte": "Consommations totales = achats + SI − SF + FNP fin − FNP début",
+            "expr": "ACH + SI - SF + FNPF - FNPD",
+            "nom": "CT",
+            "unite": "€"
+          },
+          {
+            "texte": "Denrées consommées par les clients = CT − repas du personnel − offerts",
+            "expr": "CT - PERS - OFF",
+            "nom": "DC",
+            "unite": "€"
+          },
+          {
+            "texte": "Ratio = DC ÷ CA HT × 100",
+            "expr": "DC / CA * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "(ACH + SI - SF + FNPF - FNPD - PERS - OFF) / CA * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, fiche « Contrôle des ratios » (factures non parvenues, repas du personnel, offerts)",
+        "L'Hôtellerie-Restauration, tableau de gestion restaurant (production consommée par le personnel et les offerts)"
+      ]
+    },
+    {
+      "id": "f-consommation-theorique",
+      "nom": "Consommation théorique et écart de consommation",
+      "expression": "Consommation théorique = Σ (plats vendus × coût de la fiche technique) ; Écart = consommation réelle − théorique",
+      "termes": [
+        {
+          "symbole": "Plats vendus",
+          "sens": "Quantités vendues de chaque plat (état des ventes)",
+          "unite": "nombre"
+        },
+        {
+          "symbole": "Coût fiche technique",
+          "sens": "Coût matières standard d'une portion",
+          "unite": "€"
+        },
+        {
+          "symbole": "Consommation réelle",
+          "sens": "Issue des achats et des inventaires",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer ce qui a été consommé en trop par rapport aux standards.",
+      "decision": "Rechercher les causes (portions, pertes, prix, vols) et agir en cuisine ou aux achats.",
+      "quand": "Contrôle nourriture et boissons hebdomadaire ou mensuel.",
+      "interpretation": "Un écart positif (réel > théorique) est défavorable ; il s'exprime aussi en points de ratio.",
+      "exemple": {
+        "contexte": "420 × 7,80 € ; 310 × 6,40 € ; 260 × 3,10 € ; consommation réelle 6 820 €.",
+        "variables": {
+          "N1": 420,
+          "C1": 7.8,
+          "N2": 310,
+          "C2": 6.4,
+          "N3": 260,
+          "C3": 3.1,
+          "REEL": 6820
+        },
+        "etapes": [
+          {
+            "texte": "Consommation théorique",
+            "expr": "N1 * C1 + N2 * C2 + N3 * C3",
+            "nom": "TH",
+            "unite": "€"
+          },
+          {
+            "texte": "Écart = réel − théorique",
+            "expr": "REEL - TH",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Comparer au ratio budgété sans tenir compte du mix des ventes.",
+        "Oublier un plat dans la somme."
+      ],
+      "entrainement": {
+        "variables": {
+          "N1": {
+            "min": 100,
+            "max": 600,
+            "pas": 10,
+            "libelle": "Plats A vendus"
+          },
+          "C1": {
+            "min": 3,
+            "max": 12,
+            "pas": 0.1,
+            "unite": "€",
+            "libelle": "Coût fiche technique A"
+          },
+          "N2": {
+            "min": 100,
+            "max": 600,
+            "pas": 10,
+            "libelle": "Plats B vendus"
+          },
+          "C2": {
+            "min": 2,
+            "max": 10,
+            "pas": 0.1,
+            "unite": "€",
+            "libelle": "Coût fiche technique B"
+          },
+          "k": {
+            "min": 98,
+            "max": 115,
+            "pas": 1,
+            "cache": true
+          },
+          "REEL": {
+            "expr": "arrondi((N1 * C1 + N2 * C2) * k / 100, 0)",
+            "unite": "€",
+            "libelle": "Consommation réelle"
+          }
+        },
+        "enonce": "Plat A : {N1} vendus, coût fiche technique {C1}. Plat B : {N2} vendus, coût {C2}. Consommation réelle d'après l'inventaire : {REEL}. Calculez l'écart de consommation (réel − théorique).",
+        "etapes": [
+          {
+            "texte": "Consommation théorique = N1 × C1 + N2 × C2",
+            "expr": "N1 * C1 + N2 * C2",
+            "nom": "TH",
+            "unite": "€"
+          },
+          {
+            "texte": "Écart = réel − théorique",
+            "expr": "REEL - TH",
+            "unite": "€"
+          }
+        ],
+        "reponse": "REEL - (N1 * C1 + N2 * C2)",
+        "unite": "€",
+        "conclusions": [
+          {
+            "si": "REEL - (N1 * C1 + N2 * C2) > 0",
+            "texte": "Écart positif : surconsommation par rapport aux fiches techniques, à expliquer."
+          },
+          {
+            "si": "REEL - (N1 * C1 + N2 * C2) <= 0",
+            "texte": "Pas de surconsommation : vérifier toutefois que les fiches techniques sont à jour et les portions respectées."
+          }
+        ]
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, « Budgets et reporting » (coût matières par fiche technique, ratio dépendant de la répartition des ventes)",
+        "Académie de Nantes / UPPIA, situation d'apprentissage « Gestion coût matières » (fiches techniques, ratio matières)"
+      ]
+    },
+    {
+      "id": "f-rotation-stocks",
+      "nom": "Stock moyen, rotation et durée moyenne de stockage",
+      "expression": "Stock moyen = (SI + SF) ÷ 2 ; Rotation = Consommation ÷ Stock moyen ; Durée = Stock moyen ÷ Consommation × 360",
+      "termes": [
+        {
+          "symbole": "SI, SF",
+          "sens": "Stocks initial et final, au coût d'achat",
+          "unite": "€"
+        },
+        {
+          "symbole": "Consommation",
+          "sens": "Coût des matières consommées sur la période",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer la vitesse de renouvellement des stocks.",
+      "decision": "Ajuster la fréquence et le volume des commandes, réduire les pertes et l'argent immobilisé.",
+      "quand": "Analyse annuelle ou mensuelle de l'économat.",
+      "interpretation": "Pour des produits frais, on recherche une rotation élevée (durée courte). Une durée longue signale un surstock ou des produits dormants.",
+      "exemple": {
+        "contexte": "Consommation 168 000 € ; SI 7 200 € ; SF 6 800 €.",
+        "variables": {
+          "CONSO": 168000,
+          "SI": 7200,
+          "SF": 6800
+        },
+        "etapes": [
+          {
+            "texte": "Stock moyen",
+            "expr": "(SI + SF) / 2",
+            "nom": "SM",
+            "unite": "€"
+          },
+          {
+            "texte": "Rotation",
+            "expr": "CONSO / SM",
+            "unite": "coef"
+          },
+          {
+            "texte": "Durée moyenne de stockage",
+            "expr": "SM / CONSO * 360",
+            "unite": "jours"
+          }
+        ]
+      },
+      "pieges": [
+        "Utiliser le CA au numérateur sans le dire (bases différentes).",
+        "Inverser le calcul de la durée."
+      ],
+      "entrainement": {
+        "variables": {
+          "CONSO": {
+            "min": 50000,
+            "max": 600000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Consommation annuelle"
+          },
+          "SI": {
+            "min": 2000,
+            "max": 30000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Stock initial"
+          },
+          "SF": {
+            "min": 2000,
+            "max": 30000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Stock final"
+          }
+        },
+        "enonce": "Consommation annuelle de denrées : {CONSO}. Stock initial : {SI} ; stock final : {SF}. Calculez la durée moyenne de stockage (base 360 jours).",
+        "etapes": [
+          {
+            "texte": "Stock moyen = (SI + SF) ÷ 2",
+            "expr": "(SI + SF) / 2",
+            "nom": "SM",
+            "unite": "€"
+          },
+          {
+            "texte": "Rotation = consommation ÷ stock moyen",
+            "expr": "CONSO / SM",
+            "unite": "coef"
+          },
+          {
+            "texte": "Durée = stock moyen ÷ consommation × 360",
+            "expr": "SM / CONSO * 360",
+            "unite": "jours"
+          }
+        ],
+        "reponse": "(SI + SF) / 2 / CONSO * 360",
+        "unite": "jours"
+      },
+      "sources": [
+        "Sage, « Calcul du stock moyen » et « Comment maîtriser la rotation des stocks »",
+        "Pennylane, « Stockage alimentaire » (durée moyenne de stockage)"
+      ],
+      "aVerifier": "Certaines sources utilisent le chiffre d'affaires au numérateur de la rotation : précisez la base retenue."
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Économat",
+      "definition": "Lieu de stockage et service qui gère les denrées et fournitures d'un établissement."
+    },
+    {
+      "terme": "Bon de commande",
+      "definition": "Document qui formalise la commande auprès du fournisseur (quantités, prix, délai)."
+    },
+    {
+      "terme": "Bon de livraison",
+      "definition": "Document du fournisseur qui accompagne la marchandise livrée."
+    },
+    {
+      "terme": "Bon de sortie",
+      "definition": "Document signé qui autorise et trace la sortie de produits de l'économat vers un service."
+    },
+    {
+      "terme": "Fiche de stock",
+      "definition": "Document ou écran qui enregistre les entrées, sorties et le stock d'un article."
+    },
+    {
+      "terme": "CMUP",
+      "definition": "Coût moyen unitaire pondéré : coût moyen des articles en stock, pondéré par les quantités."
+    },
+    {
+      "terme": "PEPS",
+      "definition": "Premier entré, premier sorti : sorties valorisées au coût des lots les plus anciens (FIFO)."
+    },
+    {
+      "terme": "Inventaire permanent",
+      "definition": "Suivi du stock mis à jour à chaque mouvement."
+    },
+    {
+      "terme": "Inventaire intermittent",
+      "definition": "Stock connu seulement lors du comptage physique."
+    },
+    {
+      "terme": "Stock théorique",
+      "definition": "Stock initial + entrées − sorties enregistrées."
+    },
+    {
+      "terme": "Écart d'inventaire",
+      "definition": "Différence entre le stock compté et le stock théorique."
+    },
+    {
+      "terme": "Facture non parvenue",
+      "definition": "Marchandise reçue dont la facture n'est pas encore enregistrée à la date de clôture."
+    },
+    {
+      "terme": "Fiche technique",
+      "definition": "Document qui décrit un plat : ingrédients, quantités, coût d'une portion, prix de vente."
+    },
+    {
+      "terme": "Contrôle nourriture et boissons",
+      "definition": "Comparaison de la consommation réelle et de la consommation théorique calculée à partir des ventes."
+    },
+    {
+      "terme": "Rotation des stocks",
+      "definition": "Nombre de renouvellements du stock sur une période : consommation ÷ stock moyen."
+    },
+    {
+      "terme": "Durée moyenne de stockage",
+      "definition": "Temps moyen pendant lequel un produit reste en stock : stock moyen ÷ consommation × 360."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.1.2",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "ANC, Plan comptable général 2026, article 213-34",
+      "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/2026/PCG--1er-janvier-2026.pdf"
+    },
+    {
+      "titre": "CERPEG (académie de Versailles), fiche « Les stocks »",
+      "url": "https://cerpeg.ac-versailles.fr/IMG/pdf/stocks.pdf"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, fiche « Contrôle des ratios »",
+      "url": "https://m.lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/6-controle-ratios.pdf"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, « Budgets et reporting »",
+      "url": "https://lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/budgets-et-reporting.pdf"
+    },
+    {
+      "titre": "Académie de Nantes / UPPIA, « Gestion coût matières »",
+      "url": "https://www.hotellerie-restauration.ac-versailles.fr/documents/uppia/laval_gestion.pdf"
+    },
+    {
+      "titre": "Sage, calcul du stock moyen",
+      "url": "https://www.sage.com/fr-fr/blog/glossaire/calcul-du-stock-moyen-un-indicateur-precieux/"
+    },
+    {
+      "titre": "Pennylane, stockage alimentaire et durée de stockage",
+      "url": "https://www.pennylane.com/fr/fiches-pratiques/comptabilite/stockage-alimentaire"
+    }
+  ]
+}

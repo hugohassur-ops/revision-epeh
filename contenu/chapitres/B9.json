@@ -1,0 +1,956 @@
+{
+  "id": "B9",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 9,
+  "titre": "Déterminer le montage financier initial du projet",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.3.1",
+      "libelle": "Montage financier initial",
+      "notions": "Bilan de constitution ; modes de financement ; plan de remboursement d'un emprunt indivis"
+    }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Évaluer les **besoins** de financement du lancement et les **ressources** disponibles (**plan de financement initial**).",
+    "Recenser les **modes de financement** adaptés : fonds propres, comptes courants d'associés, emprunts, crédit-bail, financement participatif…",
+    "Établir le **bilan prévisionnel de constitution**.",
+    "Établir le **plan de remboursement** d'un emprunt indivis (annuités constantes ou amortissements constants) et mesurer son impact sur les comptes."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le plan de financement initial : besoins = ressources",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Plan de financement initial",
+          "md": "Tableau établi **avant le lancement** qui recense les **besoins** durables du démarrage et les **ressources** prévues pour les couvrir. Les besoins doivent être **entièrement couverts** par des ressources **durables** (Bpifrance Création) ; une petite marge de sécurité est prudente."
+        },
+        {
+          "type": "tableau",
+          "titre": "Ce que l'on met dans chaque colonne",
+          "entetes": [
+            "Besoins",
+            "Ressources"
+          ],
+          "lignes": [
+            [
+              "**Investissements HT** : fonds de commerce ou droit au bail, travaux et aménagements, matériel, mobilier, véhicule",
+              "**Apports en capital** (épargne, apports des associés, prêt d'honneur et ARCE apportés par le créateur)"
+            ],
+            [
+              "**Frais de démarrage** : constitution de la société, honoraires, droits d'enregistrement (chapitre B3), dépôt de garantie du bail",
+              "**Comptes courants d'associés** (sommes prêtées par les associés à la société)"
+            ],
+            [
+              "**Stock initial** (boissons, denrées, linge)",
+              "**Subventions** d'investissement"
+            ],
+            [
+              "**Trésorerie de départ** (pour couvrir les premières dépenses avant les premières recettes, le BFR : chapitre B11)",
+              "**Emprunts** bancaires (souvent avec garantie Bpifrance ou France Active), **crédit-bail**, **financement participatif**"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : plan de financement initial du restaurant « L'Atelier »",
+          "md": "Besoins : droit au bail 60 000 € ; travaux 45 000 € ; matériel 38 000 € ; frais de constitution 2 500 € ; stock initial 4 000 € ; trésorerie de départ 10 500 €. Ressources : apports en capital 55 000 € (dont prêt d'honneur 15 000 € apporté par le créateur) ; compte courant d'associé 10 000 € ; subvention régionale 5 000 € ; emprunt bancaire à déterminer.",
+          "variables": {
+            "BAIL": 60000,
+            "TRAV": 45000,
+            "MAT": 38000,
+            "FC": 2500,
+            "STK": 4000,
+            "TRE": 10500,
+            "APP": 55000,
+            "CCA": 10000,
+            "SUB": 5000
+          },
+          "etapes": [
+            {
+              "texte": "Total des besoins = 60 000 + 45 000 + 38 000 + 2 500 + 4 000 + 10 500",
+              "expr": "BAIL + TRAV + MAT + FC + STK + TRE",
+              "nom": "BES",
+              "unite": "€"
+            },
+            {
+              "texte": "Ressources hors emprunt = 55 000 + 10 000 + 5 000",
+              "expr": "APP + CCA + SUB",
+              "nom": "RES",
+              "unite": "€"
+            },
+            {
+              "texte": "Emprunt nécessaire = 160 000 − 70 000",
+              "expr": "BES - RES",
+              "nom": "EMP",
+              "unite": "€"
+            },
+            {
+              "texte": "Part des besoins financée par emprunt = 90 000 ÷ 160 000 × 100",
+              "expr": "EMP / BES * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "Les banques demandent en général un **apport significatif** (fonds propres) : elles ne financent pas la totalité d'un projet. Le **prêt d'honneur** et l'**ARCE** (chapitre B1) servent justement à renforcer cet apport."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les modes de financement",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Panorama des financements d'une création ou d'une reprise",
+          "entetes": [
+            "Financement",
+            "Principe",
+            "Avantage",
+            "Limite"
+          ],
+          "lignes": [
+            [
+              "**Apports en capital**",
+              "Argent ou biens apportés par les associés contre des parts ou actions",
+              "Pas de remboursement, rassure la banque",
+              "Limité par l'épargne des associés ; partage du pouvoir"
+            ],
+            [
+              "**Compte courant d'associé**",
+              "Un associé **prête** de l'argent à la société, sans recevoir de titres",
+              "Souple, éventuellement rémunéré",
+              "Remboursable : c'est une dette"
+            ],
+            [
+              "**Emprunt bancaire** (indivis)",
+              "Prêt d'une banque remboursé par échéances",
+              "Gros montants ; effet de levier (chapitre B14)",
+              "Intérêts, garanties (caution, nantissement du fonds)"
+            ],
+            [
+              "**Crédit-bail**",
+              "Une société financière achète le bien et le **loue** à l'entreprise, avec **option d'achat** à la fin",
+              "Financement intégral du matériel, sans apport",
+              "Coût total souvent plus élevé ; le bien n'appartient pas à l'entreprise pendant le contrat"
+            ],
+            [
+              "**Financement participatif**",
+              "Collecte auprès du public via une plateforme : **dons** (avec contreparties), **prêts**, ou **prise de participation**",
+              "Test du concept, communauté de clients",
+              "Montants modestes, campagne exigeante"
+            ],
+            [
+              "**Subventions, prêt d'honneur**",
+              "Aides publiques ou associatives (chapitres B1 et B7)",
+              "Gratuit ou sans intérêts",
+              "Montants limités, conditions"
+            ]
+          ]
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : fonds propres ou dette ?",
+          "categories": [
+            "Fonds propres (capitaux propres)",
+            "Dettes"
+          ],
+          "elements": [
+            {
+              "texte": "Apport de 20 000 € au capital par l'associée",
+              "bonne": 0,
+              "explication": "Le capital fait partie des capitaux propres."
+            },
+            {
+              "texte": "Emprunt bancaire de 80 000 € sur 7 ans",
+              "bonne": 1,
+              "explication": "Dette financière à rembourser."
+            },
+            {
+              "texte": "Somme de 10 000 € prêtée par un associé en compte courant",
+              "bonne": 1,
+              "explication": "Le compte courant est une dette de la société envers l'associé."
+            },
+            {
+              "texte": "Subvention d'investissement de la région",
+              "bonne": 0,
+              "explication": "Elle figure dans les capitaux propres (elle ne se rembourse pas)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Le bilan prévisionnel de constitution",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **bilan de constitution** photographie l'entreprise **au jour du démarrage** : à l'**actif**, ce qu'elle possède (immobilisations, stock, trésorerie) ; au **passif**, d'où vient l'argent (capitaux propres, dettes). Il découle directement du plan de financement initial."
+        },
+        {
+          "type": "tableau",
+          "titre": "Bilan de constitution de L'Atelier (en euros)",
+          "entetes": [
+            "Actif",
+            "Montant",
+            "Passif",
+            "Montant"
+          ],
+          "lignes": [
+            [
+              "Droit au bail",
+              "60 000",
+              "Capital",
+              "55 000"
+            ],
+            [
+              "Travaux et aménagements",
+              "45 000",
+              "Résultat (frais de constitution en charges)",
+              "−2 500"
+            ],
+            [
+              "Matériel",
+              "38 000",
+              "Subvention d'investissement",
+              "5 000"
+            ],
+            [
+              "Stock initial",
+              "4 000",
+              "Emprunt bancaire",
+              "90 000"
+            ],
+            [
+              "Disponibilités",
+              "10 500",
+              "Compte courant d'associé",
+              "10 000"
+            ],
+            [
+              "**Total**",
+              "**157 500**",
+              "**Total**",
+              "**157 500**"
+            ]
+          ],
+          "note": "Les frais de constitution sont ici comptabilisés en charges : ils diminuent le résultat (−2 500 €) et n'apparaissent pas à l'actif."
+        },
+        {
+          "type": "averifier",
+          "md": "Certains manuels inscrivent les **frais d'établissement** à l'actif. La réforme du plan comptable (exercices ouverts depuis le 1er janvier 2025) les sort de l'actif immobilisé. Suivez la présentation demandée par votre professeur."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. L'emprunt indivis et son plan de remboursement",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Emprunt indivis",
+          "md": "Emprunt contracté auprès d'**un seul prêteur** (la banque), remboursé selon un **tableau d'amortissement**. Chaque échéance (**annuité** ou mensualité) comprend :\n- les **intérêts** = capital restant dû en début de période × taux ;\n- l'**amortissement** = part du capital remboursée.\n**Annuité = intérêts + amortissement.**"
+        },
+        {
+          "type": "tableau",
+          "titre": "Deux modalités de remboursement",
+          "entetes": [
+            "",
+            "Amortissements constants",
+            "Annuités constantes"
+          ],
+          "lignes": [
+            [
+              "Amortissement",
+              "**Identique** chaque année : capital ÷ durée",
+              "**Croissant** chaque année"
+            ],
+            [
+              "Annuité",
+              "**Décroissante** (les intérêts baissent)",
+              "**Identique** : a = K × i ÷ (1 − (1 + i)^−n)"
+            ],
+            [
+              "Pour l'emprunteur",
+              "Échéances lourdes au début, coût total des intérêts plus faible",
+              "Échéances stables, plus faciles à prévoir dans la trésorerie"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : l'emprunt de 90 000 € de L'Atelier, sur 5 ans à 4 %, annuités constantes",
+          "md": "K = 90 000 € ; i = 4 % par an ; n = 5 ans.",
+          "variables": {
+            "K": 90000,
+            "I": 0.04,
+            "N": 5
+          },
+          "etapes": [
+            {
+              "texte": "Annuité constante = 90 000 × 0,04 ÷ (1 − 1,04^−5)",
+              "expr": "K * I / (1 - (1 + I) ^ (-N))",
+              "nom": "A",
+              "unite": "€"
+            },
+            {
+              "texte": "Année 1 : intérêts = 90 000 × 4 %",
+              "expr": "K * I",
+              "nom": "I1",
+              "unite": "€"
+            },
+            {
+              "texte": "Année 1 : amortissement = 20 216,44 − 3 600",
+              "expr": "A - I1",
+              "nom": "M1",
+              "unite": "€"
+            },
+            {
+              "texte": "Capital restant dû fin d'année 1 = 90 000 − 16 616,44",
+              "expr": "K - M1",
+              "nom": "C1",
+              "unite": "€"
+            },
+            {
+              "texte": "Année 2 : intérêts = 73 383,56 × 4 %",
+              "expr": "C1 * I",
+              "nom": "I2",
+              "unite": "€"
+            },
+            {
+              "texte": "Année 2 : amortissement = 20 216,44 − 2 935,34",
+              "expr": "A - I2",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût total des intérêts = 5 × 20 216,44 − 90 000",
+              "expr": "N * A - K",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-annuite",
+          "titre": "Calculateur : annuité constante d'un emprunt",
+          "valeurs": {
+            "K": 90000,
+            "TX": 4,
+            "N": 5
+          }
+        },
+        {
+          "type": "tableau",
+          "titre": "Impact de l'emprunt sur les comptes annuels",
+          "entetes": [
+            "Élément",
+            "Où ?",
+            "Effet"
+          ],
+          "lignes": [
+            [
+              "**Intérêts**",
+              "Compte de résultat : **charges financières**",
+              "Diminuent le résultat (et l'impôt)"
+            ],
+            [
+              "**Amortissement** de l'emprunt (capital remboursé)",
+              "**Pas une charge** : il diminue la dette au bilan",
+              "Sortie de trésorerie, financée par la CAF (chapitre B10)"
+            ],
+            [
+              "**Capital restant dû**",
+              "Bilan : **emprunts et dettes financières**",
+              "Mesure l'endettement (chapitre A14)"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Plan de financement initial** : **besoins** (investissements HT, frais de démarrage, stock initial, trésorerie de départ) = **ressources** durables (apports, comptes courants, subventions, emprunts).",
+    "Modes de financement : **apports**, **comptes courants d'associés** (dettes), **emprunts**, **crédit-bail** (location avec option d'achat), **financement participatif** (dons, prêts, capital), **subventions**, **prêt d'honneur**.",
+    "**Bilan de constitution** : photographie au jour du démarrage, issue du plan de financement initial.",
+    "**Annuité = intérêts + amortissement** ; intérêts = capital restant dû × taux.",
+    "**Annuité constante a = K × i ÷ (1 − (1 + i)^−n)** ; **amortissement constant = K ÷ n**.",
+    "Les **intérêts** sont des **charges** ; le **remboursement du capital** n'en est pas une (il réduit la dette)."
+  ],
+  "pieges": [
+    {
+      "piege": "Compter le remboursement du capital de l'emprunt en charge.",
+      "correction": "Seuls les **intérêts** sont des charges ; le capital remboursé diminue la dette."
+    },
+    {
+      "piege": "Oublier le stock initial et la trésorerie de départ dans les besoins.",
+      "correction": "Le démarrage exige un **stock** et de quoi payer les premières dépenses (**BFR**)."
+    },
+    {
+      "piege": "Classer un compte courant d'associé en capitaux propres.",
+      "correction": "C'est une **dette** (remboursable), même si elle vient d'un associé."
+    },
+    {
+      "piege": "Calculer les intérêts de l'année 2 sur le capital emprunté initial.",
+      "correction": "Ils se calculent sur le **capital restant dû** en début d'année."
+    },
+    {
+      "piege": "Utiliser un taux annuel avec des mensualités.",
+      "correction": "Taux et nombre de périodes doivent correspondre (mensuel avec mensuel)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Plan de financement initial",
+      "verso": "**Besoins** du démarrage = **ressources** durables prévues."
+    },
+    {
+      "id": "f2",
+      "recto": "Quatre types de besoins au démarrage",
+      "verso": "**Investissements HT, frais de démarrage, stock initial, trésorerie de départ.**"
+    },
+    {
+      "id": "f3",
+      "recto": "Compte courant d'associé",
+      "verso": "Somme **prêtée** par un associé à la société : une **dette**."
+    },
+    {
+      "id": "f4",
+      "recto": "Crédit-bail",
+      "verso": "Location d'un bien avec **option d'achat** en fin de contrat."
+    },
+    {
+      "id": "f5",
+      "recto": "Annuité d'un emprunt",
+      "verso": "**Intérêts + amortissement** (capital remboursé)."
+    },
+    {
+      "id": "f6",
+      "recto": "Formule de l'annuité constante",
+      "verso": "**a = K × i ÷ (1 − (1 + i)^−n)**"
+    },
+    {
+      "id": "f7",
+      "recto": "Amortissements constants : l'annuité est…",
+      "verso": "**Décroissante** (les intérêts diminuent)."
+    },
+    {
+      "id": "f8",
+      "recto": "Effet de l'emprunt sur le compte de résultat",
+      "verso": "Seuls les **intérêts** sont des charges (financières)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Besoins 200 000 € ; apports 50 000 € ; subvention 10 000 €. Emprunt nécessaire ?",
+      "choix": [
+        "140 000 €",
+        "150 000 €",
+        "190 000 €",
+        "260 000 €"
+      ],
+      "bonne": 0,
+      "explication": "200 000 − 60 000 = **140 000 €**."
+    },
+    {
+      "id": "q2",
+      "question": "Emprunt 60 000 € sur 4 ans, amortissements constants. Amortissement annuel ?",
+      "choix": [
+        "12 000 €",
+        "15 000 €",
+        "20 000 €",
+        "60 000 €"
+      ],
+      "bonne": 1,
+      "explication": "60 000 ÷ 4 = **15 000 €**."
+    },
+    {
+      "id": "q3",
+      "question": "Même emprunt à 5 % : annuité de l'année 1 ?",
+      "choix": [
+        "15 000 €",
+        "18 000 €",
+        "3 000 €",
+        "15 750 €"
+      ],
+      "bonne": 1,
+      "explication": "Intérêts 60 000 × 5 % = 3 000 ; annuité = 15 000 + 3 000 = **18 000 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Le capital remboursé chaque année sur un emprunt :",
+      "choix": [
+        "est une charge financière",
+        "diminue la dette au bilan",
+        "est un produit",
+        "n'a aucun effet"
+      ],
+      "bonne": 1,
+      "explication": "Ce n'est **pas** une charge."
+    },
+    {
+      "id": "q5",
+      "question": "Dans un emprunt à annuités constantes, l'amortissement :",
+      "choix": [
+        "est constant",
+        "diminue",
+        "augmente chaque année",
+        "est nul la première année"
+      ],
+      "bonne": 2,
+      "explication": "Les intérêts baissent, donc l'amortissement **augmente**."
+    },
+    {
+      "id": "q6",
+      "question": "Le crédit-bail permet :",
+      "choix": [
+        "d'acheter immédiatement le bien avec un prêt",
+        "de louer un bien avec une option d'achat",
+        "d'obtenir une subvention",
+        "d'augmenter le capital"
+      ],
+      "bonne": 1,
+      "explication": "Location avec **option d'achat**."
+    },
+    {
+      "id": "q7",
+      "question": "Un compte courant d'associé figure au bilan parmi :",
+      "choix": [
+        "les capitaux propres",
+        "les dettes",
+        "les immobilisations",
+        "les produits"
+      ],
+      "bonne": 1,
+      "explication": "C'est une **dette** envers l'associé."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le plan de financement du café « Le Kiosque »",
+      "contexte": "Besoins : fonds de commerce 85 000 € ; travaux 22 000 € ; matériel 16 000 € ; frais de démarrage 3 000 € ; stock initial 2 500 € ; trésorerie de départ 6 500 €. Ressources : apports 35 000 € ; compte courant 5 000 €.",
+      "variables": {
+        "FDC": 85000,
+        "TRAV": 22000,
+        "MAT": 16000,
+        "FD": 3000,
+        "STK": 2500,
+        "TRE": 6500,
+        "APP": 35000,
+        "CCA": 5000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le total des besoins.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "FDC + TRAV + MAT + FD + STK + TRE",
+          "etapes": [
+            {
+              "texte": "85 000 + 22 000 + 16 000 + 3 000 + 2 500 + 6 500",
+              "expr": "FDC + TRAV + MAT + FD + STK + TRE",
+              "nom": "BES",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'emprunt nécessaire.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "FDC + TRAV + MAT + FD + STK + TRE - APP - CCA",
+          "etapes": [
+            {
+              "texte": "135 000 − 35 000 − 5 000",
+              "expr": "BES - APP - CCA",
+              "nom": "EMP",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la part des besoins couverte par les apports et le compte courant.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(APP + CCA) / (FDC + TRAV + MAT + FD + STK + TRE) * 100",
+          "etapes": [
+            {
+              "texte": "(35 000 + 5 000) ÷ 135 000 × 100",
+              "expr": "(APP + CCA) / BES * 100",
+              "unite": "%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Tableau d'amortissement : amortissements constants",
+      "contexte": "Emprunt de 48 000 € sur 4 ans au taux de 5 %, remboursé par amortissements constants.",
+      "variables": {
+        "K": 48000,
+        "I": 0.05,
+        "N": 4
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez l'amortissement annuel.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "K / N",
+          "etapes": [
+            {
+              "texte": "48 000 ÷ 4",
+              "expr": "K / N",
+              "nom": "M",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'annuité de l'année 1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "K / N + K * I",
+          "etapes": [
+            {
+              "texte": "Intérêts année 1 = 48 000 × 5 %",
+              "expr": "K * I",
+              "nom": "I1",
+              "unite": "€"
+            },
+            {
+              "texte": "Annuité 1 = 12 000 + 2 400",
+              "expr": "M + I1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'annuité de l'année 3.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "K / N + (K - 2 * K / N) * I",
+          "etapes": [
+            {
+              "texte": "Capital restant dû début d'année 3 = 48 000 − 2 × 12 000",
+              "expr": "K - 2 * M",
+              "nom": "C2",
+              "unite": "€"
+            },
+            {
+              "texte": "Intérêts année 3 = 24 000 × 5 %",
+              "expr": "C2 * I",
+              "nom": "I3",
+              "unite": "€"
+            },
+            {
+              "texte": "Annuité 3 = 12 000 + 1 200",
+              "expr": "M + I3",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le coût total des intérêts.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "K * I * (N + 1) / 2",
+          "etapes": [
+            {
+              "texte": "Intérêts année 2 = (48 000 − 12 000) × 5 %",
+              "expr": "(K - M) * I",
+              "nom": "I2",
+              "unite": "€"
+            },
+            {
+              "texte": "Intérêts année 4 = (48 000 − 3 × 12 000) × 5 %",
+              "expr": "(K - 3 * M) * I",
+              "nom": "I4",
+              "unite": "€"
+            },
+            {
+              "texte": "Total = 2 400 + 1 800 + 1 200 + 600",
+              "expr": "I1 + I2 + I3 + I4",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : financer la reprise de l'Hôtel de la Gare",
+      "contexte": "Besoins : fonds 240 000 € ; travaux 60 000 € ; droits et honoraires 14 000 € ; stock 6 000 € ; trésorerie de départ 20 000 €. Ressources : apports 70 000 € ; subvention 10 000 € ; compte courant 20 000 €. La banque propose un emprunt sur 7 ans à 4,5 %, annuités constantes.",
+      "variables": {
+        "F": 240000,
+        "T": 60000,
+        "DH": 14000,
+        "S": 6000,
+        "TR": 20000,
+        "APP": 70000,
+        "SUB": 10000,
+        "CC": 20000,
+        "I": 0.045,
+        "N": 7
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le montant de l'emprunt.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "F + T + DH + S + TR - APP - SUB - CC",
+          "etapes": [
+            {
+              "texte": "Besoins = 240 000 + 60 000 + 14 000 + 6 000 + 20 000",
+              "expr": "F + T + DH + S + TR",
+              "nom": "BES",
+              "unite": "€"
+            },
+            {
+              "texte": "Emprunt = 340 000 − 70 000 − 10 000 − 20 000",
+              "expr": "BES - APP - SUB - CC",
+              "nom": "K",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'annuité constante.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(F + T + DH + S + TR - APP - SUB - CC) * I / (1 - (1 + I) ^ (-N))",
+          "etapes": [
+            {
+              "texte": "240 000 × 0,045 ÷ (1 − 1,045^−7)",
+              "expr": "K * I / (1 - (1 + I) ^ (-N))",
+              "nom": "A",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez les intérêts et l'amortissement de l'année 1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(F + T + DH + S + TR - APP - SUB - CC) * I / (1 - (1 + I) ^ (-N)) - (F + T + DH + S + TR - APP - SUB - CC) * I",
+          "etapes": [
+            {
+              "texte": "Intérêts année 1 = 240 000 × 4,5 %",
+              "expr": "K * I",
+              "nom": "I1",
+              "unite": "€"
+            },
+            {
+              "texte": "Amortissement année 1 = 40 728,35 − 10 800",
+              "expr": "A - I1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Commentez ce montage financier.",
+          "type": "redaction",
+          "attendus": [
+            "L'emprunt (240 000 €) couvre environ 71 % des besoins : la banque jugera l'apport (70 000 € plus 20 000 € de compte courant et 10 000 € de subvention) ; un prêt d'honneur pourrait le renforcer.",
+            "L'annuité d'environ 40 728 € doit être couverte par la CAF prévisionnelle (chapitre B10) avec une marge de sécurité.",
+            "Les intérêts (10 800 € la première année) sont des charges ; le capital remboursé (29 928,35 € en année 1) est une sortie de trésorerie, pas une charge.",
+            "Vérifier la cohérence avec le plan de financement sur 3 ans (chapitre B12) et le budget de trésorerie (chapitre B13)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-annuite",
+      "nom": "Annuité constante d'un emprunt indivis",
+      "expression": "a = K × i ÷ (1 − (1 + i)^−n)",
+      "termes": [
+        {
+          "symbole": "a",
+          "sens": "Annuité constante (intérêts + amortissement)",
+          "unite": "€"
+        },
+        {
+          "symbole": "K",
+          "sens": "Capital emprunté",
+          "unite": "€"
+        },
+        {
+          "symbole": "i",
+          "sens": "Taux d'intérêt par période",
+          "unite": "% (en décimal)"
+        },
+        {
+          "symbole": "n",
+          "sens": "Nombre de périodes",
+          "unite": "années (ou mois)"
+        }
+      ],
+      "role": "Calculer l'échéance fixe à payer chaque période.",
+      "decision": "Vérifier que la CAF couvre l'annuité ; comparer des offres de prêt (taux, durée).",
+      "quand": "Plan de financement, budget de trésorerie, tableau d'amortissement.",
+      "interpretation": "Allonger la durée réduit l'annuité mais augmente le coût total des intérêts.",
+      "exemple": {
+        "contexte": "Emprunt de 90 000 € sur 5 ans à 4 %.",
+        "variables": {
+          "K": 90000,
+          "TX": 4,
+          "N": 5
+        },
+        "etapes": [
+          {
+            "texte": "90 000 × 0,04 ÷ (1 − 1,04^−5)",
+            "expr": "K * TX / 100 / (1 - (1 + TX / 100) ^ (-N))",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Utiliser 4 au lieu de 0,04.",
+        "Mélanger taux annuel et mensualités."
+      ],
+      "entrainement": {
+        "variables": {
+          "K": {
+            "min": 10000,
+            "max": 500000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Capital emprunté"
+          },
+          "TX": {
+            "min": 1,
+            "max": 8,
+            "pas": 0.25,
+            "unite": "%",
+            "libelle": "Taux annuel"
+          },
+          "N": {
+            "min": 2,
+            "max": 15,
+            "pas": 1,
+            "libelle": "Durée (années)"
+          }
+        },
+        "enonce": "Une entreprise emprunte {K} sur {N} ans au taux annuel de {TX}, remboursables par annuités constantes. Calculez l'annuité.",
+        "etapes": [
+          {
+            "texte": "Taux en décimal = taux ÷ 100",
+            "expr": "TX / 100",
+            "nom": "i",
+            "unite": ""
+          },
+          {
+            "texte": "Annuité = K × i ÷ (1 − (1 + i)^−n)",
+            "expr": "K * i / (1 - (1 + i) ^ (-N))",
+            "unite": "€"
+          }
+        ],
+        "reponse": "K * TX / 100 / (1 - (1 + TX / 100) ^ (-N))",
+        "unite": "€"
+      },
+      "sources": [
+        "Académie de Versailles (hôtellerie-restauration), « Emprunt indivis : généralités » ; CERPEG Versailles, financement des investissements",
+        "Cours de mathématiques financières (CNRS, université de Picardie) : annuité constante et tableau d'amortissement"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Plan de financement initial",
+      "definition": "Tableau des besoins et des ressources au lancement du projet."
+    },
+    {
+      "terme": "Bilan de constitution",
+      "definition": "Bilan établi au jour du démarrage de l'entreprise."
+    },
+    {
+      "terme": "Compte courant d'associé",
+      "definition": "Somme prêtée par un associé à la société, inscrite en dette."
+    },
+    {
+      "terme": "Emprunt indivis",
+      "definition": "Emprunt auprès d'un seul prêteur, remboursé selon un tableau d'amortissement."
+    },
+    {
+      "terme": "Annuité",
+      "definition": "Somme versée chaque année au prêteur : intérêts + amortissement."
+    },
+    {
+      "terme": "Amortissement d'un emprunt",
+      "definition": "Part du capital remboursée lors d'une échéance."
+    },
+    {
+      "terme": "Capital restant dû",
+      "definition": "Montant de l'emprunt non encore remboursé."
+    },
+    {
+      "terme": "Crédit-bail",
+      "definition": "Contrat de location d'un bien assorti d'une option d'achat."
+    },
+    {
+      "terme": "Financement participatif",
+      "definition": "Collecte de fonds auprès du public via une plateforme (dons, prêts, capital)."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.3.1",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, le plan de financement initial",
+      "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/plan-financement-initial"
+    },
+    {
+      "titre": "Bpifrance Création, comment financer un projet de création d'entreprise ?",
+      "url": "https://bpifrance-creation.fr/encyclopedie/financements/panorama-financements/comment-financer-projet-creation-dentreprise"
+    },
+    {
+      "titre": "Service-public, recherche de financements pour créer ou reprendre une entreprise (F35930)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35930"
+    },
+    {
+      "titre": "Académie de Versailles, emprunt indivis : généralités (hôtellerie-restauration)",
+      "url": "https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/0-Emprunt_indivis-generalites-_G_Frechet-_24_juin_2010.pdf"
+    },
+    {
+      "titre": "CERPEG Versailles, financement des investissements",
+      "url": "https://cerpeg.ac-versailles.fr/IMG/pdf/financement_des_investissements.pdf"
+    },
+    {
+      "titre": "Cours d'emprunts indivis (CNRS, Montpellier)",
+      "url": "https://royer.perso.math.cnrs.fr/cours/aesmontepellier/indivis.pdf"
+    },
+    {
+      "titre": "Crowe, règlement ANC 2022-06 (frais d'établissement hors de l'actif immobilisé)",
+      "url": "https://www.crowe.com/fr/avvens/insights/reglement-anc-premiere-application"
+    }
+  ]
+}

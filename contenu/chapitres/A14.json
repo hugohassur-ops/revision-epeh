@@ -1,0 +1,1553 @@
+{
+  "id": "A14",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 14,
+  "titre": "La mesure et l'analyse de la performance de l'entreprise",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    {
+      "code": "S4.2.2.2",
+      "libelle": "Analyse de la performance globale (partie financière)",
+      "notions": "Analyse statique du bilan, FRNG, BFR, trésorerie nette, équilibre financier, ratio d'endettement, rentabilité économique, rentabilité financière, tableau explicatif de la variation de trésorerie"
+    }
+  ],
+  "dureeEstimee": "4 h de travail",
+  "objectifs": [
+    "Construire un **bilan fonctionnel** simplifié et calculer le **FRNG**, le **BFR** et la **trésorerie nette**.",
+    "Apprécier l'**équilibre financier** d'un hôtel ou d'un restaurant, en tenant compte des particularités du secteur.",
+    "Évaluer l'**indépendance financière** et la **capacité de remboursement** (ratios d'endettement, CAF).",
+    "Distinguer **rentabilité économique** et **rentabilité financière** et expliquer l'**effet de levier**.",
+    "Lire un **tableau de flux de trésorerie** et identifier les causes de la variation de la trésorerie.",
+    "Conclure sur l'aptitude de l'entreprise à **rembourser ses dettes**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le bilan fonctionnel",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le bilan comptable présente ce que l'entreprise **possède** et ce qu'elle **doit**. Le **bilan fonctionnel** le réorganise selon les **cycles** (chapitre 6) pour juger l'**équilibre financier** :\n- en haut, le **cycle d'investissement** (emplois stables) face au **cycle de financement** (ressources stables) ;\n- au milieu, le **cycle d'exploitation** (stocks, créances, dettes fournisseurs, fiscales et sociales) ;\n- en bas, la **trésorerie**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Structure du bilan fonctionnel (simplifiée)",
+          "entetes": [
+            "Emplois (actif)",
+            "Ressources (passif)"
+          ],
+          "lignes": [
+            [
+              "**Emplois stables** : immobilisations **brutes** (valeur d'origine)",
+              "**Ressources stables** : capitaux propres + **amortissements et dépréciations cumulés** + dettes financières (emprunts, hors découverts)"
+            ],
+            [
+              "**Actif circulant d'exploitation** : stocks, créances clients, autres créances",
+              "**Passif circulant** : dettes fournisseurs, dettes fiscales et sociales, autres dettes"
+            ],
+            [
+              "**Trésorerie active** : disponibilités (banque, caisse)",
+              "**Trésorerie passive** : concours bancaires courants (découverts)"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "FRNG, BFR, trésorerie nette",
+          "md": "**FRNG = ressources stables − emplois stables** : excédent des ressources durables qui reste pour financer l'exploitation.\n**BFR = actif circulant d'exploitation − passif circulant** : besoin de financement né des décalages du cycle d'exploitation.\n**Trésorerie nette = FRNG − BFR = trésorerie active − trésorerie passive**."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : bilan de l'Hôtel du Marché au 31 décembre N",
+          "md": "Immobilisations brutes 1 420 000 € (amortissements cumulés 560 000 €) ; stocks 18 000 € ; créances clients 42 000 € ; autres créances 10 000 € ; disponibilités 96 000 €. Capitaux propres 460 000 € ; emprunts 430 000 € ; découvert bancaire 12 000 € ; dettes fournisseurs 64 000 € ; dettes fiscales et sociales 60 000 €.",
+          "variables": {
+            "IB": 1420000,
+            "AM": 560000,
+            "STK": 18000,
+            "CLI": 42000,
+            "AC": 10000,
+            "DISP": 96000,
+            "CP": 460000,
+            "EMP": 430000,
+            "DEC": 12000,
+            "FOU": 64000,
+            "DFS": 60000
+          },
+          "etapes": [
+            {
+              "texte": "Ressources stables = 460 000 + 560 000 + 430 000",
+              "expr": "CP + AM + EMP",
+              "nom": "RS",
+              "unite": "€"
+            },
+            {
+              "texte": "FRNG = 1 450 000 − 1 420 000",
+              "expr": "RS - IB",
+              "nom": "FRNG",
+              "unite": "€"
+            },
+            {
+              "texte": "BFR = (18 000 + 42 000 + 10 000) − (64 000 + 60 000)",
+              "expr": "STK + CLI + AC - FOU - DFS",
+              "nom": "BFR",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie nette = FRNG − BFR = 30 000 − (−54 000)",
+              "expr": "FRNG - BFR",
+              "nom": "TN",
+              "unite": "€"
+            },
+            {
+              "texte": "Contrôle : disponibilités − découvert = 96 000 − 12 000",
+              "expr": "DISP - DEC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "**Particularité de l'hôtellerie-restauration** : les clients paient souvent **comptant** alors que les fournisseurs et les organismes sociaux sont payés plus tard, et les stocks sont faibles. Le **BFR est donc souvent négatif** : l'exploitation **dégage** de la trésorerie. Cela permet parfois de supporter un FRNG faible, mais c'est **fragile** si l'activité baisse (le BFR négatif diminue alors)."
+        },
+        {
+          "type": "question",
+          "question": "Un restaurant a un FRNG de −20 000 € et un BFR de −35 000 €. Sa trésorerie est-elle positive ? Est-il en bonne santé ?",
+          "reponse": "TN = −20 000 − (−35 000) = **+15 000 €** : la trésorerie est positive, grâce au BFR négatif. Mais une partie des immobilisations est financée par des ressources d'exploitation (fournisseurs, dettes sociales) : situation **fragile** si l'activité recule. Il faudrait renforcer les ressources stables (apport, emprunt à long terme)."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Indépendance financière et capacité de remboursement",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Ratios de structure",
+          "entetes": [
+            "Ratio",
+            "Formule",
+            "Lecture"
+          ],
+          "lignes": [
+            [
+              "**Autonomie financière**",
+              "Capitaux propres ÷ total du bilan × 100",
+              "Part du financement apportée par les propriétaires"
+            ],
+            [
+              "**Ratio d'endettement**",
+              "Dettes financières ÷ capitaux propres",
+              "Combien d'euros empruntés pour 1 € de capitaux propres"
+            ],
+            [
+              "**Capacité de remboursement**",
+              "Dettes financières ÷ CAF",
+              "Nombre d'années de CAF nécessaires pour rembourser les emprunts"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Capacité d'autofinancement (CAF), méthode additive",
+          "md": "**CAF = résultat net + dotations aux amortissements et dépréciations − reprises + valeur comptable des actifs cédés − produits de cession des actifs cédés**.\nElle mesure les **ressources internes** dégagées par l'activité pour investir, rembourser les emprunts ou distribuer des dividendes. On ajoute les dotations parce qu'elles sont des charges **non décaissées** (chapitre 13)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : Hôtel du Marché (suite)",
+          "md": "Résultat net N : 52 000 € ; dotations aux amortissements : 74 000 € ; pas de reprise ni de cession. Total du bilan comptable : 1 026 000 €.",
+          "variables": {
+            "RN": 52000,
+            "DOT": 74000,
+            "CP": 460000,
+            "EMP": 430000,
+            "TOT": 1026000
+          },
+          "etapes": [
+            {
+              "texte": "CAF = 52 000 + 74 000",
+              "expr": "RN + DOT",
+              "nom": "CAF",
+              "unite": "€"
+            },
+            {
+              "texte": "Autonomie financière = 460 000 ÷ 1 026 000 × 100",
+              "expr": "CP / TOT * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio d'endettement = 430 000 ÷ 460 000",
+              "expr": "EMP / CP",
+              "unite": "coef"
+            },
+            {
+              "texte": "Capacité de remboursement = 430 000 ÷ 126 000",
+              "expr": "EMP / CAF",
+              "unite": "ans"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les **seuils** utilisés par les banques varient selon les sources (par exemple dettes financières inférieures aux capitaux propres, capacité de remboursement de l'ordre de 3 à 4 années de CAF). Certaines sources calculent aussi le ratio d'endettement à l'envers (capitaux propres ÷ dettes). Utilisez les normes et la formule données par le sujet."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi une banque regarde-t-elle le rapport dettes financières ÷ CAF avant d'accorder un nouveau prêt à un hôtel ?",
+          "reponse": "Parce que les emprunts se remboursent avec la **CAF** : ce ratio dit en combien d'années l'hôtel pourrait rembourser toutes ses dettes financières avec ses ressources internes. Plus il est élevé, plus le risque de non-remboursement est grand."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Rentabilité économique, rentabilité financière, effet de levier",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Rentabilité économique",
+          "md": "**Rentabilité économique = résultat d'exploitation ÷ capitaux investis** (capitaux propres + dettes financières, ou actif économique = immobilisations + BFR, hors trésorerie excédentaire). Elle mesure la performance de l'**outil** (hôtel, restaurant) quel que soit son mode de financement."
+        },
+        {
+          "type": "definition",
+          "terme": "Rentabilité financière",
+          "md": "**Rentabilité financière = résultat net ÷ capitaux propres**. Elle mesure ce que rapportent les capitaux apportés par les **propriétaires**."
+        },
+        {
+          "type": "definition",
+          "terme": "Effet de levier",
+          "md": "L'endettement **amplifie** la rentabilité financière tant que la rentabilité économique **dépasse** le coût de la dette :\n**Rf = Re + (Re − i) × D ÷ CP** (Re et i après impôt ; D = dettes financières ; CP = capitaux propres).\n- Re > i : effet de levier **positif** (s'endetter augmente Rf) ;\n- Re < i : effet **négatif** (« effet massue ») : la dette détruit de la rentabilité."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : un hôtel avant impôt (pour simplifier)",
+          "md": "Capitaux investis : 1 000 000 €, financés par 400 000 € de capitaux propres et 600 000 € d'emprunt à 4 %. Résultat d'exploitation : 100 000 €.",
+          "variables": {
+            "CI": 1000000,
+            "CP": 400000,
+            "D": 600000,
+            "I": 4,
+            "RE": 100000
+          },
+          "etapes": [
+            {
+              "texte": "Re = 100 000 ÷ 1 000 000 × 100",
+              "expr": "RE / CI * 100",
+              "nom": "RECO",
+              "unite": "%"
+            },
+            {
+              "texte": "Intérêts = 600 000 × 4 %",
+              "expr": "D * I / 100",
+              "nom": "INT",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat (avant impôt) = 100 000 − 24 000",
+              "expr": "RE - INT",
+              "nom": "R",
+              "unite": "€"
+            },
+            {
+              "texte": "Rf = 76 000 ÷ 400 000 × 100",
+              "expr": "R / CP * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Contrôle par la formule : 10 % + (10 % − 4 %) × 600 000 ÷ 400 000",
+              "expr": "RECO + (RECO - I) * D / CP",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "Avec l'impôt sur les bénéfices au taux t, on raisonne sur des taux **après impôt** : Re × (1 − t) et i × (1 − t). La formule reste la même, et la rentabilité financière après impôt vaut celle avant impôt × (1 − t). À l'examen, le taux d'impôt est donné."
+        },
+        {
+          "type": "question",
+          "question": "Un restaurant dégage une rentabilité économique de 3 % et emprunte à 5 %. Faut-il s'endetter davantage pour améliorer la rentabilité des associés ?",
+          "reponse": "Non : Re (3 %) < i (5 %), l'effet de levier est **négatif** ; chaque euro emprunté coûte plus qu'il ne rapporte et fait **baisser** la rentabilité financière, tout en augmentant le risque. Il faut d'abord améliorer la rentabilité économique."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Expliquer la variation de la trésorerie",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **tableau de flux de trésorerie** explique pourquoi la trésorerie a augmenté ou diminué pendant l'exercice, en classant les flux selon les trois **cycles** :\n- **flux liés à l'activité** (exploitation) : CAF corrigée de la **variation du BFR** (une hausse du BFR consomme de la trésorerie) ;\n- **flux liés à l'investissement** : acquisitions (−) et cessions (+) d'immobilisations ;\n- **flux liés au financement** : apports et nouveaux emprunts (+), remboursements d'emprunts et dividendes (−).\n**Variation de trésorerie = somme des trois flux = trésorerie nette de fin − trésorerie nette de début.**"
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : tableau de flux simplifié de l'Hôtel du Marché (année N)",
+          "niveaux": [
+            {
+              "libelle": "CAF",
+              "signe": "",
+              "valeur": 126000,
+              "explication": "Résultat net 52 000 € + dotations 74 000 €."
+            },
+            {
+              "libelle": "Diminution du BFR (de −40 000 € à −54 000 €)",
+              "signe": "+",
+              "valeur": 14000,
+              "explication": "Le BFR a baissé de 14 000 € : l'exploitation a libéré de la trésorerie (plus de dettes d'exploitation)."
+            },
+            {
+              "libelle": "Flux de trésorerie liés à l'activité",
+              "signe": "=",
+              "valeur": 140000,
+              "total": true,
+              "explication": "Trésorerie produite par l'exploitation."
+            },
+            {
+              "libelle": "Acquisitions d'immobilisations moins cessions (95 000 − 5 000)",
+              "signe": "−",
+              "valeur": 90000,
+              "explication": "Rénovation de chambres, matériel ; vente d'un ancien véhicule."
+            },
+            {
+              "libelle": "Remboursements d'emprunts et dividendes, moins nouvel emprunt (70 000 + 20 000 − 60 000)",
+              "signe": "−",
+              "valeur": 30000,
+              "explication": "Flux de financement nets."
+            },
+            {
+              "libelle": "Variation de la trésorerie nette",
+              "signe": "=",
+              "valeur": 20000,
+              "total": true,
+              "explication": "La trésorerie nette passe de 64 000 € à 84 000 €."
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Aptitude à rembourser** : on vérifie que les **flux d'activité** couvrent les remboursements d'emprunt et une partie des investissements. Ici, 140 000 € de flux d'activité pour 70 000 € de remboursements : l'hôtel rembourse ses dettes sans difficulté et autofinance l'essentiel de ses investissements."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Conduire un diagnostic financier",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Pour **analyser la performance de l'entreprise** à l'examen :\n1. **Équilibre** : FRNG, BFR, trésorerie nette ; le FRNG finance-t-il les immobilisations et le BFR ?\n2. **Structure** : autonomie financière, endettement, capacité de remboursement.\n3. **Rentabilité** : économique et financière ; effet de levier positif ou négatif.\n4. **Flux** : d'où vient la trésorerie, où est-elle allée ?\n5. **Conclusion** et **recommandations** : renforcer les capitaux propres, rallonger la durée des emprunts, réduire le BFR, différer un investissement, améliorer la rentabilité d'exploitation (chapitre 12)."
+        },
+        {
+          "type": "attention",
+          "md": "Toujours **comparer** (N-1, entreprises du secteur, normes du sujet) et **expliquer** : un chiffre isolé ne prouve rien."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Bilan fonctionnel : **emplois stables** (immobilisations brutes) / **ressources stables** (capitaux propres + amortissements + dettes financières) ; exploitation ; trésorerie.",
+    "**FRNG = ressources stables − emplois stables** ; **BFR = actif circulant d'exploitation − passif circulant** ; **TN = FRNG − BFR = trésorerie active − passive**.",
+    "En hôtellerie-restauration, le **BFR est souvent négatif** (clients au comptant) : ressource utile mais fragile.",
+    "**Autonomie financière = CP ÷ total du bilan** ; **endettement = dettes financières ÷ CP** ; **capacité de remboursement = dettes financières ÷ CAF** (en années).",
+    "**CAF = résultat net + dotations − reprises + VNC des actifs cédés − produits de cession.**",
+    "**Re = résultat d'exploitation ÷ capitaux investis** ; **Rf = résultat net ÷ capitaux propres**.",
+    "**Effet de levier : Rf = Re + (Re − i) × D ÷ CP** ; positif si Re > i, négatif (massue) si Re < i.",
+    "**Variation de trésorerie = flux d'activité + flux d'investissement + flux de financement.**"
+  ],
+  "pieges": [
+    {
+      "piege": "Prendre les immobilisations nettes dans les emplois stables du bilan fonctionnel.",
+      "correction": "On prend les **valeurs brutes**, et les amortissements cumulés vont dans les **ressources stables**."
+    },
+    {
+      "piege": "Mettre le découvert bancaire dans les ressources stables.",
+      "correction": "Les **concours bancaires courants** sont de la **trésorerie passive**."
+    },
+    {
+      "piege": "Conclure qu'un BFR négatif est toujours une bonne nouvelle.",
+      "correction": "C'est une ressource, mais elle **diminue si l'activité baisse** : ne pas financer des immobilisations avec."
+    },
+    {
+      "piege": "Confondre rentabilité et profitabilité.",
+      "correction": "La **rentabilité** rapporte un résultat aux **capitaux** ; la **profitabilité** au **CA** (chapitre 12)."
+    },
+    {
+      "piege": "Penser que s'endetter améliore toujours la rentabilité financière.",
+      "correction": "Seulement si **Re > i** ; sinon effet de levier **négatif**."
+    },
+    {
+      "piege": "Oublier la variation du BFR dans les flux d'activité.",
+      "correction": "Une **hausse** du BFR **consomme** de la trésorerie ; une baisse en libère."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Ressources stables (bilan fonctionnel)",
+      "verso": "**Capitaux propres + amortissements et dépréciations cumulés + dettes financières** (hors découverts)."
+    },
+    {
+      "id": "f2",
+      "recto": "FRNG",
+      "verso": "**Ressources stables − emplois stables (immobilisations brutes).**"
+    },
+    {
+      "id": "f3",
+      "recto": "BFR",
+      "verso": "**Actif circulant d'exploitation (stocks, créances) − passif circulant (dettes fournisseurs, fiscales, sociales).**"
+    },
+    {
+      "id": "f4",
+      "recto": "Trésorerie nette",
+      "verso": "**FRNG − BFR = disponibilités − concours bancaires courants.**"
+    },
+    {
+      "id": "f5",
+      "recto": "Pourquoi le BFR est-il souvent négatif en restauration ?",
+      "verso": "Clients payés **comptant**, fournisseurs et organismes sociaux payés **plus tard**, stocks faibles."
+    },
+    {
+      "id": "f6",
+      "recto": "Autonomie financière",
+      "verso": "**Capitaux propres ÷ total du bilan × 100**"
+    },
+    {
+      "id": "f7",
+      "recto": "Capacité de remboursement",
+      "verso": "**Dettes financières ÷ CAF** : nombre d'années de CAF pour rembourser."
+    },
+    {
+      "id": "f8",
+      "recto": "CAF (méthode additive)",
+      "verso": "**Résultat net + dotations − reprises + VNC des actifs cédés − produits de cession.**"
+    },
+    {
+      "id": "f9",
+      "recto": "Rentabilité économique",
+      "verso": "**Résultat d'exploitation ÷ capitaux investis.**"
+    },
+    {
+      "id": "f10",
+      "recto": "Rentabilité financière",
+      "verso": "**Résultat net ÷ capitaux propres.**"
+    },
+    {
+      "id": "f11",
+      "recto": "Formule de l'effet de levier",
+      "verso": "**Rf = Re + (Re − i) × D ÷ CP**"
+    },
+    {
+      "id": "f12",
+      "recto": "Effet massue",
+      "verso": "Effet de levier **négatif** quand la rentabilité économique est **inférieure** au coût de la dette."
+    },
+    {
+      "id": "f13",
+      "recto": "Les trois flux du tableau de trésorerie",
+      "verso": "**Activité** (CAF − variation du BFR), **investissement**, **financement**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Ressources stables 900 000 € ; immobilisations brutes 820 000 €. FRNG ?",
+      "choix": [
+        "80 000 €",
+        "−80 000 €",
+        "1 720 000 €",
+        "820 000 €"
+      ],
+      "bonne": 0,
+      "explication": "900 000 − 820 000 = **80 000 €**."
+    },
+    {
+      "id": "q2",
+      "question": "Stocks 15 000 € ; créances 25 000 € ; dettes d'exploitation 70 000 €. BFR ?",
+      "choix": [
+        "30 000 €",
+        "−30 000 €",
+        "110 000 €",
+        "−110 000 €"
+      ],
+      "bonne": 1,
+      "explication": "40 000 − 70 000 = **−30 000 €** (ressource)."
+    },
+    {
+      "id": "q3",
+      "question": "FRNG 80 000 € ; BFR −30 000 €. Trésorerie nette ?",
+      "choix": [
+        "50 000 €",
+        "110 000 €",
+        "−110 000 €",
+        "−50 000 €"
+      ],
+      "bonne": 1,
+      "explication": "80 000 − (−30 000) = **110 000 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Dans le bilan fonctionnel, les amortissements cumulés sont classés :",
+      "choix": [
+        "en déduction des emplois stables",
+        "dans les ressources stables",
+        "dans le passif circulant",
+        "dans la trésorerie"
+      ],
+      "bonne": 1,
+      "explication": "On garde les immobilisations **brutes** et on met les amortissements en **ressources stables**."
+    },
+    {
+      "id": "q5",
+      "question": "Résultat net 40 000 € ; dotations 60 000 € ; reprises 5 000 €. CAF ?",
+      "choix": [
+        "95 000 €",
+        "105 000 €",
+        "100 000 €",
+        "35 000 €"
+      ],
+      "bonne": 0,
+      "explication": "40 000 + 60 000 − 5 000 = **95 000 €**."
+    },
+    {
+      "id": "q6",
+      "question": "Dettes financières 380 000 € ; CAF 95 000 €. Capacité de remboursement ?",
+      "choix": [
+        "4 ans",
+        "0,25 an",
+        "40 ans",
+        "2 ans"
+      ],
+      "bonne": 0,
+      "explication": "380 000 ÷ 95 000 = **4 années** de CAF."
+    },
+    {
+      "id": "q7",
+      "question": "Résultat net 45 000 € ; capitaux propres 300 000 €. Rentabilité financière ?",
+      "choix": [
+        "15 %",
+        "6,7 %",
+        "45 %",
+        "1,5 %"
+      ],
+      "bonne": 0,
+      "explication": "45 000 ÷ 300 000 = **15 %**."
+    },
+    {
+      "id": "q8",
+      "question": "Re = 8 % ; i = 5 % ; D/CP = 2. Rf (formule de l'effet de levier) ?",
+      "choix": [
+        "14 %",
+        "11 %",
+        "8 %",
+        "16 %"
+      ],
+      "bonne": 0,
+      "explication": "8 + (8 − 5) × 2 = **14 %**."
+    },
+    {
+      "id": "q9",
+      "question": "Re = 4 % ; i = 6 %. L'effet de levier est :",
+      "choix": [
+        "positif",
+        "nul",
+        "négatif (effet massue)",
+        "impossible à déterminer"
+      ],
+      "bonne": 2,
+      "explication": "Re < i : **négatif**."
+    },
+    {
+      "id": "q10",
+      "question": "Une hausse du BFR de 20 000 € a pour effet sur la trésorerie :",
+      "choix": [
+        "+20 000 €",
+        "−20 000 €",
+        "aucun effet",
+        "+40 000 €"
+      ],
+      "bonne": 1,
+      "explication": "Une hausse du BFR **consomme** de la trésorerie."
+    },
+    {
+      "id": "q11",
+      "question": "Flux d'activité +150 000 € ; d'investissement −110 000 € ; de financement −25 000 €. Variation de trésorerie ?",
+      "choix": [
+        "+15 000 €",
+        "+285 000 €",
+        "−15 000 €",
+        "+65 000 €"
+      ],
+      "bonne": 0,
+      "explication": "150 000 − 110 000 − 25 000 = **+15 000 €**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le bilan fonctionnel de la Brasserie du Port",
+      "contexte": "Bilan au 31 décembre N (€) :\n- immobilisations brutes 640 000 (amortissements cumulés 260 000) ;\n- stocks 12 000 ; créances clients 8 000 ; disponibilités 41 000 ;\n- capitaux propres 210 000 ; emprunts 160 000 ; découvert bancaire 5 000 ;\n- dettes fournisseurs 38 000 ; dettes fiscales et sociales 28 000.",
+      "variables": {
+        "IB": 640000,
+        "AM": 260000,
+        "STK": 12000,
+        "CLI": 8000,
+        "DISP": 41000,
+        "CP": 210000,
+        "EMP": 160000,
+        "DEC": 5000,
+        "FOU": 38000,
+        "DFS": 28000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez les ressources stables.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CP + AM + EMP",
+          "etapes": [
+            {
+              "texte": "210 000 + 260 000 + 160 000",
+              "expr": "CP + AM + EMP",
+              "nom": "RS",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le FRNG.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CP + AM + EMP - IB",
+          "etapes": [
+            {
+              "texte": "FRNG = 630 000 − 640 000",
+              "expr": "RS - IB",
+              "nom": "FRNG",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le BFR.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "STK + CLI - FOU - DFS",
+          "etapes": [
+            {
+              "texte": "BFR = 20 000 − 66 000",
+              "expr": "STK + CLI - FOU - DFS",
+              "nom": "BFR",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez la trésorerie nette et vérifiez-la.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CP + AM + EMP - IB - (STK + CLI - FOU - DFS)",
+          "etapes": [
+            {
+              "texte": "TN = −10 000 − (−46 000)",
+              "expr": "FRNG - BFR",
+              "unite": "€"
+            },
+            {
+              "texte": "Contrôle : 41 000 − 5 000",
+              "expr": "DISP - DEC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Commentez l'équilibre financier.",
+          "type": "redaction",
+          "attendus": [
+            "FRNG légèrement négatif (−10 000 €) : une petite partie des immobilisations est financée par des ressources de court terme.",
+            "Le BFR négatif (−46 000 €), typique de la restauration, compense et la trésorerie reste positive (36 000 €).",
+            "Situation fragile si l'activité baisse : renforcer les ressources stables (apport, emprunt à long terme) avant de nouveaux investissements."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "L'Hôtel des Alpes peut-il emprunter ?",
+      "contexte": "L'Hôtel des Alpes souhaite emprunter 250 000 € pour créer un spa. Données N : résultat net 68 000 € ; dotations aux amortissements 112 000 € ; reprises de dépréciations 4 000 € ; un véhicule (VNC 6 000 €) a été vendu 9 000 €. Capitaux propres 720 000 € ; dettes financières 540 000 € ; total du bilan 1 480 000 €. La banque souhaite une capacité de remboursement inférieure à 4 ans après le nouvel emprunt (norme du sujet).",
+      "variables": {
+        "RN": 68000,
+        "DOT": 112000,
+        "REP": 4000,
+        "VNC": 6000,
+        "PC": 9000,
+        "CP": 720000,
+        "DF": 540000,
+        "TOT": 1480000,
+        "NEW": 250000,
+        "NORME": 4
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la CAF (méthode additive).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RN + DOT - REP + VNC - PC",
+          "etapes": [
+            {
+              "texte": "CAF = 68 000 + 112 000 − 4 000 + 6 000 − 9 000",
+              "expr": "RN + DOT - REP + VNC - PC",
+              "nom": "CAF",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'autonomie financière.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "CP / TOT * 100",
+          "etapes": [
+            {
+              "texte": "720 000 ÷ 1 480 000 × 100",
+              "expr": "CP / TOT * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la capacité de remboursement actuelle.",
+          "type": "nombre",
+          "unite": "ans",
+          "reponse": "DF / (RN + DOT - REP + VNC - PC)",
+          "etapes": [
+            {
+              "texte": "540 000 ÷ 173 000",
+              "expr": "DF / CAF",
+              "unite": "ans"
+            },
+            {
+              "texte": "Ratio d'endettement actuel",
+              "expr": "DF / CP",
+              "unite": "coef"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez la capacité de remboursement après le nouvel emprunt (même CAF).",
+          "type": "nombre",
+          "unite": "ans",
+          "reponse": "(DF + NEW) / (RN + DOT - REP + VNC - PC)",
+          "etapes": [
+            {
+              "texte": "(540 000 + 250 000) ÷ 173 000",
+              "expr": "(DF + NEW) / CAF",
+              "unite": "ans"
+            },
+            {
+              "texte": "Ratio d'endettement après emprunt",
+              "expr": "(DF + NEW) / CP",
+              "unite": "coef"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "La banque peut-elle accorder le prêt ? Proposez des solutions.",
+          "type": "redaction",
+          "attendus": [
+            "Après emprunt, il faudrait environ 4,6 années de CAF pour rembourser : au-dessus de la norme de 4 ans fixée par la banque.",
+            "L'endettement passerait de 0,75 à 1,10 fois les capitaux propres ; l'autonomie financière actuelle (48,6 %) est correcte.",
+            "Solutions : apport des associés pour réduire l'emprunt, emprunt plus faible complété par l'autofinancement, crédit-bail pour les équipements du spa, étaler le projet, démontrer que le spa augmentera la CAF (prix moyen, taux d'occupation)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Effet de levier : faut-il emprunter pour racheter les murs ?",
+      "contexte": "La SAS « Les Tilleuls » exploite un hôtel. Capitaux investis : 1 200 000 € ; résultat d'exploitation : 132 000 €. Deux financements possibles : A) 100 % capitaux propres ; B) 500 000 € de capitaux propres et 700 000 € d'emprunt à 5 %. Taux d'impôt sur les bénéfices retenu par le sujet : 25 %.",
+      "variables": {
+        "CI": 1200000,
+        "RE": 132000,
+        "CPB": 500000,
+        "DB": 700000,
+        "I": 5,
+        "T": 25
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la rentabilité économique après impôt.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "RE * (1 - T / 100) / CI * 100",
+          "etapes": [
+            {
+              "texte": "Re avant impôt = 132 000 ÷ 1 200 000 × 100",
+              "expr": "RE / CI * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Re après impôt = 11 % × 0,75",
+              "expr": "RE * (1 - T / 100) / CI * 100",
+              "nom": "REN",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la rentabilité financière dans la solution A.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "RE * (1 - T / 100) / CI * 100",
+          "etapes": [
+            {
+              "texte": "Sans dette, Rf = résultat net ÷ capitaux propres = 99 000 ÷ 1 200 000",
+              "expr": "RE * (1 - T / 100) / CI * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la rentabilité financière dans la solution B.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(RE - DB * I / 100) * (1 - T / 100) / CPB * 100",
+          "etapes": [
+            {
+              "texte": "Intérêts = 700 000 × 5 %",
+              "expr": "DB * I / 100",
+              "nom": "INT",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat net = (132 000 − 35 000) × 0,75",
+              "expr": "(RE - INT) * (1 - T / 100)",
+              "nom": "RN",
+              "unite": "€"
+            },
+            {
+              "texte": "Rf = 72 750 ÷ 500 000 × 100",
+              "expr": "RN / CPB * 100",
+              "nom": "RF",
+              "unite": "%"
+            },
+            {
+              "texte": "Contrôle par la formule (taux après impôt) : 8,25 + (8,25 − 3,75) × 700 000 ÷ 500 000",
+              "expr": "REN + (REN - I * (1 - T / 100)) * DB / CPB",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Que conseillez-vous aux associés ?",
+          "type": "redaction",
+          "attendus": [
+            "Re (11 % avant impôt, 8,25 % après) est supérieure au coût de la dette (5 %, 3,75 % après impôt) : l'effet de levier est positif, Rf passe de 8,25 % à 14,55 %.",
+            "Mais l'endettement accroît le risque : si le résultat d'exploitation baisse sous 60 000 € (Re < 5 %), l'effet devient négatif ; les intérêts sont dus quelle que soit l'activité.",
+            "Vérifier la capacité de remboursement (CAF) et la sensibilité aux variations d'activité avant de décider."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : diagnostic financier du Grand Hôtel de la Plage",
+      "contexte": "Le Grand Hôtel de la Plage (saisonnier) présente :\n- N-1 : FRNG 45 000 € ; BFR −20 000 €.\n- N : ressources stables 2 180 000 € ; immobilisations brutes 2 230 000 € ; stocks 25 000 € ; créances 35 000 € ; dettes d'exploitation 95 000 €.\n- Exercice N : résultat net 38 000 € ; dotations 145 000 € ; acquisitions d'immobilisations 248 000 € (rénovation de la piscine) ; nouvel emprunt 80 000 € ; remboursements d'emprunt 95 000 € ; dividendes 15 000 €.",
+      "variables": {
+        "FRNG1": 45000,
+        "BFR1": -20000,
+        "RS": 2180000,
+        "IB": 2230000,
+        "STK": 25000,
+        "CLI": 35000,
+        "DEX": 95000,
+        "RN": 38000,
+        "DOT": 145000,
+        "ACQ": 248000,
+        "EMPN": 80000,
+        "REMB": 95000,
+        "DIV": 15000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le FRNG et le BFR de N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RS - IB",
+          "etapes": [
+            {
+              "texte": "FRNG N = 2 180 000 − 2 230 000",
+              "expr": "RS - IB",
+              "nom": "FRNG",
+              "unite": "€"
+            },
+            {
+              "texte": "BFR N = 25 000 + 35 000 − 95 000",
+              "expr": "STK + CLI - DEX",
+              "nom": "BFR",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la trésorerie nette de N-1 et de N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RS - IB - (STK + CLI - DEX)",
+          "etapes": [
+            {
+              "texte": "TN N-1 = 45 000 − (−20 000)",
+              "expr": "FRNG1 - BFR1",
+              "nom": "TN1",
+              "unite": "€"
+            },
+            {
+              "texte": "TN N = −50 000 − (−35 000)",
+              "expr": "FRNG - BFR",
+              "nom": "TN",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez les flux de trésorerie liés à l'activité.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RN + DOT - (STK + CLI - DEX - BFR1)",
+          "etapes": [
+            {
+              "texte": "CAF = 38 000 + 145 000",
+              "expr": "RN + DOT",
+              "nom": "CAF",
+              "unite": "€"
+            },
+            {
+              "texte": "Variation du BFR = −35 000 − (−20 000) (baisse = ressource)",
+              "expr": "BFR - BFR1",
+              "nom": "VBFR",
+              "unite": "€"
+            },
+            {
+              "texte": "Flux d'activité = CAF − variation du BFR = 183 000 + 15 000",
+              "expr": "CAF - VBFR",
+              "nom": "FA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Établissez la variation de la trésorerie à partir des trois flux et vérifiez-la.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RN + DOT - (STK + CLI - DEX - BFR1) - ACQ + EMPN - REMB - DIV",
+          "etapes": [
+            {
+              "texte": "Flux d'investissement = −248 000",
+              "expr": "0 - ACQ",
+              "nom": "FI",
+              "unite": "€"
+            },
+            {
+              "texte": "Flux de financement = 80 000 − 95 000 − 15 000",
+              "expr": "EMPN - REMB - DIV",
+              "nom": "FF",
+              "unite": "€"
+            },
+            {
+              "texte": "Variation = 198 000 − 248 000 − 30 000",
+              "expr": "FA + FI + FF",
+              "unite": "€"
+            },
+            {
+              "texte": "Contrôle : TN N − TN N-1 = −15 000 − 65 000",
+              "expr": "TN - TN1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Rédigez le diagnostic et vos recommandations.",
+          "type": "redaction",
+          "attendus": [
+            "La trésorerie se dégrade de 80 000 € et devient négative (−15 000 €) : la rénovation (248 000 €) a été financée pour l'essentiel par la trésorerie d'exploitation, le nouvel emprunt (80 000 €) ne couvrant même pas les remboursements (95 000 €).",
+            "Le FRNG devient négatif (−50 000 €) : déséquilibre, des immobilisations sont financées par des ressources de court terme ; le BFR négatif (−35 000 €), lié au cycle saisonnier, ne suffit plus.",
+            "L'activité dégage pourtant 198 000 € : l'exploitation est saine, c'est le financement de l'investissement qui est mal calibré.",
+            "Recommandations : consolider le financement de la rénovation par un emprunt à moyen ou long terme ou un apport, limiter les dividendes, négocier un découvert saisonnier, prévoir un budget de trésorerie mensuel (saisonnalité)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-frng-bfr-tn",
+      "nom": "FRNG, BFR et trésorerie nette",
+      "expression": "FRNG = Ressources stables − Emplois stables ; BFR = Actif circulant d'exploitation − Passif circulant ; TN = FRNG − BFR",
+      "termes": [
+        {
+          "symbole": "Ressources stables",
+          "sens": "Capitaux propres + amortissements et dépréciations cumulés + dettes financières",
+          "unite": "€"
+        },
+        {
+          "symbole": "Emplois stables",
+          "sens": "Immobilisations brutes",
+          "unite": "€"
+        },
+        {
+          "symbole": "Actif circulant d'exploitation",
+          "sens": "Stocks + créances clients et autres créances",
+          "unite": "€"
+        },
+        {
+          "symbole": "Passif circulant",
+          "sens": "Dettes fournisseurs, fiscales, sociales et autres dettes d'exploitation",
+          "unite": "€"
+        }
+      ],
+      "role": "Juger l'équilibre financier : les investissements et l'exploitation sont-ils correctement financés ?",
+      "decision": "Renforcer les ressources stables, réduire le BFR, choisir le financement d'un investissement.",
+      "quand": "Analyse du bilan de fin d'exercice, préparation d'une demande de prêt.",
+      "interpretation": "FRNG positif : les immobilisations sont financées durablement. BFR négatif : l'exploitation fournit de la trésorerie (fréquent en restauration). TN positive : l'entreprise dispose de liquidités.",
+      "exemple": {
+        "contexte": "Ressources stables 1 450 000 € ; immobilisations brutes 1 420 000 € ; actif circulant d'exploitation 70 000 € ; passif circulant 124 000 €.",
+        "variables": {
+          "RS": 1450000,
+          "ES": 1420000,
+          "ACE": 70000,
+          "PC": 124000
+        },
+        "etapes": [
+          {
+            "texte": "FRNG",
+            "expr": "RS - ES",
+            "nom": "FRNG",
+            "unite": "€"
+          },
+          {
+            "texte": "BFR",
+            "expr": "ACE - PC",
+            "nom": "BFR",
+            "unite": "€"
+          },
+          {
+            "texte": "Trésorerie nette",
+            "expr": "FRNG - BFR",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Utiliser les immobilisations nettes.",
+        "Classer le découvert en ressources stables."
+      ],
+      "entrainement": {
+        "variables": {
+          "ES": {
+            "min": 300000,
+            "max": 3000000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "Emplois stables"
+          },
+          "k": {
+            "min": 92,
+            "max": 110,
+            "pas": 1,
+            "cache": true
+          },
+          "RS": {
+            "expr": "arrondi(ES * k / 100, -3)",
+            "unite": "€",
+            "libelle": "Ressources stables"
+          },
+          "ACE": {
+            "min": 10000,
+            "max": 150000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Actif circulant d'exploitation"
+          },
+          "PC": {
+            "min": 30000,
+            "max": 250000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Passif circulant"
+          }
+        },
+        "enonce": "Ressources stables : {RS} ; emplois stables : {ES} ; actif circulant d'exploitation : {ACE} ; passif circulant : {PC}. Calculez la trésorerie nette.",
+        "etapes": [
+          {
+            "texte": "FRNG = ressources stables − emplois stables",
+            "expr": "RS - ES",
+            "nom": "FRNG",
+            "unite": "€"
+          },
+          {
+            "texte": "BFR = actif circulant d'exploitation − passif circulant",
+            "expr": "ACE - PC",
+            "nom": "BFR",
+            "unite": "€"
+          },
+          {
+            "texte": "Trésorerie nette = FRNG − BFR",
+            "expr": "FRNG - BFR",
+            "unite": "€"
+          }
+        ],
+        "reponse": "RS - ES - (ACE - PC)",
+        "unite": "€",
+        "conclusions": [
+          {
+            "si": "RS - ES < 0",
+            "texte": "FRNG négatif : déséquilibre, des immobilisations sont financées par des ressources de court terme."
+          },
+          {
+            "si": "RS - ES >= 0",
+            "texte": "FRNG positif : les immobilisations sont financées par des ressources stables."
+          }
+        ]
+      },
+      "sources": [
+        "AUNEGe, « Diagnostic financier fonctionnel » (FRN = RS − ES, BFR, trésorerie)",
+        "Académie de Guyane, « Cycle d'exploitation et trésorerie » (bilan fonctionnel, BFR négatif)"
+      ]
+    },
+    {
+      "id": "f-caf",
+      "nom": "Capacité d'autofinancement (méthode additive)",
+      "expression": "CAF = Résultat net + Dotations − Reprises + VNC des actifs cédés − Produits de cession",
+      "termes": [
+        {
+          "symbole": "Dotations",
+          "sens": "Dotations aux amortissements, dépréciations et provisions",
+          "unite": "€"
+        },
+        {
+          "symbole": "Reprises",
+          "sens": "Reprises sur amortissements, dépréciations et provisions",
+          "unite": "€"
+        },
+        {
+          "symbole": "VNC des actifs cédés, produits de cession",
+          "sens": "Éléments de la cession d'immobilisations",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer les ressources internes dégagées par l'activité.",
+      "decision": "Financer des investissements, rembourser les emprunts, verser des dividendes ; obtenir un prêt.",
+      "quand": "Analyse financière annuelle, plan de financement, demande de crédit.",
+      "interpretation": "Plus la CAF est élevée, plus l'entreprise peut investir et rembourser sans recourir à l'extérieur.",
+      "exemple": {
+        "contexte": "Résultat net 68 000 € ; dotations 112 000 € ; reprises 4 000 € ; VNC cédée 6 000 € ; produit de cession 9 000 €.",
+        "variables": {
+          "RN": 68000,
+          "DOT": 112000,
+          "REP": 4000,
+          "VNC": 6000,
+          "PC": 9000
+        },
+        "etapes": [
+          {
+            "texte": "CAF",
+            "expr": "RN + DOT - REP + VNC - PC",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier de retirer les reprises.",
+        "Laisser la plus-value de cession dans la CAF."
+      ],
+      "entrainement": {
+        "variables": {
+          "RN": {
+            "min": -20000,
+            "max": 150000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Résultat net"
+          },
+          "DOT": {
+            "min": 10000,
+            "max": 200000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Dotations"
+          },
+          "REP": {
+            "min": 0,
+            "max": 15000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Reprises"
+          },
+          "VNC": {
+            "min": 0,
+            "max": 20000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "VNC des actifs cédés"
+          },
+          "PC": {
+            "min": 0,
+            "max": 25000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Produits de cession"
+          }
+        },
+        "enonce": "Résultat net {RN} ; dotations {DOT} ; reprises {REP} ; VNC des actifs cédés {VNC} ; produits de cession {PC}. Calculez la CAF.",
+        "etapes": [
+          {
+            "texte": "CAF = résultat net + dotations − reprises + VNC cédées − produits de cession",
+            "expr": "RN + DOT - REP + VNC - PC",
+            "unite": "€"
+          }
+        ],
+        "reponse": "RN + DOT - REP + VNC - PC",
+        "unite": "€"
+      },
+      "sources": [
+        "ADCF, « Calculer la capacité d'autofinancement » (octobre 2025)",
+        "Clementine et Dougs, calcul de la CAF (méthode additive)"
+      ]
+    },
+    {
+      "id": "f-structure",
+      "nom": "Autonomie financière, endettement et capacité de remboursement",
+      "expression": "Autonomie = CP ÷ Total du bilan × 100 ; Endettement = Dettes financières ÷ CP ; Capacité de remboursement = Dettes financières ÷ CAF",
+      "termes": [
+        {
+          "symbole": "CP",
+          "sens": "Capitaux propres",
+          "unite": "€"
+        },
+        {
+          "symbole": "Dettes financières",
+          "sens": "Emprunts auprès des établissements de crédit (hors découverts)",
+          "unite": "€"
+        },
+        {
+          "symbole": "CAF",
+          "sens": "Capacité d'autofinancement annuelle",
+          "unite": "€"
+        }
+      ],
+      "role": "Évaluer l'indépendance financière et le risque de non-remboursement.",
+      "decision": "Emprunter ou non, faire un apport, rééchelonner les dettes.",
+      "quand": "Demande de prêt, analyse du bilan, étude d'un investissement.",
+      "interpretation": "Autonomie élevée et capacité de remboursement courte = entreprise solide. Les seuils bancaires sont indicatifs (souvent quelques années de CAF).",
+      "exemple": {
+        "contexte": "CP 460 000 € ; dettes financières 430 000 € ; total du bilan 1 026 000 € ; CAF 126 000 €.",
+        "variables": {
+          "CP": 460000,
+          "DF": 430000,
+          "TOT": 1026000,
+          "CAF": 126000
+        },
+        "etapes": [
+          {
+            "texte": "Autonomie",
+            "expr": "CP / TOT * 100",
+            "unite": "%"
+          },
+          {
+            "texte": "Endettement",
+            "expr": "DF / CP",
+            "unite": "coef"
+          },
+          {
+            "texte": "Capacité de remboursement",
+            "expr": "DF / CAF",
+            "unite": "ans"
+          }
+        ]
+      },
+      "pieges": [
+        "Inclure les dettes fournisseurs dans les dettes financières.",
+        "Inverser le ratio d'endettement sans le préciser."
+      ],
+      "entrainement": {
+        "variables": {
+          "CAF": {
+            "min": 20000,
+            "max": 300000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "CAF"
+          },
+          "k": {
+            "min": 10,
+            "max": 80,
+            "pas": 1,
+            "cache": true
+          },
+          "DF": {
+            "expr": "arrondi(CAF * k / 10, -3)",
+            "unite": "€",
+            "libelle": "Dettes financières"
+          }
+        },
+        "enonce": "Dettes financières : {DF} ; CAF annuelle : {CAF}. Calculez la capacité de remboursement.",
+        "etapes": [
+          {
+            "texte": "Capacité de remboursement = dettes financières ÷ CAF",
+            "expr": "DF / CAF",
+            "nom": "C",
+            "unite": "ans"
+          }
+        ],
+        "reponse": "DF / CAF",
+        "unite": "ans",
+        "conclusions": [
+          {
+            "si": "DF / CAF > 4",
+            "texte": "Plus de 4 années de CAF : endettement lourd au regard des repères bancaires souvent cités (indicatif)."
+          },
+          {
+            "si": "DF / CAF <= 4",
+            "texte": "4 années de CAF ou moins : capacité de remboursement généralement jugée acceptable (repère indicatif)."
+          }
+        ]
+      },
+      "sources": [
+        "AUNEGe, formulaire d'analyse financière (relations et ratios)",
+        "Hayot Expertise, capacité d'endettement et ratios bancaires"
+      ],
+      "aVerifier": "Seuils bancaires indicatifs et variables selon les sources."
+    },
+    {
+      "id": "f-rentabilites-levier",
+      "nom": "Rentabilité économique, rentabilité financière et effet de levier",
+      "expression": "Re = Résultat d'exploitation ÷ Capitaux investis ; Rf = Résultat net ÷ CP ; Rf = Re + (Re − i) × D ÷ CP",
+      "termes": [
+        {
+          "symbole": "Re",
+          "sens": "Rentabilité économique (après impôt dans la formule du levier)",
+          "unite": "%"
+        },
+        {
+          "symbole": "i",
+          "sens": "Taux d'intérêt de la dette (après impôt dans la formule)",
+          "unite": "%"
+        },
+        {
+          "symbole": "D, CP",
+          "sens": "Dettes financières et capitaux propres",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer la performance de l'outil et celle des capitaux des associés ; comprendre l'effet de l'endettement.",
+      "decision": "Choisir entre capitaux propres et emprunt pour financer un projet.",
+      "quand": "Analyse de la performance, choix de financement (B9, B14).",
+      "interpretation": "Si Re > i, l'endettement augmente Rf (levier positif) mais aussi le risque ; si Re < i, il la diminue (effet massue).",
+      "exemple": {
+        "contexte": "Re 10 % ; i 4 % ; D 600 000 € ; CP 400 000 € (avant impôt).",
+        "variables": {
+          "RE": 10,
+          "I": 4,
+          "D": 600000,
+          "CP": 400000
+        },
+        "etapes": [
+          {
+            "texte": "Rf = Re + (Re − i) × D ÷ CP",
+            "expr": "RE + (RE - I) * D / CP",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Mélanger un Re avant impôt et un i après impôt.",
+        "Oublier que le levier augmente aussi le risque."
+      ],
+      "entrainement": {
+        "variables": {
+          "RE": {
+            "min": 2,
+            "max": 15,
+            "pas": 0.5,
+            "unite": "%",
+            "libelle": "Rentabilité économique"
+          },
+          "I": {
+            "min": 2,
+            "max": 8,
+            "pas": 0.5,
+            "unite": "%",
+            "libelle": "Taux d'intérêt"
+          },
+          "CP": {
+            "min": 100000,
+            "max": 1000000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "Capitaux propres"
+          },
+          "k": {
+            "min": 0,
+            "max": 30,
+            "pas": 1,
+            "cache": true
+          },
+          "D": {
+            "expr": "CP * k / 10",
+            "unite": "€",
+            "libelle": "Dettes financières"
+          }
+        },
+        "enonce": "Rentabilité économique : {RE} ; coût de la dette : {I} ; dettes financières : {D} ; capitaux propres : {CP} (taux après impôt). Calculez la rentabilité financière.",
+        "etapes": [
+          {
+            "texte": "Bras de levier = D ÷ CP",
+            "expr": "D / CP",
+            "nom": "L",
+            "unite": "coef"
+          },
+          {
+            "texte": "Rf = Re + (Re − i) × D ÷ CP",
+            "expr": "RE + (RE - I) * L",
+            "unite": "%"
+          }
+        ],
+        "reponse": "RE + (RE - I) * D / CP",
+        "unite": "%",
+        "conclusions": [
+          {
+            "si": "RE > I",
+            "texte": "Re > i : effet de levier positif."
+          },
+          {
+            "si": "RE < I",
+            "texte": "Re < i : effet de levier négatif (effet massue)."
+          },
+          {
+            "si": "RE - I < 0.01",
+            "et": "I - RE < 0.01",
+            "texte": "Re = i : l'endettement ne change pas la rentabilité financière."
+          }
+        ]
+      },
+      "sources": [
+        "AUNEGe, introduction à la finance d'entreprise, chapitre 4 leçon 4 (Re, Rf, levier après impôt)",
+        "Cours « Chapitre 3 » (coursabrun) : Rf = Re + (Re − i) × D/CP, effet massue"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Bilan fonctionnel",
+      "definition": "Bilan reclassé selon les cycles d'investissement, de financement et d'exploitation."
+    },
+    {
+      "terme": "Emplois stables",
+      "definition": "Immobilisations brutes."
+    },
+    {
+      "terme": "Ressources stables",
+      "definition": "Capitaux propres + amortissements et dépréciations cumulés + dettes financières."
+    },
+    {
+      "terme": "FRNG",
+      "definition": "Fonds de roulement net global : ressources stables − emplois stables."
+    },
+    {
+      "terme": "BFR",
+      "definition": "Besoin en fonds de roulement : actif circulant d'exploitation − passif circulant."
+    },
+    {
+      "terme": "Trésorerie nette",
+      "definition": "FRNG − BFR = trésorerie active − trésorerie passive."
+    },
+    {
+      "terme": "Concours bancaires courants",
+      "definition": "Découverts et crédits de trésorerie à court terme (trésorerie passive)."
+    },
+    {
+      "terme": "Autonomie financière",
+      "definition": "Capitaux propres ÷ total du bilan."
+    },
+    {
+      "terme": "Capacité d'autofinancement (CAF)",
+      "definition": "Ressources internes dégagées par l'activité, disponibles pour investir, rembourser ou distribuer."
+    },
+    {
+      "terme": "Capacité de remboursement",
+      "definition": "Dettes financières ÷ CAF, en années."
+    },
+    {
+      "terme": "Rentabilité économique",
+      "definition": "Résultat d'exploitation ÷ capitaux investis."
+    },
+    {
+      "terme": "Rentabilité financière",
+      "definition": "Résultat net ÷ capitaux propres."
+    },
+    {
+      "terme": "Effet de levier",
+      "definition": "Effet de l'endettement sur la rentabilité financière : Rf = Re + (Re − i) × D/CP."
+    },
+    {
+      "terme": "Tableau de flux de trésorerie",
+      "definition": "Tableau qui explique la variation de trésorerie par les flux d'activité, d'investissement et de financement."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.2.2",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "AUNEGe, « Diagnostic financier fonctionnel » (leçon 1)",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/4232/mod_resource/content/0/Lecon_1_Diagnostic_financier_fonctionnel.pdf"
+    },
+    {
+      "titre": "Académie de Guyane, « Cycle d'exploitation et trésorerie »",
+      "url": "https://eco-gestion-hotellerie-lgt.dis.ac-guyane.fr/IMG/pdf/partie_2_cycle_exploitation_et_tresorerie.pdf"
+    },
+    {
+      "titre": "AUNEGe, introduction à la finance d'entreprise, chapitre 4 leçon 4 (rentabilités, effet de levier)",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/57798/mod_folder/content/0/introduction-a-la-finance-d-entreprise-chap-4-lecon-4-cours-final.pdf"
+    },
+    {
+      "titre": "Cours « Chapitre 3 » : effet de levier et effet massue",
+      "url": "https://coursabrun.typepad.fr/files/chapitre-3-avance.pdf"
+    },
+    {
+      "titre": "AUNEGe, formulaire de relations d'analyse financière",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/4239/mod_resource/content/0/Formulaire_relations.pdf"
+    },
+    {
+      "titre": "ADCF, calculer la capacité d'autofinancement (2025)",
+      "url": "https://www.adcf.org/calculer-capacite-dautofinancement-methodes/"
+    },
+    {
+      "titre": "Hayot Expertise, capacité d'endettement : ratios bancaires",
+      "url": "https://hayot-expertise.fr/blog/capacite-endettement-entreprise-ratios-banque"
+    }
+  ]
+}

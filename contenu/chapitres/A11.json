@@ -1,0 +1,1252 @@
+{
+  "id": "A11",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 11,
+  "titre": "Les frais généraux",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    {
+      "code": "S4.2.1.4",
+      "libelle": "Analyse des frais généraux",
+      "notions": "Frais généraux fixes, variables ; normes de consommation"
+    }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Définir les **frais généraux** et distinguer **coûts de fonctionnement** et **coûts de gestion**.",
+    "Classer un frais général en **fixe**, **variable** ou **semi-variable** et choisir la bonne **unité de mesure** (% du CA, coût par couvert ou par chambre louée).",
+    "Comparer les frais généraux aux **normes et statistiques professionnelles**.",
+    "Mettre en œuvre une **procédure d'analyse** des frais généraux et expliquer les écarts.",
+    "Montrer l'**intérêt** et les **limites** de la **variabilisation** des frais généraux (externalisation, sous-traitance) et calculer un **seuil d'indifférence**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Qu'appelle-t-on frais généraux ?",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Frais généraux",
+          "md": "Ensemble des charges d'exploitation **autres que les matières, le personnel et les coûts d'occupation**. Chacune est peu importante isolément, d'où leur regroupement dans une rubrique unique du tableau de gestion. Regroupées, elles représentent en général **10 à 15 % du CA HT en restauration** et **environ 20 % en hôtellerie** ; l'**énergie** et l'**entretien** en sont les postes les plus lourds."
+        },
+        {
+          "type": "tableau",
+          "titre": "Deux familles de frais généraux",
+          "entetes": [
+            "Famille",
+            "Exemples",
+            "Lien avec l'activité"
+          ],
+          "lignes": [
+            [
+              "**Coûts de fonctionnement**",
+              "Énergie (électricité, gaz, eau), entretien et réparations, blanchisserie, produits d'accueil, petit matériel, produits d'entretien, décoration florale",
+              "Souvent **variables** ou **semi-variables** : ils suivent les couverts ou les chambres louées"
+            ],
+            [
+              "**Coûts de gestion**",
+              "Honoraires (expert-comptable), assurances, frais bancaires, télécommunications et logiciels, fournitures de bureau, publicité, cotisations professionnelles",
+              "Plutôt **fixes** ou liés à des décisions de la direction"
+            ]
+          ],
+          "note": "Les commissions sur cartes bancaires et des plateformes de réservation sont variables avec le CA ; selon les présentations, elles figurent dans les frais généraux ou dans une rubrique commerciale."
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : fonctionnement ou gestion ?",
+          "categories": [
+            "Coût de fonctionnement",
+            "Coût de gestion"
+          ],
+          "elements": [
+            {
+              "texte": "Facture d'électricité de la cuisine et des chambres",
+              "bonne": 0,
+              "explication": "Liée directement à la production du service : fonctionnement."
+            },
+            {
+              "texte": "Honoraires de l'expert-comptable",
+              "bonne": 1,
+              "explication": "Frais administratif : gestion."
+            },
+            {
+              "texte": "Blanchisserie du linge des chambres",
+              "bonne": 0,
+              "explication": "Varie avec les chambres louées : fonctionnement."
+            },
+            {
+              "texte": "Abonnement au logiciel de gestion hôtelière",
+              "bonne": 1,
+              "explication": "Outil de gestion, montant fixe : gestion."
+            },
+            {
+              "texte": "Produits d'accueil (savons, gels douche)",
+              "bonne": 0,
+              "explication": "Consommés à chaque nuitée : fonctionnement."
+            },
+            {
+              "texte": "Prime d'assurance multirisque",
+              "bonne": 1,
+              "explication": "Charge fixe de gestion des risques : gestion."
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "La frontière entre coûts de fonctionnement et coûts de gestion n'est pas fixée par un texte officiel : les manuels peuvent la tracer différemment. Justifiez toujours votre classement."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Fixes, variables, semi-variables : comment les mesurer ?",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Trois façons d'observer les frais généraux",
+          "entetes": [
+            "Nature de la charge",
+            "Indicateur",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Variable avec le **chiffre d'affaires**",
+              "**Ratio en % du CA HT**",
+              "Commissions bancaires : 0,6 % du CA"
+            ],
+            [
+              "Variable avec les **quantités vendues**",
+              "**Coût par unité d'œuvre** : par couvert, par chambre louée",
+              "Blanchisserie : 2,40 € par chambre louée ; produits d'accueil : 0,80 €"
+            ],
+            [
+              "**Fixe**",
+              "**Montant** de la période, comparé au budget et à N-1",
+              "Assurance : 7 800 € par an"
+            ],
+            [
+              "**Semi-variable**",
+              "On sépare partie fixe et partie variable (abonnement + consommation ; moindres carrés, chapitre 7)",
+              "Énergie : abonnement + consommation liée à l'activité"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : frais généraux de l'Hôtel des Tilleuls (50 chambres) sur l'année",
+          "md": "CA HT total : 1 140 000 € ; chambres louées : 11 400. Énergie 58 000 € ; entretien et réparations 31 000 € ; blanchisserie 27 360 € ; produits d'accueil 9 120 € ; publicité 12 000 € ; honoraires et assurances 18 000 € ; télécommunications et logiciels 8 400 € ; commissions bancaires 6 840 €.",
+          "variables": {
+            "CA": 1140000,
+            "CHL": 11400,
+            "ENE": 58000,
+            "ENT": 31000,
+            "BLA": 27360,
+            "ACC": 9120,
+            "PUB": 12000,
+            "HON": 18000,
+            "TEL": 8400,
+            "COM": 6840
+          },
+          "etapes": [
+            {
+              "texte": "Total des frais généraux",
+              "expr": "ENE + ENT + BLA + ACC + PUB + HON + TEL + COM",
+              "nom": "FG",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio de frais généraux = 170 720 ÷ 1 140 000 × 100",
+              "expr": "FG / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Blanchisserie par chambre louée = 27 360 ÷ 11 400",
+              "expr": "BLA / CHL",
+              "unite": "€"
+            },
+            {
+              "texte": "Produits d'accueil par chambre louée = 9 120 ÷ 11 400",
+              "expr": "ACC / CHL",
+              "unite": "€"
+            },
+            {
+              "texte": "Énergie par chambre louée = 58 000 ÷ 11 400",
+              "expr": "ENE / CHL",
+              "unite": "€"
+            },
+            {
+              "texte": "Commissions bancaires en % du CA",
+              "expr": "COM / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi suivre la blanchisserie « par chambre louée » plutôt qu'en montant total ?",
+          "reponse": "Parce qu'elle **varie avec le nombre de chambres louées** : un montant total en hausse peut simplement traduire une meilleure occupation. Le **coût par chambre louée** isole la vraie performance (tarif du blanchisseur, nombre de changements de linge, pertes)."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Comparer aux normes et analyser les écarts",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "On compare chaque poste à des **références** :\n- l'année précédente et le **budget** de l'établissement ;\n- les **normes de consommation** de la chaîne (coût standard par chambre louée, par couvert) ;\n- les **statistiques professionnelles** (ratios moyens publiés par des cabinets, des fédérations ou la presse professionnelle).\nDans les chaînes, certaines normes fixent même un **minimum** de dépenses (entretien, réparations) : un directeur pourrait sinon réduire l'entretien pour gonfler son RBE, au détriment de l'état de l'hôtel."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : la procédure d'analyse des frais généraux",
+          "niveaux": [
+            {
+              "libelle": "Recenser",
+              "signe": "1",
+              "explication": "Lister les postes à partir de la comptabilité (comptes de charges externes, impôts et taxes) et les regrouper en rubriques."
+            },
+            {
+              "libelle": "Classer",
+              "signe": "2",
+              "explication": "Pour chaque poste : fixe, variable ou semi-variable ; quelle **unité d'œuvre** (CA, couverts, chambres louées) ?"
+            },
+            {
+              "libelle": "Mesurer",
+              "signe": "3",
+              "explication": "Calculer les ratios en % du CA, les coûts par unité d'œuvre, les montants fixes."
+            },
+            {
+              "libelle": "Comparer",
+              "signe": "4",
+              "explication": "Face à N-1, au budget, aux normes de la chaîne ou de la profession."
+            },
+            {
+              "libelle": "Expliquer les écarts",
+              "signe": "5",
+              "explication": "Séparer l'effet **volume** (plus de chambres louées) de l'effet **coût unitaire** (prix du fournisseur, gaspillage), comme au chapitre 7."
+            },
+            {
+              "libelle": "Agir et suivre",
+              "signe": "6",
+              "explication": "Renégocier, mettre en concurrence, changer de pratique (économies d'énergie), **variabiliser** certains coûts ; fixer de nouvelles normes et les suivre dans le tableau de bord."
+            }
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : écart sur l'énergie par rapport à la norme de la chaîne",
+          "md": "Norme de la chaîne : 4,60 € d'énergie par chambre louée. Réalisé : 58 000 € pour 11 400 chambres louées ; budget établi pour 11 000 chambres.",
+          "variables": {
+            "NORME": 4.6,
+            "REEL": 58000,
+            "CHL": 11400,
+            "CHB": 11000
+          },
+          "etapes": [
+            {
+              "texte": "Budget initial = 11 000 × 4,60",
+              "expr": "CHB * NORME",
+              "nom": "BUD",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart global = 58 000 − 50 600 (défavorable)",
+              "expr": "REEL - BUD",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur volume = (11 400 − 11 000) × 4,60 : dû à l'activité, normal",
+              "expr": "(CHL - CHB) * NORME",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur coût unitaire = 58 000 − 11 400 × 4,60 : vraie dérive",
+              "expr": "REEL - CHL * NORME",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût réel par chambre louée",
+              "expr": "REEL / CHL",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les normes de consommation (4,60 € d'énergie par chambre, etc.) sont des **exemples** : chaque chaîne fixe les siennes et les ratios professionnels publiés varient selon la catégorie d'hôtel. Utilisez les références données par le sujet."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Réduire les frais généraux et les variabiliser",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "**Réduire** sans dégrader la qualité : mise en concurrence des fournisseurs, renégociation des contrats (énergie, assurances, télécoms), maintenance préventive (moins de pannes coûteuses), économies d'énergie (détecteurs de présence, gestion des températures), lutte contre le gaspillage (produits d'accueil rechargeables)."
+        },
+        {
+          "type": "definition",
+          "terme": "Variabilisation des frais généraux",
+          "md": "Transformer une **charge fixe** en **charge variable**, en payant à l'unité ce qu'on produisait soi-même : blanchisserie externalisée **au kilo ou à la chambre**, ménage sous-traité **à la chambre**, matériel **loué à l'usage**, intérim au lieu d'embauche.\n- **Intérêts** : les charges suivent l'activité (moins de pertes en basse saison), le **seuil de rentabilité baisse**, le **levier opérationnel** et donc le **risque** diminuent (chapitre 12), moins d'investissements à financer.\n- **Limites** : le coût unitaire externe est souvent plus élevé quand l'activité est forte (la marge sur coût variable baisse), **dépendance** au prestataire, **contrôle de la qualité** plus difficile, prestataire moins impliqué que les équipes internes."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : faut-il externaliser la blanchisserie de l'Hôtel des Tilleuls ?",
+          "md": "En interne : coûts fixes de 36 000 € par an (salarié, amortissement des machines, entretien) et 0,60 € par chambre louée (lessive, eau, énergie). Prestataire externe : 2,40 € par chambre louée. L'hôtel loue 11 400 chambres par an.",
+          "variables": {
+            "CFI": 36000,
+            "CVI": 0.6,
+            "CVE": 2.4,
+            "CHL": 11400
+          },
+          "etapes": [
+            {
+              "texte": "Coût interne = 36 000 + 11 400 × 0,60",
+              "expr": "CFI + CHL * CVI",
+              "nom": "CI",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût externe = 11 400 × 2,40",
+              "expr": "CHL * CVE",
+              "nom": "CE",
+              "unite": "€"
+            },
+            {
+              "texte": "Économie annuelle si l'on externalise",
+              "expr": "CI - CE",
+              "unite": "€"
+            },
+            {
+              "texte": "Seuil d'indifférence = 36 000 ÷ (2,40 − 0,60)",
+              "expr": "CFI / (CVE - CVI)",
+              "unite": "chambres"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Lecture** : en dessous de 20 000 chambres louées par an, l'externalisation coûte moins cher ; au-delà, l'interne devient plus économique. Avec 11 400 chambres, l'externalisation est intéressante, à condition que la **qualité** du linge et les **délais** soient garantis par contrat."
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-indifference",
+          "titre": "Calculateur : seuil d'indifférence interne / externe",
+          "valeurs": {
+            "CFI": 36000,
+            "CVI": 0.6,
+            "CVE": 2.4
+          }
+        },
+        {
+          "type": "question",
+          "question": "Un restaurant très saisonnier hésite entre acheter un lave-vaisselle professionnel ou le louer avec facturation au nombre de cycles. Quel argument plaide pour la location ?",
+          "reponse": "La **variabilisation** : en basse saison, il paie peu ; ses charges fixes et son **seuil de rentabilité** baissent, ainsi que le risque ; pas d'investissement à financer. À vérifier : le coût total en haute saison et les clauses du contrat (maintenance, durée)."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Frais généraux** = charges d'exploitation hors matières, personnel et coûts d'occupation ; environ **10 à 15 % du CA HT en restauration**, **environ 20 % en hôtellerie**.",
+    "**Coûts de fonctionnement** (énergie, entretien, blanchisserie, produits d'accueil) et **coûts de gestion** (honoraires, assurances, banque, télécoms, publicité).",
+    "Mesure : charge variable avec le CA → **% du CA** ; variable avec les quantités → **coût par couvert ou par chambre louée** ; fixe → **montant**.",
+    "Comparer au **budget**, à **N-1**, aux **normes de la chaîne** et aux **statistiques professionnelles** ; séparer effet **volume** et effet **coût unitaire**.",
+    "Procédure : **recenser, classer, mesurer, comparer, expliquer, agir**.",
+    "**Variabiliser** (externaliser, louer à l'usage) : seuil de rentabilité et risque plus faibles ; mais coût unitaire plus élevé, dépendance, qualité à contrôler.",
+    "**Seuil d'indifférence** interne / externe = **coûts fixes internes ÷ (coût variable externe − coût variable interne)**."
+  ],
+  "pieges": [
+    {
+      "piege": "Mettre le loyer ou les amortissements dans les frais généraux.",
+      "correction": "Ce sont des **coûts d'occupation**, déduits après le RBE."
+    },
+    {
+      "piege": "Juger une charge variable sur son seul montant total.",
+      "correction": "La rapporter à son **unité d'œuvre** (chambre louée, couvert) ou au **CA**."
+    },
+    {
+      "piege": "Supprimer l'entretien pour améliorer le RBE.",
+      "correction": "Économie de court terme qui dégrade l'établissement : les chaînes fixent des **minimums** d'entretien."
+    },
+    {
+      "piege": "Externaliser sans comparer les coûts selon le niveau d'activité.",
+      "correction": "Calculer le **seuil d'indifférence** et tenir compte de la qualité, des délais et de la dépendance."
+    },
+    {
+      "piege": "Considérer que variabiliser améliore toujours le résultat.",
+      "correction": "Cela réduit le **risque** et le **seuil de rentabilité**, mais peut **diminuer la marge** quand l'activité est forte."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Définition des frais généraux",
+      "verso": "Charges d'exploitation **hors matières, personnel et coûts d'occupation**."
+    },
+    {
+      "id": "f2",
+      "recto": "Poids habituel des frais généraux",
+      "verso": "**10 à 15 % du CA HT** en restauration, **environ 20 %** en hôtellerie (L'Hôtellerie-Restauration)."
+    },
+    {
+      "id": "f3",
+      "recto": "Coûts de fonctionnement : exemples",
+      "verso": "**Énergie, entretien, blanchisserie, produits d'accueil, petit matériel.**"
+    },
+    {
+      "id": "f4",
+      "recto": "Coûts de gestion : exemples",
+      "verso": "**Honoraires, assurances, frais bancaires, télécoms et logiciels, publicité.**"
+    },
+    {
+      "id": "f5",
+      "recto": "Comment mesurer une charge variable avec les quantités ?",
+      "verso": "**Coût par unité d'œuvre** : par couvert ou par chambre louée."
+    },
+    {
+      "id": "f6",
+      "recto": "Les étapes de la procédure d'analyse",
+      "verso": "**Recenser, classer, mesurer, comparer, expliquer les écarts, agir et suivre.**"
+    },
+    {
+      "id": "f7",
+      "recto": "Pourquoi des normes minimales d'entretien dans les chaînes ?",
+      "verso": "Pour éviter qu'un directeur réduise l'entretien afin de **gonfler le RBE** au détriment de l'établissement."
+    },
+    {
+      "id": "f8",
+      "recto": "Variabiliser une charge",
+      "verso": "Transformer une charge **fixe** en charge **variable** (externalisation, location à l'usage, sous-traitance)."
+    },
+    {
+      "id": "f9",
+      "recto": "Intérêts de la variabilisation",
+      "verso": "Charges qui suivent l'activité, **seuil de rentabilité** et **risque** plus faibles, moins d'investissement."
+    },
+    {
+      "id": "f10",
+      "recto": "Limites de la variabilisation",
+      "verso": "**Coût unitaire plus élevé** à forte activité, **dépendance**, **qualité** plus difficile à contrôler."
+    },
+    {
+      "id": "f11",
+      "recto": "Seuil d'indifférence interne / externe",
+      "verso": "**Coûts fixes internes ÷ (coût variable externe − coût variable interne)**"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Lequel de ces postes n'est PAS un frais général ?",
+      "choix": [
+        "L'énergie",
+        "La blanchisserie",
+        "Les dotations aux amortissements",
+        "Les honoraires du comptable"
+      ],
+      "bonne": 2,
+      "explication": "Les **amortissements** sont des coûts d'occupation."
+    },
+    {
+      "id": "q2",
+      "question": "Les produits d'accueil d'un hôtel se suivent de préférence :",
+      "choix": [
+        "en montant annuel",
+        "par chambre louée",
+        "en % des salaires",
+        "par mètre carré"
+      ],
+      "bonne": 1,
+      "explication": "Ils varient avec les **chambres louées**."
+    },
+    {
+      "id": "q3",
+      "question": "Blanchisserie 18 000 € pour 7 500 chambres louées. Coût par chambre ?",
+      "choix": [
+        "2,40 €",
+        "0,42 €",
+        "24 €",
+        "1,80 €"
+      ],
+      "bonne": 0,
+      "explication": "18 000 ÷ 7 500 = **2,40 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Frais généraux 96 000 € ; CA HT 800 000 €. Ratio ?",
+      "choix": [
+        "8,3 %",
+        "12 %",
+        "1,2 %",
+        "83 %"
+      ],
+      "bonne": 1,
+      "explication": "96 000 ÷ 800 000 = **12 %**."
+    },
+    {
+      "id": "q5",
+      "question": "Les honoraires de l'expert-comptable sont plutôt :",
+      "choix": [
+        "un coût de fonctionnement variable",
+        "un coût de gestion fixe",
+        "un coût d'occupation",
+        "un coût matières"
+      ],
+      "bonne": 1,
+      "explication": "Frais administratif, montant convenu : **coût de gestion fixe**."
+    },
+    {
+      "id": "q6",
+      "question": "Externaliser la blanchisserie à la chambre a pour effet principal :",
+      "choix": [
+        "d'augmenter les charges fixes",
+        "de variabiliser la charge et de baisser le seuil de rentabilité",
+        "de supprimer la charge",
+        "d'augmenter le levier opérationnel"
+      ],
+      "bonne": 1,
+      "explication": "Charge fixe → variable : **seuil de rentabilité** et **risque** plus faibles."
+    },
+    {
+      "id": "q7",
+      "question": "Interne : 24 000 € fixes + 0,50 €/chambre ; externe : 2,10 €/chambre. Seuil d'indifférence ?",
+      "choix": [
+        "11 429 chambres",
+        "15 000 chambres",
+        "48 000 chambres",
+        "9 600 chambres"
+      ],
+      "bonne": 1,
+      "explication": "24 000 ÷ (2,10 − 0,50) = 24 000 ÷ 1,60 = **15 000 chambres**."
+    },
+    {
+      "id": "q8",
+      "question": "Même cas, l'hôtel loue 18 000 chambres. Quelle solution coûte le moins ?",
+      "choix": [
+        "L'externalisation",
+        "L'interne",
+        "Elles coûtent pareil",
+        "On ne peut pas savoir"
+      ],
+      "bonne": 1,
+      "explication": "Au-delà du seuil (15 000), l'**interne** est moins cher : 33 000 € contre 37 800 €."
+    },
+    {
+      "id": "q9",
+      "question": "Norme 3 € par couvert ; 10 000 couverts prévus, 11 000 réalisés ; dépense réelle 35 200 €. Écart sur coût unitaire ?",
+      "choix": [
+        "+5 200 €",
+        "+2 200 €",
+        "+3 000 €",
+        "−800 €"
+      ],
+      "bonne": 1,
+      "explication": "35 200 − 11 000 × 3 = **+2 200 €** (défavorable) ; l'écart sur volume est de +3 000 €."
+    },
+    {
+      "id": "q10",
+      "question": "Une limite de la variabilisation est :",
+      "choix": [
+        "la baisse du seuil de rentabilité",
+        "la dépendance envers le prestataire",
+        "la réduction du risque",
+        "la souplesse face à la saisonnalité"
+      ],
+      "bonne": 1,
+      "explication": "**Dépendance** (et coût unitaire plus élevé, contrôle de la qualité)."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Mesurer les frais généraux du restaurant « Le Patio »",
+      "contexte": "Le Patio a servi 26 000 couverts pour un CA HT de 780 000 €. Frais généraux de l'année : énergie 23 400 € ; entretien et réparations 14 300 € ; linge de table (blanchisserie) 10 400 € ; petit matériel 6 500 € ; commissions bancaires 4 680 € ; honoraires, assurances et banque 13 000 € ; télécoms et logiciels 4 160 € ; publicité 7 800 €.",
+      "variables": {
+        "COUV": 26000,
+        "CA": 780000,
+        "ENE": 23400,
+        "ENT": 14300,
+        "LIN": 10400,
+        "PM": 6500,
+        "COM": 4680,
+        "HON": 13000,
+        "TEL": 4160,
+        "PUB": 7800
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le total des frais généraux.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ENE + ENT + LIN + PM + COM + HON + TEL + PUB",
+          "etapes": [
+            {
+              "texte": "Somme des postes",
+              "expr": "ENE + ENT + LIN + PM + COM + HON + TEL + PUB",
+              "nom": "FG",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le ratio de frais généraux.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(ENE + ENT + LIN + PM + COM + HON + TEL + PUB) / CA * 100",
+          "etapes": [
+            {
+              "texte": "Ratio = 84 240 ÷ 780 000 × 100",
+              "expr": "FG / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le coût du linge de table par couvert.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "LIN / COUV",
+          "etapes": [
+            {
+              "texte": "10 400 ÷ 26 000",
+              "expr": "LIN / COUV",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez les coûts de fonctionnement (énergie, entretien, linge, petit matériel).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ENE + ENT + LIN + PM",
+          "etapes": [
+            {
+              "texte": "23 400 + 14 300 + 10 400 + 6 500",
+              "expr": "ENE + ENT + LIN + PM",
+              "nom": "FONC",
+              "unite": "€"
+            },
+            {
+              "texte": "Part dans les frais généraux",
+              "expr": "FONC / FG * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Le ratio est-il satisfaisant ?",
+          "type": "redaction",
+          "attendus": [
+            "Ratio de 10,8 % : dans la fourchette repère de 10 à 15 % du CA HT en restauration.",
+            "Les coûts de fonctionnement (énergie et entretien en tête) représentent l'essentiel : ce sont eux qu'il faut surveiller en priorité."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Dérive des produits d'accueil et de l'énergie à l'Hôtel du Parc",
+      "contexte": "Normes de la chaîne : produits d'accueil 0,85 € par chambre louée ; énergie 4,60 € par chambre louée. Le budget prévoyait 13 200 chambres louées ; l'hôtel en a loué 12 600. Dépenses réelles : produits d'accueil 12 474 € ; énergie 60 480 €.",
+      "variables": {
+        "NACC": 0.85,
+        "NENE": 4.6,
+        "CHB": 13200,
+        "CHL": 12600,
+        "ACC": 12474,
+        "ENE": 60480
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le coût réel des produits d'accueil par chambre louée.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ACC / CHL",
+          "etapes": [
+            {
+              "texte": "12 474 ÷ 12 600",
+              "expr": "ACC / CHL",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'écart global sur les produits d'accueil par rapport au budget.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ACC - CHB * NACC",
+          "etapes": [
+            {
+              "texte": "Budget = 13 200 × 0,85",
+              "expr": "CHB * NACC",
+              "nom": "BACC",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart global = 12 474 − 11 220",
+              "expr": "ACC - BACC",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur volume = (12 600 − 13 200) × 0,85",
+              "expr": "(CHL - CHB) * NACC",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur coût unitaire = 12 474 − 12 600 × 0,85",
+              "expr": "ACC - CHL * NACC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'écart sur coût unitaire de l'énergie.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ENE - CHL * NENE",
+          "etapes": [
+            {
+              "texte": "Énergie par chambre louée = 60 480 ÷ 12 600",
+              "expr": "ENE / CHL",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur coût unitaire = 60 480 − 12 600 × 4,60",
+              "expr": "ENE - CHL * NENE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Commentez et proposez des actions.",
+          "type": "redaction",
+          "attendus": [
+            "Produits d'accueil : budget dépassé de 1 254 € alors que l'hôtel a loué moins de chambres ; le coût par chambre (0,99 €) dépasse la norme (0,85 €) : gaspillage, changement de fournisseur ou de gamme, vols, produits remplacés à chaque nuitée.",
+            "Énergie : 4,80 € par chambre contre une norme de 4,60 €, soit 2 520 € d'écart sur coût unitaire : vérifier les tarifs du contrat, les réglages de chauffage et climatisation, les équipements.",
+            "Actions : distributeurs rechargeables, contrôle des sorties, renégociation, programmation des températures, sensibilisation du personnel et des clients."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Externaliser le ménage des chambres ?",
+      "contexte": "L'Hôtel Bellevue (40 chambres) assure le ménage avec deux femmes de chambre en CDI pour un coût employeur annuel total de 58 000 €, plus 1,10 € de produits par chambre louée. Une société propose de nettoyer les chambres pour 7,50 € HT par chambre louée, produits compris. L'hôtel loue 9 600 chambres par an.",
+      "variables": {
+        "CFI": 58000,
+        "CVI": 1.1,
+        "CVE": 7.5,
+        "CHL": 9600,
+        "CH": 40
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le coût annuel actuel (interne).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CFI + CHL * CVI",
+          "etapes": [
+            {
+              "texte": "58 000 + 9 600 × 1,10",
+              "expr": "CFI + CHL * CVI",
+              "nom": "CI",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le coût annuel avec le prestataire.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CHL * CVE",
+          "etapes": [
+            {
+              "texte": "9 600 × 7,50",
+              "expr": "CHL * CVE",
+              "nom": "CE",
+              "unite": "€"
+            },
+            {
+              "texte": "Différence (interne − externe)",
+              "expr": "CI - CE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le seuil d'indifférence (en chambres louées par an).",
+          "type": "nombre",
+          "unite": "chambres",
+          "reponse": "CFI / (CVE - CVI)",
+          "etapes": [
+            {
+              "texte": "Seuil = 58 000 ÷ (7,50 − 1,10)",
+              "expr": "CFI / (CVE - CVI)",
+              "nom": "S",
+              "unite": "chambres"
+            },
+            {
+              "texte": "Taux d'occupation correspondant (sur 365 jours)",
+              "expr": "S / (CH * 365) * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Conseillez la direction.",
+          "type": "redaction",
+          "attendus": [
+            "Avec 9 600 chambres louées, l'interne coûte 68 560 € contre 72 000 € avec le prestataire : l'interne est moins cher de 3 440 €.",
+            "Le seuil d'indifférence est d'environ 9 063 chambres (taux d'occupation d'environ 62 %) : au-dessus, l'interne est plus économique ; l'hôtel est juste au-dessus du seuil.",
+            "Arguments qualitatifs : la variabilisation réduirait le risque en basse saison, mais dépendance, contrôle de la qualité, image de l'hôtel, conséquences sociales pour les salariés (reclassement).",
+            "Conclusion : maintenir l'interne tant que l'occupation reste au-dessus du seuil, ou négocier un prix plus bas ; étudier une solution mixte (prestataire en haute saison)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : les frais généraux de la brasserie « Le Cadran »",
+      "contexte": "Le directeur du « Cadran » s'inquiète : le ratio de frais généraux est passé de 12,1 % à 14,2 % du CA HT.\n- N-1 : CA HT 640 000 € ; 24 000 couverts ; frais généraux 77 440 €, dont énergie 25 600 € et blanchisserie du linge de table 9 600 €.\n- N : CA HT 600 000 € ; 21 000 couverts ; frais généraux 85 200 €, dont énergie 33 600 € et blanchisserie 9 450 €.\nLe contrat d'énergie, à prix fixe jusqu'en N-1, a été renouvelé en N à prix indexé sur le marché. La blanchisserie facture au kilo.",
+      "variables": {
+        "CA1": 640000,
+        "C1": 24000,
+        "FG1": 77440,
+        "E1": 25600,
+        "B1": 9600,
+        "CA": 600000,
+        "C": 21000,
+        "FG": 85200,
+        "E": 33600,
+        "B": 9450
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Vérifiez le ratio de frais généraux de N.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "FG / CA * 100",
+          "etapes": [
+            {
+              "texte": "Ratio N-1 = 77 440 ÷ 640 000 × 100",
+              "expr": "FG1 / CA1 * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio N = 85 200 ÷ 600 000 × 100",
+              "expr": "FG / CA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le coût de l'énergie par couvert en N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "E / C",
+          "etapes": [
+            {
+              "texte": "Énergie par couvert N-1 = 25 600 ÷ 24 000",
+              "expr": "E1 / C1",
+              "nom": "EU1",
+              "unite": "€"
+            },
+            {
+              "texte": "Énergie par couvert N = 33 600 ÷ 21 000",
+              "expr": "E / C",
+              "nom": "EU",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'écart sur coût unitaire de l'énergie entre N-1 et N (en euros, au niveau d'activité de N).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "E - C * E1 / C1",
+          "etapes": [
+            {
+              "texte": "Énergie de N au coût par couvert de N-1 = 21 000 × 1,0667",
+              "expr": "C * EU1",
+              "nom": "EN",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur coût unitaire = 33 600 − 22 400",
+              "expr": "E - EN",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart sur volume = (21 000 − 24 000) × 1,0667",
+              "expr": "(C - C1) * EU1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le coût de la blanchisserie par couvert en N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "B / C",
+          "etapes": [
+            {
+              "texte": "N-1 = 9 600 ÷ 24 000",
+              "expr": "B1 / C1",
+              "unite": "€"
+            },
+            {
+              "texte": "N = 9 450 ÷ 21 000",
+              "expr": "B / C",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Rédigez une analyse pour le directeur et proposez des actions.",
+          "type": "redaction",
+          "attendus": [
+            "Le ratio passe de 12,1 % à 14,2 % : effet de la baisse du CA (charges fixes moins bien absorbées) et de hausses de coûts.",
+            "Énergie : de 1,07 € à 1,60 € par couvert ; à activité égale, 11 200 € de surcoût dû au nouveau contrat indexé (effet prix) ; la baisse d'activité réduit légèrement la consommation (−3 200 €).",
+            "Blanchisserie : légère hausse par couvert (0,40 € à 0,45 €) malgré la facturation au kilo : vérifier les quantités envoyées, le tarif, le linge perdu.",
+            "Actions : renégocier ou mettre en concurrence le contrat d'énergie (prix fixe), économies d'énergie en cuisine (extinction, maintenance), suivre les frais généraux par couvert chaque mois, relancer la fréquentation pour mieux absorber les charges fixes."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-cout-unitaire-fg",
+      "nom": "Coût d'un frais général par unité d'œuvre",
+      "expression": "Coût par unité = Montant de la charge ÷ Nombre d'unités d'œuvre (couverts, chambres louées)",
+      "termes": [
+        {
+          "symbole": "Montant de la charge",
+          "sens": "Dépense de la période pour le poste étudié",
+          "unite": "€"
+        },
+        {
+          "symbole": "Unités d'œuvre",
+          "sens": "Couverts servis ou chambres louées de la période",
+          "unite": "nombre"
+        }
+      ],
+      "role": "Mesurer une charge variable avec les quantités indépendamment du niveau d'activité.",
+      "decision": "Comparer aux normes, repérer une dérive de prix ou de consommation, renégocier.",
+      "quand": "Blanchisserie, produits d'accueil, énergie, petit matériel, linge de table.",
+      "interpretation": "Un coût unitaire en hausse traduit une hausse de prix, du gaspillage ou un changement de pratique ; un montant total en hausse peut n'être qu'un effet volume.",
+      "exemple": {
+        "contexte": "Blanchisserie 27 360 € pour 11 400 chambres louées.",
+        "variables": {
+          "MONTANT": 27360,
+          "UNITES": 11400
+        },
+        "etapes": [
+          {
+            "texte": "27 360 ÷ 11 400",
+            "expr": "MONTANT / UNITES",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Rapporter une charge fixe à une unité d'œuvre et en tirer des conclusions sur la performance.",
+        "Mélanger couverts et chambres."
+      ],
+      "entrainement": {
+        "variables": {
+          "UNITES": {
+            "min": 3000,
+            "max": 30000,
+            "pas": 100,
+            "libelle": "Chambres louées"
+          },
+          "c": {
+            "min": 0.5,
+            "max": 6,
+            "pas": 0.05,
+            "cache": true
+          },
+          "MONTANT": {
+            "expr": "arrondi(UNITES * c, 0)",
+            "unite": "€",
+            "libelle": "Dépense de la période"
+          }
+        },
+        "enonce": "Un hôtel a loué {UNITES} chambres et dépensé {MONTANT} de blanchisserie. Calculez le coût par chambre louée.",
+        "etapes": [
+          {
+            "texte": "Coût par chambre = dépense ÷ chambres louées",
+            "expr": "MONTANT / UNITES",
+            "unite": "€"
+          }
+        ],
+        "reponse": "MONTANT / UNITES",
+        "unite": "€"
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, budgets et reporting (dépense moyenne par couvert ou par chambre louée)",
+        "Référentiel BTS MHR, S4.2.1.4 (normes de consommation)"
+      ]
+    },
+    {
+      "id": "f-ratio-fg",
+      "nom": "Ratio de frais généraux",
+      "expression": "Ratio = Frais généraux ÷ CA HT × 100",
+      "termes": [
+        {
+          "symbole": "Frais généraux",
+          "sens": "Total des charges hors matières, personnel et coûts d'occupation",
+          "unite": "€"
+        },
+        {
+          "symbole": "CA HT",
+          "sens": "Chiffre d'affaires hors taxes",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer le poids des frais généraux dans le CA.",
+      "decision": "Lancer un audit des postes si le ratio dérive.",
+      "quand": "Tableau de gestion mensuel et annuel.",
+      "interpretation": "Repères : 10 à 15 % en restauration, environ 20 % en hôtellerie. Une baisse du CA fait monter le ratio à cause de la part fixe.",
+      "exemple": {
+        "contexte": "Frais généraux 170 720 € ; CA HT 1 140 000 €.",
+        "variables": {
+          "FG": 170720,
+          "CA": 1140000
+        },
+        "etapes": [
+          {
+            "texte": "170 720 ÷ 1 140 000 × 100",
+            "expr": "FG / CA * 100",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Inclure le loyer ou les amortissements.",
+        "Conclure à une dérive sans regarder l'évolution du CA."
+      ],
+      "entrainement": {
+        "variables": {
+          "CA": {
+            "min": 200000,
+            "max": 3000000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "CA HT"
+          },
+          "t": {
+            "min": 8,
+            "max": 24,
+            "pas": 0.5,
+            "cache": true
+          },
+          "FG": {
+            "expr": "arrondi(CA * t / 100, -2)",
+            "unite": "€",
+            "libelle": "Frais généraux"
+          }
+        },
+        "enonce": "Frais généraux : {FG} ; CA HT : {CA}. Calculez le ratio de frais généraux.",
+        "etapes": [
+          {
+            "texte": "Ratio = FG ÷ CA HT × 100",
+            "expr": "FG / CA * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "FG / CA * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, budgets et reporting (10 à 15 % en restauration, environ 20 % en hôtellerie)",
+        "Sujet bac STHR 2022 « Fleur de Sel » (frais généraux 10 à 15 %)"
+      ]
+    },
+    {
+      "id": "f-indifference",
+      "nom": "Seuil d'indifférence entre faire et faire faire",
+      "expression": "Seuil = Coûts fixes internes ÷ (Coût variable unitaire externe − Coût variable unitaire interne)",
+      "termes": [
+        {
+          "symbole": "Coûts fixes internes",
+          "sens": "Charges fixes de la solution interne (personnel permanent, amortissement des machines)",
+          "unite": "€"
+        },
+        {
+          "symbole": "Coût variable unitaire externe",
+          "sens": "Prix du prestataire par unité (chambre, kilo)",
+          "unite": "€ par unité"
+        },
+        {
+          "symbole": "Coût variable unitaire interne",
+          "sens": "Coût variable de la solution interne par unité",
+          "unite": "€ par unité"
+        }
+      ],
+      "role": "Trouver le niveau d'activité pour lequel les deux solutions coûtent la même chose.",
+      "decision": "Externaliser (variabiliser) ou garder en interne.",
+      "quand": "Blanchisserie, ménage des chambres, plonge, maintenance, location ou achat de matériel.",
+      "interpretation": "En dessous du seuil, l'externalisation est moins chère ; au-dessus, l'interne l'est. Compléter par les critères qualitatifs (qualité, dépendance, social).",
+      "exemple": {
+        "contexte": "Interne : 36 000 € fixes + 0,60 € par chambre ; externe : 2,40 € par chambre.",
+        "variables": {
+          "CFI": 36000,
+          "CVI": 0.6,
+          "CVE": 2.4
+        },
+        "etapes": [
+          {
+            "texte": "Seuil = 36 000 ÷ (2,40 − 0,60)",
+            "expr": "CFI / (CVE - CVI)",
+            "unite": "chambres"
+          }
+        ]
+      },
+      "pieges": [
+        "Diviser par le coût externe seul.",
+        "Oublier les coûts variables internes."
+      ],
+      "entrainement": {
+        "variables": {
+          "CFI": {
+            "min": 10000,
+            "max": 80000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Coûts fixes internes"
+          },
+          "CVI": {
+            "min": 0.2,
+            "max": 2,
+            "pas": 0.05,
+            "unite": "€",
+            "libelle": "Coût variable interne par chambre"
+          },
+          "d": {
+            "min": 0.8,
+            "max": 6,
+            "pas": 0.05,
+            "cache": true
+          },
+          "CVE": {
+            "expr": "arrondi(CVI + d, 2)",
+            "unite": "€",
+            "libelle": "Prix externe par chambre"
+          }
+        },
+        "enonce": "Solution interne : {CFI} de coûts fixes par an et {CVI} par chambre louée. Prestataire : {CVE} par chambre louée. Calculez le seuil d'indifférence.",
+        "etapes": [
+          {
+            "texte": "Différence de coût variable = externe − interne",
+            "expr": "CVE - CVI",
+            "nom": "DV",
+            "unite": "€"
+          },
+          {
+            "texte": "Seuil = coûts fixes internes ÷ différence",
+            "expr": "CFI / DV",
+            "unite": "chambres"
+          }
+        ],
+        "reponse": "CFI / (CVE - CVI)",
+        "unite": "chambres"
+      },
+      "sources": [
+        "Bpifrance Création, « Embaucher ou externaliser ? » (flexibilité, coût, implication du prestataire)",
+        "AUNEGe, introduction à la finance d'entreprise (charges fixes, seuil de rentabilité et risque) ; égalité des coûts vérifiée par le code"
+      ],
+      "aVerifier": "Le terme « seuil d'indifférence » et cette présentation sont pédagogiques : vérifiez le vocabulaire de votre cours."
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Frais généraux",
+      "definition": "Charges d'exploitation autres que matières, personnel et coûts d'occupation."
+    },
+    {
+      "terme": "Coûts de fonctionnement",
+      "definition": "Frais généraux liés à la production du service (énergie, entretien, blanchisserie, produits d'accueil)."
+    },
+    {
+      "terme": "Coûts de gestion",
+      "definition": "Frais généraux administratifs et commerciaux (honoraires, assurances, banque, télécoms, publicité)."
+    },
+    {
+      "terme": "Unité d'œuvre",
+      "definition": "Unité de mesure de l'activité servant à rapporter une charge (couvert, chambre louée)."
+    },
+    {
+      "terme": "Norme de consommation",
+      "definition": "Coût ou quantité standard par unité d'œuvre fixé par une chaîne ou issu de l'expérience."
+    },
+    {
+      "terme": "Statistiques professionnelles",
+      "definition": "Ratios moyens observés dans la profession, servant de points de comparaison."
+    },
+    {
+      "terme": "Variabilisation",
+      "definition": "Transformation d'une charge fixe en charge variable (externalisation, location à l'usage)."
+    },
+    {
+      "terme": "Externalisation",
+      "definition": "Fait de confier à un prestataire une activité réalisée jusque-là en interne."
+    },
+    {
+      "terme": "Seuil d'indifférence",
+      "definition": "Niveau d'activité pour lequel deux solutions (interne et externe) ont le même coût."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.1.4",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, « Budgets et reporting » (frais généraux, normes, observation statistique)",
+      "url": "https://lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/budgets-et-reporting.pdf"
+    },
+    {
+      "titre": "Sujet bac STHR 2022 « Fleur de Sel » (repères de frais généraux)",
+      "url": "https://eduscol.education.fr/document/48683/download"
+    },
+    {
+      "titre": "Bpifrance Création, « Embaucher ou externaliser ? »",
+      "url": "https://bpifrance-creation.fr/moment-de-vie/embaucher-ou-externaliser"
+    },
+    {
+      "titre": "AUNEGe, introduction à la finance d'entreprise (charges fixes, seuil de rentabilité, risque)",
+      "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/57794/mod_folder/content/0/introduction-a-la-finance-d-entreprise-chap-4-lecon-2-quiz-corrige-v2.pdf"
+    },
+    {
+      "titre": "HubSpot, charges fixes et variables (charges mixtes : abonnement et consommation)",
+      "url": "https://blog.hubspot.fr/sales/charges-fixes-et-variables"
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "id": "A2",
+  "livre": "A",
+  "theme": "Thème 1 – Gérer et animer l'équipe",
+  "numero": 2,
+  "titre": "L'environnement économique du travail",
+  "annee": "1re année",
+  "epreuve": "E6 – Management de la production de services (écrit 2 h ou CCF, coef. 3)",
+  "referentiel": [
+    {
+      "code": "S3.2.2.1",
+      "libelle": "Environnement économique du travail",
+      "notions": "Marché du travail ; théories du marché du travail ; chômage (volontaire / involontaire) ; taux de salaire réel ; salaire d'efficience"
+    }
+  ],
+  "dureeEstimee": "2 h de travail",
+  "objectifs": [
+    "Présenter les déterminants de l'**offre** et de la **demande de travail** et le fonctionnement du **marché du travail**.",
+    "Préciser les **définitions** et les **mesures du chômage**.",
+    "Identifier les causes de **dysfonctionnement** du marché du travail (hétérogénéité, asymétrie d'information, sélection adverse…).",
+    "Montrer que le **salaire** dépend de plusieurs facteurs et distinguer **salaire nominal**, **salaire réel** et **salaire d'efficience**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le marché du travail",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Qui offre, qui demande ?",
+          "entetes": [
+            "",
+            "Offre de travail",
+            "Demande de travail"
+          ],
+          "lignes": [
+            [
+              "Qui ?",
+              "Les **ménages** (actifs qui proposent leur force de travail)",
+              "Les **entreprises** (qui embauchent)"
+            ],
+            [
+              "Ce qui la fait varier",
+              "Salaire réel, démographie, durée des études, âge de la retraite, conditions de travail, aides sociales",
+              "Activité économique (carnet de commandes, fréquentation), coût du travail, productivité, technologie"
+            ],
+            [
+              "En hôtellerie-restauration",
+              "Horaires décalés et saisonnalité freinent l'offre",
+              "Forte demande saisonnière, difficultés de recrutement"
+            ]
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Analyse classique (néoclassique)** : le marché du travail fonctionne comme les autres ; le **salaire réel** s'ajuste pour égaliser offre et demande. Le chômage serait alors **volontaire** (personnes qui refusent de travailler au salaire du marché) ou dû à des **rigidités** (salaire minimum trop élevé).\n**Analyse keynésienne** : l'emploi dépend de la **demande de biens et services** anticipée par les entreprises ; si la demande est insuffisante, il existe un chômage **involontaire**, que la baisse des salaires ne résorbe pas (elle réduirait même la consommation)."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi un restaurant n'embauche-t-il pas un serveur de plus même si les salaires baissent, quand il est à moitié vide ?",
+          "reponse": "Parce que sa demande de travail dépend surtout de son **activité** (nombre de couverts attendus) : sans clients supplémentaires, un salarié de plus ne produit rien d'utile. C'est l'argument **keynésien** : le chômage vient d'une **demande insuffisante**."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Définir et mesurer le chômage",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Chômeur au sens du BIT",
+          "md": "Selon le Bureau international du travail (BIT), est chômeur une personne de **15 ans ou plus** qui remplit **trois conditions** : être **sans emploi** (pas même une heure pendant la semaine de référence), être **disponible** pour travailler dans les **deux semaines**, avoir **cherché activement** un emploi dans le **mois** précédent (ou en avoir trouvé un qui commence dans les trois mois). Mesure faite par l'**INSEE** (enquête Emploi)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les différentes mesures",
+          "entetes": [
+            "Mesure",
+            "Ce qu'elle compte"
+          ],
+          "lignes": [
+            [
+              "**Taux de chômage** (BIT, INSEE)",
+              "Chômeurs ÷ **population active** (actifs occupés + chômeurs) × 100"
+            ],
+            [
+              "**Demandeurs d'emploi** inscrits à France Travail",
+              "Nombre de personnes inscrites (catégories A, B, C…) : chiffre administratif, différent du chômage BIT"
+            ],
+            [
+              "**Halo autour du chômage**",
+              "Personnes sans emploi qui souhaitent travailler mais ne remplissent pas tous les critères du BIT (pas disponibles ou pas en recherche active)"
+            ]
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Repère 2026** (INSEE, Informations rapides) : le taux de chômage au sens du BIT était de **8,1 %** au 1er trimestre 2026 (France hors Mayotte), **8,3 %** au 2e trimestre et **8,2 %** au 3e trimestre 2026."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : calculer un taux de chômage",
+          "md": "Une zone d'emploi touristique compte 46 000 actifs occupés et 4 000 chômeurs au sens du BIT.",
+          "variables": {
+            "OCC": 46000,
+            "CHO": 4000
+          },
+          "etapes": [
+            {
+              "texte": "Population active = 46 000 + 4 000",
+              "expr": "OCC + CHO",
+              "nom": "PA",
+              "unite": "personnes"
+            },
+            {
+              "texte": "Taux de chômage = 4 000 ÷ 50 000 × 100",
+              "expr": "CHO / PA * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-taux-chomage",
+          "titre": "Calculateur : taux de chômage",
+          "valeurs": {
+            "CHO": 4000,
+            "PA": 50000
+          }
+        },
+        {
+          "type": "tableau",
+          "titre": "Les formes de chômage",
+          "entetes": [
+            "Forme",
+            "Explication",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**Frictionnel**",
+              "Temps de passage d'un emploi à un autre",
+              "Un cuisinier entre deux contrats"
+            ],
+            [
+              "**Conjoncturel** (keynésien)",
+              "Ralentissement de l'activité",
+              "Baisse de la fréquentation touristique"
+            ],
+            [
+              "**Structurel**",
+              "Inadéquation durable entre emplois offerts et compétences ou lieux",
+              "Postes de cuisiniers vacants en station, chômeurs ailleurs sans qualification"
+            ],
+            [
+              "**Volontaire** / **involontaire**",
+              "Choix de ne pas accepter le salaire proposé / impossibilité de trouver un emploi au salaire en vigueur",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Pourquoi le marché du travail fonctionne mal",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Les causes de dysfonctionnement",
+          "entetes": [
+            "Cause",
+            "Explication",
+            "Illustration en CHR"
+          ],
+          "lignes": [
+            [
+              "**Hétérogénéité du travail**",
+              "Les travailleurs ne sont pas interchangeables (compétences, expérience, mobilité)",
+              "Un chef de partie ne remplace pas un réceptionniste bilingue"
+            ],
+            [
+              "**Information imparfaite**",
+              "Employeurs et candidats ne connaissent pas toutes les offres",
+              "Postes non pourvus faute de candidats informés"
+            ],
+            [
+              "**Asymétrie d'information**",
+              "Le candidat connaît mieux sa motivation et ses compétences que l'employeur",
+              "CV flatteur, compétences réelles inconnues à l'embauche"
+            ],
+            [
+              "**Sélection adverse**",
+              "Faute d'information, l'employeur fait de mauvais choix (en baissant le salaire, il fait fuir les meilleurs)",
+              "Offre très mal payée qui n'attire que des candidats peu qualifiés"
+            ],
+            [
+              "**Rigidités**",
+              "Règles et coûts qui freinent l'ajustement (protection de l'emploi, salaire minimum selon les classiques)",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "Pour réduire l'asymétrie d'information, l'employeur utilise la **période d'essai** (chapitre A1), les **diplômes** comme signal, les **recommandations** et les mises en situation."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Le salaire : nominal, réel, d'efficience",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Salaire nominal et salaire réel",
+          "md": "Le **salaire nominal** est le montant en euros. Le **salaire réel** mesure le **pouvoir d'achat** : il tient compte de la hausse des prix (inflation).\n**Évolution du salaire réel ≈ (1 + évolution du salaire nominal) ÷ (1 + inflation) − 1.**"
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : le pouvoir d'achat d'un commis",
+          "md": "Le salaire nominal d'un commis augmente de 3 % sur l'année ; les prix augmentent de 1,8 %.",
+          "variables": {
+            "G": 0.03,
+            "INF": 0.018
+          },
+          "etapes": [
+            {
+              "texte": "Évolution du salaire réel = 1,03 ÷ 1,018 − 1 (en %)",
+              "expr": "((1 + G) / (1 + INF) - 1) * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-salaire-reel",
+          "titre": "Calculateur : évolution du salaire réel",
+          "valeurs": {
+            "GN": 3,
+            "INF": 1.8
+          }
+        },
+        {
+          "type": "tableau",
+          "titre": "Ce qui détermine le niveau des salaires",
+          "entetes": [
+            "Facteur",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**État du marché du travail**",
+              "Pénurie de cuisiniers : les salaires proposés montent"
+            ],
+            [
+              "**Négociations salariales**",
+              "Grille de salaires de la convention collective HCR négociée par les partenaires sociaux"
+            ],
+            [
+              "**Intervention de l'État**",
+              "**SMIC** (12,31 € brut de l'heure depuis le 1er juin 2026, chapitre A10), allègements de cotisations"
+            ],
+            [
+              "**Productivité, qualification**",
+              "Un sommelier expérimenté est mieux payé qu'un commis débutant"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Salaire d'efficience",
+          "md": "Salaire **volontairement supérieur** au salaire du marché, versé par l'employeur pour **attirer les meilleurs**, **motiver**, **fidéliser** et réduire la **rotation** du personnel (coûts de recrutement et de formation). Il peut expliquer un chômage **involontaire** : les salaires ne baissent pas, même en cas de chômage, car l'employeur y a intérêt."
+        },
+        {
+          "type": "question",
+          "question": "Un hôtel de luxe paie ses réceptionnistes 15 % au-dessus de la grille. Est-ce irrationnel ?",
+          "reponse": "Non : c'est un **salaire d'efficience**. Il attire des candidats plus qualifiés, motive, et réduit le **turnover**, dont les coûts (recrutement, formation, qualité de service dégradée) sont élevés (chapitre A10, coûts cachés)."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Offre de travail** = ménages ; **demande de travail** = entreprises.",
+    "Classiques : salaire réel flexible, chômage **volontaire** ou dû aux rigidités ; Keynes : chômage **involontaire** dû à une **demande** insuffisante.",
+    "**Chômeur BIT** : sans emploi, **disponible sous 2 semaines**, **recherche active** dans le mois. Mesuré par l'**INSEE**.",
+    "**Taux de chômage = chômeurs ÷ population active × 100** ; repère : **8,2 %** au 3e trimestre 2026.",
+    "Formes : **frictionnel, conjoncturel, structurel**.",
+    "Dysfonctionnements : **hétérogénéité**, **asymétrie d'information**, **sélection adverse**, rigidités.",
+    "**Salaire réel** = pouvoir d'achat ; **salaire d'efficience** = salaire supérieur au marché pour motiver et fidéliser."
+  ],
+  "pieges": [
+    {
+      "piege": "Confondre chômeurs BIT et demandeurs d'emploi inscrits à France Travail.",
+      "correction": "Deux mesures différentes : **enquête INSEE** (BIT) contre **chiffre administratif**."
+    },
+    {
+      "piege": "Calculer le taux de chômage sur la population totale.",
+      "correction": "Il se calcule sur la **population active** (occupés + chômeurs)."
+    },
+    {
+      "piege": "Soustraire simplement l'inflation de la hausse du salaire nominal.",
+      "correction": "C'est une **approximation** ; le calcul exact est (1 + g) ÷ (1 + inflation) − 1."
+    },
+    {
+      "piege": "Présenter le salaire d'efficience comme un gaspillage.",
+      "correction": "Il **augmente la productivité** et réduit les coûts de rotation."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Trois critères du chômeur au sens du BIT",
+      "verso": "**Sans emploi**, **disponible sous 2 semaines**, **recherche active** dans le mois précédent."
+    },
+    {
+      "id": "f2",
+      "recto": "Taux de chômage",
+      "verso": "**Chômeurs ÷ population active × 100**"
+    },
+    {
+      "id": "f3",
+      "recto": "Population active",
+      "verso": "**Actifs occupés + chômeurs**"
+    },
+    {
+      "id": "f4",
+      "recto": "Taux de chômage BIT au 3e trimestre 2026 (INSEE)",
+      "verso": "**8,2 %**."
+    },
+    {
+      "id": "f5",
+      "recto": "Salaire d'efficience",
+      "verso": "Salaire **supérieur** au marché pour **motiver, attirer, fidéliser**."
+    },
+    {
+      "id": "f6",
+      "recto": "Sélection adverse sur le marché du travail",
+      "verso": "Faute d'information, l'employeur attire de **mauvais candidats** (par exemple en proposant un salaire trop bas)."
+    },
+    {
+      "id": "f7",
+      "recto": "Chômage keynésien",
+      "verso": "Chômage **involontaire** dû à une **demande de biens insuffisante**."
+    },
+    {
+      "id": "f8",
+      "recto": "Évolution du salaire réel",
+      "verso": "**(1 + hausse du salaire nominal) ÷ (1 + inflation) − 1**"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Une personne sans emploi, disponible, mais qui ne cherche plus de travail est, au sens du BIT :",
+      "choix": [
+        "chômeuse",
+        "inactive (dans le halo du chômage)",
+        "active occupée",
+        "demandeuse d'emploi obligatoirement"
+      ],
+      "bonne": 1,
+      "explication": "Sans recherche active, elle n'est pas chômeuse BIT : **halo**."
+    },
+    {
+      "id": "q2",
+      "question": "Actifs occupés 27 600 ; chômeurs 2 400. Taux de chômage ?",
+      "choix": [
+        "8 %",
+        "8,7 %",
+        "2,4 %",
+        "12 %"
+      ],
+      "bonne": 0,
+      "explication": "2 400 ÷ 30 000 = **8 %**."
+    },
+    {
+      "id": "q3",
+      "question": "Salaire nominal +2 % ; inflation +3 %. Le salaire réel :",
+      "choix": [
+        "augmente",
+        "baisse",
+        "est stable",
+        "on ne peut pas savoir"
+      ],
+      "bonne": 1,
+      "explication": "Les prix montent plus vite : le **pouvoir d'achat baisse** (environ −1 %)."
+    },
+    {
+      "id": "q4",
+      "question": "Pour les keynésiens, le chômage s'explique surtout par :",
+      "choix": [
+        "des salaires trop élevés",
+        "une demande de biens insuffisante",
+        "la paresse des chômeurs",
+        "l'excès de formation"
+      ],
+      "bonne": 1,
+      "explication": "**Demande effective** insuffisante."
+    },
+    {
+      "id": "q5",
+      "question": "Un cuisinier qui met trois semaines à retrouver un poste après une saison connaît un chômage :",
+      "choix": [
+        "frictionnel",
+        "structurel",
+        "conjoncturel",
+        "technologique"
+      ],
+      "bonne": 0,
+      "explication": "Temps de transition : **frictionnel**."
+    },
+    {
+      "id": "q6",
+      "question": "Payer au-dessus du marché pour réduire le turnover illustre :",
+      "choix": [
+        "le salaire minimum",
+        "le salaire d'efficience",
+        "la sélection adverse",
+        "le chômage volontaire"
+      ],
+      "bonne": 1,
+      "explication": "**Salaire d'efficience**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le chômage dans une station balnéaire",
+      "contexte": "En hiver, une commune balnéaire compte 9 200 actifs occupés et 1 300 chômeurs au sens du BIT. En été : 11 800 actifs occupés et 700 chômeurs.",
+      "variables": {
+        "OH": 9200,
+        "CH": 1300,
+        "OE": 11800,
+        "CE": 700
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le taux de chômage d'hiver.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "CH / (OH + CH) * 100",
+          "etapes": [
+            {
+              "texte": "1 300 ÷ (9 200 + 1 300) × 100",
+              "expr": "CH / (OH + CH) * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le taux de chômage d'été.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "CE / (OE + CE) * 100",
+          "etapes": [
+            {
+              "texte": "700 ÷ (11 800 + 700) × 100",
+              "expr": "CE / (OE + CE) * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Expliquez l'écart.",
+          "type": "redaction",
+          "attendus": [
+            "L'activité touristique d'été augmente la demande de travail des hôtels et restaurants : le chômage baisse (forme saisonnière, proche du conjoncturel).",
+            "La population active augmente aussi l'été (saisonniers venus d'ailleurs, étudiants).",
+            "En hiver, une partie des travailleurs saisonniers se retrouve au chômage ou quitte la commune."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Le pouvoir d'achat des salariés de la brasserie « Le Central »",
+      "contexte": "En janvier, la brasserie a augmenté tous ses salaires de 2,5 %. L'inflation de l'année est de 1,2 %. Le salaire brut mensuel d'un serveur était de 2 000 €.",
+      "variables": {
+        "G": 0.025,
+        "INF": 0.012,
+        "S": 2000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le nouveau salaire nominal.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "S * (1 + G)",
+          "etapes": [
+            {
+              "texte": "2 000 × 1,025",
+              "expr": "S * (1 + G)",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'évolution du salaire réel.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "((1 + G) / (1 + INF) - 1) * 100",
+          "etapes": [
+            {
+              "texte": "(1,025 ÷ 1,012 − 1) × 100",
+              "expr": "((1 + G) / (1 + INF) - 1) * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Pourquoi la direction pourrait-elle aller au-delà de cette hausse ?",
+          "type": "redaction",
+          "attendus": [
+            "Le salaire réel progresse un peu (+1,28 %), mais le secteur connaît des difficultés de recrutement : la concurrence entre employeurs pousse les salaires à la hausse.",
+            "Logique de salaire d'efficience : mieux payer pour attirer, motiver et fidéliser, réduire le turnover et ses coûts cachés.",
+            "Limites : coût du travail et rentabilité (ratio de personnel, chapitre A12)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : pourquoi tant de postes non pourvus en hôtellerie-restauration ?",
+      "contexte": "Un article de presse affirme : « Alors que le chômage dépasse 8 % en France, les hôtels et restaurants ne parviennent pas à recruter cuisiniers et serveurs. »",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Expliquez ce paradoxe en mobilisant les notions du chapitre.",
+          "type": "redaction",
+          "attendus": [
+            "Le marché du travail n'est pas un marché unique : le travail est hétérogène (compétences, lieux) ; les chômeurs ne correspondent pas toujours aux postes offerts : chômage structurel.",
+            "Offre de travail freinée par les conditions d'emploi : horaires décalés, week-ends, saisonnalité, pénibilité, niveau des salaires.",
+            "Information imparfaite et asymétrique : offres mal connues, difficulté à évaluer les candidats.",
+            "Saisonnalité et localisation : postes en station ou en zone rurale, logement difficile."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Proposez des actions à un employeur pour recruter et fidéliser.",
+          "type": "redaction",
+          "attendus": [
+            "Salaire d'efficience et avantages (logement des saisonniers, repas, primes), respect des grilles conventionnelles.",
+            "Amélioration des conditions de travail : plannings anticipés, coupures réduites, deux jours de repos consécutifs.",
+            "Formation et évolution interne (alternance, apprentissage), marque employeur, annonces claires.",
+            "Groupement d'employeurs pour proposer des emplois à l'année aux saisonniers (chapitre A1)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-taux-chomage",
+      "nom": "Taux de chômage",
+      "expression": "Taux de chômage = Chômeurs ÷ Population active × 100",
+      "termes": [
+        {
+          "symbole": "Chômeurs",
+          "sens": "Personnes au chômage au sens du BIT",
+          "unite": "personnes"
+        },
+        {
+          "symbole": "Population active",
+          "sens": "Actifs occupés + chômeurs",
+          "unite": "personnes"
+        }
+      ],
+      "role": "Mesurer la part des actifs qui cherchent un emploi sans en trouver.",
+      "decision": "Comprendre la tension du marché local pour recruter (salaires, avantages, délai).",
+      "quand": "Analyse de l'environnement économique ; étude d'implantation.",
+      "interpretation": "Un taux faible signale un marché tendu : recrutement plus difficile et salaires sous pression à la hausse.",
+      "exemple": {
+        "contexte": "4 000 chômeurs pour une population active de 50 000.",
+        "variables": {
+          "CHO": 4000,
+          "PA": 50000
+        },
+        "etapes": [
+          {
+            "texte": "4 000 ÷ 50 000 × 100",
+            "expr": "CHO / PA * 100",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Diviser par la population totale.",
+        "Diviser par les seuls actifs occupés."
+      ],
+      "entrainement": {
+        "variables": {
+          "OCC": {
+            "min": 5000,
+            "max": 200000,
+            "pas": 100,
+            "libelle": "Actifs occupés (personnes)"
+          },
+          "CHO": {
+            "min": 200,
+            "max": 25000,
+            "pas": 50,
+            "libelle": "Chômeurs (personnes)"
+          }
+        },
+        "enonce": "Un territoire compte {OCC} actifs occupés et {CHO} chômeurs. Calculez le taux de chômage.",
+        "etapes": [
+          {
+            "texte": "Population active = occupés + chômeurs",
+            "expr": "OCC + CHO",
+            "nom": "PA",
+            "unite": "personnes"
+          },
+          {
+            "texte": "Taux = chômeurs ÷ population active × 100",
+            "expr": "CHO / PA * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "CHO / (OCC + CHO) * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "INSEE, « L'essentiel sur… le chômage » (définition BIT, population active)",
+        "INSEE, Informations rapides n° 270 (taux de chômage du 3e trimestre 2026)"
+      ]
+    },
+    {
+      "id": "f-salaire-reel",
+      "nom": "Évolution du salaire réel",
+      "expression": "Évolution du salaire réel (%) = [(1 + évolution du salaire nominal) ÷ (1 + inflation) − 1] × 100",
+      "termes": [
+        {
+          "symbole": "Évolution du salaire nominal",
+          "sens": "Hausse du salaire en euros",
+          "unite": "%"
+        },
+        {
+          "symbole": "Inflation",
+          "sens": "Hausse du niveau général des prix",
+          "unite": "%"
+        }
+      ],
+      "role": "Mesurer l'évolution du pouvoir d'achat d'un salaire.",
+      "decision": "Négocier les salaires, apprécier l'attractivité des rémunérations.",
+      "quand": "Négociations annuelles, analyse du marché du travail.",
+      "interpretation": "Positive : le pouvoir d'achat progresse ; négative : il recule malgré une hausse en euros.",
+      "exemple": {
+        "contexte": "Salaire nominal +3 % ; inflation 1,8 %.",
+        "variables": {
+          "GN": 3,
+          "INF": 1.8
+        },
+        "etapes": [
+          {
+            "texte": "(1,03 ÷ 1,018 − 1) × 100",
+            "expr": "((1 + GN / 100) / (1 + INF / 100) - 1) * 100",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Soustraire simplement les deux taux (approximation).",
+        "Oublier de convertir les pourcentages en décimaux."
+      ],
+      "entrainement": {
+        "variables": {
+          "GN": {
+            "min": 0,
+            "max": 8,
+            "pas": 0.1,
+            "unite": "%",
+            "libelle": "Hausse du salaire nominal"
+          },
+          "INF": {
+            "min": 0,
+            "max": 6,
+            "pas": 0.1,
+            "unite": "%",
+            "libelle": "Inflation"
+          }
+        },
+        "enonce": "Le salaire nominal augmente de {GN} et les prix de {INF}. Calculez l'évolution du salaire réel.",
+        "etapes": [
+          {
+            "texte": "[(1 + g) ÷ (1 + inflation) − 1] × 100",
+            "expr": "((1 + GN / 100) / (1 + INF / 100) - 1) * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "((1 + GN / 100) / (1 + INF / 100) - 1) * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "INSEE, définitions : salaire réel, pouvoir d'achat, inflation",
+        "La finance pour tous, salaire nominal et salaire réel"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Offre de travail",
+      "definition": "Quantité de travail que les ménages proposent."
+    },
+    {
+      "terme": "Demande de travail",
+      "definition": "Quantité de travail que les entreprises souhaitent employer."
+    },
+    {
+      "terme": "Chômeur au sens du BIT",
+      "definition": "Personne sans emploi, disponible sous deux semaines et en recherche active d'emploi."
+    },
+    {
+      "terme": "Population active",
+      "definition": "Ensemble des actifs occupés et des chômeurs."
+    },
+    {
+      "terme": "Halo autour du chômage",
+      "definition": "Personnes sans emploi qui souhaitent travailler sans remplir tous les critères du BIT."
+    },
+    {
+      "terme": "Chômage structurel",
+      "definition": "Chômage dû à une inadéquation durable entre emplois et compétences ou localisation."
+    },
+    {
+      "terme": "Asymétrie d'information",
+      "definition": "Situation où une partie à un contrat dispose de plus d'informations que l'autre."
+    },
+    {
+      "terme": "Sélection adverse",
+      "definition": "Mauvaise sélection due à l'asymétrie d'information."
+    },
+    {
+      "terme": "Salaire réel",
+      "definition": "Salaire exprimé en pouvoir d'achat, corrigé de l'inflation."
+    },
+    {
+      "terme": "Salaire d'efficience",
+      "definition": "Salaire supérieur au marché versé pour motiver, attirer et fidéliser."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S3.2.2.1",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "INSEE, l'essentiel sur le chômage",
+      "url": "https://www.insee.fr/fr/statistiques/4805248"
+    },
+    {
+      "titre": "INSEE, Informations rapides : chômage au 2e trimestre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9032359"
+    },
+    {
+      "titre": "INSEE, Informations rapides : chômage au 1er trimestre 2026",
+      "url": "https://insee.fr/fr/statistiques/8989990"
+    },
+    {
+      "titre": "INSEE, indicateurs sur le marché du travail (chômage au sens du BIT)",
+      "url": "https://www.insee.fr/fr/metadonnees/source/indicateur/p1668/presentation"
+    },
+    {
+      "titre": "La finance pour tous, le chômage atteint 8,1 % début 2026",
+      "url": "https://www.lafinancepourtous.com/2026/05/13/le-chomage-atteint-81-en-france-debut-2026/"
+    }
+  ]
+}

@@ -1,0 +1,768 @@
+{
+  "id": "A4",
+  "livre": "A",
+  "theme": "Thème 1 – Gérer et animer l'équipe",
+  "numero": 4,
+  "titre": "Les relations contractuelles de travail",
+  "annee": "1re année",
+  "epreuve": "E6 – Management de la production de services (écrit 2 h ou CCF, coef. 3)",
+  "referentiel": [
+    {
+      "code": "S3.2.2.3",
+      "libelle": "Relation contractuelle de travail",
+      "notions": "Contrat de travail : modification, suspension et rupture ; agissements fautifs du personnel et pouvoir disciplinaire ; responsabilité pénale ; conseil de prud'hommes"
+    }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Connaître et faire appliquer les **droits et obligations** des parties au contrat de travail.",
+    "Analyser la **modification**, la **suspension** et la **rupture** du contrat de travail.",
+    "Étudier les conséquences d'un **agissement fautif**, en distinguant salariés et personnel extérieur, et les moyens du **pouvoir disciplinaire**.",
+    "Calculer l'**indemnité légale de licenciement**.",
+    "Présenter la **procédure prud'homale**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Droits et obligations ; modification du contrat",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Obligations réciproques",
+          "entetes": [
+            "Employeur",
+            "Salarié"
+          ],
+          "lignes": [
+            [
+              "Fournir le travail convenu et les moyens de l'exécuter",
+              "Exécuter personnellement le travail selon les consignes"
+            ],
+            [
+              "Payer le salaire (au moins le SMIC et les minima conventionnels)",
+              "Respecter les horaires, le règlement intérieur, les règles d'hygiène et de sécurité"
+            ],
+            [
+              "Assurer la **santé et la sécurité** des salariés (obligation de prévention)",
+              "Loyauté et discrétion (pas de concurrence déloyale)"
+            ],
+            [
+              "Respecter la vie privée et les libertés, ne pas discriminer",
+              "Prendre soin de sa sécurité et de celle des autres"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Modifier le contrat ou changer les conditions de travail ?",
+          "entetes": [
+            "",
+            "Modification d'un élément essentiel du contrat",
+            "Changement des conditions de travail"
+          ],
+          "lignes": [
+            [
+              "Exemples",
+              "**Rémunération**, **qualification**, durée du travail contractuelle, passage de jour à nuit, mutation hors de la zone (sans clause de mobilité)",
+              "Changement d'horaires dans la journée, nouvelles tâches correspondant à la qualification, mutation dans le même secteur géographique"
+            ],
+            [
+              "Accord du salarié",
+              "**Obligatoire** (avenant)",
+              "**Non** : relève du pouvoir de direction"
+            ],
+            [
+              "Si le salarié refuse",
+              "L'employeur renonce ou engage un licenciement (pas pour faute)",
+              "Le refus peut être une **faute**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. La suspension et la rupture du contrat",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "**Suspension** : le contrat continue d'exister mais le travail et (souvent) le salaire s'arrêtent : **maladie**, **accident du travail**, **congé de maternité ou de paternité**, **congés payés**, **grève**, congé parental… Le salarié retrouve son poste à son retour ; il est souvent protégé contre le licenciement (maternité, accident du travail)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les modes de rupture d'un CDI",
+          "entetes": [
+            "Rupture",
+            "À l'initiative de",
+            "Points clés"
+          ],
+          "lignes": [
+            [
+              "**Démission**",
+              "Salarié",
+              "Volonté **claire et non équivoque** ; préavis selon la convention ; pas d'indemnité ; en principe pas d'allocation chômage"
+            ],
+            [
+              "**Licenciement pour motif personnel**",
+              "Employeur",
+              "**Cause réelle et sérieuse** (faute, insuffisance professionnelle, inaptitude…) ; procédure obligatoire"
+            ],
+            [
+              "**Licenciement pour motif économique**",
+              "Employeur",
+              "Difficultés économiques, mutations technologiques, réorganisation, cessation ; obligation de reclassement"
+            ],
+            [
+              "**Rupture conventionnelle**",
+              "Accord des deux",
+              "Convention signée, **15 jours calendaires** de rétractation, **homologation** par l'administration (15 jours ouvrables) ; indemnité au moins égale à l'indemnité légale"
+            ],
+            [
+              "**Départ ou mise à la retraite**",
+              "Salarié / employeur",
+              "Conditions d'âge"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Préavis et indemnité légale de licenciement",
+          "md": "Sauf **faute grave ou lourde** :\n- **préavis légal** : **1 mois** si l'ancienneté est d'au moins 6 mois, **2 mois** à partir de 2 ans (la convention collective peut prévoir mieux) ;\n- **indemnité légale** si l'ancienneté est d'au moins **8 mois** : **1/4 de mois de salaire par année jusqu'à 10 ans**, puis **1/3 de mois par année au-delà** (années incomplètes au prorata)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : indemnité de licenciement d'une gouvernante",
+          "md": "Salaire de référence : 2 400 € brut par mois. Ancienneté : 12 ans et 6 mois. Licenciement pour motif non disciplinaire.",
+          "variables": {
+            "S": 2400,
+            "A": 12.5
+          },
+          "etapes": [
+            {
+              "texte": "10 premières années : 2 400 × 1/4 × 10",
+              "expr": "S / 4 * min(A, 10)",
+              "nom": "P1",
+              "unite": "€"
+            },
+            {
+              "texte": "Au-delà : 2 400 × 1/3 × 2,5",
+              "expr": "S / 3 * max(A - 10, 0)",
+              "nom": "P2",
+              "unite": "€"
+            },
+            {
+              "texte": "Indemnité légale = 6 000 + 2 000",
+              "expr": "P1 + P2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-indemnite-licenciement",
+          "titre": "Calculateur : indemnité légale de licenciement",
+          "valeurs": {
+            "S": 2400,
+            "A": 12.5
+          }
+        },
+        {
+          "type": "attention",
+          "md": "**Rupture conventionnelle en 2026** : la **contribution patronale** sur la part de l'indemnité exonérée de cotisations passe de **30 % à 40 %** pour les ruptures dont le terme est postérieur au 1er janvier 2026 (loi de financement de la Sécurité sociale pour 2026)."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Les agissements fautifs et le pouvoir disciplinaire",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Échelle des fautes et des sanctions",
+          "entetes": [
+            "Faute",
+            "Exemple en CHR",
+            "Conséquences en cas de licenciement"
+          ],
+          "lignes": [
+            [
+              "**Faute légère**",
+              "Retard isolé",
+              "Sanction légère (avertissement)"
+            ],
+            [
+              "**Faute sérieuse** (cause réelle et sérieuse)",
+              "Retards répétés malgré avertissements",
+              "Licenciement avec préavis et indemnités"
+            ],
+            [
+              "**Faute grave**",
+              "Ivresse en service, insultes à un client, vol",
+              "Départ **immédiat**, **sans préavis** ni indemnité de licenciement (congés payés dus)"
+            ],
+            [
+              "**Faute lourde**",
+              "Intention de nuire à l'employeur (sabotage)",
+              "Comme la faute grave ; responsabilité civile du salarié possible"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "La procédure disciplinaire",
+          "entetes": [
+            "Étape",
+            "Règle"
+          ],
+          "lignes": [
+            [
+              "**Délai pour agir**",
+              "**2 mois** à compter du jour où l'employeur a connaissance des faits (prescription)"
+            ],
+            [
+              "Sanction légère (avertissement)",
+              "Notification écrite et motivée, sans entretien obligatoire"
+            ],
+            [
+              "Sanction lourde (mise à pied, mutation, rétrogradation, licenciement)",
+              "**Convocation** à un **entretien préalable** (lettre recommandée ou remise en main propre) ; pour un licenciement, au moins **5 jours ouvrables** avant l'entretien ; le salarié peut se faire **assister**"
+            ],
+            [
+              "Notification de la sanction",
+              "Écrite et motivée, **au moins 2 jours ouvrables** et **au plus 1 mois** après l'entretien"
+            ],
+            [
+              "Interdits",
+              "Sanction **pécuniaire** (amende, retenue sur salaire), double sanction pour les mêmes faits, sanction discriminatoire"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Personnel extérieur",
+          "md": "L'établissement n'a **pas de pouvoir disciplinaire** sur un **intérimaire** ou le salarié d'un **prestataire** : il informe l'**entreprise de travail temporaire** ou le **prestataire**, qui seul peut sanctionner ; il peut demander la fin de la mission ou de la prestation selon le contrat commercial. En cas d'infraction (vol), il peut porter plainte."
+        },
+        {
+          "type": "texte",
+          "md": "**Responsabilité pénale** : l'employeur répond des infractions qu'il commet (travail dissimulé, discrimination, chapitre A3) et de la **sécurité** : en cas d'accident dû au non-respect des règles, sa responsabilité pénale peut être engagée (blessures involontaires). Un salarié qui commet une infraction (vol, violences) en répond lui-même pénalement."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Le conseil de prud'hommes",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Conseil de prud'hommes",
+          "md": "Juridiction **paritaire**, composée pour moitié de conseillers **salariés** et pour moitié de conseillers **employeurs** (désignés sur proposition des organisations syndicales et patronales), qui règle les **litiges individuels** nés du contrat de travail (licenciement contesté, heures supplémentaires impayées, requalification d'un CDD)."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : la procédure prud'homale",
+          "niveaux": [
+            {
+              "libelle": "Saisine",
+              "signe": "1",
+              "explication": "Le salarié (le plus souvent) dépose une requête au greffe du conseil de prud'hommes, dans les délais de prescription (par exemple 12 mois pour contester un licenciement)."
+            },
+            {
+              "libelle": "Bureau de conciliation et d'orientation",
+              "signe": "2",
+              "explication": "Tentative de **conciliation** (accord amiable) ; à défaut, l'affaire est orientée vers le jugement."
+            },
+            {
+              "libelle": "Bureau de jugement",
+              "signe": "3",
+              "explication": "Jugement par deux conseillers salariés et deux conseillers employeurs ; en cas de partage des voix, un juge professionnel départage."
+            },
+            {
+              "libelle": "Voies de recours",
+              "signe": "4",
+              "explication": "**Appel** devant la cour d'appel, puis éventuel **pourvoi en cassation**."
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Le délai de 12 mois pour contester un licenciement et le **barème** des indemnités pour licenciement sans cause réelle et sérieuse (montants minimaux et maximaux selon l'ancienneté, issus des ordonnances de 2017) n'ont pas été vérifiés dans deux sources : à confirmer avec le professeur."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Modification d'un élément essentiel** (salaire, qualification, durée, lieu hors zone) : **accord du salarié** ; **changement des conditions de travail** : pouvoir de direction.",
+    "**Suspension** : maladie, accident du travail, maternité, congés, grève.",
+    "Ruptures : **démission**, **licenciement** (motif personnel ou économique, **cause réelle et sérieuse**), **rupture conventionnelle** (15 jours de rétractation, homologation), retraite.",
+    "**Préavis légal** : 1 mois (ancienneté ≥ 6 mois), 2 mois (≥ 2 ans) ; **indemnité légale** (≥ 8 mois) : **1/4 de mois par an jusqu'à 10 ans, 1/3 au-delà**.",
+    "Rupture conventionnelle 2026 : contribution patronale **40 %** (au lieu de 30 %).",
+    "Discipline : **2 mois** pour agir ; entretien préalable pour les sanctions lourdes ; notification entre **2 jours ouvrables et 1 mois** après ; **pas d'amende**.",
+    "**Faute grave** : départ immédiat, sans préavis ni indemnité de licenciement. **Personnel extérieur** : sanctionné par son propre employeur.",
+    "**Prud'hommes** : juridiction paritaire, conciliation puis jugement, appel."
+  ],
+  "pieges": [
+    {
+      "piege": "Baisser le salaire d'un salarié sans son accord.",
+      "correction": "La rémunération est un **élément essentiel** : il faut un **avenant** signé."
+    },
+    {
+      "piege": "Sanctionner un retard par une retenue sur salaire « à titre d'amende ».",
+      "correction": "Les **sanctions pécuniaires sont interdites** (seul le temps non travaillé peut ne pas être payé)."
+    },
+    {
+      "piege": "Sanctionner un fait connu depuis 3 mois.",
+      "correction": "Délai de **2 mois** à compter de la connaissance des faits."
+    },
+    {
+      "piege": "Verser une indemnité de licenciement en cas de faute grave.",
+      "correction": "Faute grave : **ni préavis ni indemnité légale** de licenciement (mais les congés payés restent dus)."
+    },
+    {
+      "piege": "Calculer toute l'indemnité au 1/3 pour une longue ancienneté.",
+      "correction": "**1/4** pour les **10 premières années**, **1/3** seulement au-delà."
+    },
+    {
+      "piege": "Sanctionner directement un intérimaire.",
+      "correction": "Seule l'**entreprise de travail temporaire** a le pouvoir disciplinaire."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Élément essentiel du contrat : exemples",
+      "verso": "**Rémunération, qualification, durée du travail contractuelle, lieu (hors zone)** : accord du salarié nécessaire."
+    },
+    {
+      "id": "f2",
+      "recto": "Indemnité légale de licenciement",
+      "verso": "Ancienneté ≥ **8 mois** ; **1/4 de mois par an jusqu'à 10 ans, 1/3 au-delà**."
+    },
+    {
+      "id": "f3",
+      "recto": "Préavis légal de licenciement",
+      "verso": "**1 mois** (6 mois à 2 ans d'ancienneté) ; **2 mois** (2 ans et plus)."
+    },
+    {
+      "id": "f4",
+      "recto": "Rupture conventionnelle : délais",
+      "verso": "**15 jours calendaires** de rétractation, **15 jours ouvrables** d'instruction de l'homologation."
+    },
+    {
+      "id": "f5",
+      "recto": "Contribution patronale sur l'indemnité de rupture conventionnelle (2026)",
+      "verso": "**40 %** de la part exonérée (30 % avant 2026)."
+    },
+    {
+      "id": "f6",
+      "recto": "Prescription des faits fautifs",
+      "verso": "**2 mois** à compter de la connaissance des faits par l'employeur."
+    },
+    {
+      "id": "f7",
+      "recto": "Délai de notification d'une sanction après l'entretien",
+      "verso": "**Au moins 2 jours ouvrables**, **au plus 1 mois**."
+    },
+    {
+      "id": "f8",
+      "recto": "Faute grave",
+      "verso": "Rend impossible le maintien dans l'entreprise : départ **immédiat**, **sans préavis ni indemnité** de licenciement."
+    },
+    {
+      "id": "f9",
+      "recto": "Conseil de prud'hommes",
+      "verso": "Juridiction **paritaire** des litiges individuels du travail : **conciliation** puis **jugement**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Salaire de référence 2 000 € ; ancienneté 6 ans. Indemnité légale de licenciement ?",
+      "choix": [
+        "2 000 €",
+        "3 000 €",
+        "4 000 €",
+        "12 000 €"
+      ],
+      "bonne": 1,
+      "explication": "2 000 × 1/4 × 6 = **3 000 €**."
+    },
+    {
+      "id": "q2",
+      "question": "Changer les horaires d'un réceptionniste de 7 h–15 h à 8 h–16 h est :",
+      "choix": [
+        "une modification du contrat",
+        "un changement des conditions de travail",
+        "une sanction",
+        "une rupture"
+      ],
+      "bonne": 1,
+      "explication": "Simple aménagement d'horaires de jour : **pouvoir de direction**."
+    },
+    {
+      "id": "q3",
+      "question": "Un serveur ivre insulte un client. Il s'agit probablement :",
+      "choix": [
+        "d'une faute légère",
+        "d'une faute grave",
+        "d'une insuffisance professionnelle",
+        "d'un motif économique"
+      ],
+      "bonne": 1,
+      "explication": "Rend impossible le maintien immédiat : **faute grave**."
+    },
+    {
+      "id": "q4",
+      "question": "Laquelle de ces sanctions est interdite ?",
+      "choix": [
+        "Avertissement",
+        "Mise à pied disciplinaire",
+        "Amende retenue sur le salaire",
+        "Licenciement"
+      ],
+      "bonne": 2,
+      "explication": "Les **sanctions pécuniaires** sont interdites."
+    },
+    {
+      "id": "q5",
+      "question": "Un intérimaire arrive en retard tous les jours. Qui peut le sanctionner ?",
+      "choix": [
+        "L'hôtel utilisateur",
+        "L'entreprise de travail temporaire",
+        "L'inspecteur du travail",
+        "Le client"
+      ],
+      "bonne": 1,
+      "explication": "Son **employeur** est l'ETT."
+    },
+    {
+      "id": "q6",
+      "question": "Salaire 1 800 € ; ancienneté 14 ans. Indemnité légale ?",
+      "choix": [
+        "6 300 €",
+        "6 900 €",
+        "8 400 €",
+        "4 500 €"
+      ],
+      "bonne": 1,
+      "explication": "1 800 × (10/4 + 4/3) = 4 500 + 2 400 = **6 900 €**."
+    },
+    {
+      "id": "q7",
+      "question": "Après la signature d'une rupture conventionnelle, chaque partie peut se rétracter pendant :",
+      "choix": [
+        "48 heures",
+        "8 jours",
+        "15 jours calendaires",
+        "1 mois"
+      ],
+      "bonne": 2,
+      "explication": "**15 jours calendaires**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "L'indemnité de licenciement de Marc, chef de rang",
+      "contexte": "Marc est licencié pour motif non disciplinaire. Ancienneté : 7 ans et 9 mois. Salaire de référence : 2 260 € brut par mois.",
+      "variables": {
+        "S": 2260,
+        "A": 7.75
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez son indemnité légale de licenciement.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "S / 4 * A",
+          "etapes": [
+            {
+              "texte": "2 260 × 1/4 × 7,75 (ancienneté inférieure à 10 ans)",
+              "expr": "S / 4 * A",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Quelle est la durée de son préavis légal ?",
+          "type": "redaction",
+          "attendus": [
+            "Ancienneté supérieure à 2 ans : préavis légal de 2 mois (sauf convention collective plus favorable).",
+            "S'il est dispensé de préavis par l'employeur, il perçoit une indemnité compensatrice de préavis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Rupture conventionnelle avec une cheffe de partie",
+      "contexte": "Un restaurant et sa cheffe de partie (salaire de référence 2 500 € brut, ancienneté 11 ans) négocient une rupture conventionnelle. L'employeur propose 7 000 €. On suppose que l'indemnité est entièrement exonérée de cotisations sociales.",
+      "variables": {
+        "S": 2500,
+        "A": 11,
+        "PROP": 7000,
+        "IND": 7100
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez l'indemnité légale de licenciement (plancher de l'indemnité de rupture conventionnelle).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "S / 4 * 10 + S / 3 * (A - 10)",
+          "etapes": [
+            {
+              "texte": "2 500 × 1/4 × 10",
+              "expr": "S / 4 * 10",
+              "nom": "P1",
+              "unite": "€"
+            },
+            {
+              "texte": "2 500 × 1/3 × 1",
+              "expr": "S / 3 * (A - 10)",
+              "nom": "P2",
+              "unite": "€"
+            },
+            {
+              "texte": "Total = 6 250 + 833,33",
+              "expr": "P1 + P2",
+              "nom": "IL",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la contribution patronale de 40 % sur une indemnité de 7 100 €.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "IND * 0.4",
+          "etapes": [
+            {
+              "texte": "7 100 × 40 %",
+              "expr": "IND * 0.4",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "La proposition de l'employeur est-elle acceptable ? Rappelez la procédure.",
+          "type": "redaction",
+          "attendus": [
+            "7 000 € est inférieur à l'indemnité légale (7 083,33 €) : la convention ne serait pas homologuée ; il faut au moins ce montant (ou l'indemnité conventionnelle si elle est plus favorable).",
+            "Procédure : un ou plusieurs entretiens, signature de la convention, 15 jours calendaires de rétractation, demande d'homologation en ligne, 15 jours ouvrables d'instruction (silence = homologation).",
+            "Le contrat prend fin à la date prévue, au plus tôt le lendemain de l'homologation ; la salariée peut percevoir l'allocation chômage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : les incidents du week-end à l'Hôtel Bellevue",
+      "contexte": "Samedi 5 avril, Kevin, commis de cuisine en CDI depuis 3 ans, arrive en état d'ivresse et insulte le chef. Dimanche, Sarah, intérimaire en plonge, quitte son poste deux heures avant la fin du service. Le directeur apprend aussi, le 10 avril, que Julie, réceptionniste, a accordé des remises non autorisées à des amis en janvier, ce qu'il savait depuis le 2 février. Il souhaite par ailleurs baisser de 5 % le salaire de toute l'équipe de salle.",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Kevin : qualifiez la faute et décrivez la procédure à suivre.",
+          "type": "redaction",
+          "attendus": [
+            "Ivresse et insultes envers un supérieur : faute grave probable (selon le contexte et les antécédents).",
+            "Mise à pied conservatoire possible immédiatement, puis convocation à un entretien préalable (au moins 5 jours ouvrables avant pour un licenciement), possibilité d'assistance.",
+            "Notification écrite et motivée au moins 2 jours ouvrables et au plus 1 mois après l'entretien ; en cas de faute grave, ni préavis ni indemnité de licenciement.",
+            "Respecter le délai de 2 mois à compter de la connaissance des faits."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Sarah : l'hôtel peut-il la sanctionner ?",
+          "type": "redaction",
+          "attendus": [
+            "Non : intérimaire, son employeur est l'entreprise de travail temporaire, seule titulaire du pouvoir disciplinaire.",
+            "L'hôtel informe l'ETT des faits et peut demander son remplacement selon le contrat de mise à disposition."
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Julie : les faits peuvent-ils encore être sanctionnés ?",
+          "type": "redaction",
+          "attendus": [
+            "Le délai de prescription de 2 mois court à partir du 2 février (connaissance des faits) : il expire le 2 avril.",
+            "Le 10 avril, l'employeur ne peut plus engager de poursuite disciplinaire pour ces seuls faits, sauf si les agissements se sont poursuivis ou si des poursuites pénales ont été engagées."
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "La baisse de salaire est-elle possible ?",
+          "type": "redaction",
+          "attendus": [
+            "La rémunération est un élément essentiel du contrat : la baisse suppose l'accord écrit de chaque salarié (avenant).",
+            "Les salaires ne peuvent pas descendre sous le SMIC ni sous les minima de la convention HCR.",
+            "En cas de difficultés économiques, d'autres voies existent (accord de performance collective, procédure de modification pour motif économique), à étudier avec un conseil."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-indemnite-licenciement",
+      "nom": "Indemnité légale de licenciement",
+      "expression": "Indemnité = S × 1/4 × min(A ; 10) + S × 1/3 × (A − 10) si A > 10",
+      "termes": [
+        {
+          "symbole": "S",
+          "sens": "Salaire de référence mensuel brut (moyenne la plus favorable des 12 ou 3 derniers mois)",
+          "unite": "€"
+        },
+        {
+          "symbole": "A",
+          "sens": "Ancienneté en années (mois convertis en fraction d'année), au moins 8 mois",
+          "unite": "années"
+        }
+      ],
+      "role": "Calculer le minimum légal dû au salarié licencié (hors faute grave ou lourde) et le plancher de l'indemnité de rupture conventionnelle.",
+      "decision": "Chiffrer le coût d'une rupture ; vérifier une proposition de rupture conventionnelle.",
+      "quand": "Licenciement pour motif personnel non fautif grave, licenciement économique, rupture conventionnelle.",
+      "interpretation": "C'est un minimum : la convention collective ou le contrat peuvent prévoir plus.",
+      "exemple": {
+        "contexte": "S = 2 400 € ; A = 12,5 ans.",
+        "variables": {
+          "S": 2400,
+          "A": 12.5
+        },
+        "etapes": [
+          {
+            "texte": "2 400 × 1/4 × 10 + 2 400 × 1/3 × 2,5",
+            "expr": "S / 4 * min(A, 10) + S / 3 * max(A - 10, 0)",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Appliquer 1/3 dès la première année.",
+        "Oublier les mois d'ancienneté incomplets."
+      ],
+      "entrainement": {
+        "variables": {
+          "S": {
+            "min": 1800,
+            "max": 4500,
+            "pas": 10,
+            "unite": "€",
+            "libelle": "Salaire de référence"
+          },
+          "A": {
+            "min": 1,
+            "max": 25,
+            "pas": 0.25,
+            "libelle": "Ancienneté (années)"
+          }
+        },
+        "enonce": "Un salarié licencié pour motif non disciplinaire a {A} ans d'ancienneté et un salaire de référence de {S}. Calculez l'indemnité légale de licenciement.",
+        "etapes": [
+          {
+            "texte": "Part jusqu'à 10 ans : S × 1/4 × min(A ; 10)",
+            "expr": "S / 4 * min(A, 10)",
+            "nom": "P1",
+            "unite": "€"
+          },
+          {
+            "texte": "Part au-delà de 10 ans : S × 1/3 × (A − 10)",
+            "expr": "S / 3 * max(A - 10, 0)",
+            "nom": "P2",
+            "unite": "€"
+          },
+          {
+            "texte": "Total",
+            "expr": "P1 + P2",
+            "unite": "€"
+          }
+        ],
+        "reponse": "S / 4 * min(A, 10) + S / 3 * max(A - 10, 0)",
+        "unite": "€"
+      },
+      "sources": [
+        "Lefebvre Dalloz, indemnités de rupture conventionnelle (plancher égal à l'indemnité légale : 1/4 puis 1/3)",
+        "Simulateurs et guides 2026 (moicombien.fr, Swim Legal) : barème légal et seuil de 8 mois"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Élément essentiel du contrat",
+      "definition": "Élément (salaire, qualification, durée, lieu) qui ne peut être modifié sans l'accord du salarié."
+    },
+    {
+      "terme": "Suspension du contrat",
+      "definition": "Interruption temporaire de l'exécution du contrat (maladie, congés, grève…), sans rupture."
+    },
+    {
+      "terme": "Cause réelle et sérieuse",
+      "definition": "Motif exact, objectif et suffisamment important exigé pour licencier."
+    },
+    {
+      "terme": "Rupture conventionnelle",
+      "definition": "Rupture d'un CDI d'un commun accord, homologuée par l'administration."
+    },
+    {
+      "terme": "Préavis",
+      "definition": "Période entre la notification de la rupture et la fin effective du contrat."
+    },
+    {
+      "terme": "Faute grave",
+      "definition": "Faute qui rend impossible le maintien du salarié dans l'entreprise, même pendant le préavis."
+    },
+    {
+      "terme": "Mise à pied conservatoire",
+      "definition": "Écartement immédiat d'un salarié dans l'attente d'une décision disciplinaire."
+    },
+    {
+      "terme": "Entretien préalable",
+      "definition": "Entretien obligatoire avant une sanction lourde ou un licenciement, où le salarié s'explique."
+    },
+    {
+      "terme": "Conseil de prud'hommes",
+      "definition": "Juridiction paritaire compétente pour les litiges individuels du travail."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S3.2.2.3",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Justice.fr, sanctions disciplinaires dans le secteur privé",
+      "url": "https://www.justice.fr/fiche/sanctions-disciplinaires-salarie-secteur-prive"
+    },
+    {
+      "titre": "Légisocial, prescription disciplinaire : deux mois pour sanctionner",
+      "url": "https://www.legisocial.fr/actualites-sociales/8253-prescription-disciplinaire-employeur-ne-dispose-mois-sanctionner-faute.html"
+    },
+    {
+      "titre": "Code du travail numérique, modèle de convocation à l'entretien préalable (5 jours ouvrables)",
+      "url": "https://code.travail.gouv.fr/modeles-de-courriers/convocation-a-un-entretien-prealable-au-licenciement-pour-motif-personnel"
+    },
+    {
+      "titre": "DREETS Normandie, computation des délais de la rupture conventionnelle",
+      "url": "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/notice_computation_des_delais_rupture_conventionnelle_sept_2019.pdf"
+    },
+    {
+      "titre": "Lefebvre Dalloz, la contribution sur les indemnités de rupture conventionnelle augmente (LFSS 2026)",
+      "url": "https://open.lefebvre-dalloz.fr/actualites/droit-social/contribution-indemnites-rupture-conventionnelle-mise-retraite-augmente_f4ff64bf7-e749-4c04-82a2-40a524b0bb96"
+    },
+    {
+      "titre": "Éditions Tissot, contribution patronale de 30 % à 40 %",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/indemnites-de-ruptures-conventionnelles-et-de-mise-a-la-retraite-la-contribution-patronale-devrait-passer-de-30-a-40"
+    },
+    {
+      "titre": "Lefebvre Dalloz, indemnités de rupture conventionnelle",
+      "url": "https://open.lefebvre-dalloz.fr/droit-social/rupture-contrat-travail/indemnites-rupture-conventionnelle_t7634"
+    }
+  ]
+}

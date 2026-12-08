@@ -1,0 +1,654 @@
+{
+  "id": "B8",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 8,
+  "titre": "L'entreprise en difficulté",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.2.2",
+      "libelle": "L'entreprise en difficulté",
+      "notions": "Prévention des difficultés ; résolution des difficultés"
+    }
+  ],
+  "dureeEstimee": "2 h de travail",
+  "objectifs": [
+    "Repérer les **signaux** de difficulté d'un établissement.",
+    "Identifier les mesures de **prévention** (procédures amiables) et les procédures de **traitement** (sauvegarde, redressement, liquidation).",
+    "Savoir reconnaître la **cessation des paiements**.",
+    "Apprécier l'**opportunité** et les **risques** de la reprise d'une entreprise en redressement ou en liquidation judiciaire."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Repérer les difficultés",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Les signaux d'alerte dans un hôtel ou un restaurant",
+          "entetes": [
+            "Domaine",
+            "Signaux"
+          ],
+          "lignes": [
+            [
+              "Activité",
+              "Baisse du nombre de couverts ou du taux d'occupation, du ticket moyen, des avis clients"
+            ],
+            [
+              "Rentabilité",
+              "Ratio matières ou ratio de personnel qui dérive, RBE en baisse ou négatif (chapitres A12, A14)"
+            ],
+            [
+              "Trésorerie",
+              "Découvert permanent, retards de paiement des fournisseurs, de l'Urssaf ou des impôts"
+            ],
+            [
+              "Structure",
+              "Capitaux propres négatifs, endettement excessif, capacité de remboursement dégradée"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Cessation des paiements",
+          "md": "Situation d'une entreprise qui est **dans l'impossibilité de faire face à son passif exigible avec son actif disponible** :\n- **actif disponible** : liquidités et actifs transformables immédiatement en argent ;\n- **passif exigible** : dettes échues dont les créanciers peuvent exiger le paiement immédiat.\nElle doit être **déclarée** au greffe du tribunal compétent (tribunal de commerce ou des activités économiques pour un commerçant ou une société commerciale)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : le restaurant « Le Galion » est-il en cessation des paiements ?",
+          "md": "Banque et caisse : 6 500 € ; créances clients encaissables immédiatement : 1 200 €. Dettes échues : fournisseurs 14 800 €, Urssaf 7 300 €, loyer 3 600 €.",
+          "variables": {
+            "BQ": 6500,
+            "CL": 1200,
+            "F": 14800,
+            "U": 7300,
+            "L": 3600
+          },
+          "etapes": [
+            {
+              "texte": "Actif disponible = 6 500 + 1 200",
+              "expr": "BQ + CL",
+              "nom": "AD",
+              "unite": "€"
+            },
+            {
+              "texte": "Passif exigible = 14 800 + 7 300 + 3 600",
+              "expr": "F + U + L",
+              "nom": "PE",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart = 7 700 − 25 700",
+              "expr": "AD - PE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-cessation",
+          "titre": "Calculateur : test de cessation des paiements",
+          "valeurs": {
+            "AD": 7700,
+            "PE": 25700
+          }
+        },
+        {
+          "type": "averifier",
+          "md": "Le **délai** légal pour déclarer la cessation des paiements (souvent cité : 45 jours) n'a pas été confirmé dans les deux sources officielles consultées : vérifiez-le avec le professeur ou sur Légifrance (Code de commerce)."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Prévenir : les procédures amiables",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Les procédures préventives (Bpifrance Création, février 2026)",
+          "entetes": [
+            "Procédure",
+            "Principe",
+            "Durée",
+            "Confidentialité"
+          ],
+          "lignes": [
+            [
+              "**Entretien avec le président du tribunal**",
+              "Le président peut convoquer le dirigeant (ou celui-ci le demande) pour faire le point",
+              "—",
+              "Oui"
+            ],
+            [
+              "**Mandat ad hoc**",
+              "Un mandataire désigné par le tribunal, à la demande du dirigeant, aide à négocier avec les principaux créanciers",
+              "Aucune durée fixée",
+              "Oui"
+            ],
+            [
+              "**Conciliation**",
+              "Un conciliateur recherche un accord avec les créanciers ; l'accord peut être constaté ou homologué par le tribunal",
+              "**5 mois** maximum",
+              "Oui, sauf si l'accord est **homologué**"
+            ]
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "Ces procédures sont **à l'initiative du dirigeant**, **amiables** et **confidentielles** : clients et fournisseurs ne sont pas informés, ce qui préserve l'image de l'établissement. Elles sont possibles **avant** la cessation des paiements. Plus on agit **tôt**, plus les chances de redressement sont fortes."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Traiter : les procédures collectives",
+      "blocs": [
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : de la difficulté à la liquidation",
+          "niveaux": [
+            {
+              "libelle": "Sauvegarde",
+              "signe": "1",
+              "explication": "Demandée par le **dirigeant** d'une entreprise **pas encore en cessation des paiements** mais qui ne peut surmonter ses difficultés. Période d'observation de **6 mois renouvelable une fois** (12 mois maximum), puis **plan de sauvegarde** (10 ans maximum). Les poursuites des créanciers sont suspendues."
+            },
+            {
+              "libelle": "Redressement judiciaire",
+              "signe": "2",
+              "explication": "Entreprise **en cessation des paiements**, dont le redressement reste possible. Ouverte à la demande du dirigeant, d'un créancier (par exemple l'Urssaf) ou du ministère public. Période d'observation jusqu'à **18 mois**. Issues : **plan de redressement** (10 ans maximum), **plan de cession** à un repreneur, ou liquidation."
+            },
+            {
+              "libelle": "Liquidation judiciaire",
+              "signe": "3",
+              "explication": "Cessation des paiements **et** redressement **manifestement impossible**. L'activité s'arrête (sauf maintien autorisé pour 6 mois maximum) ; le **liquidateur** remplace le dirigeant, vend les actifs (éventuellement l'entreprise entière à un repreneur), licencie et paie les créanciers dans l'ordre légal."
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "Depuis le **1er janvier 2025**, des **tribunaux des activités économiques** (TAE) remplacent, à titre expérimental dans certains territoires, les tribunaux de commerce pour ces procédures."
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : quelle procédure ?",
+          "categories": [
+            "Mandat ad hoc ou conciliation",
+            "Sauvegarde",
+            "Redressement judiciaire",
+            "Liquidation judiciaire"
+          ],
+          "elements": [
+            {
+              "texte": "Un hôtel paie encore ses dettes mais prévoit de ne plus pouvoir le faire après des travaux imprévus ; le dirigeant veut négocier discrètement avec sa banque.",
+              "bonne": 0,
+              "explication": "Procédure amiable, confidentielle, sans cessation des paiements."
+            },
+            {
+              "texte": "Un restaurant non encore en cessation des paiements demande la protection du tribunal pour réorganiser ses dettes.",
+              "bonne": 1,
+              "explication": "Sauvegarde : demandée avant la cessation des paiements."
+            },
+            {
+              "texte": "Une brasserie ne peut plus payer l'Urssaf, mais son activité reste rentable si l'on étale les dettes.",
+              "bonne": 2,
+              "explication": "Cessation des paiements, redressement possible."
+            },
+            {
+              "texte": "Un bar fermé depuis des mois, sans chiffre d'affaires et lourdement endetté.",
+              "bonne": 3,
+              "explication": "Redressement manifestement impossible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Reprendre une entreprise en difficulté",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Pendant un **redressement** ou une **liquidation**, un tiers peut déposer une **offre de reprise** auprès de l'administrateur ou du liquidateur. C'est le **tribunal** qui choisit l'offre (« reprise à la barre »), en privilégiant le **maintien de l'emploi**, le **paiement des créanciers** et le **sérieux** du projet."
+        },
+        {
+          "type": "tableau",
+          "titre": "Opportunités et risques de la reprise « à la barre »",
+          "entetes": [
+            "Opportunités",
+            "Risques"
+          ],
+          "lignes": [
+            [
+              "**Prix souvent faible**",
+              "Délais très courts pour étudier le dossier : audit limité"
+            ],
+            [
+              "Le repreneur choisit son **périmètre** (actifs, contrats repris) et **ne reprend pas les dettes** antérieures",
+              "Les **contrats de travail** attachés à l'activité reprise sont transférés ; l'offre doit préciser les emplois maintenus"
+            ],
+            [
+              "Clientèle, emplacement, matériel et licence existants",
+              "Image dégradée, clientèle perdue, équipe démotivée"
+            ],
+            [
+              "Soutien possible des collectivités pour sauver l'activité",
+              "Causes des difficultés à corriger (concept, emplacement, gestion), besoin de trésorerie de relance"
+            ]
+          ]
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi un repreneur doit-il comprendre les causes de la défaillance avant de faire une offre ?",
+          "reponse": "Si les difficultés viennent d'un **mauvais emplacement** ou d'un **concept dépassé**, un prix bas ne suffira pas : le repreneur risque la même issue. Si elles viennent d'une **mauvaise gestion** (coûts mal maîtrisés, sous-tarification), un bon gestionnaire peut redresser l'affaire. L'offre doit inclure un **plan de relance** chiffré."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Cessation des paiements** : **actif disponible < passif exigible** ; elle doit être déclarée au tribunal.",
+    "**Prévention** (amiable, confidentielle, avant la cessation des paiements) : **mandat ad hoc** (sans durée fixée), **conciliation** (5 mois maximum).",
+    "**Sauvegarde** : avant la cessation des paiements, à la demande du dirigeant ; observation 12 mois maximum ; plan 10 ans maximum.",
+    "**Redressement judiciaire** : cessation des paiements, redressement possible ; observation jusqu'à 18 mois ; plan de redressement ou **plan de cession**.",
+    "**Liquidation judiciaire** : redressement manifestement impossible ; le **liquidateur** vend les actifs et paie les créanciers.",
+    "**Reprise à la barre** : prix faible, pas de reprise des dettes antérieures, mais délais courts, emplois transférés et causes de défaillance à corriger."
+  ],
+  "pieges": [
+    {
+      "piege": "Dire qu'une entreprise en cessation des paiements peut demander la sauvegarde.",
+      "correction": "La sauvegarde suppose de **ne pas être** en cessation des paiements ; sinon, redressement ou liquidation."
+    },
+    {
+      "piege": "Confondre pertes et cessation des paiements.",
+      "correction": "Une entreprise peut perdre de l'argent et payer encore ses dettes ; la cessation des paiements est un **problème de trésorerie** immédiat."
+    },
+    {
+      "piege": "Croire que le repreneur à la barre reprend toutes les dettes.",
+      "correction": "Il ne reprend **pas** les dettes antérieures ; il paie un prix fixé par le tribunal."
+    },
+    {
+      "piege": "Attendre le dernier moment pour agir.",
+      "correction": "Les procédures **amiables** et la **sauvegarde** sont d'autant plus efficaces qu'elles sont engagées tôt."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Cessation des paiements",
+      "verso": "Impossibilité de faire face au **passif exigible** avec l'**actif disponible**."
+    },
+    {
+      "id": "f2",
+      "recto": "Deux procédures amiables et confidentielles",
+      "verso": "**Mandat ad hoc** et **conciliation** (5 mois maximum)."
+    },
+    {
+      "id": "f3",
+      "recto": "Condition de la sauvegarde",
+      "verso": "**Ne pas être en cessation des paiements** ; demande du dirigeant."
+    },
+    {
+      "id": "f4",
+      "recto": "Redressement judiciaire : issues",
+      "verso": "**Plan de redressement** (10 ans maximum), **plan de cession**, ou liquidation."
+    },
+    {
+      "id": "f5",
+      "recto": "Liquidation judiciaire : condition",
+      "verso": "Cessation des paiements **et** redressement **manifestement impossible**."
+    },
+    {
+      "id": "f6",
+      "recto": "Reprise à la barre : deux avantages",
+      "verso": "**Prix faible**, **pas de reprise des dettes** antérieures (périmètre choisi)."
+    },
+    {
+      "id": "f7",
+      "recto": "Reprise à la barre : deux risques",
+      "verso": "**Délais courts** (audit limité), **causes** de la défaillance à corriger (et emplois transférés)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Actif disponible 12 000 € ; passif exigible 9 000 €. L'entreprise est-elle en cessation des paiements ?",
+      "choix": [
+        "Oui",
+        "Non",
+        "Seulement si elle est en perte",
+        "On ne peut pas savoir"
+      ],
+      "bonne": 1,
+      "explication": "12 000 ≥ 9 000 : elle peut payer ses dettes exigibles."
+    },
+    {
+      "id": "q2",
+      "question": "La conciliation dure au maximum :",
+      "choix": [
+        "1 mois",
+        "5 mois",
+        "18 mois",
+        "10 ans"
+      ],
+      "bonne": 1,
+      "explication": "**5 mois**."
+    },
+    {
+      "id": "q3",
+      "question": "La sauvegarde est ouverte :",
+      "choix": [
+        "à la demande d'un créancier",
+        "à la demande du dirigeant d'une entreprise pas en cessation des paiements",
+        "à toute entreprise en cessation des paiements",
+        "uniquement aux entreprises individuelles"
+      ],
+      "bonne": 1,
+      "explication": "Initiative du **dirigeant**, **avant** la cessation des paiements."
+    },
+    {
+      "id": "q4",
+      "question": "En liquidation judiciaire, qui dirige l'entreprise ?",
+      "choix": [
+        "Le dirigeant",
+        "Le liquidateur",
+        "Le maire",
+        "Les salariés"
+      ],
+      "bonne": 1,
+      "explication": "Le **liquidateur** remplace le dirigeant."
+    },
+    {
+      "id": "q5",
+      "question": "Un repreneur à la barre du tribunal :",
+      "choix": [
+        "reprend toutes les dettes",
+        "ne reprend pas les dettes antérieures",
+        "doit licencier tous les salariés",
+        "achète au prix fixé par le cédant"
+      ],
+      "bonne": 1,
+      "explication": "Il paie un prix et reprend un **périmètre** choisi."
+    },
+    {
+      "id": "q6",
+      "question": "Les procédures amiables sont :",
+      "choix": [
+        "publiques",
+        "confidentielles",
+        "réservées aux grandes entreprises",
+        "imposées par l'Urssaf"
+      ],
+      "bonne": 1,
+      "explication": "**Confidentielles** (sauf homologation de l'accord de conciliation)."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "La situation de l'Hôtel du Canal",
+      "contexte": "Au 30 novembre, l'Hôtel du Canal dispose de 9 400 € en banque et de 2 100 € de créances encaissables immédiatement. Ses dettes échues : fournisseurs 11 600 €, Urssaf 6 900 €, TVA 4 200 €.",
+      "variables": {
+        "BQ": 9400,
+        "CL": 2100,
+        "F": 11600,
+        "U": 6900,
+        "T": 4200
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez l'actif disponible.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "BQ + CL",
+          "etapes": [
+            {
+              "texte": "9 400 + 2 100",
+              "expr": "BQ + CL",
+              "nom": "AD",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le passif exigible.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "F + U + T",
+          "etapes": [
+            {
+              "texte": "11 600 + 6 900 + 4 200",
+              "expr": "F + U + T",
+              "nom": "PE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'écart et concluez.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "BQ + CL - (F + U + T)",
+          "etapes": [
+            {
+              "texte": "11 500 − 22 700",
+              "expr": "AD - PE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Que doit faire le dirigeant ?",
+          "type": "redaction",
+          "attendus": [
+            "L'actif disponible (11 500 €) ne couvre pas le passif exigible (22 700 €) : l'hôtel est en cessation des paiements, sauf accord de délai des créanciers.",
+            "Il doit déclarer la cessation des paiements au greffe dans le délai légal : redressement judiciaire si l'activité peut être redressée.",
+            "Il peut aussi d'abord négocier des échéanciers (Urssaf, impôts, fournisseurs) : une dette dont le paiement est reporté n'est plus exigible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Choisir la bonne procédure",
+      "contexte": "Trois établissements : (A) un restaurant rentable qui a perdu un gros client et anticipe des difficultés de paiement dans 3 mois ; (B) un hôtel qui ne paie plus ses fournisseurs depuis 2 mois mais dont le taux d'occupation remonte ; (C) un bar fermé, sans activité, endetté de 180 000 €.",
+      "variables": {
+        "DETTE": 180000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Proposez une procédure pour chaque établissement et justifiez.",
+          "type": "redaction",
+          "attendus": [
+            "A : pas de cessation des paiements, difficultés prévisibles : mandat ad hoc ou conciliation (confidentiels) pour négocier avec la banque et les créanciers ; sinon sauvegarde.",
+            "B : cessation des paiements mais redressement possible (activité qui repart) : redressement judiciaire, avec un plan de redressement ou une cession.",
+            "C : redressement manifestement impossible : liquidation judiciaire ; le liquidateur vend les actifs (licence, matériel)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : reprendre « La Belle Époque » en redressement judiciaire",
+      "contexte": "La brasserie La Belle Époque (12 salariés, 90 places, bel emplacement) est en redressement judiciaire. L'ancien dirigeant avait un ratio de personnel de 52 % du CA et un ratio matières de 38 %. Le tribunal attend des offres sous 3 semaines. Théo, directeur de restaurant expérimenté, envisage de déposer une offre.",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Présentez les opportunités et les risques de cette reprise pour Théo.",
+          "type": "redaction",
+          "attendus": [
+            "Opportunités : prix de reprise faible fixé par le tribunal ; pas de reprise des dettes antérieures ; bel emplacement, clientèle et matériel existants ; licence.",
+            "Risques : délai de 3 semaines, audit limité ; contrats de travail des emplois maintenus transférés ; image dégradée ; trésorerie de relance à financer.",
+            "Les ratios (personnel 52 %, matières 38 %, soit 90 % du CA) montrent une gestion défaillante plutôt qu'un mauvais emplacement : un professionnel peut améliorer la marge (carte, achats, organisation du travail)."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Que doit contenir l'offre de Théo ?",
+          "type": "redaction",
+          "attendus": [
+            "Le périmètre repris (fonds, matériel, licence, contrats utiles comme le bail) et le prix proposé.",
+            "Le nombre d'emplois maintenus, critère important pour le tribunal.",
+            "Un plan de relance chiffré (prévisionnel, financement, objectifs de ratios) et les garanties de financement.",
+            "Les éventuelles conditions suspensives, limitées dans le temps."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-cessation",
+      "nom": "Test de cessation des paiements",
+      "expression": "Écart = Actif disponible − Passif exigible ; si l'écart est négatif, l'entreprise est en cessation des paiements",
+      "termes": [
+        {
+          "symbole": "Actif disponible",
+          "sens": "Liquidités et actifs transformables immédiatement en argent",
+          "unite": "€"
+        },
+        {
+          "symbole": "Passif exigible",
+          "sens": "Dettes échues dont le paiement peut être exigé immédiatement",
+          "unite": "€"
+        }
+      ],
+      "role": "Savoir si l'entreprise peut encore payer ses dettes exigibles.",
+      "decision": "Négocier des délais, engager une procédure amiable ou déclarer la cessation des paiements.",
+      "quand": "Dès que la trésorerie se tend ; à suivre avec le budget de trésorerie (chapitre B13).",
+      "interpretation": "Un écart négatif oblige à agir vite ; obtenir un échéancier rend une dette non exigible et peut éviter la cessation des paiements.",
+      "exemple": {
+        "contexte": "Actif disponible 7 700 € ; passif exigible 25 700 €.",
+        "variables": {
+          "AD": 7700,
+          "PE": 25700
+        },
+        "etapes": [
+          {
+            "texte": "7 700 − 25 700",
+            "expr": "AD - PE",
+            "unite": "€"
+          }
+        ],
+        "conclusions": []
+      },
+      "pieges": [
+        "Compter dans l'actif disponible des stocks ou du matériel, qui ne sont pas immédiatement disponibles.",
+        "Compter dans le passif exigible des dettes non encore échues (emprunt à rembourser plus tard)."
+      ],
+      "entrainement": {
+        "variables": {
+          "AD": {
+            "min": 1000,
+            "max": 60000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Actif disponible"
+          },
+          "PE": {
+            "min": 1000,
+            "max": 60000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Passif exigible"
+          }
+        },
+        "enonce": "Un restaurant dispose d'un actif disponible de {AD} et d'un passif exigible de {PE}. Calculez l'écart entre les deux.",
+        "etapes": [
+          {
+            "texte": "Écart = actif disponible − passif exigible",
+            "expr": "AD - PE",
+            "nom": "E",
+            "unite": "€"
+          }
+        ],
+        "conclusions": [
+          {
+            "si": "E < 0",
+            "texte": "Écart négatif : le restaurant est en cessation des paiements (sauf accord de délai des créanciers)."
+          },
+          {
+            "si": "E >= 0",
+            "texte": "Écart positif ou nul : le restaurant peut faire face à ses dettes exigibles."
+          }
+        ],
+        "reponse": "AD - PE",
+        "unite": "€"
+      },
+      "sources": [
+        "Bpifrance Création, panorama des procédures de traitement des difficultés (février 2026)",
+        "Justice.fr, redressement judiciaire d'une société (cessation des paiements)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Cessation des paiements",
+      "definition": "Impossibilité de faire face au passif exigible avec l'actif disponible."
+    },
+    {
+      "terme": "Mandat ad hoc",
+      "definition": "Procédure amiable et confidentielle : un mandataire aide le dirigeant à négocier avec ses créanciers."
+    },
+    {
+      "terme": "Conciliation",
+      "definition": "Procédure amiable de 5 mois maximum visant un accord avec les créanciers, éventuellement homologué."
+    },
+    {
+      "terme": "Sauvegarde",
+      "definition": "Procédure collective ouverte à la demande du dirigeant d'une entreprise non encore en cessation des paiements."
+    },
+    {
+      "terme": "Redressement judiciaire",
+      "definition": "Procédure collective d'une entreprise en cessation des paiements dont le redressement est possible."
+    },
+    {
+      "terme": "Liquidation judiciaire",
+      "definition": "Procédure qui met fin à l'activité et vend les actifs pour payer les créanciers."
+    },
+    {
+      "terme": "Plan de cession",
+      "definition": "Vente de tout ou partie de l'entreprise à un repreneur, décidée par le tribunal."
+    },
+    {
+      "terme": "Période d'observation",
+      "definition": "Phase pendant laquelle l'entreprise continue son activité sous surveillance avant le choix d'une solution."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.2.2",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, panorama des procédures de traitement et de prévention (février 2026)",
+      "url": "https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/prevention-difficultes/panorama-procedures-traitement"
+    },
+    {
+      "titre": "Service-public, procédure de sauvegarde d'une société (vérifiée le 1er janvier 2025)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22327"
+    },
+    {
+      "titre": "Justice.fr, redressement judiciaire d'une société",
+      "url": "https://www.justice.fr/fiche/redressement-judiciaire-societe"
+    },
+    {
+      "titre": "CMS, la reprise en plan de cession et le sort des salariés",
+      "url": "https://cms.law/fr/fra/legal-updates/la-reprise-en-plan-de-cession-une-modalite-particuliere-d-acquisition-d-entreprise-quel-sort-pour-les-salaries-de-la-cible"
+    },
+    {
+      "titre": "Greffe du tribunal de commerce de Paris, notice aux candidats à la reprise",
+      "url": "https://greffe-tc-paris.fr/procedure_download/notice_info_candidats_reprise_entreprise_rj"
+    }
+  ]
+}

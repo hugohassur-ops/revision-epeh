@@ -1,0 +1,1471 @@
+{
+  "id": "A13",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 13,
+  "titre": "Le cycle d'investissement",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    {
+      "code": "S4.2.2.2",
+      "libelle": "Analyse de la performance globale (partie investissement)",
+      "notions": "Cycle d'investissement, immobilisation, amortissement, financement"
+    }
+  ],
+  "dureeEstimee": "3 h 30 de travail",
+  "objectifs": [
+    "Distinguer une **charge** d'une **immobilisation** et classer les immobilisations (incorporelles, corporelles, financières).",
+    "Établir un **plan d'amortissement** linéaire avec **prorata temporis**, et un amortissement par **unités d'œuvre**.",
+    "Appliquer l'**approche par composants** à un bâtiment ou un équipement hôtelier.",
+    "Constater une **dépréciation** et traiter la **cession** d'une immobilisation (valeur nette comptable, plus ou moins-value).",
+    "Montrer l'impact du cycle d'investissement sur le **bilan**, le **compte de résultat** et la **trésorerie**.",
+    "Identifier les **moyens de financement** des investissements."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Charge ou immobilisation ?",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Immobilisation corporelle (plan comptable général)",
+          "md": "Un **actif** est un élément identifiable du patrimoine, que l'entité **contrôle** et dont elle attend des **avantages économiques futurs**. Une **immobilisation corporelle** est un actif physique utilisé pour produire des biens ou des services (ou loué, ou utilisé pour la gestion) et dont on attend une **utilisation au-delà de l'exercice en cours**.\n➜ Une dépense qui sert **plusieurs années** s'**immobilise** (elle va au bilan et s'amortit) ; une dépense **consommée dans l'année** est une **charge**."
+        },
+        {
+          "type": "texte",
+          "md": "**Tolérance fiscale** : le matériel de bureau, le mobilier et les logiciels dont le prix unitaire **n'excède pas 500 € HT** peuvent être passés directement en charges. Elle **ne s'applique pas** à l'équipement initial complet d'un restaurant ou d'un hôtel, ni aux biens qui constituent l'objet même de l'activité."
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : charge ou immobilisation ?",
+          "categories": [
+            "Charge",
+            "Immobilisation"
+          ],
+          "elements": [
+            {
+              "texte": "Achat d'un four mixte à 14 500 € HT",
+              "bonne": 1,
+              "explication": "Équipement utilisé plusieurs années : immobilisation (matériel)."
+            },
+            {
+              "texte": "Remplacement d'une ampoule et réparation d'un robinet",
+              "bonne": 0,
+              "explication": "Entretien courant qui ne prolonge pas la durée de vie : charge."
+            },
+            {
+              "texte": "Rénovation complète des 20 salles de bains de l'hôtel",
+              "bonne": 1,
+              "explication": "Travaux durables qui améliorent l'actif : immobilisation (agencements)."
+            },
+            {
+              "texte": "Achat d'une imprimante de bureau à 180 € HT",
+              "bonne": 0,
+              "explication": "Matériel de bureau ≤ 500 € HT : peut être passé en charge (tolérance fiscale)."
+            },
+            {
+              "texte": "Licence pluriannuelle du logiciel de gestion hôtelière à 6 000 € HT",
+              "bonne": 1,
+              "explication": "Immobilisation incorporelle utilisée plusieurs exercices."
+            },
+            {
+              "texte": "Abonnement mensuel au service de réservation en ligne",
+              "bonne": 0,
+              "explication": "Prestation consommée chaque mois : charge."
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Les trois familles d'immobilisations (classe 2 du plan comptable)",
+          "entetes": [
+            "Famille",
+            "Exemples en hôtellerie-restauration",
+            "Amortissable ?"
+          ],
+          "lignes": [
+            [
+              "**Incorporelles**",
+              "Fonds commercial, droit au bail, logiciels, marque",
+              "Logiciels : oui ; fonds commercial : en général non (test de dépréciation)"
+            ],
+            [
+              "**Corporelles**",
+              "Terrains, constructions, agencements et aménagements, matériel de cuisine, mobilier, matériel informatique, véhicules",
+              "Oui, **sauf les terrains**"
+            ],
+            [
+              "**Financières**",
+              "Dépôts et cautionnements versés (dépôt de garantie du bail), titres de participation",
+              "Non (dépréciation possible)"
+            ]
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Le référentiel parle de classement selon le « plan comptable hôtelier ». Je n'ai pas trouvé de version officielle en vigueur de ce plan professionnel : le tableau suit le plan comptable général. Vérifiez la présentation de votre cours."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. L'amortissement",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Amortissement",
+          "md": "**Répartition systématique** du montant amortissable d'un actif sur sa durée d'utilisation, selon le **rythme de consommation** de ses avantages économiques.\n- **Montant amortissable = valeur brute − valeur résiduelle** (la valeur résiduelle n'est retenue que si elle est significative et mesurable).\n- **Mode linéaire** : annuités constantes ; c'est le mode retenu **à défaut de mode mieux adapté**.\n- **Mode par unités d'œuvre** : l'amortissement suit l'utilisation (kilomètres, heures de fonctionnement, cycles).\n- L'amortissement commence à la **date de mise en service** ; la première annuité est calculée **au prorata du temps** (prorata temporis)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : plan d'amortissement d'une cellule de refroidissement rapide",
+          "md": "Valeur d'acquisition HT : 48 000 €. Mise en service le 1er avril N. Durée d'utilisation : 5 ans. Mode linéaire, pas de valeur résiduelle. Exercice clos le 31 décembre (année de 360 jours, mois de 30 jours).",
+          "variables": {
+            "VB": 48000,
+            "D": 5,
+            "JN": 270
+          },
+          "etapes": [
+            {
+              "texte": "Annuité pleine = 48 000 ÷ 5",
+              "expr": "VB / D",
+              "nom": "A",
+              "unite": "€"
+            },
+            {
+              "texte": "Annuité N (du 1er avril au 31 décembre : 9 mois = 270 jours) = 9 600 × 270 ÷ 360",
+              "expr": "A * JN / 360",
+              "nom": "A1",
+              "unite": "€"
+            },
+            {
+              "texte": "Valeur nette comptable fin N = 48 000 − 7 200",
+              "expr": "VB - A1",
+              "unite": "€"
+            },
+            {
+              "texte": "Annuités N+1 à N+4 : 9 600 € chacune ; VNC fin N+4 = 48 000 − 7 200 − 4 × 9 600",
+              "expr": "VB - A1 - 4 * A",
+              "nom": "VNC4",
+              "unite": "€"
+            },
+            {
+              "texte": "Dernière annuité (N+5, du 1er janvier au 31 mars) = 9 600 × 90 ÷ 360",
+              "expr": "A * (360 - JN) / 360",
+              "unite": "€"
+            },
+            {
+              "texte": "Contrôle : total des annuités = valeur brute",
+              "expr": "A1 + 4 * A + A * (360 - JN) / 360",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Le plan d'amortissement correspondant",
+          "entetes": [
+            "Exercice",
+            "Base",
+            "Annuité",
+            "Cumul des amortissements",
+            "VNC en fin d'exercice"
+          ],
+          "lignes": [
+            [
+              "N",
+              "48 000",
+              "7 200",
+              "7 200",
+              "40 800"
+            ],
+            [
+              "N+1",
+              "48 000",
+              "9 600",
+              "16 800",
+              "31 200"
+            ],
+            [
+              "N+2",
+              "48 000",
+              "9 600",
+              "26 400",
+              "21 600"
+            ],
+            [
+              "N+3",
+              "48 000",
+              "9 600",
+              "36 000",
+              "12 000"
+            ],
+            [
+              "N+4",
+              "48 000",
+              "9 600",
+              "45 600",
+              "2 400"
+            ],
+            [
+              "N+5",
+              "48 000",
+              "2 400",
+              "48 000",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : amortissement par unités d'œuvre de la navette de l'hôtel",
+          "md": "Minibus acheté 36 000 € HT ; valeur résiduelle estimée 6 000 € ; utilisation prévue : 150 000 km. Kilomètres parcourus la première année : 40 000.",
+          "variables": {
+            "VB": 36000,
+            "VR": 6000,
+            "KMT": 150000,
+            "KM1": 40000
+          },
+          "etapes": [
+            {
+              "texte": "Montant amortissable = 36 000 − 6 000",
+              "expr": "VB - VR",
+              "nom": "MA",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût par kilomètre = 30 000 ÷ 150 000",
+              "expr": "MA / KMT",
+              "nom": "CK",
+              "unite": "€"
+            },
+            {
+              "texte": "Dotation de l'année = 40 000 km × 0,20",
+              "expr": "KM1 * CK",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Le calcul du prorata en **360 jours** (mois de 30 jours) est la convention des cours et de nombreux exercices ; certaines entreprises utilisent les jours réels. Les **durées d'utilisation** (5 ans pour du matériel, 10 ans pour du mobilier ou des agencements, 20 à 50 ans pour des constructions) sont des **ordres de grandeur** : la durée retenue dépend de l'utilisation réelle et figure dans le sujet."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. L'approche par composants",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Quand les éléments principaux d'une immobilisation ont des **durées d'utilisation différentes** ou doivent être **remplacés à intervalles réguliers**, on les comptabilise **séparément** dès l'origine, chacun avec son propre plan d'amortissement. C'est le cas typique d'un **hôtel** : la structure dure longtemps, mais la toiture, les installations techniques (chauffage, ascenseurs) et les agencements se renouvellent beaucoup plus souvent."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : décomposition des murs de l'Hôtel du Port",
+          "md": "Bâtiment acquis 2 400 000 € HT (hors terrain), décomposé en : structure 1 680 000 € (40 ans) ; toiture et façades 360 000 € (25 ans) ; installations techniques 240 000 € (15 ans) ; agencements 120 000 € (10 ans). Mode linéaire, année pleine.",
+          "variables": {
+            "STR": 1680000,
+            "DSTR": 40,
+            "TOI": 360000,
+            "DTOI": 25,
+            "TEC": 240000,
+            "DTEC": 15,
+            "AGE": 120000,
+            "DAGE": 10
+          },
+          "etapes": [
+            {
+              "texte": "Structure = 1 680 000 ÷ 40",
+              "expr": "STR / DSTR",
+              "nom": "A1",
+              "unite": "€"
+            },
+            {
+              "texte": "Toiture et façades = 360 000 ÷ 25",
+              "expr": "TOI / DTOI",
+              "nom": "A2",
+              "unite": "€"
+            },
+            {
+              "texte": "Installations techniques = 240 000 ÷ 15",
+              "expr": "TEC / DTEC",
+              "nom": "A3",
+              "unite": "€"
+            },
+            {
+              "texte": "Agencements = 120 000 ÷ 10",
+              "expr": "AGE / DAGE",
+              "nom": "A4",
+              "unite": "€"
+            },
+            {
+              "texte": "Dotation annuelle totale par composants",
+              "expr": "A1 + A2 + A3 + A4",
+              "nom": "TOT",
+              "unite": "€"
+            },
+            {
+              "texte": "Pour comparaison : bâtiment amorti en bloc sur 40 ans",
+              "expr": "(STR + TOI + TEC + AGE) / 40",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Lecture** : l'approche par composants donne une dotation plus élevée au début, plus fidèle à la réalité : quand les agencements seront à refaire au bout de 10 ans, ils seront entièrement amortis, et le remplacement sera immobilisé comme un nouveau composant."
+        },
+        {
+          "type": "averifier",
+          "md": "Les durées des composants de l'exemple sont pédagogiques : elles sont déterminées par l'entreprise et son expert-comptable selon l'utilisation réelle."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Dépréciation et cession",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Dépréciation d'un actif",
+          "md": "À chaque clôture, s'il existe un **indice de perte de valeur** (obsolescence, dégradation, baisse des performances, chute de la valeur de marché), on compare la **valeur nette comptable (VNC)** à la **valeur actuelle** (la plus élevée entre la valeur vénale et la valeur d'usage). Si la valeur actuelle est **inférieure**, on constate une **dépréciation** égale à la différence ; les amortissements suivants sont recalculés sur la nouvelle base."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : dépréciation de la cellule de refroidissement",
+          "md": "Fin N, VNC : 40 800 €. Un nouveau modèle beaucoup plus économe rend l'appareil obsolète : sa valeur actuelle est estimée à 34 000 €.",
+          "variables": {
+            "VNC": 40800,
+            "VA": 34000
+          },
+          "etapes": [
+            {
+              "texte": "Dépréciation = VNC − valeur actuelle = 40 800 − 34 000",
+              "expr": "VNC - VA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Cession d'une immobilisation",
+          "md": "On constate d'abord l'**amortissement jusqu'à la date de cession**, puis on calcule la **VNC = valeur brute − amortissements cumulés − dépréciations**.\n**Plus ou moins-value = prix de cession − VNC**.\nDepuis la réforme du plan comptable (exercices ouverts à compter du 1er janvier 2025), le produit de cession et la valeur comptable de l'actif cédé figurent en **résultat d'exploitation** (chapitre 6)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : vente d'un ancien four",
+          "md": "Four acheté 18 000 € HT, amorti en linéaire sur 10 ans, vendu 5 000 € après exactement 6 ans d'utilisation.",
+          "variables": {
+            "VB": 18000,
+            "D": 10,
+            "ANS": 6,
+            "PRIX": 5000
+          },
+          "etapes": [
+            {
+              "texte": "Amortissements cumulés = 18 000 ÷ 10 × 6",
+              "expr": "VB / D * ANS",
+              "nom": "AC",
+              "unite": "€"
+            },
+            {
+              "texte": "VNC = 18 000 − 10 800",
+              "expr": "VB - AC",
+              "nom": "VNC",
+              "unite": "€"
+            },
+            {
+              "texte": "Moins-value = 5 000 − 7 200",
+              "expr": "PRIX - VNC",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Effets sur les comptes et financement des investissements",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Où apparaît un investissement ?",
+          "entetes": [
+            "Document",
+            "Effet"
+          ],
+          "lignes": [
+            [
+              "**Bilan** (actif)",
+              "Valeur brute, amortissements et dépréciations cumulés, **valeur nette**"
+            ],
+            [
+              "**Compte de résultat**",
+              "**Dotations aux amortissements** (charges d'exploitation) chaque année ; plus ou moins-value lors de la cession (exploitation depuis 2025)"
+            ],
+            [
+              "**Trésorerie**",
+              "**Décaissement au moment de l'achat** (ou des remboursements d'emprunt) ; la dotation aux amortissements est une charge **non décaissée**"
+            ]
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "La dotation aux amortissements **diminue le résultat sans sortir d'argent** : c'est pourquoi on la rajoute au résultat pour calculer la **capacité d'autofinancement** (chapitres 14 et B10). Elle réduit aussi l'impôt sur les bénéfices."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les moyens de financement d'un investissement",
+          "entetes": [
+            "Moyen",
+            "Principe",
+            "À retenir"
+          ],
+          "lignes": [
+            [
+              "**Autofinancement**",
+              "Financement par les ressources dégagées par l'activité (CAF)",
+              "Pas d'endettement, mais limité par la rentabilité"
+            ],
+            [
+              "**Apports des associés**",
+              "Augmentation de capital, apports en compte courant",
+              "Renforce les capitaux propres ; dilution du pouvoir pour une augmentation de capital"
+            ],
+            [
+              "**Emprunt bancaire**",
+              "Capital remboursé avec intérêts sur plusieurs années",
+              "Coût = intérêts ; effet de levier possible (chapitres 14 et B14)"
+            ],
+            [
+              "**Crédit-bail**",
+              "Location avec option d'achat ; l'entreprise paie des redevances",
+              "Pas d'apport initial ; redevances en charges externes (chapitre 6) ; bien non inscrit à l'actif en comptes sociaux"
+            ],
+            [
+              "**Subventions d'investissement**",
+              "Aides publiques à l'investissement",
+              "Conditions à respecter (chapitre B7)"
+            ]
+          ]
+        },
+        {
+          "type": "question",
+          "question": "Un restaurateur dit : « Je ne vais pas acheter ce four de 15 000 €, cela va plomber mon résultat de cette année. » Qu'en pensez-vous ?",
+          "reponse": "Faux raisonnement : le four est une **immobilisation** ; seule la **dotation aux amortissements** (par exemple 1 500 € par an sur 10 ans) pèse sur le résultat de chaque année. En revanche, l'achat pèse sur la **trésorerie** l'année du paiement : d'où l'intérêt de choisir le bon **financement** (emprunt, crédit-bail)."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Une dépense qui sert **plusieurs exercices** = **immobilisation** (bilan, amortie) ; consommée dans l'année = **charge**. Tolérance : matériel de bureau, mobilier, logiciels **≤ 500 € HT** en charges.",
+    "Immobilisations **incorporelles**, **corporelles** (les terrains ne s'amortissent pas), **financières** (dépôts de garantie).",
+    "**Montant amortissable = valeur brute − valeur résiduelle** ; mode **linéaire** à défaut de mieux ; **unités d'œuvre** si l'usure suit l'utilisation.",
+    "Amortissement à partir de la **mise en service**, **prorata temporis** la première et la dernière année (convention 360 jours).",
+    "**Composants** : éléments de durées différentes amortis séparément (structure, toiture, installations techniques, agencements).",
+    "**VNC = valeur brute − amortissements cumulés − dépréciations** ; **dépréciation** si valeur actuelle < VNC.",
+    "Cession : **plus ou moins-value = prix de cession − VNC** ; en résultat d'exploitation depuis 2025.",
+    "Dotation = charge **non décaissée** (elle s'ajoute au résultat dans la CAF). Financement : autofinancement, apports, emprunt, crédit-bail, subventions."
+  ],
+  "pieges": [
+    {
+      "piege": "Passer en charges l'achat d'un équipement de cuisine de plusieurs milliers d'euros.",
+      "correction": "C'est une **immobilisation** : seule la dotation annuelle est une charge."
+    },
+    {
+      "piege": "Amortir un terrain.",
+      "correction": "Les **terrains ne s'amortissent pas** (ils ne s'usent pas)."
+    },
+    {
+      "piege": "Commencer l'amortissement à la date de facture.",
+      "correction": "On part de la **date de mise en service**."
+    },
+    {
+      "piege": "Calculer une annuité pleine l'année d'acquisition en cours d'exercice.",
+      "correction": "Appliquer le **prorata temporis**."
+    },
+    {
+      "piege": "Calculer la plus-value avec la valeur d'origine.",
+      "correction": "Plus ou moins-value = prix de cession − **VNC**."
+    },
+    {
+      "piege": "Penser que la dotation aux amortissements est un décaissement.",
+      "correction": "C'est une charge **calculée**, non décaissée : la sortie d'argent a lieu à l'achat."
+    },
+    {
+      "piege": "Amortir un hôtel en bloc sur une seule durée.",
+      "correction": "Appliquer l'**approche par composants** quand les durées diffèrent."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Définition d'une immobilisation corporelle",
+      "verso": "Actif physique **contrôlé**, utilisé pour l'activité, dont on attend une utilisation **au-delà de l'exercice**."
+    },
+    {
+      "id": "f2",
+      "recto": "Tolérance de 500 € HT",
+      "verso": "Matériel de bureau, mobilier, logiciels dont le prix unitaire **≤ 500 € HT** peuvent être passés en **charges** (sauf équipement initial complet)."
+    },
+    {
+      "id": "f3",
+      "recto": "Les trois familles d'immobilisations",
+      "verso": "**Incorporelles, corporelles, financières.**"
+    },
+    {
+      "id": "f4",
+      "recto": "Montant amortissable",
+      "verso": "**Valeur brute − valeur résiduelle** (si significative et mesurable)."
+    },
+    {
+      "id": "f5",
+      "recto": "Annuité linéaire",
+      "verso": "**Montant amortissable ÷ durée d'utilisation**, au prorata temporis la première et la dernière année."
+    },
+    {
+      "id": "f6",
+      "recto": "Amortissement par unités d'œuvre",
+      "verso": "**Montant amortissable × unités consommées ÷ unités totales prévues.**"
+    },
+    {
+      "id": "f7",
+      "recto": "Approche par composants",
+      "verso": "Éléments principaux de **durées différentes** amortis **séparément** (ex. structure, toiture, installations techniques, agencements)."
+    },
+    {
+      "id": "f8",
+      "recto": "Valeur nette comptable (VNC)",
+      "verso": "**Valeur brute − amortissements cumulés − dépréciations.**"
+    },
+    {
+      "id": "f9",
+      "recto": "Quand constater une dépréciation ?",
+      "verso": "Quand la **valeur actuelle** (max de la valeur vénale et de la valeur d'usage) devient **inférieure à la VNC**."
+    },
+    {
+      "id": "f10",
+      "recto": "Plus ou moins-value de cession",
+      "verso": "**Prix de cession − VNC** ; en résultat d'exploitation depuis 2025."
+    },
+    {
+      "id": "f11",
+      "recto": "La dotation aux amortissements est-elle décaissée ?",
+      "verso": "**Non** : charge calculée, ajoutée au résultat pour la CAF."
+    },
+    {
+      "id": "f12",
+      "recto": "Moyens de financement des investissements",
+      "verso": "**Autofinancement, apports, emprunt, crédit-bail, subventions d'investissement.**"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Lequel de ces achats est une immobilisation ?",
+      "choix": [
+        "Des produits d'entretien pour l'année",
+        "Un lave-vaisselle professionnel à 9 000 € HT",
+        "La réparation d'une fuite",
+        "Une agrafeuse"
+      ],
+      "bonne": 1,
+      "explication": "Équipement durable : **immobilisation**."
+    },
+    {
+      "id": "q2",
+      "question": "Quel élément ne s'amortit pas ?",
+      "choix": [
+        "Le logiciel de caisse",
+        "Le terrain de l'hôtel",
+        "Les agencements du bar",
+        "Le minibus"
+      ],
+      "bonne": 1,
+      "explication": "Les **terrains** ne s'usent pas."
+    },
+    {
+      "id": "q3",
+      "question": "Matériel de 30 000 € HT, 5 ans, linéaire, mis en service le 1er juillet N (exercice civil). Annuité N ?",
+      "choix": [
+        "6 000 €",
+        "3 000 €",
+        "4 500 €",
+        "1 500 €"
+      ],
+      "bonne": 1,
+      "explication": "6 000 × 180 ÷ 360 = **3 000 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Même bien : VNC au 31 décembre N+1 ?",
+      "choix": [
+        "24 000 €",
+        "21 000 €",
+        "27 000 €",
+        "18 000 €"
+      ],
+      "bonne": 1,
+      "explication": "30 000 − 3 000 − 6 000 = **21 000 €**."
+    },
+    {
+      "id": "q5",
+      "question": "Véhicule 40 000 €, valeur résiduelle 10 000 €, prévu pour 200 000 km ; 50 000 km la 1re année. Dotation ?",
+      "choix": [
+        "10 000 €",
+        "7 500 €",
+        "8 000 €",
+        "12 500 €"
+      ],
+      "bonne": 1,
+      "explication": "30 000 × 50 000 ÷ 200 000 = **7 500 €**."
+    },
+    {
+      "id": "q6",
+      "question": "VNC 12 000 € ; valeur actuelle 9 500 €. Dépréciation ?",
+      "choix": [
+        "2 500 €",
+        "9 500 €",
+        "0 €",
+        "21 500 €"
+      ],
+      "bonne": 0,
+      "explication": "12 000 − 9 500 = **2 500 €**."
+    },
+    {
+      "id": "q7",
+      "question": "Bien acquis 20 000 €, amortissements cumulés 14 000 €, vendu 7 500 €. Résultat de cession ?",
+      "choix": [
+        "Plus-value de 1 500 €",
+        "Moins-value de 12 500 €",
+        "Plus-value de 7 500 €",
+        "Moins-value de 6 500 €"
+      ],
+      "bonne": 0,
+      "explication": "VNC = 6 000 € ; 7 500 − 6 000 = **+1 500 €**."
+    },
+    {
+      "id": "q8",
+      "question": "Pourquoi applique-t-on l'approche par composants à un hôtel ?",
+      "choix": [
+        "Pour payer moins d'impôt",
+        "Parce que ses éléments principaux ont des durées d'utilisation différentes",
+        "Parce que la loi interdit l'amortissement linéaire",
+        "Pour ne pas amortir la toiture"
+      ],
+      "bonne": 1,
+      "explication": "Des éléments de **durées différentes** ont chacun leur plan."
+    },
+    {
+      "id": "q9",
+      "question": "La dotation aux amortissements :",
+      "choix": [
+        "diminue la trésorerie de l'année",
+        "diminue le résultat sans décaissement",
+        "augmente le chiffre d'affaires",
+        "est un produit financier"
+      ],
+      "bonne": 1,
+      "explication": "Charge **calculée, non décaissée**."
+    },
+    {
+      "id": "q10",
+      "question": "Le crédit-bail permet :",
+      "choix": [
+        "d'inscrire immédiatement le bien à l'actif",
+        "d'utiliser un bien sans apport initial en payant des redevances",
+        "de ne jamais payer le bien",
+        "d'augmenter le capital"
+      ],
+      "bonne": 1,
+      "explication": "Location avec **option d'achat**, **redevances** en charges externes."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Plan d'amortissement du piano de cuisson",
+      "contexte": "Le restaurant « Le Fourneau » acquiert un piano de cuisson pour 21 600 € HT, mis en service le 1er octobre N. Durée d'utilisation : 8 ans ; mode linéaire ; pas de valeur résiduelle. L'exercice se clôt le 31 décembre (année de 360 jours).",
+      "variables": {
+        "VB": 21600,
+        "D": 8,
+        "JN": 90
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez l'annuité pleine.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VB / D",
+          "etapes": [
+            {
+              "texte": "21 600 ÷ 8",
+              "expr": "VB / D",
+              "nom": "A",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'annuité de l'exercice N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VB / D * JN / 360",
+          "etapes": [
+            {
+              "texte": "Du 1er octobre au 31 décembre : 3 mois = 90 jours ; 2 700 × 90 ÷ 360",
+              "expr": "A * JN / 360",
+              "nom": "A1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la VNC au 31 décembre N+2.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VB - VB / D * JN / 360 - 2 * VB / D",
+          "etapes": [
+            {
+              "texte": "VNC = 21 600 − 675 − 2 × 2 700",
+              "expr": "VB - A1 - 2 * A",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez la dernière annuité (exercice N+8).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VB / D * (360 - JN) / 360",
+          "etapes": [
+            {
+              "texte": "Du 1er janvier au 30 septembre : 270 jours ; 2 700 × 270 ÷ 360",
+              "expr": "A * (360 - JN) / 360",
+              "unite": "€"
+            },
+            {
+              "texte": "Contrôle : 675 + 7 × 2 700 + 2 025 = valeur brute",
+              "expr": "A1 + 7 * A + A * (360 - JN) / 360",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Composants et unités d'œuvre à l'Hôtel des Voyageurs",
+      "contexte": "L'Hôtel des Voyageurs rénove son aile ouest pour 540 000 € HT, décomposés en : gros œuvre 300 000 € (30 ans) ; installations techniques (climatisation, électricité) 150 000 € (15 ans) ; agencements et décoration 90 000 € (9 ans). Mise en service le 1er janvier N.\nIl achète aussi un lave-linge industriel de 27 000 € HT (valeur résiduelle 3 000 €) prévu pour 12 000 cycles ; 2 100 cycles réalisés en N.",
+      "variables": {
+        "GO": 300000,
+        "DGO": 30,
+        "TEC": 150000,
+        "DTEC": 15,
+        "AGE": 90000,
+        "DAGE": 9,
+        "LL": 27000,
+        "VR": 3000,
+        "CYT": 12000,
+        "CY1": 2100
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la dotation annuelle totale de la rénovation selon l'approche par composants.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "GO / DGO + TEC / DTEC + AGE / DAGE",
+          "etapes": [
+            {
+              "texte": "Gros œuvre = 300 000 ÷ 30",
+              "expr": "GO / DGO",
+              "nom": "A1",
+              "unite": "€"
+            },
+            {
+              "texte": "Installations techniques = 150 000 ÷ 15",
+              "expr": "TEC / DTEC",
+              "nom": "A2",
+              "unite": "€"
+            },
+            {
+              "texte": "Agencements = 90 000 ÷ 9",
+              "expr": "AGE / DAGE",
+              "nom": "A3",
+              "unite": "€"
+            },
+            {
+              "texte": "Total",
+              "expr": "A1 + A2 + A3",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Quelle aurait été la dotation si toute la rénovation avait été amortie sur 30 ans ?",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(GO + TEC + AGE) / 30",
+          "etapes": [
+            {
+              "texte": "540 000 ÷ 30",
+              "expr": "(GO + TEC + AGE) / 30",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la dotation N du lave-linge (unités d'œuvre).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(LL - VR) * CY1 / CYT",
+          "etapes": [
+            {
+              "texte": "Montant amortissable = 27 000 − 3 000",
+              "expr": "LL - VR",
+              "nom": "MA",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût par cycle = 24 000 ÷ 12 000",
+              "expr": "MA / CYT",
+              "nom": "CC",
+              "unite": "€"
+            },
+            {
+              "texte": "Dotation N = 2 100 × 2",
+              "expr": "CY1 * CC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Expliquez l'intérêt de l'approche par composants pour cet hôtel.",
+          "type": "redaction",
+          "attendus": [
+            "Les agencements s'usent en 9 ans et les installations techniques en 15 ans, bien avant le gros œuvre : amortis séparément, ils seront à zéro quand il faudra les renouveler.",
+            "La dotation reflète mieux l'usure réelle (30 000 € par an au lieu de 18 000 €) : le résultat n'est pas surestimé pendant les premières années.",
+            "Le remplacement d'un composant sera immobilisé comme un nouvel élément, avec son propre plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Dépréciation et cession au restaurant « Le Belvédère »",
+      "contexte": "Une machine sous vide achetée 12 600 € HT le 1er janvier N, amortie en linéaire sur 6 ans.\n- Fin N+2, la machine est concurrencée par des modèles bien plus performants : sa valeur actuelle est estimée à 5 400 €.\n- Le 1er janvier N+4, elle est vendue 1 500 €. Après la dépréciation, la dotation annuelle est recalculée sur la nouvelle base et sur la durée restante (3 ans).",
+      "variables": {
+        "VB": 12600,
+        "D": 6,
+        "VA": 5400,
+        "PRIX": 1500
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la VNC fin N+2 avant dépréciation.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VB - 3 * VB / D",
+          "etapes": [
+            {
+              "texte": "Annuité = 12 600 ÷ 6",
+              "expr": "VB / D",
+              "nom": "A",
+              "unite": "€"
+            },
+            {
+              "texte": "VNC fin N+2 = 12 600 − 3 × 2 100",
+              "expr": "VB - 3 * A",
+              "nom": "VNC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la dépréciation à constater fin N+2.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VB - 3 * VB / D - VA",
+          "etapes": [
+            {
+              "texte": "Dépréciation = 6 300 − 5 400",
+              "expr": "VNC - VA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la nouvelle dotation annuelle à partir de N+3.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VA / 3",
+          "etapes": [
+            {
+              "texte": "Nouvelle base 5 400 € sur 3 ans",
+              "expr": "VA / 3",
+              "nom": "NA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le résultat de la cession au 1er janvier N+4.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "PRIX - (VA - VA / 3)",
+          "etapes": [
+            {
+              "texte": "VNC au 1er janvier N+4 = 5 400 − 1 800",
+              "expr": "VA - NA",
+              "nom": "VNC4",
+              "unite": "€"
+            },
+            {
+              "texte": "Moins-value = 1 500 − 3 600",
+              "expr": "PRIX - VNC4",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : la rénovation de la brasserie « L'Escale »",
+      "contexte": "La brasserie « L'Escale » engage au 1er avril N les dépenses suivantes (HT) :\n- remplacement complet de la cuisine (fourneaux, chambre froide, hotte) : 84 000 €, durée 10 ans ;\n- nouveau mobilier de salle (60 chaises et 15 tables, équipement complet) : 16 800 €, durée 8 ans ;\n- peinture d'entretien de la salle : 4 200 € ;\n- tablette pour la prise de commande : 420 €.\nAmortissement linéaire, exercice civil, convention de 360 jours. Le gérant hésite entre un emprunt de 100 000 € sur 7 ans et un crédit-bail pour la cuisine.",
+      "variables": {
+        "CUIS": 84000,
+        "DCUIS": 10,
+        "MOB": 16800,
+        "DMOB": 8,
+        "PEINT": 4200,
+        "TAB": 420,
+        "JN": 270,
+        "EMP": 100000,
+        "SEUIL": 500
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le montant à immobiliser (justifiez le classement de chaque dépense).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CUIS + MOB",
+          "etapes": [
+            {
+              "texte": "Cuisine + mobilier (l'équipement complet de la salle ne bénéficie pas de la tolérance de 500 € ; peinture d'entretien et tablette ≤ 500 € en charges)",
+              "expr": "CUIS + MOB",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la dotation aux amortissements de l'exercice N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(CUIS / DCUIS + MOB / DMOB) * JN / 360",
+          "etapes": [
+            {
+              "texte": "Annuité pleine cuisine = 84 000 ÷ 10",
+              "expr": "CUIS / DCUIS",
+              "nom": "AC",
+              "unite": "€"
+            },
+            {
+              "texte": "Annuité pleine mobilier = 16 800 ÷ 8",
+              "expr": "MOB / DMOB",
+              "nom": "AM",
+              "unite": "€"
+            },
+            {
+              "texte": "Dotation N (270 jours) = (8 400 + 2 100) × 270 ÷ 360",
+              "expr": "(AC + AM) * JN / 360",
+              "nom": "DN",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'ensemble des charges de N liées à ces dépenses (hors financement).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(CUIS / DCUIS + MOB / DMOB) * JN / 360 + PEINT + TAB",
+          "etapes": [
+            {
+              "texte": "Charges = dotation + peinture + tablette",
+              "expr": "DN + PEINT + TAB",
+              "unite": "€"
+            },
+            {
+              "texte": "Décaissement total de l'année si tout est payé comptant",
+              "expr": "CUIS + MOB + PEINT + TAB",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez la VNC de la cuisine au 31 décembre N+1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CUIS - CUIS / DCUIS * JN / 360 - CUIS / DCUIS",
+          "etapes": [
+            {
+              "texte": "VNC = 84 000 − 6 300 − 8 400",
+              "expr": "CUIS - AC * JN / 360 - AC",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Conseillez le gérant sur l'impact de l'opération et son financement.",
+          "type": "redaction",
+          "attendus": [
+            "L'investissement pèse sur le résultat de N par la dotation (7 875 €) et les charges d'entretien (4 620 €), pas pour son montant total : il ne faut pas le juger sur le seul exercice N.",
+            "Il pèse en revanche sur la trésorerie (105 420 € de décaissements) : un financement adapté à la durée de vie des biens est nécessaire.",
+            "Emprunt : le bien est à l'actif et amorti ; intérêts en charges financières ; durée de 7 ans cohérente avec une durée d'utilisation de 8 à 10 ans.",
+            "Crédit-bail : pas d'apport, redevances en charges externes (EBE diminué), option d'achat ; souvent plus coûteux mais préserve la capacité d'emprunt. Comparer le coût total des deux solutions."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-amortissement-lineaire",
+      "nom": "Amortissement linéaire avec prorata temporis",
+      "expression": "Annuité pleine = (Valeur brute − Valeur résiduelle) ÷ Durée ; Annuité de la 1re année = Annuité pleine × Jours d'utilisation ÷ 360",
+      "termes": [
+        {
+          "symbole": "Valeur brute",
+          "sens": "Coût d'acquisition HT (prix + frais accessoires)",
+          "unite": "€"
+        },
+        {
+          "symbole": "Valeur résiduelle",
+          "sens": "Prix de revente attendu en fin d'utilisation, s'il est significatif",
+          "unite": "€"
+        },
+        {
+          "symbole": "Durée",
+          "sens": "Durée d'utilisation prévue",
+          "unite": "années"
+        },
+        {
+          "symbole": "Jours d'utilisation",
+          "sens": "Jours entre la mise en service et la clôture (mois de 30 jours)",
+          "unite": "jours"
+        }
+      ],
+      "role": "Répartir le coût d'un investissement sur sa durée d'utilisation.",
+      "decision": "Mesurer le coût annuel réel d'un équipement, préparer le budget et le plan de financement.",
+      "quand": "Pour toute immobilisation amortissable dont l'usure est régulière dans le temps.",
+      "interpretation": "La dotation est une charge non décaissée : elle diminue le résultat et l'impôt, mais pas la trésorerie de l'année.",
+      "exemple": {
+        "contexte": "48 000 € HT, 5 ans, mise en service le 1er avril (270 jours la 1re année).",
+        "variables": {
+          "VB": 48000,
+          "VR": 0,
+          "D": 5,
+          "J": 270
+        },
+        "etapes": [
+          {
+            "texte": "Annuité pleine",
+            "expr": "(VB - VR) / D",
+            "nom": "A",
+            "unite": "€"
+          },
+          {
+            "texte": "Annuité de la 1re année",
+            "expr": "A * J / 360",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Partir de la date de facture au lieu de la mise en service.",
+        "Oublier le prorata de la dernière année."
+      ],
+      "entrainement": {
+        "variables": {
+          "VB": {
+            "min": 3000,
+            "max": 150000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Valeur brute HT"
+          },
+          "VR": {
+            "min": 0,
+            "max": 0,
+            "pas": 1,
+            "unite": "€",
+            "libelle": "Valeur résiduelle"
+          },
+          "D": {
+            "min": 3,
+            "max": 12,
+            "pas": 1,
+            "libelle": "Durée (ans)"
+          },
+          "M": {
+            "min": 0,
+            "max": 11,
+            "pas": 1,
+            "cache": true
+          },
+          "J": {
+            "expr": "(12 - M) * 30",
+            "libelle": "Jours d'utilisation en N"
+          }
+        },
+        "enonce": "Un équipement de {VB} HT est mis en service en cours d'année ; il est utilisé {J} jours en N. Durée d'utilisation : {D} ans, sans valeur résiduelle. Calculez l'annuité de N (linéaire, base 360 jours).",
+        "etapes": [
+          {
+            "texte": "Annuité pleine = valeur brute ÷ durée",
+            "expr": "(VB - VR) / D",
+            "nom": "A",
+            "unite": "€"
+          },
+          {
+            "texte": "Annuité de N = annuité pleine × jours ÷ 360",
+            "expr": "A * J / 360",
+            "unite": "€"
+          }
+        ],
+        "reponse": "(VB - VR) / D * J / 360",
+        "unite": "€"
+      },
+      "sources": [
+        "Plan comptable général 2026, art. 214-4, 214-13 (montant amortissable, mode linéaire à défaut)",
+        "Keobiz, L'Expert-comptable, cours universitaires (mise en service, prorata temporis, convention 360 jours)"
+      ]
+    },
+    {
+      "id": "f-unites-oeuvre",
+      "nom": "Amortissement par unités d'œuvre",
+      "expression": "Dotation = (Valeur brute − Valeur résiduelle) × Unités de la période ÷ Unités totales prévues",
+      "termes": [
+        {
+          "symbole": "Unités de la période",
+          "sens": "Kilomètres, cycles, heures de fonctionnement de l'exercice",
+          "unite": "unités"
+        },
+        {
+          "symbole": "Unités totales prévues",
+          "sens": "Capacité d'utilisation totale estimée",
+          "unite": "unités"
+        }
+      ],
+      "role": "Faire suivre l'amortissement à l'usage réel du bien.",
+      "decision": "Mieux mesurer le coût d'utilisation d'un véhicule, d'une machine de blanchisserie, d'un équipement saisonnier.",
+      "quand": "Quand l'usure dépend de l'utilisation plutôt que du temps.",
+      "interpretation": "En saison creuse, la dotation baisse : le coût suit l'activité.",
+      "exemple": {
+        "contexte": "Minibus 36 000 €, valeur résiduelle 6 000 €, 150 000 km prévus, 40 000 km la 1re année.",
+        "variables": {
+          "VB": 36000,
+          "VR": 6000,
+          "UT": 150000,
+          "UP": 40000
+        },
+        "etapes": [
+          {
+            "texte": "Dotation = 30 000 × 40 000 ÷ 150 000",
+            "expr": "(VB - VR) * UP / UT",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier de déduire la valeur résiduelle.",
+        "Diviser par les unités de la période au lieu des unités totales."
+      ],
+      "entrainement": {
+        "variables": {
+          "VB": {
+            "min": 10000,
+            "max": 80000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Valeur brute"
+          },
+          "k": {
+            "min": 0,
+            "max": 25,
+            "pas": 1,
+            "cache": true
+          },
+          "VR": {
+            "expr": "arrondi(VB * k / 100, -2)",
+            "unite": "€",
+            "libelle": "Valeur résiduelle"
+          },
+          "UT": {
+            "min": 5000,
+            "max": 300000,
+            "pas": 1000,
+            "libelle": "Unités totales prévues"
+          },
+          "p": {
+            "min": 5,
+            "max": 40,
+            "pas": 1,
+            "cache": true
+          },
+          "UP": {
+            "expr": "arrondi(UT * p / 100, 0)",
+            "libelle": "Unités de l'année"
+          }
+        },
+        "enonce": "Équipement de {VB}, valeur résiduelle {VR}, prévu pour {UT} unités d'utilisation ; {UP} unités utilisées cette année. Calculez la dotation de l'année.",
+        "etapes": [
+          {
+            "texte": "Montant amortissable = valeur brute − valeur résiduelle",
+            "expr": "VB - VR",
+            "nom": "MA",
+            "unite": "€"
+          },
+          {
+            "texte": "Dotation = montant amortissable × unités de l'année ÷ unités totales",
+            "expr": "MA * UP / UT",
+            "unite": "€"
+          }
+        ],
+        "reponse": "(VB - VR) * UP / UT",
+        "unite": "€"
+      },
+      "sources": [
+        "Plan comptable général 2026, art. 214-13 (mode défini en unités de temps ou d'œuvre)",
+        "Plan comptable général 2026, art. 214-4 (valeur résiduelle)"
+      ]
+    },
+    {
+      "id": "f-vnc-cession",
+      "nom": "Valeur nette comptable et résultat de cession",
+      "expression": "VNC = Valeur brute − Amortissements cumulés − Dépréciations ; Plus ou moins-value = Prix de cession − VNC",
+      "termes": [
+        {
+          "symbole": "Amortissements cumulés",
+          "sens": "Somme des dotations jusqu'à la date de cession",
+          "unite": "€"
+        },
+        {
+          "symbole": "Dépréciations",
+          "sens": "Pertes de valeur constatées",
+          "unite": "€"
+        },
+        {
+          "symbole": "Prix de cession",
+          "sens": "Prix de vente du bien",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer la valeur restant au bilan et le gain ou la perte lors d'une vente.",
+      "decision": "Fixer un prix de revente, décider du renouvellement d'un équipement.",
+      "quand": "Clôture des comptes, cession ou mise au rebut d'une immobilisation.",
+      "interpretation": "Une moins-value signale que le bien a perdu plus de valeur que prévu par le plan d'amortissement ; une plus-value l'inverse.",
+      "exemple": {
+        "contexte": "Four 18 000 €, amorti en linéaire sur 10 ans, vendu 5 000 € après 6 ans.",
+        "variables": {
+          "VB": 18000,
+          "D": 10,
+          "N": 6,
+          "PRIX": 5000
+        },
+        "etapes": [
+          {
+            "texte": "Amortissements cumulés = 18 000 ÷ 10 × 6",
+            "expr": "VB / D * N",
+            "nom": "AC",
+            "unite": "€"
+          },
+          {
+            "texte": "VNC = 18 000 − 10 800",
+            "expr": "VB - AC",
+            "nom": "VNC",
+            "unite": "€"
+          },
+          {
+            "texte": "Résultat de cession = 5 000 − 7 200",
+            "expr": "PRIX - VNC",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Utiliser la valeur brute au lieu de la VNC.",
+        "Oublier l'amortissement de l'année de cession."
+      ],
+      "entrainement": {
+        "variables": {
+          "VB": {
+            "min": 5000,
+            "max": 60000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Valeur brute"
+          },
+          "D": {
+            "min": 4,
+            "max": 10,
+            "pas": 1,
+            "libelle": "Durée (ans)"
+          },
+          "N": {
+            "min": 1,
+            "max": 9,
+            "pas": 1,
+            "libelle": "Années complètes d'amortissement"
+          },
+          "PRIX": {
+            "min": 0,
+            "max": 30000,
+            "pas": 100,
+            "unite": "€",
+            "libelle": "Prix de cession"
+          }
+        },
+        "contraintes": [
+          "N < D"
+        ],
+        "enonce": "Un bien acquis {VB} est amorti en linéaire sur {D} ans. Il est vendu {PRIX} après exactement {N} années d'utilisation. Calculez le résultat de cession (positif = plus-value).",
+        "etapes": [
+          {
+            "texte": "Amortissements cumulés = valeur brute ÷ durée × années",
+            "expr": "VB / D * N",
+            "nom": "AC",
+            "unite": "€"
+          },
+          {
+            "texte": "VNC = valeur brute − amortissements cumulés",
+            "expr": "VB - AC",
+            "nom": "VNC",
+            "unite": "€"
+          },
+          {
+            "texte": "Résultat de cession = prix − VNC",
+            "expr": "PRIX - VNC",
+            "unite": "€"
+          }
+        ],
+        "reponse": "PRIX - (VB - VB / D * N)",
+        "unite": "€"
+      },
+      "sources": [
+        "Plan comptable général 2026, art. 214-6 (VNC), 214-17 (dépréciation)",
+        "Keobiz, « Comptabiliser une cession d'immobilisation » ; Associathèque (cessions en exploitation depuis 2025)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Immobilisation",
+      "definition": "Bien ou droit durable, contrôlé par l'entreprise, utilisé au-delà de l'exercice."
+    },
+    {
+      "terme": "Immobilisation incorporelle",
+      "definition": "Immobilisation sans substance physique (fonds commercial, droit au bail, logiciel)."
+    },
+    {
+      "terme": "Immobilisation financière",
+      "definition": "Créance ou titre détenu durablement (dépôt de garantie, titres de participation)."
+    },
+    {
+      "terme": "Valeur brute",
+      "definition": "Valeur d'entrée d'un bien dans le patrimoine (coût d'acquisition)."
+    },
+    {
+      "terme": "Valeur résiduelle",
+      "definition": "Montant net attendu de la cession du bien en fin d'utilisation."
+    },
+    {
+      "terme": "Amortissement",
+      "definition": "Répartition systématique du montant amortissable d'un bien sur sa durée d'utilisation."
+    },
+    {
+      "terme": "Dotation aux amortissements",
+      "definition": "Charge annuelle correspondant à l'amortissement de l'exercice."
+    },
+    {
+      "terme": "Prorata temporis",
+      "definition": "Calcul proportionnel au temps d'utilisation dans l'exercice."
+    },
+    {
+      "terme": "Unités d'œuvre (amortissement)",
+      "definition": "Mode d'amortissement selon l'utilisation réelle (km, cycles, heures)."
+    },
+    {
+      "terme": "Approche par composants",
+      "definition": "Amortissement séparé des éléments principaux d'un bien qui ont des durées différentes."
+    },
+    {
+      "terme": "Valeur nette comptable",
+      "definition": "Valeur brute − amortissements cumulés − dépréciations."
+    },
+    {
+      "terme": "Dépréciation",
+      "definition": "Constatation que la valeur actuelle d'un actif est devenue inférieure à sa VNC."
+    },
+    {
+      "terme": "Plus-value de cession",
+      "definition": "Excédent du prix de cession sur la VNC du bien vendu."
+    },
+    {
+      "terme": "Crédit-bail",
+      "definition": "Location d'un bien avec option d'achat en fin de contrat, moyennant des redevances."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.2.2",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "ANC, Plan comptable général, version au 1er janvier 2026 (art. 211-1, 211-6, 214-4 à 214-17, classe 2)",
+      "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/2026/PCG--1er-janvier-2026.pdf"
+    },
+    {
+      "titre": "BOFiP, BOI-BIC-CHG-20-30-10 (biens de faible valeur, 500 € HT)",
+      "url": "https://bofip.impots.gouv.fr/bofip/2109-PGP.html"
+    },
+    {
+      "titre": "Keobiz, comptabiliser une cession d'immobilisation",
+      "url": "https://www.keobiz.fr/le-mag/comptabiliser-cession-immo/"
+    },
+    {
+      "titre": "Associathèque, première application du règlement ANC 2022-06 (cessions en exploitation)",
+      "url": "https://www.associatheque.fr/fr/fichiers/focus/focus-2025-premiere-mise-application-reglement-comptable-anc-2022-06.pdf"
+    },
+    {
+      "titre": "L'Expert-comptable, la durée d'amortissement d'une immobilisation (ordres de grandeur)",
+      "url": "https://l-expert-comptable.com/a/52013-la-duree-d-amortissement-d-une-immobilisation.html"
+    },
+    {
+      "titre": "Bpifrance Création, les amortissements",
+      "url": "https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/fiscalite-divers/amortissements"
+    }
+  ]
+}

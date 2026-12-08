@@ -1,0 +1,216 @@
+{
+  "id": "B1",
+  "livre": "B",
+  "theme": "Thème 1 – Formaliser un projet entrepreneurial",
+  "numero": 1,
+  "titre": "La dynamique entrepreneuriale",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    { "code": "S5.1.1.1", "libelle": "Dynamique entrepreneuriale", "notions": "Entrepreneuriat ; création, reprise, transmission d'entreprise ; politiques d'aide à l'entrepreneuriat" }
+  ],
+  "dureeEstimee": "2 h de travail",
+  "objectifs": [
+    "Présenter les **formes d'entrepreneuriat** les plus fréquentes dans les cafés-hôtels-restaurants (CHR) : création, reprise, transmission, franchise, micro-entreprise.",
+    "Dresser un **état des lieux** chiffré de la création d'entreprise et situer le secteur de l'hébergement-restauration.",
+    "Identifier les **spécificités**, opportunités et risques de la création et de la reprise dans le secteur.",
+    "Mesurer les **enjeux** économiques, sociaux, territoriaux, touristiques et environnementaux de l'entrepreneuriat.",
+    "Identifier les **acteurs** publics, parapublics et privés et les principales **aides** (ACRE, ARCE, prêt d'honneur…)."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Entreprendre : de quoi parle-t-on ?",
+      "blocs": [
+        { "type": "definition", "terme": "Entrepreneuriat", "md": "Ensemble des activités de l'**entrepreneur** qui conduisent à la **création** ou à la **reprise** d'une entreprise (définition retenue par le référentiel). L'entrepreneur repère une **opportunité**, réunit des **ressources** (argent, personnes, locaux, savoir-faire) et **prend un risque**." },
+        { "type": "tableau", "titre": "Les principales formes d'entrepreneuriat en CHR", "entetes": ["Forme", "Principe", "Exemple"], "lignes": [
+          ["**Création ex nihilo**", "Créer une entreprise nouvelle, sans clientèle au départ", "Ouvrir un bar à tapas dans un local nu"],
+          ["**Reprise** (rachat)", "Acheter un fonds de commerce ou les titres d'une société existante", "Racheter un hôtel de 20 chambres dont le propriétaire part en retraite"],
+          ["**Transmission familiale**", "Un parent transmet (donation, vente) l'entreprise à un enfant", "La fille reprend le restaurant de ses parents"],
+          ["**Franchise**", "Créer ou reprendre en utilisant la marque et le savoir-faire d'un réseau, contre redevances (chapitre B4)", "Ouvrir un restaurant sous enseigne de restauration rapide"],
+          ["**Micro-entreprise**", "Entreprise individuelle au régime simplifié (chapitre B5), souvent pour tester une activité", "Traiteur à domicile, food-truck débutant"],
+          ["**Intrapreneuriat**", "Entreprendre **au sein** d'une entreprise existante (nouveau concept, nouvel établissement)", "Un chef lance le bistrot d'un groupe hôtelier"]
+        ] },
+        { "type": "classement", "titre": "Exercice interactif : de quelle forme d'entrepreneuriat s'agit-il ?", "categories": ["Création", "Reprise ou transmission", "Franchise"], "elements": [
+          { "texte": "Karim ouvre une crêperie dans un ancien magasin de vêtements.", "bonne": 0, "explication": "Aucune clientèle n'existe : création ex nihilo." },
+          { "texte": "Léa rachète le fonds de commerce d'un café-tabac de village.", "bonne": 1, "explication": "Elle reprend une clientèle existante : reprise." },
+          { "texte": "Tom ouvre une boulangerie-café sous l'enseigne d'un réseau national, contre un droit d'entrée.", "bonne": 2, "explication": "Marque, savoir-faire et assistance d'un réseau contre redevances : franchise." },
+          { "texte": "Inès succède à son père à la tête de l'hôtel familial.", "bonne": 1, "explication": "Transmission familiale, cas particulier de reprise." },
+          { "texte": "Deux amis lancent un concept de bar à jeux qui n'existe pas dans leur ville.", "bonne": 0, "explication": "Nouveau concept, nouvelle entreprise : création." }
+        ] }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. État des lieux : la création d'entreprise en France",
+      "blocs": [
+        { "type": "texte", "md": "Selon l'INSEE (Insee Première n° 2092, janvier 2026), **1 165 800 entreprises** ont été créées en France en 2025 (hors agriculture), un **record**, en hausse de **5 %**. Les **micro-entrepreneurs** en représentent la majorité (**758 600**)." },
+        { "type": "exemple", "titre": "Exemple : lire les chiffres de l'INSEE pour 2025", "md": "Ensemble : 1 165 800 créations, dont 758 600 micro-entrepreneurs. Hébergement et restauration : 47 300 créations, dont 20 900 micro-entrepreneurs, 4 000 entreprises individuelles classiques et 22 400 sociétés.", "variables": { "TOT": 1165800, "MICRO": 758600, "HR": 47300, "HRM": 20900, "HREI": 4000, "HRS": 22400 }, "etapes": [
+          { "texte": "Part des micro-entrepreneurs, toutes activités = 758 600 ÷ 1 165 800 × 100", "expr": "MICRO / TOT * 100", "unite": "%" },
+          { "texte": "Part des micro-entrepreneurs en hébergement-restauration = 20 900 ÷ 47 300 × 100", "expr": "HRM / HR * 100", "unite": "%" },
+          { "texte": "Part des sociétés en hébergement-restauration = 22 400 ÷ 47 300 × 100", "expr": "HRS / HR * 100", "unite": "%" },
+          { "texte": "Poids du secteur dans l'ensemble des créations = 47 300 ÷ 1 165 800 × 100", "expr": "HR / TOT * 100", "unite": "%" }
+        ] },
+        { "type": "texte", "md": "**Lecture** : en hébergement-restauration, la **société** est plus fréquente que dans l'ensemble de l'économie. C'est logique : un hôtel ou un restaurant demande des **investissements** lourds (fonds de commerce, travaux, matériel) et souvent **plusieurs associés**, ce qui convient mal au plafond de chiffre d'affaires de la micro-entreprise." },
+        { "type": "tableau", "titre": "Spécificités du secteur des CHR", "entetes": ["Opportunités", "Risques"], "lignes": [
+          ["Forte demande touristique (la France est une destination majeure)", "Concurrence intense, faible barrière à l'entrée en restauration"],
+          ["Nombreux fonds à reprendre (départs en retraite de dirigeants)", "Investissement de départ élevé, BFR et trésorerie à surveiller"],
+          ["Activité ancrée localement, peu délocalisable", "Saisonnalité, sensibilité à la conjoncture"],
+          ["Nouveaux concepts (restauration rapide de qualité, livraison, établissements écoresponsables)", "Difficultés de recrutement, horaires contraignants"],
+          ["Reprise : clientèle, équipe et chiffre d'affaires déjà existants", "Reprise : prix élevé, travaux de mise aux normes cachés"]
+        ] },
+        { "type": "averifier", "md": "Le référentiel demande « quelques comparaisons internationales » et des données sur la transmission (nombre de cédants, taux de survie des entreprises du secteur). Ces chiffres varient selon les études et les années : utilisez ceux que fournit votre professeur ou le sujet." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Les enjeux de l'entrepreneuriat",
+      "blocs": [
+        { "type": "cascade", "titre": "Schéma cliquable : pourquoi les pouvoirs publics encouragent l'entrepreneuriat", "niveaux": [
+          { "libelle": "Enjeu économique", "signe": "1", "explication": "Création de richesse et d'activité, renouvellement du tissu d'entreprises, innovation (nouveaux concepts)." },
+          { "libelle": "Enjeu social", "signe": "2", "explication": "Création d'emplois (dont l'emploi du créateur lui-même), insertion de demandeurs d'emploi et de jeunes." },
+          { "libelle": "Enjeu territorial", "signe": "3", "explication": "Maintien de commerces et de lieux de vie dans les villages et les quartiers (le café, l'hôtel-restaurant)." },
+          { "libelle": "Enjeu touristique", "signe": "4", "explication": "Une offre d'hébergement et de restauration est indispensable pour attirer et retenir les touristes." },
+          { "libelle": "Enjeu environnemental", "signe": "5", "explication": "Projets écoresponsables : circuits courts, réduction des déchets, sobriété énergétique (chapitre A15)." }
+        ] },
+        { "type": "question", "question": "Pourquoi la reprise d'un café de village est-elle un enjeu pour une commune ?", "reponse": "C'est souvent le **dernier commerce** et lieu de rencontre : sa fermeture appauvrit la vie locale (enjeu **territorial** et **social**). Sa reprise maintient des emplois et l'attractivité, y compris touristique. C'est pourquoi des collectivités aident ces reprises." }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Les acteurs et les aides à l'entrepreneuriat",
+      "blocs": [
+        { "type": "tableau", "titre": "Qui accompagne le créateur ou le repreneur ?", "entetes": ["Type d'acteur", "Exemples", "Rôle"], "lignes": [
+          ["**Publics**", "État, Urssaf, France Travail, régions, communes et intercommunalités", "Aides sociales (ACRE, ARCE), subventions locales, formalités"],
+          ["**Parapublics**", "Chambres de commerce et d'industrie (CCI), chambres de métiers (CMA), Bpifrance", "Formations, information, garanties de prêts, financement"],
+          ["**Associatifs**", "Initiative France, Réseau Entreprendre, Adie (microcrédit)", "Prêts d'honneur, parrainage, accompagnement"],
+          ["**Privés**", "Banques, experts-comptables, avocats, réseaux de franchise, plateformes de financement participatif", "Prêts, conseil, montage juridique, accompagnement"],
+          ["**Structures d'accueil**", "Pépinières, incubateurs, couveuses", "Hébergement, mise en réseau, test de l'activité"]
+        ] },
+        { "type": "definition", "terme": "ACRE (aide aux créateurs et repreneurs d'entreprise)", "md": "**Exonération partielle de cotisations sociales** en début d'activité. Depuis le **1er janvier 2026**, elle n'est **plus automatique** : elle est réservée à certains publics (demandeurs d'emploi indemnisés ou inscrits depuis 6 mois sur 18 mois, bénéficiaires du RSA ou de l'ASS, jeunes de 18 à 25 ans, création en quartier prioritaire ou en zone rurale aidée…) et doit être **demandée à l'Urssaf dans les 60 jours** suivant le début d'activité.\n- **Hors micro-entreprise** : exonération de **25 %** des cotisations visées pendant **12 mois** si le revenu ne dépasse pas **36 045 €** (75 % du plafond annuel de la Sécurité sociale), dégressive jusqu'à **48 060 €**, nulle au-delà.\n- **Micro-entrepreneur** : taux de cotisations réduit à **75 %** du taux normal jusqu'à la fin du 3e trimestre civil suivant le début d'activité.\n*Règles vérifiées sur Service-public (mise à jour du 1er juillet 2026) et Bpifrance Création (juillet 2026).*" },
+        { "type": "definition", "terme": "ARCE (aide à la reprise ou à la création d'entreprise)", "md": "Un demandeur d'emploi indemnisé (ARE) qui crée ou reprend une entreprise et **obtient l'ACRE** peut recevoir **60 % de ses droits restants** sous forme de **capital**, versé en **deux fois** (moitié au début de l'activité, moitié **6 mois** plus tard si l'activité continue). Une retenue de 3 % (financement des retraites complémentaires) s'applique. *(Service-public, fiche vérifiée le 13 août 2026.)*" },
+        { "type": "exemple", "titre": "Exemple : l'ARCE de Julien, qui reprend une crêperie", "md": "Il reste à Julien 15 000 € de droits à l'allocation chômage (ARE) au moment de la reprise ; il a obtenu l'ACRE.", "variables": { "RELIQUAT": 15000 }, "etapes": [
+          { "texte": "ARCE brute = 60 % × 15 000", "expr": "RELIQUAT * 0.6", "nom": "ARCE", "unite": "€" },
+          { "texte": "Après la retenue de 3 % = 9 000 × 0,97", "expr": "ARCE * 0.97", "nom": "NET", "unite": "€" },
+          { "texte": "Chacun des deux versements = 8 730 ÷ 2", "expr": "NET / 2", "unite": "€" }
+        ] },
+        { "type": "calculateur", "formule": "f-arce", "titre": "Calculateur : montant de l'ARCE", "valeurs": { "RELIQUAT": 15000 } },
+        { "type": "definition", "terme": "Prêt d'honneur", "md": "Prêt **personnel** au créateur (pas à l'entreprise), **à taux zéro et sans garantie**, accordé par une association (Initiative France, Réseau Entreprendre). Il renforce les **apports personnels** et rassure les banques, qui prêtent ensuite plus facilement (**effet de levier** bancaire). Les montants varient selon les associations locales." },
+        { "type": "texte", "md": "Autres aides : **subventions** des régions et des communes (notamment pour maintenir un commerce de proximité), **garanties** de Bpifrance sur les prêts bancaires, **statut national d'étudiant-entrepreneur**, formations des CCI, **parrainage** par un chef d'entreprise expérimenté." },
+        { "type": "averifier", "md": "Les aides changent souvent (l'ACRE a été réformée en 2026). Avant de les citer dans votre dossier E5, vérifiez-les sur service-public.fr, urssaf.fr ou bpifrance-creation.fr à la date du dossier." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Entrepreneuriat** : activités de l'entrepreneur qui conduisent à **créer** ou **reprendre** une entreprise.",
+    "Formes fréquentes en CHR : **création**, **reprise**, **transmission familiale**, **franchise**, **micro-entreprise**.",
+    "INSEE 2025 : **1 165 800 créations** (record, +5 %), dont **758 600 micro-entrepreneurs** ; **47 300** en hébergement-restauration, où la **société** est plus fréquente (investissements lourds).",
+    "Enjeux : **économiques, sociaux, territoriaux, touristiques, environnementaux**.",
+    "Acteurs : **publics** (État, Urssaf, France Travail, collectivités), **parapublics** (CCI, CMA, Bpifrance), **associatifs** (Initiative France, Réseau Entreprendre, Adie), **privés** (banques, experts-comptables).",
+    "**ACRE** (2026) : sur demande dans les **60 jours**, publics ciblés, **25 %** d'exonération pendant 12 mois (hors micro).",
+    "**ARCE** : **60 %** des droits chômage restants, en capital, en **deux versements** ; il faut l'ACRE.",
+    "**Prêt d'honneur** : personnel, **taux zéro, sans garantie**, facilite le prêt bancaire."
+  ],
+  "pieges": [
+    { "piege": "Dire que l'ACRE est automatique pour tout créateur.", "correction": "Depuis le **1er janvier 2026**, elle doit être **demandée** dans les 60 jours et elle est réservée à certains publics." },
+    { "piege": "Croire que le prêt d'honneur est accordé à l'entreprise.", "correction": "Il est accordé **à la personne** du créateur, qui l'apporte ensuite à son entreprise." },
+    { "piege": "Confondre ARCE et ACRE.", "correction": "**ACRE** = exonération de cotisations ; **ARCE** = versement en capital d'une partie des droits au chômage (il faut avoir l'ACRE)." },
+    { "piege": "Présenter la reprise comme sans risque parce que la clientèle existe.", "correction": "Il faut **auditer** l'entreprise (chapitre B2) : prix, état des locaux, mises aux normes, raison de la vente." },
+    { "piege": "Utiliser des chiffres anciens ou sans source dans le dossier E5.", "correction": "Citer la **source** et l'**année** (INSEE, Bpifrance…)." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Définition de l'entrepreneuriat (référentiel)", "verso": "Activités de l'entrepreneur qui concourent à la **création** ou à la **reprise** d'une entreprise." },
+    { "id": "f2", "recto": "Cinq formes d'entrepreneuriat en CHR", "verso": "**Création, reprise, transmission familiale, franchise, micro-entreprise** (et intrapreneuriat)." },
+    { "id": "f3", "recto": "Créations d'entreprises en France en 2025 (INSEE)", "verso": "**1 165 800** (record, +5 %), dont **758 600** micro-entrepreneurs." },
+    { "id": "f4", "recto": "ACRE : qu'est-ce que c'est et qu'est-ce qui change en 2026 ?", "verso": "Exonération partielle de cotisations ; depuis 2026 **sur demande dans les 60 jours**, publics ciblés, **25 %** (hors micro) pendant 12 mois." },
+    { "id": "f5", "recto": "ARCE : montant et versements", "verso": "**60 %** des droits ARE restants, en capital, **deux versements** (le second 6 mois après)." },
+    { "id": "f6", "recto": "Prêt d'honneur", "verso": "Prêt **personnel**, **à taux zéro**, **sans garantie** (Initiative France, Réseau Entreprendre) ; facilite le prêt bancaire." },
+    { "id": "f7", "recto": "Trois acteurs parapublics de la création", "verso": "**CCI, CMA, Bpifrance.**" },
+    { "id": "f8", "recto": "Les cinq enjeux de l'entrepreneuriat", "verso": "**Économique, social, territorial, touristique, environnemental.**" }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Racheter le fonds de commerce d'un hôtel existant est :", "choix": ["une création ex nihilo", "une reprise", "une franchise", "de l'intrapreneuriat"], "bonne": 1, "explication": "On reprend une clientèle existante : **reprise**." },
+    { "id": "q2", "question": "En 2025, selon l'INSEE, le nombre de créations d'entreprises en France a été d'environ :", "choix": ["116 600", "465 000", "1 165 800", "11 658 000"], "bonne": 2, "explication": "**1 165 800**, un record." },
+    { "id": "q3", "question": "Depuis le 1er janvier 2026, l'ACRE :", "choix": ["est automatique pour tous", "doit être demandée à l'Urssaf dans les 60 jours", "est supprimée", "est versée par la banque"], "bonne": 1, "explication": "Elle est **sur demande** et réservée à certains publics." },
+    { "id": "q4", "question": "Un demandeur d'emploi a 20 000 € de droits restants et l'ACRE. ARCE brute ?", "choix": ["20 000 €", "12 000 €", "10 000 €", "6 000 €"], "bonne": 1, "explication": "60 % × 20 000 = **12 000 €**, versés en deux fois (avant la retenue de 3 %)." },
+    { "id": "q5", "question": "Le prêt d'honneur est :", "choix": ["un prêt bancaire à taux réduit", "un prêt personnel à taux zéro sans garantie", "une subvention à ne pas rembourser", "un prêt à l'entreprise garanti par l'État"], "bonne": 1, "explication": "Il se **rembourse**, mais sans intérêts ni garantie." },
+    { "id": "q6", "question": "Lequel est un acteur parapublic de l'accompagnement ?", "choix": ["Une banque", "Un expert-comptable", "La CCI", "Un franchiseur"], "bonne": 2, "explication": "Les **chambres consulaires** (CCI, CMA) sont des établissements publics." },
+    { "id": "q7", "question": "Pourquoi la société est-elle plus fréquente en hébergement-restauration que dans l'ensemble des créations ?", "choix": ["Parce que la micro-entreprise y est interdite", "Parce que les investissements sont lourds et les associés fréquents", "Parce que l'INSEE l'exige", "Parce que les sociétés ne paient pas d'impôt"], "bonne": 1, "explication": "Fonds de commerce, travaux et matériel coûtent cher et réunissent souvent plusieurs associés." },
+    { "id": "q8", "question": "Maintenir le dernier café d'un village relève surtout d'un enjeu :", "choix": ["territorial", "fiscal", "comptable", "juridique"], "bonne": 0, "explication": "Lieu de vie local : enjeu **territorial** (et social)." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Identifier les formes d'entrepreneuriat",
+      "contexte": "Quatre projets sont présentés au club des créateurs de la CCI : (1) Sofia veut ouvrir un salon de thé dans un local vide ; (2) Marc rachète l'hôtel-restaurant de ses parents ; (3) Nadia ouvre une pizzeria sous l'enseigne d'un réseau ; (4) Paul, chef de partie salarié, propose à son employeur de créer un comptoir de vente à emporter dans l'hôtel.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Qualifiez chaque projet.", "type": "redaction", "attendus": [ "(1) Création ex nihilo : aucune clientèle existante.", "(2) Transmission familiale (reprise par un enfant).", "(3) Franchise : marque et savoir-faire d'un réseau contre droit d'entrée et redevances.", "(4) Intrapreneuriat : projet entrepreneurial à l'intérieur de l'entreprise." ] },
+        { "id": "b", "enonce": "Donnez un avantage et un risque de la reprise par rapport à la création.", "type": "redaction", "attendus": [ "Avantage : clientèle, chiffre d'affaires, équipe et autorisations déjà en place ; historique comptable qui rassure la banque.", "Risque : prix d'achat élevé ; travaux ou mises aux normes cachés ; dépendance à l'ancien exploitant ; image à faire évoluer." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Le financement de départ d'Émilie",
+      "contexte": "Émilie, demandeuse d'emploi indemnisée depuis 8 mois, reprend un bar-brasserie. Il lui reste 22 000 € de droits à l'ARE. Elle dispose de 18 000 € d'économies et obtient un prêt d'honneur de 12 000 €.",
+      "variables": { "RELIQUAT": 22000, "EPARGNE": 18000, "PH": 12000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le montant brut de l'ARCE (avant la retenue de 3 %).", "type": "nombre", "unite": "€", "reponse": "RELIQUAT * 0.6", "etapes": [ { "texte": "60 % × 22 000", "expr": "RELIQUAT * 0.6", "nom": "ARCE", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le montant net de l'ARCE après la retenue de 3 %.", "type": "nombre", "unite": "€", "reponse": "RELIQUAT * 0.6 * 0.97", "etapes": [ { "texte": "13 200 × 0,97", "expr": "ARCE * 0.97", "nom": "NET", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le total des fonds personnels qu'Émilie peut apporter (épargne + prêt d'honneur + ARCE nette).", "type": "nombre", "unite": "€", "reponse": "EPARGNE + PH + RELIQUAT * 0.6 * 0.97", "etapes": [ { "texte": "18 000 + 12 000 + 12 804", "expr": "EPARGNE + PH + NET", "unite": "€" } ] },
+        { "id": "d", "enonce": "Quelles conditions et démarches doit-elle respecter pour l'ARCE ?", "type": "redaction", "attendus": [ "Être bénéficiaire de l'ARE et créer ou reprendre l'entreprise ; obtenir l'ACRE, à demander à l'Urssaf dans les 60 jours suivant le début d'activité (règle 2026).", "Le second versement, 6 mois après le premier, suppose que l'activité continue.", "Choisir l'ARCE plutôt que le maintien de l'ARE est un arbitrage : capital immédiat pour financer le projet contre perte d'un revenu mensuel de sécurité." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : la reprise de l'Auberge du Lavoir",
+      "contexte": "L'Auberge du Lavoir (8 chambres, restaurant de 40 couverts) est le seul établissement d'un village de 900 habitants proche d'un circuit de randonnée. Ses propriétaires partent en retraite. Clara et Yanis, 27 et 24 ans, tous deux salariés en CDI dans l'hôtellerie, envisagent de la reprendre. La commune est prête à les aider.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Montrez les enjeux de cette reprise pour le village.", "type": "redaction", "attendus": [ "Territorial : maintien du seul commerce et lieu de vie du village.", "Touristique : hébergement et restauration pour les randonneurs ; attractivité du territoire.", "Économique et social : emplois maintenus ou créés, achats aux producteurs locaux.", "Environnemental : possibilité de circuits courts et d'une démarche écoresponsable." ] },
+        { "id": "b", "enonce": "Identifiez les acteurs et les aides que Clara et Yanis peuvent mobiliser.", "type": "redaction", "attendus": [ "Commune, intercommunalité, région : subventions ou aides à l'immobilier pour maintenir un commerce de proximité.", "Initiative France ou Réseau Entreprendre : prêts d'honneur personnels à taux zéro et parrainage.", "Bpifrance : garantie des prêts bancaires ; banques pour l'emprunt principal.", "CCI : formations, accompagnement à la reprise ; expert-comptable pour le prévisionnel.", "ACRE : Yanis (24 ans) entre dans la catégorie des 18 à 25 ans ; Clara, salariée en CDI, n'y a droit que si elle relève d'une autre catégorie (par exemple demandeuse d'emploi). À demander dans les 60 jours." ] },
+        { "id": "c", "enonce": "Présentez deux opportunités et deux risques de ce projet.", "type": "redaction", "attendus": [ "Opportunités : clientèle existante et absence de concurrence locale ; flux de randonneurs ; soutien de la commune ; jeunesse et expérience des repreneurs.", "Risques : saisonnalité probable ; prix de reprise et travaux de mise aux normes ; dépendance à la clientèle de l'ancien couple ; isolement et difficulté de recrutement.", "Conclusion : un audit d'acquisition (chapitre B2) et un prévisionnel (chapitres B9 à B14) sont indispensables." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-arce",
+      "nom": "Montant de l'ARCE",
+      "expression": "ARCE brute = 60 % × droits ARE restants ; ARCE nette = ARCE brute × (1 − 3 %), versée en deux fois",
+      "termes": [ { "symbole": "Droits ARE restants", "sens": "Montant total d'allocation chômage restant dû au jour de la création ou de la reprise", "unite": "€" }, { "symbole": "60 %", "sens": "Part des droits versée en capital", "unite": "%" }, { "symbole": "3 %", "sens": "Retenue pour le financement des retraites complémentaires", "unite": "%" } ],
+      "role": "Estimer le capital que France Travail versera au créateur demandeur d'emploi.",
+      "decision": "Choisir entre l'ARCE (capital pour financer le projet) et le maintien mensuel de l'ARE ; compléter le plan de financement initial.",
+      "quand": "Création ou reprise par un demandeur d'emploi indemnisé qui a obtenu l'ACRE.",
+      "interpretation": "Le capital renforce les apports personnels, mais le créateur perd le reste de ses droits mensuels : à comparer avec ses besoins de revenu pendant le démarrage.",
+      "exemple": { "contexte": "Droits restants : 15 000 €.", "variables": { "RELIQUAT": 15000 }, "etapes": [ { "texte": "ARCE brute = 60 % × 15 000", "expr": "RELIQUAT * 0.6", "nom": "B", "unite": "€" }, { "texte": "ARCE nette = 9 000 × 0,97", "expr": "B * 0.97", "unite": "€" } ] },
+      "pieges": [ "Oublier que l'ARCE suppose l'ACRE, désormais à demander dans les 60 jours.", "Compter l'ARCE en une seule fois dans la trésorerie : le second versement arrive 6 mois plus tard." ],
+      "entrainement": { "variables": { "RELIQUAT": { "min": 3000, "max": 40000, "pas": 100, "unite": "€", "libelle": "Droits ARE restants" } }, "enonce": "Un repreneur a encore {RELIQUAT} de droits à l'ARE et obtient l'ACRE. Calculez le montant brut de son ARCE.", "etapes": [ { "texte": "ARCE brute = 60 % × droits restants", "expr": "RELIQUAT * 0.6", "unite": "€" } ], "reponse": "RELIQUAT * 0.6", "unite": "€" },
+      "sources": ["Service-public, fiche F15252 « ARCE » (vérifiée le 13 août 2026)", "Bpifrance Création, fiche ACRE (juillet 2026), qui rappelle l'ARCE à 60 %"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Entrepreneuriat", "definition": "Activités de l'entrepreneur qui concourent à la création ou à la reprise d'une entreprise." },
+    { "terme": "Création ex nihilo", "definition": "Création d'une entreprise entièrement nouvelle, sans clientèle préexistante." },
+    { "terme": "Reprise d'entreprise", "definition": "Rachat d'une entreprise existante (fonds de commerce ou titres de société)." },
+    { "terme": "Transmission", "definition": "Passage d'une entreprise d'un dirigeant à un successeur, familial ou non." },
+    { "terme": "Intrapreneuriat", "definition": "Démarche entrepreneuriale menée par un salarié au sein de son entreprise." },
+    { "terme": "ACRE", "definition": "Aide aux créateurs et repreneurs d'entreprise : exonération partielle de cotisations sociales en début d'activité, sur demande depuis 2026." },
+    { "terme": "ARCE", "definition": "Aide à la reprise ou à la création d'entreprise : versement en capital de 60 % des droits chômage restants." },
+    { "terme": "Prêt d'honneur", "definition": "Prêt personnel à taux zéro et sans garantie accordé au créateur par une association." },
+    { "terme": "Pépinière d'entreprises", "definition": "Structure qui héberge et accompagne de jeunes entreprises pendant leurs premières années." },
+    { "terme": "CCI", "definition": "Chambre de commerce et d'industrie : établissement public qui informe, forme et accompagne les entreprises." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.1.1.1", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "INSEE, Insee Première n° 2092 « Les créations d'entreprises en 2025 » (28/01/2026)", "url": "https://insee.fr/fr/statistiques/8721354" },
+    { "titre": "Service-public, ACRE (fiche F11677, vérifiée le 1er juillet 2026)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F11677" },
+    { "titre": "Bpifrance Création, ACRE (juillet 2026)", "url": "https://bpifrance-creation.fr/pid643/accre.html" },
+    { "titre": "Service-public, ARCE (fiche F15252, vérifiée le 13 août 2026)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F15252" },
+    { "titre": "Propulse by CA, le prêt d'honneur", "url": "https://propulsebyca.fr/financement/pret-honneur" },
+    { "titre": "Infogreffe, fiches d'aides « prêt d'honneur » des associations Initiative", "url": "https://mesaidespubliques.infogreffe.fr/aides/pret-honneur-creation-reprise-entreprise" }
+  ]
+}

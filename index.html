@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Révision EPEH – BTS MHR</title>
+  <meta name="description" content="Révision de l'entrepreneuriat et pilotage de l'entreprise hôtelière (BTS MHR, session 2027)">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="EPEH">
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    // Thème appliqué avant l'affichage pour éviter un flash.
+    try {
+      const t = JSON.parse(localStorage.getItem('epeh.v1') || '{}').reglages?.theme || 'auto';
+      const sombre = t === 'sombre' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = sombre ? 'sombre' : 'clair';
+    } catch { document.documentElement.dataset.theme = 'clair'; }
+  </script>
+</head>
+<body>
+  <a class="aller-contenu" href="#contenu">Aller au contenu</a>
+  <div class="coque">
+    <nav class="barre-laterale" aria-label="Navigation principale">
+      <div class="marque"><img src="icones/icone.svg" alt="" width="32" height="32"><span>EPEH<small>BTS MHR · 2027</small></span></div>
+      <ul id="nav-laterale"></ul>
+    </nav>
+    <div class="principal">
+      <header class="entete">
+        <button class="bouton-icone" id="btn-retour" aria-label="Retour" hidden>←</button>
+        <h1 id="titre-page">EPEH</h1>
+        <a class="bouton-icone" href="#/recherche" aria-label="Rechercher">🔍</a>
+        <button class="bouton-icone" id="btn-theme" aria-label="Changer de thème">◐</button>
+      </header>
+      <main id="contenu" tabindex="-1"></main>
+    </div>
+  </div>
+  <nav class="barre-onglets" aria-label="Navigation mobile"><ul id="nav-onglets"></ul></nav>
+  <div id="notif" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

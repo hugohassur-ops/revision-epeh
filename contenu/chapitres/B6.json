@@ -1,0 +1,232 @@
+{
+  "id": "B6",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 6,
+  "titre": "Ingénierie financière, fiscale et sociale",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    { "code": "S5.2.1.3", "libelle": "Ingénierie financière, fiscale et sociale", "notions": "Régimes d'imposition des bénéfices de l'entreprise individuelle et des sociétés ; régimes de protection sociale" }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Distinguer les entreprises soumises à l'**impôt sur le revenu (IR)** de celles soumises à l'**impôt sur les sociétés (IS)**, et les **options** possibles.",
+    "Montrer l'impact du régime fiscal sur la **situation fiscale du créateur**.",
+    "Distinguer **résultat comptable** et **résultat fiscal**.",
+    "Calculer l'**IS**, la base imposable d'un **micro-entrepreneur** et ses **cotisations**.",
+    "Repérer les conséquences **sociales** et **patrimoniales** du choix de la forme juridique (TNS ou assimilé salarié)."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. IR ou IS : qui paie l'impôt sur le bénéfice ?",
+      "blocs": [
+        { "type": "tableau", "titre": "Les deux grands régimes d'imposition des bénéfices", "entetes": ["", "Impôt sur le revenu (IR)", "Impôt sur les sociétés (IS)"], "lignes": [
+          ["Qui est imposé ?", "L'**entrepreneur** (ou chaque associé) : le bénéfice s'ajoute à ses autres revenus, dans la catégorie des **BIC** (bénéfices industriels et commerciaux)", "La **société** elle-même"],
+          ["Taux", "Barème **progressif** de l'impôt sur le revenu du foyer", "**15 %** jusqu'à **42 500 €** de bénéfice (PME dont le CA ne dépasse pas **10 millions d'euros**, sous conditions), **25 %** au-delà"],
+          ["Rémunération du dirigeant", "N'est **pas une charge** : l'entrepreneur est imposé sur tout le bénéfice, qu'il le prélève ou non", "**Charge déductible** ; le dirigeant est imposé à l'IR sur sa rémunération"],
+          ["Bénéfice distribué", "—", "Les **dividendes** sont imposés chez l'associé : **prélèvement forfaitaire unique (PFU) de 31,4 %** en 2026 (12,8 % d'impôt + 18,6 % de prélèvements sociaux) ou barème sur option"],
+          ["Concerne", "**EI** (par défaut), **EURL** d'un associé personne physique (par défaut), SARL de famille, sociétés de moins de 5 ans ayant opté", "**SARL, SAS, SASU, SA** (par défaut) ; EI et EURL **sur option**"]
+        ], "note": "Taux vérifiés en décembre 2026 : economie.gouv.fr et impots.gouv.fr (IS), Bpifrance Création et Guichet du savoir (PFU 31,4 %)." },
+        { "type": "exemple", "titre": "Exemple : l'IS de la SAS « Le Bistrot Vert »", "md": "Bénéfice imposable de l'exercice : 68 000 €. La société remplit les conditions du taux réduit.", "variables": { "B": 68000, "PLAF": 42500 }, "etapes": [
+          { "texte": "IS à 15 % sur les 42 500 premiers euros = 42 500 × 15 %", "expr": "PLAF * 0.15", "nom": "IS1", "unite": "€" },
+          { "texte": "IS à 25 % sur le reste = (68 000 − 42 500) × 25 %", "expr": "(B - PLAF) * 0.25", "nom": "IS2", "unite": "€" },
+          { "texte": "IS total = 6 375 + 6 375", "expr": "IS1 + IS2", "nom": "IS", "unite": "€" },
+          { "texte": "Taux moyen d'imposition = 12 750 ÷ 68 000 × 100", "expr": "IS / B * 100", "unite": "%" }
+        ] },
+        { "type": "calculateur", "formule": "f-is", "titre": "Calculateur : impôt sur les sociétés", "valeurs": { "B": 68000 } }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Du résultat comptable au résultat fiscal",
+      "blocs": [
+        { "type": "definition", "terme": "Résultat fiscal", "md": "Bénéfice sur lequel l'impôt est calculé. Il part du **résultat comptable** et le corrige :\n**Résultat fiscal = résultat comptable + réintégrations − déductions**.\n- **Réintégrations** : charges comptabilisées mais **non déductibles** fiscalement (l'**IS** lui-même, les **amendes et pénalités**, les dépenses somptuaires…).\n- **Déductions** : produits comptabilisés mais **non imposables** ou déjà imposés (certains dividendes reçus, reprises de provisions déjà taxées…)." },
+        { "type": "exemple", "titre": "Exemple : passage au résultat fiscal de la SARL « Côté Port »", "md": "Résultat comptable (après IS) : 52 000 €. Charges comptabilisées : IS 9 200 €, amendes de stationnement des véhicules de livraison 600 €. Produit non imposable : 1 400 €.", "variables": { "RC": 52000, "ISC": 9200, "AM": 600, "DED": 1400 }, "etapes": [
+          { "texte": "Réintégrations = 9 200 + 600", "expr": "ISC + AM", "nom": "REI", "unite": "€" },
+          { "texte": "Résultat fiscal = 52 000 + 9 800 − 1 400", "expr": "RC + REI - DED", "unite": "€" }
+        ] },
+        { "type": "calculateur", "formule": "f-resultat-fiscal", "titre": "Calculateur : résultat fiscal", "valeurs": { "RC": 52000, "REI": 9800, "DED": 1400 } }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Le régime de la micro-entreprise",
+      "blocs": [
+        { "type": "tableau", "titre": "Micro-entreprise : seuils, abattements et cotisations (2026)", "entetes": ["Activité", "Seuil de CA (2026 à 2028)", "Abattement fiscal (micro-BIC)", "Cotisations sociales (taux plein)"], "lignes": [
+          ["**Vente** de marchandises, de repas à emporter, **hébergement** (hôtel, chambres d'hôtes)", "**203 100 €**", "**71 %**", "**12,3 %** du CA"],
+          ["**Prestations de services** commerciales (BIC)", "**83 600 €**", "**50 %**", "**21,2 %** du CA"]
+        ], "note": "Sources : service-public et economie.gouv.fr (seuils revalorisés pour 2026-2028) ; economie.gouv.fr (cotisations, mars 2026). L'ACRE réduit les cotisations la première année (chapitre B1)." },
+        { "type": "texte", "md": "**Comment ça marche ?**\n- **Cotisations sociales** = CA encaissé × taux (pas de cotisation si pas de CA).\n- **Impôt** : l'administration considère que les charges représentent un pourcentage forfaitaire du CA (**abattement**). Le **bénéfice imposable** = CA × (1 − abattement), ajouté aux autres revenus du foyer. Option possible pour un **versement libératoire** (1 % du CA pour les ventes) sous condition de revenus.\n- **Limite** : les **charges réelles** ne sont pas déduites. Un restaurant qui achète beaucoup de matières et emploie du personnel a intérêt au **régime réel**." },
+        { "type": "exemple", "titre": "Exemple : le food-truck de Lucas, micro-entrepreneur", "md": "CA annuel encaissé : 62 000 € (ventes de repas à emporter).", "variables": { "CA": 62000 }, "etapes": [
+          { "texte": "Cotisations sociales = 62 000 × 12,3 %", "expr": "CA * 0.123", "unite": "€" },
+          { "texte": "Bénéfice imposable à l'IR = 62 000 × (1 − 71 %)", "expr": "CA * (1 - 0.71)", "unite": "€" }
+        ] },
+        { "type": "calculateur", "formule": "f-micro", "titre": "Calculateur : micro-entrepreneur (ventes)", "valeurs": { "CA": 62000 } }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. La protection sociale du créateur",
+      "blocs": [
+        { "type": "tableau", "titre": "TNS ou assimilé salarié ?", "entetes": ["", "Travailleur non salarié (TNS)", "Assimilé salarié"], "lignes": [
+          ["Qui ?", "Entrepreneur individuel (micro ou non), **gérant majoritaire** de SARL, associé unique gérant d'EURL", "**Président** de SAS ou SASU, **gérant minoritaire** ou égalitaire de SARL"],
+          ["Régime", "Sécurité sociale des indépendants (cotisations à l'Urssaf)", "**Régime général** de la Sécurité sociale"],
+          ["Coût des cotisations", "**Plus faible**, calculé sur le revenu de l'année ; cotisations **minimales** même sans revenu", "**Plus élevé** (cotisations patronales et salariales) ; **aucune** cotisation si pas de rémunération"],
+          ["Protection", "Moins complète (retraite, prévoyance), à compléter par des contrats facultatifs", "Plus complète, comme un salarié, **mais sans assurance chômage**"],
+          ["Dividendes", "En SARL, la part des dividendes du gérant majoritaire qui dépasse **10 % du capital** (et des apports en compte courant) supporte des cotisations sociales", "Pas de cotisations sociales sur les dividendes (seulement le PFU)"]
+        ] },
+        { "type": "averifier", "md": "Les comparatifs chiffrés du coût TNS / assimilé salarié publiés par les cabinets varient selon les hypothèses : n'utilisez pas de taux global dans votre dossier sans le calculer avec un simulateur officiel (Urssaf) ou votre expert-comptable." },
+        { "type": "texte", "md": "**Conséquences patrimoniales du choix** :\n- en **EI**, le patrimoine personnel est protégé par la séparation des patrimoines, mais le revenu du créateur dépend directement du résultat ;\n- en **société**, la responsabilité est limitée aux apports, le bénéfice laissé en réserve renforce la société, et le créateur choisit entre **rémunération** (cotisations sociales, IR) et **dividendes** (PFU) ;\n- dans tous les cas, les **cautions personnelles** données à la banque engagent les biens personnels." },
+        { "type": "question", "question": "Pourquoi beaucoup de créateurs de restaurant choisissent-ils la SAS malgré des cotisations plus élevées ?", "reponse": "Pour la **protection sociale** du régime général (maladie, retraite), la **souplesse** des statuts, l'entrée facile d'**associés**, et la possibilité d'arbitrer entre **rémunération** et **dividendes** (sans cotisations sociales sur les dividendes). En contrepartie, chaque euro de salaire coûte plus cher en cotisations." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**IR** : le bénéfice est imposé chez l'**entrepreneur** (BIC, barème progressif) ; **IS** : la **société** est imposée.",
+    "**IS 2026** : **15 %** jusqu'à **42 500 €** (PME, CA ≤ 10 M€, sous conditions), **25 %** au-delà.",
+    "**Dividendes** : **PFU de 31,4 %** en 2026 (12,8 % + 18,6 %).",
+    "**Résultat fiscal = résultat comptable + réintégrations − déductions** (IS et amendes réintégrés).",
+    "**Micro-entreprise 2026** : seuils **203 100 €** (ventes, hébergement) et **83 600 €** (services) ; abattements **71 %** et **50 %** ; cotisations **12,3 %** et **21,2 %** du CA.",
+    "**TNS** (EI, gérant majoritaire de SARL) : cotisations plus faibles, protection moindre ; **assimilé salarié** (président de SAS, gérant minoritaire) : régime général, plus cher, **sans chômage**."
+  ],
+  "pieges": [
+    { "piege": "Appliquer 15 % à tout le bénéfice d'une PME.", "correction": "15 % seulement sur les **42 500 premiers euros**, **25 %** au-delà." },
+    { "piege": "Déduire la rémunération de l'entrepreneur individuel à l'IR.", "correction": "À l'IR, l'exploitant est imposé sur **tout le bénéfice** : ses prélèvements ne sont pas des charges." },
+    { "piege": "Calculer les cotisations d'un micro-entrepreneur sur son bénéfice.", "correction": "Elles se calculent sur le **chiffre d'affaires encaissé**." },
+    { "piege": "Oublier de réintégrer l'IS pour calculer le résultat fiscal.", "correction": "L'IS n'est **pas déductible** de son propre calcul." },
+    { "piege": "Dire que le président de SAS a droit au chômage.", "correction": "Assimilé salarié, il **ne cotise pas** à l'assurance chômage." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Taux de l'IS en 2026", "verso": "**15 %** jusqu'à **42 500 €** (PME éligibles), **25 %** au-delà." },
+    { "id": "f2", "recto": "PFU sur les dividendes en 2026", "verso": "**31,4 %** = 12,8 % d'impôt + **18,6 %** de prélèvements sociaux." },
+    { "id": "f3", "recto": "Résultat fiscal", "verso": "**Résultat comptable + réintégrations − déductions**" },
+    { "id": "f4", "recto": "Deux réintégrations fréquentes", "verso": "L'**IS** comptabilisé et les **amendes et pénalités**." },
+    { "id": "f5", "recto": "Seuils micro-entreprise 2026-2028", "verso": "**203 100 €** (ventes, hébergement) ; **83 600 €** (services)." },
+    { "id": "f6", "recto": "Abattements micro-BIC", "verso": "**71 %** (ventes, hébergement) ; **50 %** (services)." },
+    { "id": "f7", "recto": "Cotisations micro-entrepreneur 2026", "verso": "**12,3 %** du CA (ventes) ; **21,2 %** (services BIC)." },
+    { "id": "f8", "recto": "TNS ou assimilé salarié : gérant majoritaire de SARL ? président de SAS ?", "verso": "**TNS** ; **assimilé salarié**." },
+    { "id": "f9", "recto": "Entreprises à l'IR par défaut", "verso": "**EI**, **EURL** d'un associé personne physique (et options temporaires de certaines sociétés)." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Bénéfice imposable 40 000 € d'une PME éligible. IS ?", "choix": ["10 000 €", "6 000 €", "4 000 €", "7 500 €"], "bonne": 1, "explication": "40 000 ≤ 42 500 : 40 000 × 15 % = **6 000 €**." },
+    { "id": "q2", "question": "Bénéfice imposable 100 000 € (PME éligible). IS ?", "choix": ["25 000 €", "15 000 €", "20 750 €", "16 750 €"], "bonne": 2, "explication": "6 375 + 57 500 × 25 % = 6 375 + 14 375 = **20 750 €**." },
+    { "id": "q3", "question": "Résultat comptable 30 000 € ; IS comptabilisé 5 000 € ; amendes 300 €. Résultat fiscal ?", "choix": ["30 000 €", "35 300 €", "24 700 €", "35 000 €"], "bonne": 1, "explication": "30 000 + 5 000 + 300 = **35 300 €**." },
+    { "id": "q4", "question": "Un micro-entrepreneur vend des repas à emporter pour 50 000 €. Bénéfice imposable ?", "choix": ["50 000 €", "35 500 €", "14 500 €", "25 000 €"], "bonne": 2, "explication": "50 000 × 29 % = **14 500 €**." },
+    { "id": "q5", "question": "Même cas : cotisations sociales (taux plein) ?", "choix": ["6 150 €", "10 600 €", "4 350 €", "1 783,50 €"], "bonne": 0, "explication": "50 000 × 12,3 % = **6 150 €**." },
+    { "id": "q6", "question": "Le seuil de la micro-entreprise pour l'hébergement hôtelier en 2026 est de :", "choix": ["77 700 €", "83 600 €", "188 700 €", "203 100 €"], "bonne": 3, "explication": "**203 100 €** (comme la vente)." },
+    { "id": "q7", "question": "Le président d'une SAS :", "choix": ["est TNS", "est assimilé salarié", "cotise à l'assurance chômage", "ne peut pas être rémunéré"], "bonne": 1, "explication": "**Assimilé salarié**, sans assurance chômage." },
+    { "id": "q8", "question": "Dans une EI à l'IR, le bénéfice est imposé :", "choix": ["au taux de 25 %", "chez l'entrepreneur, au barème progressif", "au PFU de 31,4 %", "seulement s'il est prélevé"], "bonne": 1, "explication": "Catégorie des **BIC**, barème progressif, qu'il soit prélevé ou non." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "L'IS de la SARL « La Table d'Yvonne »",
+      "contexte": "Le résultat comptable de l'exercice, avant IS, est de 86 000 €. Il comprend 1 200 € d'amendes. La société remplit les conditions du taux réduit.",
+      "variables": { "RAI": 86000, "AM": 1200, "PLAF": 42500 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le résultat fiscal.", "type": "nombre", "unite": "€", "reponse": "RAI + AM", "etapes": [ { "texte": "86 000 + 1 200 (amendes réintégrées)", "expr": "RAI + AM", "nom": "RF", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez l'IS.", "type": "nombre", "unite": "€", "reponse": "PLAF * 0.15 + (RAI + AM - PLAF) * 0.25", "etapes": [ { "texte": "42 500 × 15 %", "expr": "PLAF * 0.15", "nom": "IS1", "unite": "€" }, { "texte": "(87 200 − 42 500) × 25 %", "expr": "(RF - PLAF) * 0.25", "nom": "IS2", "unite": "€" }, { "texte": "IS = 6 375 + 11 175", "expr": "IS1 + IS2", "nom": "IS", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le résultat comptable net (après IS).", "type": "nombre", "unite": "€", "reponse": "RAI - (PLAF * 0.15 + (RAI + AM - PLAF) * 0.25)", "etapes": [ { "texte": "86 000 − 17 550", "expr": "RAI - IS", "unite": "€" } ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Micro-entreprise ou régime réel pour la crêperie de Gaëlle ?",
+      "contexte": "Gaëlle, entrepreneuse individuelle, prévoit un CA de 150 000 € (restauration sur place et à emporter, traitée comme une activité de vente). Ses charges réelles (matières, loyer, salaire d'un employé, énergie…) s'élèveraient à 118 000 €.",
+      "variables": { "CA": 150000, "CHR": 118000 },
+      "questions": [
+        { "id": "a", "enonce": "Au régime micro, calculez le bénéfice imposable.", "type": "nombre", "unite": "€", "reponse": "CA * (1 - 0.71)", "etapes": [ { "texte": "150 000 × (1 − 71 %)", "expr": "CA * (1 - 0.71)", "nom": "BM", "unite": "€" } ] },
+        { "id": "b", "enonce": "Au régime réel, calculez le bénéfice (avant cotisations personnelles).", "type": "nombre", "unite": "€", "reponse": "CA - CHR", "etapes": [ { "texte": "150 000 − 118 000", "expr": "CA - CHR", "nom": "BR", "unite": "€" } ] },
+        { "id": "c", "enonce": "Au régime micro, calculez les cotisations sociales (taux plein).", "type": "nombre", "unite": "€", "reponse": "CA * 0.123", "etapes": [ { "texte": "150 000 × 12,3 %", "expr": "CA * 0.123", "unite": "€" } ] },
+        { "id": "d", "enonce": "Quel régime conseillez-vous ?", "type": "redaction", "attendus": [ "Au micro, le bénéfice imposable (43 500 €) dépasse le bénéfice réel (32 000 €) : l'abattement de 71 % est inférieur à ses charges réelles (environ 79 % du CA).", "Les cotisations micro (18 450 €) sont calculées sur le CA, même si la marge est faible : lourdes pour un restaurant.", "Le régime réel est plus adapté à une restauration avec salarié et charges importantes, au prix d'une comptabilité complète (expert-comptable).", "CA sous le seuil de 203 100 € : le micro reste possible, mais il n'est pas avantageux ici." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : SARL ou SAS pour Malik et Jade ?",
+      "contexte": "Malik (70 % du capital) et Jade (30 %) créent une société pour exploiter un restaurant. Bénéfice prévu avant rémunération des dirigeants et avant IS : 120 000 €. Ils envisagent de verser 60 000 € de rémunérations au total (charges sociales comprises) puis de distribuer le reste du bénéfice après IS en dividendes. La société remplit les conditions du taux réduit.",
+      "variables": { "B0": 120000, "REM": 60000, "PLAF": 42500 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le bénéfice imposable après rémunérations.", "type": "nombre", "unite": "€", "reponse": "B0 - REM", "etapes": [ { "texte": "120 000 − 60 000", "expr": "B0 - REM", "nom": "B", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez l'IS.", "type": "nombre", "unite": "€", "reponse": "PLAF * 0.15 + (B0 - REM - PLAF) * 0.25", "etapes": [ { "texte": "42 500 × 15 % + (60 000 − 42 500) × 25 %", "expr": "PLAF * 0.15 + (B - PLAF) * 0.25", "nom": "IS", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le montant distribuable et le PFU dû par les associés sur ces dividendes.", "type": "nombre", "unite": "€", "reponse": "(B0 - REM - (PLAF * 0.15 + (B0 - REM - PLAF) * 0.25)) * 0.314", "etapes": [ { "texte": "Dividendes = 60 000 − 10 750", "expr": "B - IS", "nom": "DIV", "unite": "€" }, { "texte": "PFU = 49 250 × 31,4 %", "expr": "DIV * 0.314", "unite": "€" } ] },
+        { "id": "d", "enonce": "Comparez SARL et SAS du point de vue social et conseillez-les.", "type": "redaction", "attendus": [ "En SARL, Malik, gérant majoritaire (70 %), serait TNS : cotisations plus faibles, protection moindre ; ses dividendes dépassant 10 % du capital supporteraient des cotisations sociales. Jade, gérante minoritaire, serait assimilée salariée.", "En SAS, président et directeur général seraient tous deux assimilés salariés : meilleure protection, coût plus élevé, mais aucune cotisation sociale sur les dividendes (seulement le PFU de 31,4 %).", "Avec une forte distribution de dividendes, la SAS est souvent intéressante ; avec surtout des rémunérations, la SARL avec gérant majoritaire TNS coûte moins cher.", "Conseil : faire une simulation chiffrée avec un expert-comptable, et tenir compte de la protection souhaitée (retraite, prévoyance) et de l'entrée future d'associés." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-is",
+      "nom": "Impôt sur les sociétés (PME éligible au taux réduit)",
+      "expression": "IS = 15 % × min(bénéfice ; 42 500 €) + 25 % × (bénéfice − 42 500 €) si le bénéfice dépasse 42 500 €",
+      "termes": [ { "symbole": "Bénéfice", "sens": "Résultat fiscal de l'exercice de 12 mois", "unite": "€" }, { "symbole": "42 500 €", "sens": "Plafond de la tranche au taux réduit de 15 %", "unite": "€" } ],
+      "role": "Calculer l'impôt dû par la société sur son bénéfice.",
+      "decision": "Prévoir le décaissement d'IS dans le budget de trésorerie ; arbitrer rémunération et dividendes.",
+      "quand": "Sociétés à l'IS (SARL, SAS, SA, ou EI et EURL ayant opté).",
+      "interpretation": "Le taux moyen est inférieur à 25 % tant que la tranche à 15 % pèse dans le bénéfice.",
+      "exemple": { "contexte": "Bénéfice imposable 68 000 €.", "variables": { "B": 68000, "PLAF": 42500 }, "etapes": [ { "texte": "42 500 × 15 % + (68 000 − 42 500) × 25 %", "expr": "0.15 * min(B, PLAF) + 0.25 * max(B - PLAF, 0)", "unite": "€" } ] },
+      "pieges": [ "Appliquer 15 % à tout le bénéfice.", "Oublier les conditions du taux réduit (CA ≤ 10 M€, capital libéré et détenu majoritairement par des personnes physiques)." ],
+      "entrainement": { "variables": { "B": { "min": 5000, "max": 400000, "pas": 500, "unite": "€", "libelle": "Bénéfice imposable" } }, "enonce": "Une PME éligible au taux réduit réalise un bénéfice imposable de {B}. Calculez l'IS.", "etapes": [ { "texte": "Tranche à 15 % (jusqu'à 42 500 €)", "expr": "0.15 * min(B, 42500)", "nom": "IS1", "unite": "€" }, { "texte": "Tranche à 25 % (au-delà de 42 500 €)", "expr": "0.25 * max(B - 42500, 0)", "nom": "IS2", "unite": "€" }, { "texte": "IS total", "expr": "IS1 + IS2", "unite": "€" } ], "reponse": "0.15 * min(B, 42500) + 0.25 * max(B - 42500, 0)", "unite": "€" },
+      "sources": ["economie.gouv.fr, « L'impôt sur les sociétés, comment ça marche ? » (22/04/2026)", "impots.gouv.fr, taux réduit d'IS : critère du chiffre d'affaires (10 M€)"]
+    },
+    {
+      "id": "f-resultat-fiscal",
+      "nom": "Résultat fiscal",
+      "expression": "Résultat fiscal = Résultat comptable + Réintégrations − Déductions",
+      "termes": [ { "symbole": "Résultat comptable", "sens": "Bénéfice ou perte du compte de résultat", "unite": "€" }, { "symbole": "Réintégrations", "sens": "Charges non déductibles (IS, amendes…)", "unite": "€" }, { "symbole": "Déductions", "sens": "Produits non imposables ou déjà imposés", "unite": "€" } ],
+      "role": "Obtenir la base de calcul de l'impôt sur les bénéfices.",
+      "decision": "Calculer l'IS ou le revenu imposable de l'exploitant ; vérifier l'impact fiscal d'une dépense.",
+      "quand": "Clôture de chaque exercice (liasse fiscale) ; prévisionnel.",
+      "interpretation": "Un résultat fiscal supérieur au résultat comptable signifie que certaines charges ne réduisent pas l'impôt.",
+      "exemple": { "contexte": "Résultat comptable 52 000 € ; réintégrations 9 800 € ; déductions 1 400 €.", "variables": { "RC": 52000, "REI": 9800, "DED": 1400 }, "etapes": [ { "texte": "52 000 + 9 800 − 1 400", "expr": "RC + REI - DED", "unite": "€" } ] },
+      "pieges": [ "Oublier de réintégrer l'IS comptabilisé.", "Déduire les amendes." ],
+      "entrainement": { "variables": { "RC": { "min": 5000, "max": 300000, "pas": 500, "unite": "€", "libelle": "Résultat comptable" }, "REI": { "min": 0, "max": 40000, "pas": 100, "unite": "€", "libelle": "Réintégrations" }, "DED": { "min": 0, "max": 10000, "pas": 100, "unite": "€", "libelle": "Déductions" } }, "enonce": "Résultat comptable : {RC} ; réintégrations : {REI} ; déductions : {DED}. Calculez le résultat fiscal.", "etapes": [ { "texte": "Résultat fiscal = résultat comptable + réintégrations − déductions", "expr": "RC + REI - DED", "unite": "€" } ], "reponse": "RC + REI - DED", "unite": "€" },
+      "sources": ["Service-public, « Calcul du résultat fiscal d'une entreprise » (F31909)", "Légifiscal, calcul du résultat fiscal (amendes et IS réintégrés)"]
+    },
+    {
+      "id": "f-micro",
+      "nom": "Micro-entrepreneur (vente, hébergement) : cotisations et bénéfice imposable",
+      "expression": "Cotisations = CA × 12,3 % ; Bénéfice imposable = CA × (1 − 71 %)",
+      "termes": [ { "symbole": "CA", "sens": "Chiffre d'affaires encaissé de l'année", "unite": "€" }, { "symbole": "12,3 %", "sens": "Taux plein de cotisations pour la vente (2026)", "unite": "%" }, { "symbole": "71 %", "sens": "Abattement forfaitaire pour frais (vente, hébergement)", "unite": "%" } ],
+      "role": "Estimer le coût social et le revenu imposable d'un micro-entrepreneur.",
+      "decision": "Choisir entre micro-entreprise et régime réel ; prévoir les cotisations dans la trésorerie.",
+      "quand": "Entrepreneur individuel au régime micro, activité de vente ou d'hébergement, CA ≤ 203 100 €.",
+      "interpretation": "Si les charges réelles dépassent 71 % du CA, le régime micro surestime le bénéfice : le réel devient plus intéressant.",
+      "exemple": { "contexte": "CA de 62 000 €.", "variables": { "CA": 62000 }, "etapes": [ { "texte": "Cotisations = 62 000 × 12,3 %", "expr": "CA * 0.123", "unite": "€" }, { "texte": "Bénéfice imposable = 62 000 × 29 %", "expr": "CA * 0.29", "unite": "€" } ] },
+      "pieges": [ "Calculer les cotisations sur le bénéfice.", "Utiliser l'abattement de 50 % (services) pour une activité de vente." ],
+      "entrainement": { "variables": { "CA": { "min": 5000, "max": 203000, "pas": 500, "unite": "€", "libelle": "CA encaissé" } }, "enonce": "Un micro-entrepreneur (vente de repas à emporter) encaisse {CA} dans l'année. Calculez ses cotisations sociales au taux plein.", "etapes": [ { "texte": "Cotisations = CA × 12,3 %", "expr": "CA * 0.123", "unite": "€" } ], "reponse": "CA * 0.123", "unite": "€" },
+      "sources": ["economie.gouv.fr, « Micro-entreprises : quel est le montant de vos cotisations sociales ? » (06/03/2026)", "Service-public, cotisations sociales d'un micro-entrepreneur (F36232) ; CCI Paris Île-de-France, seuils 2026-2028"]
+    }
+  ],
+  "lexique": [
+    { "terme": "IR", "definition": "Impôt sur le revenu : le bénéfice de l'entreprise est imposé chez l'exploitant ou les associés." },
+    { "terme": "IS", "definition": "Impôt sur les sociétés : la société est imposée sur son bénéfice (15 % puis 25 %)." },
+    { "terme": "BIC", "definition": "Bénéfices industriels et commerciaux : catégorie de revenus des activités commerciales, dont l'hôtellerie-restauration." },
+    { "terme": "Résultat fiscal", "definition": "Résultat comptable corrigé des réintégrations et des déductions, base de l'impôt." },
+    { "terme": "Réintégration", "definition": "Charge comptable non déductible ajoutée au résultat pour calculer le résultat fiscal." },
+    { "terme": "PFU", "definition": "Prélèvement forfaitaire unique sur les dividendes : 31,4 % en 2026." },
+    { "terme": "Abattement forfaitaire", "definition": "Pourcentage du CA considéré comme des charges dans le régime micro (71 % ventes, 50 % services)." },
+    { "terme": "Versement libératoire", "definition": "Option du micro-entrepreneur qui paie son impôt sur le revenu en pourcentage du CA, avec ses cotisations." },
+    { "terme": "TNS", "definition": "Travailleur non salarié, affilié à la Sécurité sociale des indépendants." },
+    { "terme": "Assimilé salarié", "definition": "Dirigeant de société affilié au régime général, sans assurance chômage." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.1.3", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "economie.gouv.fr, l'impôt sur les sociétés (22/04/2026)", "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/limpot-sur-les-societes" },
+    { "titre": "impots.gouv.fr, taux réduit d'IS : critère du chiffre d'affaires", "url": "https://www.impots.gouv.fr/actualite/taux-reduit-dimpot-sur-les-societes-le-critere-du-chiffre-daffaires-revu-pour-les" },
+    { "titre": "Bpifrance Création, structures juridiques : comparaison rapide (PFU 31,4 %, régimes sociaux)", "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/choix-du-statut-generalites/structures-juridiques-comparaison" },
+    { "titre": "La finance pour tous, CSG : un taux à double vitesse pour 2026", "url": "https://www.lafinancepourtous.com/2025/12/17/csg-un-taux-a-double-vitesse-pour-2026/" },
+    { "titre": "Service-public, calcul du résultat fiscal (F31909)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31909" },
+    { "titre": "Légifiscal, calcul du résultat fiscal", "url": "https://www.legifiscal.fr/reperes-fiscaux/calcul-resultat-comptable-fiscal.html" },
+    { "titre": "economie.gouv.fr, micro-entreprise : dépassement des seuils (2026)", "url": "https://www.economie.gouv.fr/micro-entreprise-que-se-passe-t-il-quand-le-seuil-de-chiffre-daffaires-est-depasse" },
+    { "titre": "CCI Paris Île-de-France, micro-entrepreneur : revalorisation des seuils pour 2026-2028", "url": "https://www.entreprises.cci-paris-idf.fr/actualites/micro-entrepreneur-revalorisation-des-seuils-pour-2026-2028" },
+    { "titre": "economie.gouv.fr, micro-entreprises : montant des cotisations sociales (06/03/2026)", "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-micro-entreprise/micro-entreprises-quel-est-le-montant-de-vos-cotisations-sociales" },
+    { "titre": "Service-public, protection sociale du dirigeant de société (F38152)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F38152" },
+    { "titre": "Legalstart, gérant de SARL ou président de SAS : quel régime social ?", "url": "https://www.legalstart.fr/fiches-pratiques/dirigeant-entreprise/gerant-sarl-president-sas-quel-regime-social" }
+  ]
+}

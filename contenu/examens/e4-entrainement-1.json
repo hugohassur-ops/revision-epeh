@@ -1,0 +1,272 @@
+{
+  "id": "e4-entrainement-1",
+  "epreuve": "E4",
+  "titre": "Dossier d'entraînement E4 n° 1 – Brasserie du Théâtre",
+  "type": "Dossier d'entraînement (1 h) – porte sur le chapitre A12",
+  "dureeMinutes": 60,
+  "note": "Un sujet E4 réel dure 3 h et mêle plusieurs chapitres du pôle 4 en dossiers indépendants. Ce dossier d'1 h en reproduit la forme sur le seul chapitre A12 ; pour l'épreuve complète, faites l'examen blanc E4 n° 1 (3 h).",
+  "variables": {
+    "CA1": 820000,
+    "MAT1": 237800,
+    "PERS1": 295200,
+    "FG1": 98400,
+    "OCC1": 106600,
+    "CA": 860000,
+    "MAT": 275200,
+    "PERS": 318200,
+    "FG": 103200,
+    "OCC": 107500,
+    "tAUT": 6
+  },
+  "contexte": "La **Brasserie du Théâtre** (SARL, 120 places, ouverte toute l'année) est située face au théâtre municipal d'une ville moyenne. Elle appartient à un petit groupe de trois établissements qui loue les murs à une société civile immobilière.\n\nMme Leroy, directrice salariée depuis deux ans, vient de recevoir les comptes de l'exercice N. Le chiffre d'affaires a progressé, mais le résultat a baissé. La direction du groupe s'inquiète et lui demande une analyse.\n\nVous êtes son assistant(e) de direction.",
+  "annexes": [
+    {
+      "titre": "Annexe 1 – Tableau de gestion (en € HT)",
+      "tableau": {
+        "entetes": [
+          "Éléments",
+          "N-1",
+          "% CA N-1",
+          "N",
+          "% CA N"
+        ],
+        "lignes": [
+          [
+            "Chiffre d'affaires HT",
+            "820 000",
+            "100 %",
+            "860 000",
+            "100 %"
+          ],
+          [
+            "Coût des matières consommées",
+            "237 800",
+            "29 %",
+            "275 200",
+            "…"
+          ],
+          [
+            "Marge brute",
+            "582 200",
+            "71 %",
+            "…",
+            "…"
+          ],
+          [
+            "Charges de personnel",
+            "295 200",
+            "36 %",
+            "318 200",
+            "…"
+          ],
+          [
+            "Marge sur coût principal",
+            "287 000",
+            "35 %",
+            "…",
+            "…"
+          ],
+          [
+            "Frais généraux",
+            "98 400",
+            "12 %",
+            "103 200",
+            "…"
+          ],
+          [
+            "Résultat brut d'exploitation",
+            "188 600",
+            "23 %",
+            "…",
+            "…"
+          ],
+          [
+            "Coûts d'occupation",
+            "106 600",
+            "13 %",
+            "107 500",
+            "…"
+          ],
+          [
+            "Résultat courant",
+            "82 000",
+            "10 %",
+            "…",
+            "…"
+          ]
+        ]
+      }
+    },
+    {
+      "titre": "Annexe 2 – Informations complémentaires",
+      "md": "- Repères de la profession : ratio matières 25 à 35 %, ratio personnel 30 à 40 %, frais généraux 10 à 15 %.\n- En N, le fournisseur de viande a augmenté ses tarifs de 9 % ; la carte n'a pas été modifiée depuis N-1.\n- Deux extras ont été embauchés en N pour les soirs de spectacle.\n- Pour l'analyse par variabilité de N : les charges variables comprennent le coût des matières et d'autres charges variables égales à 6 % du CA HT (extras, commissions bancaires, blanchisserie) ; toutes les autres charges sont fixes."
+    }
+  ],
+  "dossiers": [
+    {
+      "titre": "Dossier 1 – Analyse de la performance d'exploitation",
+      "questions": [
+        {
+          "id": "1.1",
+          "enonce": "Complétez le tableau de gestion de l'exercice N (montants et pourcentages, arrondis à 0,1 %).",
+          "points": 5,
+          "calculs": [
+            {
+              "texte": "Marge brute N = 860 000 − 275 200",
+              "expr": "CA - MAT",
+              "nom": "MB",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio matières N",
+              "expr": "MAT / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Taux de marge brute N",
+              "expr": "MB / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio personnel N",
+              "expr": "PERS / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Marge sur coût principal N = 584 800 − 318 200",
+              "expr": "MB - PERS",
+              "nom": "MCP",
+              "unite": "€"
+            },
+            {
+              "texte": "Taux de marge sur coût principal N",
+              "expr": "MCP / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio frais généraux N",
+              "expr": "FG / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "RBE N = 266 600 − 103 200",
+              "expr": "MCP - FG",
+              "nom": "RBE",
+              "unite": "€"
+            },
+            {
+              "texte": "Taux de RBE N",
+              "expr": "RBE / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Coûts d'occupation N en % du CA",
+              "expr": "OCC / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Résultat courant N = 163 400 − 107 500",
+              "expr": "RBE - OCC",
+              "nom": "RC",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat courant N en % du CA",
+              "expr": "RC / CA * 100",
+              "unite": "%"
+            }
+          ],
+          "corrige": "Barème : 0,5 point par ligne juste (montant et pourcentage), arrondi au 0,5 supérieur."
+        },
+        {
+          "id": "1.2",
+          "enonce": "Analysez l'évolution de la performance d'exploitation entre N-1 et N.",
+          "points": 5,
+          "corrige": "Éléments attendus :\n- Le CA progresse de 4,9 % (+40 000 €), mais le RBE recule de 25 200 € (de 23 % à 19 % du CA) et le résultat courant de 26 100 € (de 10 % à 6,5 %).\n- Cause principale : le **ratio matières** passe de 29 % à 32 % (+3 points ≈ 25 800 € de marge brute perdue au niveau de CA de N), en lien avec la hausse de 9 % du prix de la viande non répercutée sur une carte inchangée.\n- Le **ratio personnel** passe de 36 % à 37 % (extras des soirs de spectacle) ; il reste dans la fourchette repère.\n- Les frais généraux (12 %) et les coûts d'occupation (12,5 %) sont stables ou en légère baisse relative : ils ne sont pas en cause.\n- Conclusion : la croissance du CA ne se traduit pas en résultat car le **coût principal** passe de 65 % à 69 % du CA ; la performance de gestion se dégrade."
+        },
+        {
+          "id": "1.3",
+          "enonce": "La direction du groupe compare ses trois établissements, dont l'un est propriétaire de ses murs. Quel indicateur doit-elle utiliser pour juger Mme Leroy ? Justifiez.",
+          "points": 2,
+          "corrige": "Le **RBE** : il est calculé avant les coûts d'occupation (loyer, amortissements, intérêts), qui dépendent des décisions des propriétaires et du mode de détention des murs. Il permet de comparer des établissements aux montages différents et de juger ce qui relève de la directrice. L'EBE serait diminué du loyer pour la Brasserie du Théâtre et fausserait la comparaison."
+        }
+      ]
+    },
+    {
+      "titre": "Dossier 2 – Mesure du risque d'exploitation",
+      "questions": [
+        {
+          "id": "2.1",
+          "enonce": "À l'aide de l'annexe 2, présentez le compte de résultat par variabilité de N et calculez le seuil de rentabilité, le point mort (base 360 jours) et l'indice de sécurité.",
+          "points": 5,
+          "calculs": [
+            {
+              "texte": "Charges variables = matières + 6 % du CA = 275 200 + 51 600",
+              "expr": "MAT + CA * tAUT / 100",
+              "nom": "CV",
+              "unite": "€"
+            },
+            {
+              "texte": "MCV = 860 000 − 326 800",
+              "expr": "CA - CV",
+              "nom": "MCV",
+              "unite": "€"
+            },
+            {
+              "texte": "Taux de MCV",
+              "expr": "MCV / CA * 100",
+              "nom": "tMCV",
+              "unite": "%"
+            },
+            {
+              "texte": "Charges fixes = total des charges − charges variables",
+              "expr": "MAT + PERS + FG + OCC - CV",
+              "nom": "CF",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat = MCV − CF (contrôle : égal au résultat courant)",
+              "expr": "MCV - CF",
+              "nom": "R",
+              "unite": "€"
+            },
+            {
+              "texte": "SR = CF ÷ taux de MCV",
+              "expr": "CF / (MCV / CA)",
+              "nom": "SR",
+              "unite": "€"
+            },
+            {
+              "texte": "Point mort = SR ÷ CA × 360 (≈ 10 mois et 22 jours : vers le 23 novembre)",
+              "expr": "SR / CA * 360",
+              "unite": "jours"
+            },
+            {
+              "texte": "Marge de sécurité = CA − SR",
+              "expr": "CA - SR",
+              "nom": "MS",
+              "unite": "€"
+            },
+            {
+              "texte": "Indice de sécurité",
+              "expr": "MS / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Levier opérationnel = MCV ÷ résultat",
+              "expr": "MCV / R",
+              "unite": "coef"
+            }
+          ],
+          "corrige": "Barème : compte de résultat par variabilité 2 points ; SR 1 point ; point mort 1 point ; indice de sécurité 1 point. Le levier n'est pas demandé mais il valorise le commentaire."
+        },
+        {
+          "id": "2.2",
+          "enonce": "Rédigez, pour Mme Leroy, une note de recommandations (une quinzaine de lignes).",
+          "points": 3,
+          "corrige": "Éléments attendus :\n- Constat : SR atteint seulement vers le 23 novembre ; indice de sécurité d'environ 10,5 % : une baisse de CA d'un peu plus de 10 % suffirait à mettre la brasserie en perte ; levier ≈ 9,5 : situation fragile.\n- Actions sur la marge : mettre à jour les fiches techniques et le coût des plats, répercuter la hausse de la viande sur certains prix, proposer des plats moins dépendants de la viande, renégocier ou mettre en concurrence les fournisseurs.\n- Actions sur le personnel : planifier les extras selon le calendrier des spectacles, suivre la productivité (couverts par heure travaillée).\n- Actions commerciales : formules avant ou après spectacle, partenariat avec le théâtre, suggestion de vente pour augmenter le ticket moyen.\n- Suivi : tableau de bord mensuel (ratio matières, ratio personnel, RBE)."
+        }
+      ]
+    }
+  ]
+}

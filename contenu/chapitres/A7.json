@@ -1,0 +1,361 @@
+{
+  "id": "A7",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 7,
+  "titre": "La démarche budgétaire",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    { "code": "S4.1.1.3", "libelle": "Démarche budgétaire", "notions": "Principes, budgets d'exploitation, prévision des ventes et des charges, contrôle budgétaire, reporting" }
+  ],
+  "dureeEstimee": "4 h de travail",
+  "objectifs": [
+    "Expliquer comment la **stratégie** se traduit en **objectifs budgétaires** négociés, et citer les **intérêts** et les **limites** de la démarche budgétaire.",
+    "Calculer et interpréter une **moyenne** et un **écart type** sur des données d'activité.",
+    "Prévoir une activité par la **méthode des moindres carrés** et apprécier la **corrélation** (coefficient r).",
+    "Construire un **budget d'exploitation** : ventes, charges **variables** (standards) et **fixes** (abonnement).",
+    "Calculer et décomposer les **écarts** (réalisé − prévu) sur chiffre d'affaires, matières et main-d'œuvre, et dire s'ils sont **favorables** ou **défavorables**.",
+    "Lire un tableau de **reporting** mensuel et proposer des **actions correctives**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Les principes de la démarche budgétaire",
+      "blocs": [
+        { "type": "definition", "terme": "Budget", "md": "**Prévision chiffrée**, le plus souvent sur un an découpé en mois, des produits et des charges d'un établissement ou d'un service. Il traduit en termes financiers les **objectifs** fixés par la direction dans le cadre de sa **stratégie**." },
+        { "type": "cascade", "titre": "Schéma cliquable : le cycle budgétaire", "niveaux": [
+          { "libelle": "Stratégie et objectifs", "signe": "1", "explication": "La direction décline sa stratégie (chapitre 5) en **objectifs financiers** (chiffre d'affaires, RBE, ratio matières) et **qualitatifs** (satisfaction client, taux de rotation du personnel) pour l'année." },
+          { "libelle": "Prévisions et négociation", "signe": "2", "explication": "Chaque responsable (directeur d'hôtel, chef de cuisine, gouvernante) prépare ses prévisions, puis les **négocie** avec la direction : un objectif accepté motive davantage qu'un objectif imposé. Dans les chaînes, la procédure se déroule souvent à l'automne pour l'année suivante." },
+          { "libelle": "Budget mensualisé", "signe": "3", "explication": "Le budget annuel est découpé en **mois**, en tenant compte de la saisonnalité, du calendrier (week-ends, jours fériés, vacances scolaires) et des événements locaux (salons, congrès, festivals)." },
+          { "libelle": "Contrôle budgétaire et reporting", "signe": "4", "explication": "Chaque mois, on compare les **réalisations** aux **prévisions**, on calcule et on analyse les **écarts**, puis on décide d'**actions correctives** ; le budget peut être **ajusté** si l'environnement change (budget glissant)." }
+        ] },
+        { "type": "tableau", "titre": "Intérêts et limites de la démarche budgétaire", "entetes": ["Intérêts", "Limites"], "lignes": [
+          ["Permet la **direction par objectifs** : chacun sait ce qu'on attend de lui", "Prend du **temps** et coûte cher en collecte d'informations"],
+          ["**Anticipe** les besoins (personnel, achats, trésorerie)", "Peut devenir **obsolète** si l'environnement change brutalement"],
+          ["**Coordonne** les services (salle, cuisine, hébergement)", "Risque de **reconduire le passé** sans remettre en cause les dépenses inefficaces"],
+          ["Sert de **référence** pour contrôler et évaluer les performances", "Peut être **mal vécu** comme un outil de sanction ; peut conduire à « dépenser tout le budget »"],
+          ["Fait **apprendre** aux équipes le fonctionnement économique de l'unité", "Centré sur le **financier** et le court terme, il oublie la qualité si on ne l'accompagne pas d'indicateurs qualitatifs"]
+        ] },
+        { "type": "question", "question": "Pourquoi un directeur d'hôtel a-t-il intérêt à faire participer ses chefs de service à l'élaboration du budget ?", "reponse": "Ils connaissent le terrain, donc les prévisions sont plus **réalistes** ; un objectif **négocié** est mieux **accepté** et plus motivant ; cela développe leur compréhension de la gestion (apprentissage)." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Décrire l'activité : moyenne et écart type",
+      "blocs": [
+        { "type": "texte", "md": "Avant de prévoir, on **décrit** l'activité passée avec deux indicateurs de **statistique descriptive** :\n- la **moyenne** : valeur « typique » de la série ;\n- l'**écart type** : mesure de la **dispersion** autour de la moyenne. Plus il est grand, plus l'activité est irrégulière." },
+        { "type": "exemple", "titre": "Exemple : couverts servis au déjeuner une semaine (lundi à dimanche)", "md": "62, 48, 55, 71, 94, 120, 38 couverts.", "variables": { "c1": 62, "c2": 48, "c3": 55, "c4": 71, "c5": 94, "c6": 120, "c7": 38 }, "etapes": [
+          { "texte": "Moyenne = somme ÷ nombre de valeurs = 488 ÷ 7", "expr": "(c1 + c2 + c3 + c4 + c5 + c6 + c7) / 7", "nom": "m", "unite": "" },
+          { "texte": "Variance = moyenne des carrés des écarts à la moyenne", "expr": "((c1 - m)^2 + (c2 - m)^2 + (c3 - m)^2 + (c4 - m)^2 + (c5 - m)^2 + (c6 - m)^2 + (c7 - m)^2) / 7", "nom": "v", "unite": "" },
+          { "texte": "Écart type = racine carrée de la variance", "expr": "racine(v)", "nom": "s", "unite": "" },
+          { "texte": "Coefficient de variation = écart type ÷ moyenne × 100 (dispersion relative)", "expr": "s / m * 100", "unite": "%" }
+        ] },
+        { "type": "texte", "md": "**Interprétation** : en moyenne près de 70 couverts, mais avec un écart type de 26 couverts, soit plus d'un tiers de la moyenne : l'activité est **très irrégulière** (creux en début de semaine, pic le samedi). Planifier le même effectif tous les jours serait une erreur : on budgète le personnel **jour par jour**." },
+        { "type": "attention", "md": "On calcule ici l'écart type de la **population** (on divise par n). Certaines calculatrices proposent aussi une version qui divise par n − 1 (notée s ou σn−1) : en BTS, utilisez la version demandée par le sujet ; à défaut, divisez par n et indiquez-le." },
+        { "type": "averifier", "md": "Le choix de la division par n (et non n − 1) correspond à la statistique descriptive ; vérifiez la convention de votre professeur." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Prévoir : moindres carrés et corrélation",
+      "blocs": [
+        { "type": "texte", "md": "Pour prévoir les ventes, le manager part de l'**historique**, puis tient compte de l'environnement (économie, calendrier, événements locaux) et du **plan d'action commerciale**. Quand une variable évolue régulièrement en fonction d'une autre (le temps, le nombre de chambres louées…), on peut résumer le nuage de points par une **droite y = ax + b** : c'est l'**ajustement linéaire**." },
+        { "type": "definition", "terme": "Méthode des moindres carrés", "md": "Elle choisit la droite qui rend **minimale la somme des carrés des écarts** entre les valeurs observées y et les valeurs de la droite.\n**a = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²** (= covariance ÷ variance de x)\n**b = ȳ − a × x̄**\nLa droite passe par le **point moyen** (x̄ ; ȳ)." },
+        { "type": "definition", "terme": "Coefficient de corrélation linéaire r", "md": "**r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² × Σ(y − ȳ)²]**\nToujours compris entre **−1 et +1**. Proche de **+1** : forte liaison croissante ; proche de **−1** : forte liaison décroissante ; proche de **0** : pas de liaison linéaire. Son carré r² (coefficient de détermination) indique la part des variations de y « expliquée » par la droite." },
+        { "type": "exemple", "titre": "Exemple : tendance du chiffre d'affaires de la brasserie « Le Cadran » (années 1 à 5)", "md": "CA HT : 410 000 € ; 432 000 € ; 449 000 € ; 471 000 € ; 488 000 €. On cherche le CA prévisionnel de l'année 6.", "variables": { "y1": 410000, "y2": 432000, "y3": 449000, "y4": 471000, "y5": 488000 }, "etapes": [
+          { "texte": "x̄ = (1 + 2 + 3 + 4 + 5) ÷ 5 = 3 ; ȳ = 2 250 000 ÷ 5", "expr": "(y1 + y2 + y3 + y4 + y5) / 5", "nom": "my", "unite": "€" },
+          { "texte": "Σ(x − x̄)(y − ȳ) = (−2)(−40 000) + (−1)(−18 000) + 0 + 1 × 21 000 + 2 × 38 000", "expr": "-2 * (y1 - my) - (y2 - my) + (y4 - my) + 2 * (y5 - my)", "nom": "sxy", "unite": "" },
+          { "texte": "Σ(x − x̄)² = 4 + 1 + 0 + 1 + 4", "expr": "10", "nom": "sxx", "unite": "" },
+          { "texte": "a = 195 000 ÷ 10 : le CA progresse d'environ 19 500 € par an", "expr": "sxy / sxx", "nom": "a", "unite": "€" },
+          { "texte": "b = ȳ − a × x̄ = 450 000 − 19 500 × 3", "expr": "my - a * 3", "nom": "b", "unite": "€" },
+          { "texte": "Prévision année 6 = 19 500 × 6 + 391 500", "expr": "a * 6 + b", "unite": "€" },
+          { "texte": "Σ(y − ȳ)² = 40 000² + 18 000² + 1 000² + 21 000² + 38 000²", "expr": "(y1 - my)^2 + (y2 - my)^2 + (y3 - my)^2 + (y4 - my)^2 + (y5 - my)^2", "nom": "syy", "unite": "" },
+          { "texte": "r = 195 000 ÷ √(10 × 3 810 000 000) : corrélation très forte, l'ajustement est fiable", "expr": "sxy / racine(sxx * syy)", "unite": "r" }
+        ] },
+        { "type": "calculateur", "formule": "f-moindres-carres", "titre": "Calculateur : changez les chiffres d'affaires des cinq années", "valeurs": { "Y1": 410000, "Y2": 432000, "Y3": 449000, "Y4": 471000, "Y5": 488000 } },
+        { "type": "attention", "md": "Une forte corrélation **ne prouve pas une cause** et ne garantit pas l'avenir : une ouverture de concurrent, des travaux de voirie ou une crise peuvent casser la tendance. La droite donne une **base**, que le manager **corrige** avec son jugement et son plan d'action." },
+        { "type": "question", "question": "Les dépenses de blanchisserie d'un hôtel sont ajustées par y = 2,13x + 1 331, où x est le nombre de chambres louées dans le mois. Que signifient 2,13 et 1 331 ?", "reponse": "**2,13 €** est le **coût variable** de blanchisserie par chambre louée ; **1 331 €** est la **part fixe** mensuelle (linge des espaces communs, restaurant, minimum de facturation). La méthode des moindres carrés permet ainsi de **séparer une charge semi-variable** en partie fixe et partie variable." }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Construire le budget d'exploitation",
+      "blocs": [
+        { "type": "texte", "md": "Le budget se construit dans cet ordre :\n1. **Budget des ventes** : quantités (couverts, nuitées) × prix (ticket moyen, prix moyen).\n2. **Charges variables** : on applique un **standard** (ratio objectif ou coût unitaire) à l'activité prévue.\n3. **Charges fixes** : on part des contrats et des dépenses passées ; le budget annuel est réparti **par douzième** (abonnement) sauf saisonnalité.\n4. **Charges de personnel** : coût du personnel **permanent** calculé poste par poste, puis **heures complémentaires** déduites d'un **objectif de productivité**.\n5. Le tout aboutit au **compte de résultat prévisionnel** (tableau de gestion budgété, jusqu'au RBE)." },
+        { "type": "exemple", "titre": "Exemple : budget de juin du restaurant « Le Belvédère »", "md": "Prévisions : 4 300 couverts à 31 € HT. Ratio matières objectif : 29 %. Produits d'accueil et consommables : 0,45 € par couvert. Assurance annuelle : 7 800 €. Objectif de productivité : 50 € de CA par heure travaillée. Le personnel permanent fournit 1 900 heures pour 36 100 € ; les heures complémentaires coûtent 21 € chacune.", "variables": { "COUV": 4300, "TM": 31, "RM": 29, "CONS": 0.45, "ASSU": 7800, "PROD": 50, "HPERM": 1900, "CPERM": 36100, "CHC": 21 }, "etapes": [
+          { "texte": "CA prévu = 4 300 × 31", "expr": "COUV * TM", "nom": "CA", "unite": "€" },
+          { "texte": "Matières = 133 300 × 29 %", "expr": "CA * RM / 100", "unite": "€" },
+          { "texte": "Consommables = 4 300 × 0,45", "expr": "COUV * CONS", "unite": "€" },
+          { "texte": "Assurance du mois = 7 800 ÷ 12", "expr": "ASSU / 12", "unite": "€" },
+          { "texte": "Heures nécessaires = CA ÷ objectif de productivité = 133 300 ÷ 50", "expr": "CA / PROD", "nom": "HTOT", "unite": "h" },
+          { "texte": "Heures complémentaires à budgéter = 2 666 − 1 900 (arrondir au-dessus si besoin)", "expr": "plafond(HTOT - HPERM)", "nom": "HC", "unite": "h" },
+          { "texte": "Budget de personnel = 36 100 + 766 × 21", "expr": "CPERM + HC * CHC", "nom": "PERS", "unite": "€" },
+          { "texte": "Ratio de personnel prévu", "expr": "PERS / CA * 100", "unite": "%" }
+        ] },
+        { "type": "attention", "md": "Le budget n'est pas la simple **reproduction du passé** : c'est l'occasion de remettre en cause chaque dépense (est-elle utile ? peut-on l'obtenir moins cher sans nuire à la qualité ?)." }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Le contrôle budgétaire : calculer et analyser les écarts",
+      "blocs": [
+        { "type": "definition", "terme": "Écart", "md": "**Écart = réalisé − prévu** (toujours dans ce sens).\n- Sur un **produit** (chiffre d'affaires) : écart **positif = favorable**.\n- Sur une **charge** : écart **positif = défavorable** (on a dépensé plus que prévu)." },
+        { "type": "definition", "terme": "Décomposition d'un écart (quantité × prix)", "md": "Un poste qui s'écrit **quantité × prix** (couverts × ticket moyen, heures × taux horaire, couverts × coût matières par couvert) se décompose en :\n- **écart sur prix** (ou sur coût, sur taux) = **(prix réel − prix prévu) × quantité réelle** ;\n- **écart sur quantité** (ou sur volume, sur temps) = **(quantité réelle − quantité prévue) × prix prévu**.\nLa somme des deux redonne l'**écart global**." },
+        { "type": "exemple", "titre": "Exemple 1 : écart sur chiffre d'affaires", "md": "Prévu : 3 500 couverts à 28 € = 98 000 €. Réalisé : 3 700 couverts à 26,50 € = 98 050 €.", "variables": { "QP": 3500, "PP": 28, "QR": 3700, "PR": 26.5 }, "etapes": [
+          { "texte": "Écart global = 98 050 − 98 000 (favorable, mais il cache deux effets opposés)", "expr": "QR * PR - QP * PP", "unite": "€" },
+          { "texte": "Écart sur prix = (26,50 − 28) × 3 700 : défavorable, le ticket moyen a baissé", "expr": "(PR - PP) * QR", "unite": "€" },
+          { "texte": "Écart sur quantité = (3 700 − 3 500) × 28 : favorable, la fréquentation a augmenté", "expr": "(QR - QP) * PP", "unite": "€" }
+        ] },
+        { "type": "exemple", "titre": "Exemple 2 : écart sur matières (charge)", "md": "Prévu : 3 500 couverts à 9,20 € de coût matières = 32 200 €. Réalisé : 3 700 couverts à 9,80 € = 36 260 €.", "variables": { "QP": 3500, "CP": 9.2, "QR": 3700, "CR": 9.8 }, "etapes": [
+          { "texte": "Écart global = 36 260 − 32 200 (défavorable)", "expr": "QR * CR - QP * CP", "unite": "€" },
+          { "texte": "Écart sur quantité = (3 700 − 3 500) × 9,20 : lié à la fréquentation, ce n'est pas une contre-performance", "expr": "(QR - QP) * CP", "unite": "€" },
+          { "texte": "Écart sur coût = (9,80 − 9,20) × 3 700 : vraie dérive à expliquer (prix d'achat, portions, pertes)", "expr": "(CR - CP) * QR", "unite": "€" },
+          { "texte": "Budget flexible (prévision ajustée à l'activité réelle) = 3 700 × 9,20", "expr": "QR * CP", "unite": "€" }
+        ] },
+        { "type": "exemple", "titre": "Exemple 3 : écart sur main-d'œuvre", "md": "Prévu : 1 900 heures à 16 € = 30 400 €. Réalisé : 2 050 heures à 15,60 € = 31 980 €.", "variables": { "HP": 1900, "TP": 16, "HR": 2050, "TR": 15.6 }, "etapes": [
+          { "texte": "Écart global = 31 980 − 30 400 (défavorable)", "expr": "HR * TR - HP * TP", "unite": "€" },
+          { "texte": "Écart sur temps = (2 050 − 1 900) × 16 : défavorable, plus d'heures que prévu", "expr": "(HR - HP) * TP", "unite": "€" },
+          { "texte": "Écart sur taux = (15,60 − 16) × 2 050 : favorable, coût horaire plus bas (plus d'extras moins payés ?)", "expr": "(TR - TP) * HR", "unite": "€" }
+        ] },
+        { "type": "attention", "md": "**Toujours comparer à activité égale.** Si la fréquentation augmente, les charges variables augmentent normalement : l'écart sur **quantité** n'est pas une faute de gestion. Le **budget flexible** (standards appliqués à l'activité réelle) permet d'isoler la vraie performance (écart sur coût ou sur taux)." },
+        { "type": "question", "question": "Le budget de blanchisserie d'un hôtel est dépassé alors que l'hôtel a vendu moins de chambres que prévu. Où chercher la cause ?", "reponse": "L'écart sur **quantité** est favorable (moins de chambres) ; c'est donc le **coût par chambre** qui dérive. Vérifier : tarifs appliqués par le blanchisseur, conformité des factures aux bons de remise du linge, facture enregistrée deux fois ou rattachée au mauvais mois, changements de linge plus fréquents." }
+      ]
+    },
+    {
+      "id": "c6",
+      "titre": "6. Le reporting et l'action",
+      "blocs": [
+        { "type": "definition", "terme": "Reporting", "md": "Procédure, en général **mensuelle**, qui remonte aux responsables (et au siège dans une chaîne), dans les **premiers jours du mois suivant**, une estimation des **résultats** du mois et un ensemble d'**indicateurs** d'activité et de coûts, comparés au **budget**, au **même mois de l'année précédente** et en **cumul** depuis le début de l'année." },
+        { "type": "tableau", "titre": "Exemple de tableau de reporting (restaurant, mois de septembre)", "entetes": ["Indicateur", "Budget", "Réalisé", "Écart", "Commentaire"], "lignes": [
+          ["Couverts", "3 500", "3 700", "+200", "Favorable : salon professionnel en ville"],
+          ["Ticket moyen HT", "28,00 €", "26,50 €", "−1,50 €", "Défavorable : plus de formules du jour"],
+          ["Chiffre d'affaires HT", "98 000 €", "98 050 €", "+50 €", "Effets volume et prix qui se compensent"],
+          ["Ratio matières", "32,9 %", "37,0 %", "+4,1 points", "Défavorable : coût par couvert en hausse"],
+          ["Ratio personnel", "31,0 %", "32,6 %", "+1,6 point", "Défavorable : heures supplémentaires"]
+        ], "note": "Ratios du budget et du réalisé calculés à partir des exemples de la partie 5 (matières 32 200 € et 36 260 € ; personnel 30 400 € et 31 980 €)." },
+        { "type": "texte", "md": "Le reporting n'a d'intérêt que s'il débouche sur des **décisions** : rechercher les **causes** des écarts significatifs, prendre des **actions correctives** (renégocier un tarif, revoir une fiche technique, ajuster le planning), et **ajuster le budget** si l'environnement a durablement changé. Pour aller vite, certaines charges du mois sont **estimées** (charges fixes reprises du budget) : le gain de précision d'un calcul exact ne vaudrait pas son coût." },
+        { "type": "question", "question": "À partir du tableau de reporting de septembre, quelles actions proposez-vous ?", "reponse": "Travailler le **ticket moyen** (suggestion de vente, desserts, vins au verre), contrôler le **coût par couvert** (fiches techniques, prix fournisseurs, pertes), ajuster les **plannings** au rythme de fréquentation pour limiter les heures supplémentaires ; profiter du salon pour fidéliser la clientèle d'affaires." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Le **budget** traduit la stratégie en objectifs chiffrés, **négociés**, mensualisés ; il sert de référence au **contrôle**.",
+    "Intérêts : direction par objectifs, anticipation, coordination, apprentissage. Limites : temps, obsolescence, reconduction du passé, vécu comme une sanction, vision financière de court terme.",
+    "**Moyenne** = somme ÷ n ; **écart type** = √(moyenne des carrés des écarts à la moyenne) : il mesure la dispersion.",
+    "Moindres carrés : **a = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²** ; **b = ȳ − a x̄** ; prévision y = ax + b.",
+    "**r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² Σ(y − ȳ)²]**, entre −1 et 1 ; proche de ±1 : ajustement fiable.",
+    "Budget : ventes, puis charges **variables** (standard × activité), charges **fixes** (÷ 12), personnel (permanents + heures = CA ÷ productivité).",
+    "**Écart = réalisé − prévu**. Charge : positif = défavorable. Produit : positif = favorable.",
+    "**Écart sur prix = (Pr − Pp) × Qr** ; **écart sur quantité = (Qr − Qp) × Pp** ; somme = écart global. Main-d'œuvre : taux et temps.",
+    "**Reporting** mensuel : budget, réalisé, N-1, cumul ; analyser les causes et décider d'actions correctives."
+  ],
+  "pieges": [
+    { "piege": "Calculer l'écart dans le sens prévu − réalisé.", "correction": "Toujours **réalisé − prévu**, puis qualifier : favorable ou défavorable selon qu'il s'agit d'un produit ou d'une charge." },
+    { "piege": "Dire qu'un écart positif est toujours bon.", "correction": "Sur une **charge**, un écart positif est **défavorable**." },
+    { "piege": "Valoriser l'écart sur quantité au prix réel.", "correction": "Écart sur quantité = (Qr − Qp) × **prix prévu** ; écart sur prix = (Pr − Pp) × **quantité réelle**." },
+    { "piege": "Reprocher au chef un dépassement de budget matières dû à une hausse de fréquentation.", "correction": "Séparer l'écart sur **quantité** (lié à l'activité) de l'écart sur **coût** (vraie performance) : budget flexible." },
+    { "piege": "Oublier que b = ȳ − a x̄ (et non x̄ − a ȳ).", "correction": "La droite passe par le point moyen : **ȳ = a x̄ + b**." },
+    { "piege": "Conclure qu'il y a une relation de cause à effet parce que r est proche de 1.", "correction": "La corrélation mesure une **liaison**, pas une causalité ; la prévision doit être corrigée par le jugement du manager." },
+    { "piege": "Arrondir les heures complémentaires à l'entier inférieur.", "correction": "Arrondir **au-dessus** pour disposer d'assez d'heures." },
+    { "piege": "Présenter un tableau de reporting sans commentaire.", "correction": "L'examen attend l'**analyse des causes** et des **actions correctives**." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Définition du budget", "verso": "**Prévision chiffrée** (souvent annuelle, mensualisée) des produits et charges, qui traduit les objectifs issus de la stratégie." },
+    { "id": "f2", "recto": "Les étapes du cycle budgétaire", "verso": "**Objectifs**, **prévisions et négociation**, **budget mensualisé**, **contrôle budgétaire et reporting** (puis actions correctives)." },
+    { "id": "f3", "recto": "Trois limites de la démarche budgétaire", "verso": "Temps et coût ; **obsolescence** si l'environnement change ; **reconduction du passé** ; vécu comme une sanction ; vision financière de court terme." },
+    { "id": "f4", "recto": "Formule de l'écart type", "verso": "**√[Σ(x − x̄)² ÷ n]** : racine de la moyenne des carrés des écarts à la moyenne." },
+    { "id": "f5", "recto": "Pente de la droite des moindres carrés", "verso": "**a = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²**" },
+    { "id": "f6", "recto": "Ordonnée à l'origine b", "verso": "**b = ȳ − a × x̄** (la droite passe par le point moyen)." },
+    { "id": "f7", "recto": "Coefficient de corrélation r", "verso": "**Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² × Σ(y − ȳ)²]**, entre −1 et 1." },
+    { "id": "f8", "recto": "Budget d'une charge variable", "verso": "**Standard (ratio ou coût unitaire) × activité prévue.**" },
+    { "id": "f9", "recto": "Budget mensuel d'une charge fixe annuelle", "verso": "**Montant annuel ÷ 12** (abonnement), sauf saisonnalité." },
+    { "id": "f10", "recto": "Heures de travail nécessaires", "verso": "**CA prévu ÷ objectif de productivité** (CA par heure travaillée)." },
+    { "id": "f11", "recto": "Sens de calcul d'un écart", "verso": "**Réalisé − prévu.**" },
+    { "id": "f12", "recto": "Écart positif sur une charge", "verso": "**Défavorable** (on a dépensé plus que prévu)." },
+    { "id": "f13", "recto": "Écart sur prix (ou coût, taux)", "verso": "**(Prix réel − prix prévu) × quantité réelle**" },
+    { "id": "f14", "recto": "Écart sur quantité (ou temps, volume)", "verso": "**(Quantité réelle − quantité prévue) × prix prévu**" },
+    { "id": "f15", "recto": "Budget flexible", "verso": "Prévision recalculée avec les **standards** appliqués à l'**activité réelle** : isole la vraie performance." },
+    { "id": "f16", "recto": "Qu'est-ce que le reporting ?", "verso": "Remontée **mensuelle** des résultats et indicateurs, comparés au **budget**, à **N-1** et en **cumul**, pour décider d'actions correctives." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Un écart se calcule :", "choix": ["prévu − réalisé", "réalisé − prévu", "réalisé ÷ prévu", "(réalisé − prévu) ÷ réalisé"], "bonne": 1, "explication": "Convention : **réalisé − prévu**." },
+    { "id": "q2", "question": "Charges de personnel prévues 30 000 €, réalisées 31 500 €. L'écart est :", "choix": ["+1 500 € favorable", "+1 500 € défavorable", "−1 500 € favorable", "−1 500 € défavorable"], "bonne": 1, "explication": "31 500 − 30 000 = **+1 500 €** sur une charge : **défavorable**." },
+    { "id": "q3", "question": "Prévu : 2 000 couverts à 25 €. Réel : 2 100 couverts à 24 €. Écart sur prix ?", "choix": ["−2 000 €", "−2 100 €", "+2 500 €", "+400 €"], "bonne": 1, "explication": "(24 − 25) × 2 100 = **−2 100 €** (défavorable sur un produit)." },
+    { "id": "q4", "question": "Même cas. Écart sur quantité ?", "choix": ["+2 400 €", "+2 500 €", "−2 100 €", "+100 €"], "bonne": 1, "explication": "(2 100 − 2 000) × 25 = **+2 500 €** ; écart global = 50 400 − 50 000 = +400 € = −2 100 + 2 500." },
+    { "id": "q5", "question": "Une assurance annuelle de 9 600 € est budgétée chaque mois pour :", "choix": ["960 €", "800 €", "9 600 €", "selon le CA du mois"], "bonne": 1, "explication": "Charge fixe : 9 600 ÷ 12 = **800 €** par mois." },
+    { "id": "q6", "question": "CA prévu 76 000 € ; objectif de productivité 40 € de CA par heure. Heures nécessaires ?", "choix": ["1 900 h", "3 040 h", "190 h", "1 520 h"], "bonne": 0, "explication": "76 000 ÷ 40 = **1 900 heures**." },
+    { "id": "q7", "question": "Un coefficient de corrélation r = −0,95 signifie :", "choix": ["aucune liaison", "une forte liaison croissante", "une forte liaison décroissante", "une erreur de calcul"], "bonne": 2, "explication": "Proche de −1 : quand x augmente, y **diminue** fortement de façon linéaire." },
+    { "id": "q8", "question": "Droite y = 1 200x + 30 000 (x = rang du mois). Prévision pour x = 13 ?", "choix": ["45 600", "31 200", "43 200", "390 000"], "bonne": 0, "explication": "1 200 × 13 + 30 000 = **45 600**." },
+    { "id": "q9", "question": "x̄ = 4, ȳ = 50 000, a = 2 500. b vaut :", "choix": ["40 000", "60 000", "52 500", "10 000"], "bonne": 0, "explication": "b = ȳ − a x̄ = 50 000 − 2 500 × 4 = **40 000**." },
+    { "id": "q10", "question": "Deux séries ont le même ticket moyen mais l'une a un écart type plus grand. Elle est :", "choix": ["plus régulière", "plus irrégulière", "plus rentable", "identique"], "bonne": 1, "explication": "Un écart type plus grand = **dispersion** plus forte autour de la moyenne." },
+    { "id": "q11", "question": "Le budget flexible sert à :", "choix": ["remplacer le budget annuel", "comparer les charges réelles à des prévisions recalculées sur l'activité réelle", "augmenter les prix", "calculer l'impôt"], "bonne": 1, "explication": "Il isole la performance de l'effet volume." },
+    { "id": "q12", "question": "Laquelle n'est PAS une limite de la démarche budgétaire ?", "choix": ["Elle prend du temps", "Elle peut devenir obsolète", "Elle permet la direction par objectifs", "Elle peut reconduire des dépenses inefficaces"], "bonne": 2, "explication": "La direction par objectifs est un **intérêt**." },
+    { "id": "q13", "question": "Main-d'œuvre : prévu 1 000 h à 15 € ; réel 1 080 h à 14,50 €. Écart sur taux ?", "choix": ["−540 €", "+1 200 €", "−500 €", "+660 €"], "bonne": 0, "explication": "(14,50 − 15) × 1 080 = **−540 €** (favorable sur une charge)." },
+    { "id": "q14", "question": "Le reporting mensuel compare le réalisé :", "choix": ["uniquement au mois précédent", "au budget, à N-1 et en cumul", "aux concurrents", "au bilan"], "bonne": 1, "explication": "**Budget**, **même mois N-1** et **cumul** depuis le début de l'année." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Moyenne et écart type des nuitées",
+      "contexte": "L'Hôtel de la Gare a vendu, sur six semaines, le nombre de chambres suivant : 410, 395, 430, 452, 388, 445.",
+      "variables": { "n1": 410, "n2": 395, "n3": 430, "n4": 452, "n5": 388, "n6": 445 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le nombre moyen de chambres vendues par semaine.", "type": "nombre", "unite": "", "reponse": "(n1 + n2 + n3 + n4 + n5 + n6) / 6", "etapes": [ { "texte": "Moyenne = 2 520 ÷ 6", "expr": "(n1 + n2 + n3 + n4 + n5 + n6) / 6", "nom": "m", "unite": "" } ] },
+        { "id": "b", "enonce": "Calculez l'écart type (division par n), arrondi à 0,01.", "type": "nombre", "unite": "", "reponse": "racine(((n1 - 420)^2 + (n2 - 420)^2 + (n3 - 420)^2 + (n4 - 420)^2 + (n5 - 420)^2 + (n6 - 420)^2) / 6)", "etapes": [ { "texte": "Écarts à la moyenne : −10 ; −25 ; 10 ; 32 ; −32 ; 25 ; somme des carrés", "expr": "(n1 - m)^2 + (n2 - m)^2 + (n3 - m)^2 + (n4 - m)^2 + (n5 - m)^2 + (n6 - m)^2", "nom": "sc", "unite": "" }, { "texte": "Variance = 3 498 ÷ 6", "expr": "sc / 6", "nom": "v", "unite": "" }, { "texte": "Écart type = √583", "expr": "racine(v)", "nom": "s", "unite": "" }, { "texte": "Coefficient de variation", "expr": "s / m * 100", "unite": "%" } ] },
+        { "id": "c", "enonce": "Interprétez ces résultats pour l'organisation des femmes de chambre.", "type": "redaction", "attendus": [ "Activité moyenne de 420 chambres par semaine, avec une dispersion faible (écart type d'environ 24, soit moins de 6 % de la moyenne).", "L'activité est assez régulière : on peut prévoir une équipe permanente stable, complétée ponctuellement pour les semaines hautes." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Séparer la part fixe et la part variable de la blanchisserie",
+      "contexte": "Un hôtel relève sur six mois le nombre de chambres louées (x) et la facture de blanchisserie (y, en €) :\n- 1 200 chambres : 3 900 € ;\n- 1 500 chambres : 4 520 € ;\n- 1 800 chambres : 5 140 € ;\n- 2 100 chambres : 5 830 € ;\n- 2 400 chambres : 6 410 € ;\n- 2 700 chambres : 7 100 €.",
+      "variables": { "x1": 1200, "x2": 1500, "x3": 1800, "x4": 2100, "x5": 2400, "x6": 2700, "y1": 3900, "y2": 4520, "y3": 5140, "y4": 5830, "y5": 6410, "y6": 7100, "XPREV": 2250 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le coefficient a de la droite des moindres carrés (arrondi à 0,01).", "type": "nombre", "unite": "", "reponse": "((x1 - 1950) * (y1 - 32900 / 6) + (x2 - 1950) * (y2 - 32900 / 6) + (x3 - 1950) * (y3 - 32900 / 6) + (x4 - 1950) * (y4 - 32900 / 6) + (x5 - 1950) * (y5 - 32900 / 6) + (x6 - 1950) * (y6 - 32900 / 6)) / 1575000", "etapes": [
+          { "texte": "x̄ = 11 700 ÷ 6", "expr": "(x1 + x2 + x3 + x4 + x5 + x6) / 6", "nom": "mx", "unite": "" },
+          { "texte": "ȳ = 32 900 ÷ 6", "expr": "(y1 + y2 + y3 + y4 + y5 + y6) / 6", "nom": "my", "unite": "" },
+          { "texte": "Σ(x − x̄)(y − ȳ)", "expr": "(x1 - mx) * (y1 - my) + (x2 - mx) * (y2 - my) + (x3 - mx) * (y3 - my) + (x4 - mx) * (y4 - my) + (x5 - mx) * (y5 - my) + (x6 - mx) * (y6 - my)", "nom": "sxy", "unite": "" },
+          { "texte": "Σ(x − x̄)² = 750² + 450² + 150² + 150² + 450² + 750²", "expr": "(x1 - mx)^2 + (x2 - mx)^2 + (x3 - mx)^2 + (x4 - mx)^2 + (x5 - mx)^2 + (x6 - mx)^2", "nom": "sxx", "unite": "" },
+          { "texte": "a = 3 354 000 ÷ 1 575 000", "expr": "sxy / sxx", "nom": "a", "unite": "" }
+        ] },
+        { "id": "b", "enonce": "Calculez b (arrondi à l'euro).", "type": "nombre", "unite": "€", "reponse": "32900 / 6 - ((x1 - 1950) * (y1 - 32900 / 6) + (x2 - 1950) * (y2 - 32900 / 6) + (x3 - 1950) * (y3 - 32900 / 6) + (x4 - 1950) * (y4 - 32900 / 6) + (x5 - 1950) * (y5 - 32900 / 6) + (x6 - 1950) * (y6 - 32900 / 6)) / 1575000 * 1950", "etapes": [ { "texte": "b = ȳ − a × x̄ = 5 483,33 − 2,1295 × 1 950", "expr": "my - a * mx", "nom": "b", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le coefficient de corrélation r (arrondi à 0,001).", "type": "nombre", "unite": "r", "reponse": "0.9997963165", "etapes": [ { "texte": "Σ(y − ȳ)²", "expr": "(y1 - my)^2 + (y2 - my)^2 + (y3 - my)^2 + (y4 - my)^2 + (y5 - my)^2 + (y6 - my)^2", "nom": "syy", "unite": "" }, { "texte": "r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² × Σ(y − ȳ)²]", "expr": "sxy / racine(sxx * syy)", "unite": "r" } ] },
+        { "id": "d", "enonce": "Prévoyez la facture de blanchisserie pour un mois à 2 250 chambres louées.", "type": "nombre", "unite": "€", "reponse": "32900 / 6 + ((x1 - 1950) * (y1 - 32900 / 6) + (x2 - 1950) * (y2 - 32900 / 6) + (x3 - 1950) * (y3 - 32900 / 6) + (x4 - 1950) * (y4 - 32900 / 6) + (x5 - 1950) * (y5 - 32900 / 6) + (x6 - 1950) * (y6 - 32900 / 6)) / 1575000 * (2250 - 1950)", "etapes": [ { "texte": "y = a × 2 250 + b", "expr": "a * XPREV + b", "unite": "€" } ] },
+        { "id": "e", "enonce": "Interprétez a, b et r pour le directeur.", "type": "redaction", "attendus": [ "a ≈ 2,13 € : coût variable de blanchisserie par chambre louée.", "b ≈ 1 331 € : part fixe mensuelle (linge des parties communes, du restaurant…).", "r ≈ 0,9998 : corrélation très forte, la droite est fiable pour budgéter ce poste semi-variable." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Budget du mois d'octobre du bistrot « Chez Lucie »",
+      "contexte": "Prévisions d'octobre : 2 800 couverts à 24 € HT de ticket moyen. Ratio matières objectif : 30 %. Énergie : 0,80 € par couvert plus un abonnement de 3 600 € par an. Loyer annuel : 31 200 €. Personnel permanent : 1 250 heures pour 22 500 €. Objectif de productivité : 45 € de CA par heure ; heure complémentaire : 19 €.",
+      "variables": { "COUV": 2800, "TM": 24, "RM": 30, "ENV": 0.8, "ENF": 3600, "LOY": 31200, "HPERM": 1250, "CPERM": 22500, "PROD": 45, "CHC": 19 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le chiffre d'affaires prévu.", "type": "nombre", "unite": "€", "reponse": "COUV * TM", "etapes": [ { "texte": "CA = 2 800 × 24", "expr": "COUV * TM", "nom": "CA", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le budget matières.", "type": "nombre", "unite": "€", "reponse": "COUV * TM * RM / 100", "etapes": [ { "texte": "Matières = 67 200 × 30 %", "expr": "CA * RM / 100", "nom": "MAT", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le budget d'énergie du mois.", "type": "nombre", "unite": "€", "reponse": "COUV * ENV + ENF / 12", "etapes": [ { "texte": "Part variable = 2 800 × 0,80", "expr": "COUV * ENV", "nom": "EV", "unite": "€" }, { "texte": "Part fixe = 3 600 ÷ 12", "expr": "ENF / 12", "nom": "EF", "unite": "€" }, { "texte": "Énergie du mois", "expr": "EV + EF", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez le nombre d'heures complémentaires à budgéter (entier supérieur).", "type": "nombre", "unite": "h", "reponse": "plafond(COUV * TM / PROD - HPERM)", "etapes": [ { "texte": "Heures nécessaires = 67 200 ÷ 45", "expr": "CA / PROD", "nom": "HTOT", "unite": "h" }, { "texte": "Heures complémentaires = 1 493,3 − 1 250, arrondi au-dessus", "expr": "plafond(HTOT - HPERM)", "nom": "HC", "unite": "h" } ] },
+        { "id": "e", "enonce": "Calculez le budget de personnel et le ratio de personnel prévu.", "type": "nombre", "unite": "€", "reponse": "CPERM + plafond(COUV * TM / PROD - HPERM) * CHC", "etapes": [ { "texte": "Personnel = 22 500 + 244 × 19", "expr": "CPERM + HC * CHC", "nom": "PERS", "unite": "€" }, { "texte": "Ratio de personnel", "expr": "PERS / CA * 100", "unite": "%" }, { "texte": "Pour mémoire, loyer du mois = 31 200 ÷ 12", "expr": "LOY / 12", "unite": "€" } ] }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : reporting de novembre de l'Hôtel-Restaurant des Remparts",
+      "contexte": "Le restaurant de l'hôtel avait budgété pour novembre 2 600 couverts à 34 € HT, un coût matières de 10,50 € par couvert et 1 500 heures de travail à 17 € de l'heure.\nRéalisé : 2 450 couverts à 35,20 € HT ; coût matières 11,40 € par couvert ; 1 520 heures à 16,80 €.\nLe directeur général du groupe demande une analyse pour la réunion de reporting.",
+      "variables": { "QP": 2600, "PP": 34, "CP": 10.5, "HP": 1500, "TP": 17, "QR": 2450, "PR": 35.2, "CR": 11.4, "HR": 1520, "TR": 16.8 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez l'écart global sur chiffre d'affaires.", "type": "nombre", "unite": "€", "reponse": "QR * PR - QP * PP", "etapes": [ { "texte": "CA prévu = 2 600 × 34", "expr": "QP * PP", "nom": "CAP", "unite": "€" }, { "texte": "CA réel = 2 450 × 35,20", "expr": "QR * PR", "nom": "CAR", "unite": "€" }, { "texte": "Écart global = 86 240 − 88 400 (défavorable)", "expr": "CAR - CAP", "unite": "€" } ] },
+        { "id": "b", "enonce": "Décomposez-le : calculez l'écart sur prix (ticket moyen).", "type": "nombre", "unite": "€", "reponse": "(PR - PP) * QR", "etapes": [ { "texte": "Écart sur prix = (35,20 − 34) × 2 450 (favorable)", "expr": "(PR - PP) * QR", "unite": "€" }, { "texte": "Écart sur quantité = (2 450 − 2 600) × 34 (défavorable)", "expr": "(QR - QP) * PP", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez l'écart sur coût des matières.", "type": "nombre", "unite": "€", "reponse": "(CR - CP) * QR", "etapes": [ { "texte": "Écart global matières = 2 450 × 11,40 − 2 600 × 10,50", "expr": "QR * CR - QP * CP", "unite": "€" }, { "texte": "Écart sur quantité = (2 450 − 2 600) × 10,50 (moins de couverts)", "expr": "(QR - QP) * CP", "unite": "€" }, { "texte": "Écart sur coût = (11,40 − 10,50) × 2 450 (défavorable)", "expr": "(CR - CP) * QR", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez l'écart sur temps de la main-d'œuvre.", "type": "nombre", "unite": "€", "reponse": "(HR - HP) * TP", "etapes": [ { "texte": "Écart global main-d'œuvre = 1 520 × 16,80 − 1 500 × 17", "expr": "HR * TR - HP * TP", "unite": "€" }, { "texte": "Écart sur temps = (1 520 − 1 500) × 17 (défavorable)", "expr": "(HR - HP) * TP", "unite": "€" }, { "texte": "Écart sur taux = (16,80 − 17) × 1 520 (favorable)", "expr": "(TR - TP) * HR", "unite": "€" } ] },
+        { "id": "e", "enonce": "Calculez les heures qui auraient suffi avec la productivité prévue, compte tenu du CA réel.", "type": "nombre", "unite": "h", "reponse": "QR * PR / (QP * PP / HP)", "etapes": [ { "texte": "Productivité prévue = 88 400 ÷ 1 500", "expr": "QP * PP / HP", "nom": "PRODP", "unite": "€" }, { "texte": "Heures justifiées par le CA réel = 86 240 ÷ 58,93", "expr": "QR * PR / PRODP", "unite": "h" } ] },
+        { "id": "f", "enonce": "Rédigez l'analyse pour la réunion de reporting et proposez des actions correctives.", "type": "redaction", "attendus": [ "CA en retrait de 2 160 € : la baisse de fréquentation (−150 couverts, −5 100 €) n'est que partiellement compensée par la hausse du ticket moyen (+2 940 €).", "Matières : la baisse de fréquentation réduit la charge, mais le coût par couvert dérive (+0,90 €, écart sur coût défavorable de 2 205 €) : vérifier prix fournisseurs, fiches techniques, pertes.", "Main-d'œuvre : 20 heures de plus que prévu alors que l'activité a baissé ; avec la productivité prévue, environ 1 463 heures auraient suffi : ajuster les plannings ; le taux horaire plus bas compense en partie.", "Actions : relancer la fréquentation (offre de saison, clientèle de l'hôtel), maintenir le ticket moyen, contrôler le coût matières, adapter les plannings à l'activité ; envisager d'ajuster le budget de décembre." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-moyenne-ecart-type",
+      "nom": "Moyenne et écart type",
+      "expression": "Moyenne x̄ = Σx ÷ n ; Écart type σ = √[Σ(x − x̄)² ÷ n]",
+      "termes": [ { "symbole": "x", "sens": "Chaque valeur observée (couverts, nuitées, CA…)", "unite": "unité de la série" }, { "symbole": "n", "sens": "Nombre de valeurs", "unite": "nombre" }, { "symbole": "x̄", "sens": "Moyenne arithmétique", "unite": "unité de la série" } ],
+      "role": "Résumer une activité passée : niveau moyen et régularité.",
+      "decision": "Dimensionner les équipes et les stocks : une forte dispersion impose un planning et des commandes adaptés jour par jour.",
+      "quand": "Analyse de l'historique avant d'établir un budget ou un planning.",
+      "interpretation": "Écart type faible par rapport à la moyenne : activité régulière. Écart type élevé : activité irrégulière, prévisions plus incertaines. Le coefficient de variation (σ ÷ x̄) permet de comparer des séries de tailles différentes.",
+      "exemple": { "contexte": "Couverts d'une semaine : 62, 48, 55, 71, 94, 120, 38.", "variables": { "c1": 62, "c2": 48, "c3": 55, "c4": 71, "c5": 94, "c6": 120, "c7": 38 }, "etapes": [ { "texte": "Moyenne = 488 ÷ 7", "expr": "(c1 + c2 + c3 + c4 + c5 + c6 + c7) / 7", "nom": "m", "unite": "" }, { "texte": "Écart type", "expr": "racine(((c1 - m)^2 + (c2 - m)^2 + (c3 - m)^2 + (c4 - m)^2 + (c5 - m)^2 + (c6 - m)^2 + (c7 - m)^2) / 7)", "unite": "" } ] },
+      "pieges": [ "Oublier la racine carrée (on obtient la variance).", "Diviser par n − 1 sans le dire.", "Interpréter l'écart type sans le rapporter à la moyenne." ],
+      "entrainement": {"variables":{"c1":{"min":30,"max":140,"pas":1,"libelle":"Valeur 1"},"c2":{"min":30,"max":140,"pas":1,"libelle":"Valeur 2"},"c3":{"min":30,"max":140,"pas":1,"libelle":"Valeur 3"},"c4":{"min":30,"max":140,"pas":1,"libelle":"Valeur 4"},"c5":{"min":30,"max":140,"pas":1,"libelle":"Valeur 5"}},"enonce":"Couverts servis cinq soirs de suite : {c1}, {c2}, {c3}, {c4}, {c5}. Calculez l'écart type (division par n, arrondi à 0,01).","etapes":[{"texte":"Moyenne","expr":"(c1 + c2 + c3 + c4 + c5) / 5","nom":"m","unite":""},{"texte":"Variance = moyenne des carrés des écarts","expr":"((c1 - m)^2 + (c2 - m)^2 + (c3 - m)^2 + (c4 - m)^2 + (c5 - m)^2) / 5","nom":"va","unite":""},{"texte":"Écart type = √variance","expr":"racine(va)","unite":""}],"reponse":"racine(((c1 - (c1 + c2 + c3 + c4 + c5) / 5)^2 + (c2 - (c1 + c2 + c3 + c4 + c5) / 5)^2 + (c3 - (c1 + c2 + c3 + c4 + c5) / 5)^2 + (c4 - (c1 + c2 + c3 + c4 + c5) / 5)^2 + (c5 - (c1 + c2 + c3 + c4 + c5) / 5)^2) / 5)","unite":""},
+      "sources": ["Wikipédia, « Corrélation (statistiques) » (écarts types, covariance)", "Université Toulouse (C. Rau), « Ajustement linéaire par les moindres carrés »"]
+    },
+    {
+      "id": "f-moindres-carres",
+      "nom": "Droite des moindres carrés (prévision par la tendance)",
+      "expression": "a = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)² ; b = ȳ − a × x̄ ; prévision y = a × x + b",
+      "termes": [ { "symbole": "x", "sens": "Variable explicative : rang de la période, chambres louées…", "unite": "selon le cas" }, { "symbole": "y", "sens": "Variable à prévoir : CA, charge…", "unite": "€ ou unité de la série" }, { "symbole": "a", "sens": "Pente : variation de y quand x augmente de 1", "unite": "unité de y par unité de x" }, { "symbole": "b", "sens": "Ordonnée à l'origine : valeur de y pour x = 0 (part fixe d'une charge)", "unite": "unité de y" } ],
+      "role": "Prolonger une tendance ou modéliser une charge en fonction de l'activité.",
+      "decision": "Fixer le CA prévisionnel du budget ; séparer la part fixe et la part variable d'une charge semi-variable.",
+      "quand": "Quand le nuage de points est à peu près aligné et que la corrélation est forte.",
+      "interpretation": "a > 0 : progression ; a < 0 : baisse. La prévision n'est fiable que si r est proche de ±1 et si l'environnement ne change pas.",
+      "exemple": { "contexte": "CA des années 1 à 5 : 410 000 ; 432 000 ; 449 000 ; 471 000 ; 488 000 €.", "variables": { "Y1": 410000, "Y2": 432000, "Y3": 449000, "Y4": 471000, "Y5": 488000 }, "etapes": [ { "texte": "ȳ (x̄ = 3)", "expr": "(Y1 + Y2 + Y3 + Y4 + Y5) / 5", "nom": "my", "unite": "€" }, { "texte": "a = Σ(x − 3)(y − ȳ) ÷ 10", "expr": "(-2 * (Y1 - my) - (Y2 - my) + (Y4 - my) + 2 * (Y5 - my)) / 10", "nom": "a", "unite": "€" }, { "texte": "b = ȳ − 3a", "expr": "my - 3 * a", "nom": "b", "unite": "€" }, { "texte": "Prévision année 6", "expr": "6 * a + b", "unite": "€" } ] },
+      "pieges": [ "Inverser x et y.", "Calculer b = x̄ − a ȳ.", "Extrapoler très loin dans le temps." ],
+      "entrainement": { "variables": { "B": { "min": 250000, "max": 700000, "pas": 5000, "cache": true }, "A": { "min": -10000, "max": 30000, "pas": 500, "cache": true }, "e1": { "min": -6000, "max": 6000, "pas": 500, "cache": true }, "e2": { "min": -6000, "max": 6000, "pas": 500, "cache": true }, "e3": { "min": -6000, "max": 6000, "pas": 500, "cache": true }, "e4": { "min": -6000, "max": 6000, "pas": 500, "cache": true }, "e5": { "min": -6000, "max": 6000, "pas": 500, "cache": true }, "Y1": { "expr": "B + A + e1", "unite": "€", "libelle": "CA année 1" }, "Y2": { "expr": "B + 2 * A + e2", "unite": "€", "libelle": "CA année 2" }, "Y3": { "expr": "B + 3 * A + e3", "unite": "€", "libelle": "CA année 3" }, "Y4": { "expr": "B + 4 * A + e4", "unite": "€", "libelle": "CA année 4" }, "Y5": { "expr": "B + 5 * A + e5", "unite": "€", "libelle": "CA année 5" } }, "enonce": "Un hôtel a réalisé les CA suivants (années 1 à 5) : {Y1} ; {Y2} ; {Y3} ; {Y4} ; {Y5}. Par la méthode des moindres carrés (x = rang de l'année), prévoyez le CA de l'année 6.", "etapes": [ { "texte": "x̄ = 3 ; ȳ = moyenne des CA", "expr": "(Y1 + Y2 + Y3 + Y4 + Y5) / 5", "nom": "my", "unite": "€" }, { "texte": "a = [−2(y1 − ȳ) − (y2 − ȳ) + (y4 − ȳ) + 2(y5 − ȳ)] ÷ 10", "expr": "(-2 * (Y1 - my) - (Y2 - my) + (Y4 - my) + 2 * (Y5 - my)) / 10", "nom": "a", "unite": "€" }, { "texte": "b = ȳ − 3a", "expr": "my - 3 * a", "nom": "b", "unite": "€" }, { "texte": "Prévision année 6 = 6a + b", "expr": "6 * a + b", "unite": "€" } ], "reponse": "6 * (-2 * Y1 - Y2 + Y4 + 2 * Y5) / 10 + (Y1 + Y2 + Y3 + Y4 + Y5) / 5 - 3 * (-2 * Y1 - Y2 + Y4 + 2 * Y5) / 10", "unite": "€" },
+      "sources": ["Wikipédia, « Régression linéaire » (estimateurs des moindres carrés)", "Université Toulouse (C. Rau), « Ajustement linéaire par les moindres carrés » ; Université d'Aix-Marseille, « Statistiques 2 »"]
+    },
+    {
+      "id": "f-correlation",
+      "nom": "Coefficient de corrélation linéaire r",
+      "expression": "r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² × Σ(y − ȳ)²]",
+      "termes": [ { "symbole": "x, y", "sens": "Les deux séries observées", "unite": "selon le cas" }, { "symbole": "r", "sens": "Coefficient de corrélation, entre −1 et 1", "unite": "sans unité" } ],
+      "role": "Mesurer l'intensité de la liaison linéaire entre deux variables.",
+      "decision": "Décider si la droite des moindres carrés est fiable pour prévoir.",
+      "quand": "Avant d'utiliser un ajustement linéaire pour budgéter.",
+      "interpretation": "|r| proche de 1 : liaison forte, prévision fiable ; |r| faible : pas de liaison linéaire, ne pas utiliser la droite. Le signe indique le sens de la liaison. Une corrélation ne prouve pas une causalité.",
+      "exemple": { "contexte": "Même série que la tendance du CA (x = 1 à 5).", "variables": { "Y1": 410000, "Y2": 432000, "Y3": 449000, "Y4": 471000, "Y5": 488000 }, "etapes": [ { "texte": "ȳ", "expr": "(Y1 + Y2 + Y3 + Y4 + Y5) / 5", "nom": "my", "unite": "€" }, { "texte": "Σ(x − x̄)(y − ȳ)", "expr": "-2 * (Y1 - my) - (Y2 - my) + (Y4 - my) + 2 * (Y5 - my)", "nom": "sxy", "unite": "" }, { "texte": "Σ(y − ȳ)²", "expr": "(Y1 - my)^2 + (Y2 - my)^2 + (Y3 - my)^2 + (Y4 - my)^2 + (Y5 - my)^2", "nom": "syy", "unite": "" }, { "texte": "r = Σ(x − x̄)(y − ȳ) ÷ √(10 × Σ(y − ȳ)²)", "expr": "sxy / racine(10 * syy)", "unite": "r" } ] },
+      "pieges": [ "Oublier la racine carrée au dénominateur.", "Trouver |r| > 1 : c'est forcément une erreur de calcul.", "Confondre corrélation et causalité." ],
+      "entrainement": { "variables": { "B": { "min": 250000, "max": 700000, "pas": 5000, "cache": true }, "A": { "min": -10000, "max": 30000, "pas": 500, "cache": true }, "e1": { "min": -9000, "max": 9000, "pas": 500, "cache": true }, "e2": { "min": -9000, "max": 9000, "pas": 500, "cache": true }, "e3": { "min": -9000, "max": 9000, "pas": 500, "cache": true }, "e4": { "min": -9000, "max": 9000, "pas": 500, "cache": true }, "e5": { "min": -9000, "max": 9000, "pas": 500, "cache": true }, "Y1": { "expr": "B + A + e1", "unite": "€", "libelle": "Année 1" }, "Y2": { "expr": "B + 2 * A + e2", "unite": "€", "libelle": "Année 2" }, "Y3": { "expr": "B + 3 * A + e3", "unite": "€", "libelle": "Année 3" }, "Y4": { "expr": "B + 4 * A + e4", "unite": "€", "libelle": "Année 4" }, "Y5": { "expr": "B + 5 * A + e5", "unite": "€", "libelle": "Année 5" } }, "contraintes": [ "abs(-2 * Y1 - Y2 + Y4 + 2 * Y5) > 1000" ], "enonce": "CA des années 1 à 5 : {Y1} ; {Y2} ; {Y3} ; {Y4} ; {Y5}. Calculez le coefficient de corrélation entre le rang de l'année et le CA (arrondi à 0,001).", "etapes": [ { "texte": "ȳ", "expr": "(Y1 + Y2 + Y3 + Y4 + Y5) / 5", "nom": "my", "unite": "€" }, { "texte": "Σ(x − x̄)(y − ȳ)", "expr": "-2 * (Y1 - my) - (Y2 - my) + (Y4 - my) + 2 * (Y5 - my)", "nom": "sxy", "unite": "" }, { "texte": "Σ(y − ȳ)²", "expr": "(Y1 - my)^2 + (Y2 - my)^2 + (Y3 - my)^2 + (Y4 - my)^2 + (Y5 - my)^2", "nom": "syy", "unite": "" }, { "texte": "r = Σ(x − x̄)(y − ȳ) ÷ √(10 × Σ(y − ȳ)²)", "expr": "sxy / racine(10 * syy)", "nom": "r", "unite": "r" } ], "reponse": "(-2 * Y1 - Y2 + Y4 + 2 * Y5) / racine(10 * ((Y1 - (Y1 + Y2 + Y3 + Y4 + Y5) / 5)^2 + (Y2 - (Y1 + Y2 + Y3 + Y4 + Y5) / 5)^2 + (Y3 - (Y1 + Y2 + Y3 + Y4 + Y5) / 5)^2 + (Y4 - (Y1 + Y2 + Y3 + Y4 + Y5) / 5)^2 + (Y5 - (Y1 + Y2 + Y3 + Y4 + Y5) / 5)^2))", "unite": "r", "conclusions": [ { "si": "abs(r) >= 0.9", "texte": "|r| ≥ 0,9 : liaison linéaire forte, l'ajustement peut servir de base de prévision." }, { "si": "abs(r) < 0.9", "texte": "|r| < 0,9 : liaison plus faible, prévision par la droite à utiliser avec prudence (seuil indicatif)." } ] },
+      "sources": ["Wikipédia, « Corrélation (statistiques) »", "Université Toulouse (C. Rau), « Ajustement linéaire par les moindres carrés »"],
+      "aVerifier": "Le seuil de 0,9 utilisé pour juger la corrélation « forte » est indicatif."
+    },
+    {
+      "id": "f-budget-charges",
+      "nom": "Budget d'une charge variable, d'une charge fixe et des heures de travail",
+      "expression": "Charge variable = standard × activité prévue ; charge fixe mensuelle = montant annuel ÷ 12 ; heures nécessaires = CA prévu ÷ productivité objectif",
+      "termes": [ { "symbole": "Standard", "sens": "Ratio objectif (% du CA) ou coût unitaire (€ par couvert, par chambre)", "unite": "% ou €" }, { "symbole": "Activité prévue", "sens": "CA, couverts, chambres prévus", "unite": "€ ou nombre" }, { "symbole": "Productivité objectif", "sens": "CA par heure travaillée visé", "unite": "€ par heure" } ],
+      "role": "Chiffrer les charges du budget à partir des prévisions de ventes.",
+      "decision": "Prévoir les achats, les plannings et les heures complémentaires (extras).",
+      "quand": "Élaboration du budget annuel et des budgets mensuels.",
+      "interpretation": "Un budget de charges cohérent avec les ventes prévues ; les heures complémentaires indiquent le besoin d'extras.",
+      "exemple": { "contexte": "CA prévu 133 300 € ; productivité objectif 50 € par heure ; heures du personnel permanent : 1 900.", "variables": { "CA": 133300, "PROD": 50, "HPERM": 1900 }, "etapes": [ { "texte": "Heures nécessaires = 133 300 ÷ 50", "expr": "CA / PROD", "nom": "H", "unite": "h" }, { "texte": "Heures complémentaires (arrondi au-dessus)", "expr": "plafond(H - HPERM)", "unite": "h" } ] },
+      "pieges": [ "Appliquer le ratio matières au CA TTC.", "Diviser une charge fixe par le nombre de couverts.", "Arrondir les heures à l'entier inférieur." ],
+      "entrainement": { "variables": { "CA": { "min": 40000, "max": 160000, "pas": 500, "unite": "€", "libelle": "CA prévu" }, "PROD": { "min": 30, "max": 48, "pas": 1, "unite": "€", "libelle": "Productivité objectif (€ par heure)" }, "k": { "min": 55, "max": 85, "pas": 1, "cache": true }, "HPERM": { "expr": "arrondi(CA / PROD * k / 100, -1)", "unite": "h", "libelle": "Heures du personnel permanent" } }, "enonce": "CA prévu : {CA}. Objectif de productivité : {PROD} de CA par heure travaillée. Le personnel permanent fournit {HPERM}. Combien d'heures complémentaires faut-il budgéter (entier supérieur) ?", "etapes": [ { "texte": "Heures nécessaires = CA ÷ productivité", "expr": "CA / PROD", "nom": "H", "unite": "h" }, { "texte": "Heures complémentaires = heures nécessaires − heures des permanents, arrondies au-dessus", "expr": "plafond(H - HPERM)", "unite": "h" } ], "reponse": "plafond(CA / PROD - HPERM)", "unite": "h" },
+      "sources": ["L'Hôtellerie-Restauration, « Budgets et reporting » (standards, abonnement par douzième, productivité horaire)", "Nomad Education, « La démarche budgétaire » (BTS MHR)"]
+    },
+    {
+      "id": "f-ecarts",
+      "nom": "Écart global et décomposition prix / quantité",
+      "expression": "Écart global = Qr × Pr − Qp × Pp = (Pr − Pp) × Qr + (Qr − Qp) × Pp",
+      "termes": [ { "symbole": "Qr, Qp", "sens": "Quantités réelle et prévue (couverts, heures, chambres)", "unite": "nombre" }, { "symbole": "Pr, Pp", "sens": "Prix ou coûts unitaires réel et prévu (ticket moyen, coût horaire, coût par couvert)", "unite": "€" } ],
+      "role": "Expliquer l'écart entre réalisé et budget en séparant l'effet volume et l'effet prix ou coût.",
+      "decision": "Identifier le vrai responsable d'un écart et l'action à mener (commerciale si volume, achats ou organisation si coût).",
+      "quand": "Contrôle budgétaire mensuel, reporting, analyse des ventes et des charges variables.",
+      "interpretation": "Sur un produit, un écart positif est favorable ; sur une charge, défavorable. Pour la main-d'œuvre, écart sur temps (heures) et sur taux (coût horaire).",
+      "exemple": { "contexte": "Prévu : 3 500 couverts à 28 € ; réalisé : 3 700 couverts à 26,50 €.", "variables": { "QP": 3500, "PP": 28, "QR": 3700, "PR": 26.5 }, "etapes": [ { "texte": "Écart global", "expr": "QR * PR - QP * PP", "unite": "€" }, { "texte": "Écart sur prix = (Pr − Pp) × Qr", "expr": "(PR - PP) * QR", "unite": "€" }, { "texte": "Écart sur quantité = (Qr − Qp) × Pp", "expr": "(QR - QP) * PP", "unite": "€" } ] },
+      "pieges": [ "Inverser le sens (prévu − réalisé).", "Utiliser Qp dans l'écart sur prix ou Pr dans l'écart sur quantité.", "Qualifier un écart positif sur charge de favorable." ],
+      "entrainement": { "variables": { "QP": { "min": 1500, "max": 5000, "pas": 50, "libelle": "Couverts prévus" }, "dq": { "min": -400, "max": 400, "pas": 10, "cache": true }, "QR": { "expr": "QP + dq", "libelle": "Couverts réels" }, "PP": { "min": 18, "max": 45, "pas": 0.5, "unite": "€", "libelle": "Ticket moyen prévu" }, "dp": { "min": -3, "max": 3, "pas": 0.1, "cache": true }, "PR": { "expr": "arrondi(PP + dp, 2)", "unite": "€", "libelle": "Ticket moyen réel" } }, "contraintes": [ "dq != 0", "abs(dp) > 0.05" ], "enonce": "Prévu : {QP} couverts à {PP} de ticket moyen. Réalisé : {QR} couverts à {PR}. Calculez l'écart sur prix (ticket moyen).", "etapes": [ { "texte": "Écart global = Qr × Pr − Qp × Pp", "expr": "QR * PR - QP * PP", "unite": "€" }, { "texte": "Écart sur prix = (Pr − Pp) × Qr", "expr": "(PR - PP) * QR", "nom": "EP", "unite": "€" }, { "texte": "Écart sur quantité = (Qr − Qp) × Pp", "expr": "(QR - QP) * PP", "unite": "€" } ], "reponse": "(PR - PP) * QR", "unite": "€", "conclusions": [ { "si": "PR > PP", "texte": "Écart sur prix positif : favorable (sur un chiffre d'affaires), le ticket moyen a progressé." }, { "si": "PR < PP", "texte": "Écart sur prix négatif : défavorable, le ticket moyen a baissé (remises, formules moins chères, mix de ventes)." } ] },
+      "sources": ["L'Hôtellerie-Restauration, « Budgets et reporting » (écart R − P, (Pr − Pp) × Qr, (Qr − Qp) × Pp)", "Université de Béjaïa, « Gestion budgétaire : analyse des écarts » (E/Q, E/P ; écart positif sur charge défavorable)"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Budget", "definition": "Prévision chiffrée des produits et des charges d'une période, qui traduit les objectifs de l'entreprise." },
+    { "terme": "Gestion budgétaire", "definition": "Mode de gestion qui consiste à fixer des budgets, à les suivre et à analyser les écarts." },
+    { "terme": "Direction par objectifs", "definition": "Management qui fixe à chaque responsable des objectifs mesurables, négociés, servant de base à l'évaluation." },
+    { "terme": "Budget glissant", "definition": "Budget régulièrement actualisé en fonction des derniers résultats connus." },
+    { "terme": "Moyenne", "definition": "Somme des valeurs divisée par leur nombre." },
+    { "terme": "Écart type", "definition": "Racine carrée de la moyenne des carrés des écarts à la moyenne : mesure de dispersion." },
+    { "terme": "Moindres carrés", "definition": "Méthode d'ajustement qui minimise la somme des carrés des écarts entre valeurs observées et droite." },
+    { "terme": "Coefficient de corrélation", "definition": "Nombre entre −1 et 1 qui mesure l'intensité de la liaison linéaire entre deux séries." },
+    { "terme": "Standard", "definition": "Norme de consommation ou de coût fixée comme objectif (ratio matières, coût par couvert)." },
+    { "terme": "Productivité horaire", "definition": "Chiffre d'affaires par heure travaillée." },
+    { "terme": "Contrôle budgétaire", "definition": "Comparaison des réalisations aux prévisions, calcul et analyse des écarts, actions correctives." },
+    { "terme": "Écart", "definition": "Différence entre le réalisé et le prévu." },
+    { "terme": "Écart sur prix", "definition": "(Prix réel − prix prévu) × quantité réelle." },
+    { "terme": "Écart sur quantité", "definition": "(Quantité réelle − quantité prévue) × prix prévu." },
+    { "terme": "Budget flexible", "definition": "Prévision recalculée avec les standards appliqués à l'activité réelle." },
+    { "terme": "Reporting", "definition": "Remontée mensuelle des résultats et indicateurs comparés au budget, à N-1 et en cumul." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.1.1.3", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "L'Hôtellerie-Restauration, « Budgets et reporting » (diaporama commenté)", "url": "https://lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/budgets-et-reporting.pdf" },
+    { "titre": "L'Hôtellerie-Restauration, « Introduction au contrôle de gestion et à la gestion prévisionnelle »", "url": "https://lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/gestion-previsionnelle.pdf" },
+    { "titre": "Nomad Education, « La démarche budgétaire » (BTS MHR)", "url": "https://www.nomadeducation.fr/revisions/bts-management-hotellerie-restauration-mhr-2eme-lb5c5168/la-demarche-budgetaire-cy6fc723" },
+    { "titre": "Université de Béjaïa, « Gestion budgétaire : analyse des écarts » (mémoire)", "url": "https://www.univ-bejaia.dz/jspui/bitstream/123456789/17020/1/Gestion%20budg%c3%a9taire%20%20Analyse%20des%20%c3%a9carts.pdf" },
+    { "titre": "Wikipédia, « Régression linéaire »", "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire" },
+    { "titre": "Wikipédia, « Corrélation (statistiques) »", "url": "https://fr.wikipedia.org/wiki/Corr%C3%A9lation_(statistiques)" },
+    { "titre": "Université Toulouse (C. Rau), « Ajustement linéaire par les moindres carrés »", "url": "https://www.math.univ-toulouse.fr/~rau/1A/S2/ajustement.pdf" }
+  ]
+}

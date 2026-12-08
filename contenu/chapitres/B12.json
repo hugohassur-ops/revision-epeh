@@ -1,0 +1,746 @@
+{
+  "id": "B12",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 12,
+  "titre": "L'élaboration du plan de financement",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.3.4",
+      "libelle": "Élaboration du plan de financement",
+      "notions": "Plan de financement"
+    }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Définir les **besoins** et les **ressources** durables du projet sur plusieurs années.",
+    "**Construire** le plan de financement sur 3 ans et mettre en évidence l'**équilibre financier** du projet.",
+    "Interpréter les **écarts** annuels et la **trésorerie** cumulée.",
+    "Montrer la nécessité de **simuler** différentes hypothèses de financement."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Du plan initial au plan sur trois ans",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Plan de financement",
+          "md": "Tableau **pluriannuel** (en général 3 ans) qui recense, année par année, les **besoins** durables et les **ressources** durables. Il prolonge le plan de financement initial (chapitre B9) et montre si le projet reste **équilibré** dans le temps.\n**Écart annuel = total des ressources − total des besoins** ; il fait varier la **trésorerie**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Structure du plan de financement",
+          "entetes": [
+            "Besoins (emplois)",
+            "Ressources"
+          ],
+          "lignes": [
+            [
+              "**Investissements** (au démarrage puis renouvellements)",
+              "**CAF** de chaque année (chapitre B10)"
+            ],
+            [
+              "**Augmentation du BFR** (BFR de départ puis variations, chapitre B11)",
+              "**Apports** en capital, **comptes courants** d'associés"
+            ],
+            [
+              "**Remboursement du capital** des emprunts (chapitre B9)",
+              "**Emprunts** nouveaux"
+            ],
+            [
+              "**Dividendes** versés",
+              "**Subventions** d'investissement ; **cessions** d'immobilisations"
+            ]
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "On ne met **jamais** dans le plan de financement les **intérêts** ni les **dotations aux amortissements** : ils sont déjà pris en compte dans la **CAF**. Seul le **capital remboursé** de l'emprunt est un besoin."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Exemple : le plan de financement de L'Atelier",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Plan de financement de L'Atelier sur 3 ans (en euros)",
+          "entetes": [
+            "",
+            "Année 1",
+            "Année 2",
+            "Année 3"
+          ],
+          "lignes": [
+            [
+              "Investissements",
+              "143 000",
+              "5 000",
+              "8 000"
+            ],
+            [
+              "Augmentation du BFR (stock de départ puis variations)",
+              "4 000",
+              "300",
+              "400"
+            ],
+            [
+              "Remboursement du capital de l'emprunt",
+              "16 616,44",
+              "17 281,10",
+              "17 972,34"
+            ],
+            [
+              "Dividendes",
+              "0",
+              "20 000",
+              "25 000"
+            ],
+            [
+              "**Total des besoins**",
+              "**163 616,44**",
+              "**42 581,10**",
+              "**51 372,34**"
+            ],
+            [
+              "Apports en capital",
+              "55 000",
+              "0",
+              "0"
+            ],
+            [
+              "Compte courant d'associé",
+              "10 000",
+              "0",
+              "0"
+            ],
+            [
+              "Subvention d'investissement",
+              "5 000",
+              "0",
+              "0"
+            ],
+            [
+              "Emprunt bancaire",
+              "90 000",
+              "0",
+              "0"
+            ],
+            [
+              "CAF",
+              "72 075",
+              "80 000",
+              "88 000"
+            ],
+            [
+              "**Total des ressources**",
+              "**232 075**",
+              "**80 000**",
+              "**88 000**"
+            ],
+            [
+              "**Écart (ressources − besoins)**",
+              "**68 458,56**",
+              "**37 418,90**",
+              "**36 627,66**"
+            ],
+            [
+              "**Trésorerie de fin d'année**",
+              "**68 458,56**",
+              "**105 877,46**",
+              "**142 505,12**"
+            ]
+          ],
+          "note": "Les investissements de l'année 1 reprennent le plan initial (chapitre B9) ; la CAF de l'année 1 vient du chapitre B10 ; le capital remboursé vient du tableau d'amortissement de l'emprunt de 90 000 € à 4 % sur 5 ans."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : calcul de l'écart de l'année 2",
+          "md": "Besoins : investissements 5 000 € ; augmentation du BFR 300 € ; capital remboursé 17 281,10 € ; dividendes 20 000 €. Ressources : CAF 80 000 €. Trésorerie au début de l'année 2 : 68 458,56 €.",
+          "variables": {
+            "INV": 5000,
+            "DBFR": 300,
+            "REMB": 17281.1,
+            "DIV": 20000,
+            "CAF": 80000,
+            "T0": 68458.56
+          },
+          "etapes": [
+            {
+              "texte": "Total des besoins = 5 000 + 300 + 17 281,10 + 20 000",
+              "expr": "INV + DBFR + REMB + DIV",
+              "nom": "B",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart = 80 000 − 42 581,10",
+              "expr": "CAF - B",
+              "nom": "E",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie de fin d'année 2 = 68 458,56 + 37 418,90",
+              "expr": "T0 + E",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-ecart-plan",
+          "titre": "Calculateur : écart annuel du plan de financement",
+          "valeurs": {
+            "RES": 80000,
+            "BES": 42581.1
+          }
+        },
+        {
+          "type": "texte",
+          "md": "**Lecture** : chaque année les ressources dépassent les besoins ; la trésorerie s'accumule. Le projet est **équilibré**, et même **sur-financé** : on pourrait emprunter moins, rembourser le compte courant de l'associé, ou prévoir des investissements de développement. Une trésorerie cumulée **négative** une année signale au contraire un **déséquilibre** à corriger (apport supplémentaire, emprunt plus long, investissement décalé, dividendes réduits)."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Simuler plusieurs hypothèses",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le plan de financement est un **outil de simulation** : on teste plusieurs hypothèses de **financement** (plus d'apport, emprunt plus long, crédit-bail pour le matériel) et d'**activité** (scénario prudent avec une CAF plus faible). La banque attend un plan **équilibré dans le scénario prudent**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Leviers pour rééquilibrer un plan de financement",
+          "entetes": [
+            "Problème",
+            "Leviers"
+          ],
+          "lignes": [
+            [
+              "Trésorerie négative en année 1",
+              "Augmenter les apports, obtenir un prêt d'honneur, une subvention ; financer une partie du matériel en crédit-bail"
+            ],
+            [
+              "Remboursements trop lourds par rapport à la CAF",
+              "**Allonger** la durée de l'emprunt (annuité plus faible), obtenir un **différé** de remboursement la première année"
+            ],
+            [
+              "BFR élevé",
+              "Réduire délais clients et stocks (chapitre B11)"
+            ],
+            [
+              "Dividendes qui assèchent la trésorerie",
+              "Reporter les distributions, laisser les bénéfices en réserve"
+            ]
+          ]
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi un plan de financement très excédentaire n'est-il pas forcément une bonne nouvelle ?",
+          "reponse": "Il peut signifier que l'entreprise a **emprunté plus que nécessaire** (intérêts inutiles) ou que des **associés immobilisent** de l'argent sans besoin. On peut alors réduire l'emprunt, rembourser les comptes courants ou financer un développement. Il faut aussi vérifier que l'excédent n'est pas dû à des **hypothèses trop optimistes**."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Plan de financement** sur 3 ans : **besoins** (investissements, augmentation du BFR, capital remboursé, dividendes) et **ressources** (CAF, apports, comptes courants, emprunts, subventions, cessions).",
+    "**Écart = ressources − besoins** ; **trésorerie de fin = trésorerie de début + écart**.",
+    "**Ni intérêts ni amortissements** dans le plan : ils sont dans la CAF.",
+    "Objectif : un projet **équilibré** chaque année, y compris en **scénario prudent**.",
+    "Leviers : apports, durée de l'emprunt, différé, crédit-bail, BFR, dividendes."
+  ],
+  "pieges": [
+    {
+      "piege": "Inscrire l'annuité complète de l'emprunt dans les besoins.",
+      "correction": "Seul le **capital remboursé** est un besoin ; les intérêts sont déjà déduits dans la CAF."
+    },
+    {
+      "piege": "Inscrire le BFR total chaque année.",
+      "correction": "On inscrit le BFR de départ, puis seulement son **augmentation** annuelle."
+    },
+    {
+      "piege": "Ajouter les dotations aux amortissements aux ressources en plus de la CAF.",
+      "correction": "Elles sont **déjà incluses** dans la CAF."
+    },
+    {
+      "piege": "Conclure sur la seule année 1.",
+      "correction": "L'équilibre doit être vérifié **chaque année**, et la trésorerie cumulée doit rester positive."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Les quatre besoins du plan de financement",
+      "verso": "**Investissements, augmentation du BFR, remboursement du capital des emprunts, dividendes.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Principales ressources du plan de financement",
+      "verso": "**CAF, apports, comptes courants, emprunts, subventions, cessions.**"
+    },
+    {
+      "id": "f3",
+      "recto": "Écart du plan de financement",
+      "verso": "**Ressources − besoins** (variation de trésorerie de l'année)."
+    },
+    {
+      "id": "f4",
+      "recto": "Trésorerie de fin d'année",
+      "verso": "**Trésorerie de début + écart de l'année**"
+    },
+    {
+      "id": "f5",
+      "recto": "Où sont les intérêts d'emprunt dans le plan de financement ?",
+      "verso": "**Nulle part directement** : ils sont déjà déduits dans la CAF."
+    },
+    {
+      "id": "f6",
+      "recto": "Deux leviers si les remboursements sont trop lourds",
+      "verso": "**Allonger** la durée de l'emprunt ; obtenir un **différé**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Lequel n'est PAS un besoin du plan de financement ?",
+      "choix": [
+        "Investissements",
+        "Remboursement du capital d'emprunt",
+        "Dotations aux amortissements",
+        "Dividendes"
+      ],
+      "bonne": 2,
+      "explication": "Les dotations sont **incluses dans la CAF**, pas des besoins."
+    },
+    {
+      "id": "q2",
+      "question": "Ressources 95 000 € ; besoins 110 000 €. Écart ?",
+      "choix": [
+        "15 000 €",
+        "−15 000 €",
+        "205 000 €",
+        "0 €"
+      ],
+      "bonne": 1,
+      "explication": "95 000 − 110 000 = **−15 000 €** : la trésorerie baisse."
+    },
+    {
+      "id": "q3",
+      "question": "Trésorerie début 12 000 € ; écart −15 000 €. Trésorerie fin ?",
+      "choix": [
+        "27 000 €",
+        "−3 000 €",
+        "3 000 €",
+        "−27 000 €"
+      ],
+      "bonne": 1,
+      "explication": "12 000 − 15 000 = **−3 000 €** : déséquilibre à corriger."
+    },
+    {
+      "id": "q4",
+      "question": "BFR : 8 000 € en année 1, 10 500 € en année 2. Besoin à inscrire en année 2 ?",
+      "choix": [
+        "10 500 €",
+        "2 500 €",
+        "18 500 €",
+        "8 000 €"
+      ],
+      "bonne": 1,
+      "explication": "Seule l'**augmentation** : 2 500 €."
+    },
+    {
+      "id": "q5",
+      "question": "Pour réduire les remboursements annuels d'un emprunt, on peut :",
+      "choix": [
+        "raccourcir sa durée",
+        "allonger sa durée",
+        "augmenter le taux",
+        "verser des dividendes"
+      ],
+      "bonne": 1,
+      "explication": "Une durée plus longue réduit l'**annuité** (mais augmente le coût total)."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le plan de financement de la crêperie « Ty Gwen » (année 1)",
+      "contexte": "Année 1 : investissements 92 000 € ; BFR de départ 3 000 € ; capital remboursé 9 400 €. Ressources : apports 30 000 € ; emprunt 65 000 € ; CAF 48 000 €.",
+      "variables": {
+        "INV": 92000,
+        "BFR": 3000,
+        "REMB": 9400,
+        "APP": 30000,
+        "EMP": 65000,
+        "CAF": 48000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le total des besoins.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "INV + BFR + REMB",
+          "etapes": [
+            {
+              "texte": "92 000 + 3 000 + 9 400",
+              "expr": "INV + BFR + REMB",
+              "nom": "B",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le total des ressources.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "APP + EMP + CAF",
+          "etapes": [
+            {
+              "texte": "30 000 + 65 000 + 48 000",
+              "expr": "APP + EMP + CAF",
+              "nom": "R",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'écart et concluez.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "APP + EMP + CAF - (INV + BFR + REMB)",
+          "etapes": [
+            {
+              "texte": "143 000 − 104 400",
+              "expr": "R - B",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Trois ans de plan de financement pour « Saveurs & Séminaires »",
+      "contexte": "Trésorerie de départ : 0 €. Année 1 : investissements 70 000 € ; BFR 54 800 € ; capital remboursé 10 000 € ; apports 40 000 € ; emprunt 60 000 € ; CAF 30 000 €. Année 2 : augmentation du BFR 13 700 € ; capital remboursé 10 500 € ; CAF 38 000 €. Année 3 : capital remboursé 11 000 € ; dividendes 10 000 € ; CAF 45 000 €.",
+      "variables": {
+        "I1": 70000,
+        "B1": 54800,
+        "R1": 10000,
+        "A1": 40000,
+        "EM1": 60000,
+        "C1": 30000,
+        "B2": 13700,
+        "R2": 10500,
+        "C2": 38000,
+        "R3": 11000,
+        "D3": 10000,
+        "C3": 45000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez l'écart de l'année 1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "A1 + EM1 + C1 - (I1 + B1 + R1)",
+          "etapes": [
+            {
+              "texte": "Ressources = 40 000 + 60 000 + 30 000",
+              "expr": "A1 + EM1 + C1",
+              "nom": "RS1",
+              "unite": "€"
+            },
+            {
+              "texte": "Besoins = 70 000 + 54 800 + 10 000",
+              "expr": "I1 + B1 + R1",
+              "nom": "BS1",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart = 130 000 − 134 800",
+              "expr": "RS1 - BS1",
+              "nom": "E1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la trésorerie de fin d'année 2.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "A1 + EM1 + C1 - (I1 + B1 + R1) + C2 - B2 - R2",
+          "etapes": [
+            {
+              "texte": "Écart année 2 = 38 000 − 13 700 − 10 500",
+              "expr": "C2 - B2 - R2",
+              "nom": "E2",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie fin année 2 = −4 800 + 13 800",
+              "expr": "E1 + E2",
+              "nom": "T2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la trésorerie de fin d'année 3.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "A1 + EM1 + C1 - (I1 + B1 + R1) + C2 - B2 - R2 + C3 - R3 - D3",
+          "etapes": [
+            {
+              "texte": "Écart année 3 = 45 000 − 11 000 − 10 000",
+              "expr": "C3 - R3 - D3",
+              "nom": "E3",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie fin année 3 = 9 000 + 24 000",
+              "expr": "T2 + E3",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Le plan est-il équilibré ? Que proposez-vous ?",
+          "type": "redaction",
+          "attendus": [
+            "L'année 1 est déficitaire (−4 800 €) à cause du BFR élevé (54 800 €) : le plan n'est pas équilibré dès le départ, la trésorerie serait négative.",
+            "Solutions : augmenter l'apport ou l'emprunt d'au moins 5 000 € avec une marge de sécurité, réduire le BFR (acomptes clients, délai clients plus court), décaler une partie des investissements.",
+            "Les années 2 et 3 sont excédentaires : la situation s'améliore ; les dividendes de l'année 3 restent compatibles avec l'équilibre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : le plan de financement de l'Hôtel de la Gare",
+      "contexte": "Année 1 : investissements 300 000 € (fonds et travaux) ; droits et honoraires 14 000 € ; BFR de départ 2 756 € ; capital remboursé 29 928,35 €. Ressources : apports 70 000 € ; compte courant 20 000 € ; subvention 10 000 € ; emprunt 240 000 € ; CAF 70 750 €. Année 2 : investissements 12 000 € ; augmentation du BFR 356 € ; capital remboursé 31 275,13 € ; dividendes 15 000 € ; CAF 78 000 €.",
+      "variables": {
+        "INV1": 300000,
+        "DH": 14000,
+        "BFR1": 2756,
+        "REMB1": 29928.35,
+        "APP": 70000,
+        "CC": 20000,
+        "SUB": 10000,
+        "EMP": 240000,
+        "CAF1": 70750,
+        "INV2": 12000,
+        "DBFR2": 356,
+        "REMB2": 31275.13,
+        "DIV2": 15000,
+        "CAF2": 78000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la trésorerie de fin d'année 1.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "APP + CC + SUB + EMP + CAF1 - (INV1 + DH + BFR1 + REMB1)",
+          "etapes": [
+            {
+              "texte": "Ressources = 70 000 + 20 000 + 10 000 + 240 000 + 70 750",
+              "expr": "APP + CC + SUB + EMP + CAF1",
+              "nom": "RS1",
+              "unite": "€"
+            },
+            {
+              "texte": "Besoins = 300 000 + 14 000 + 2 756 + 29 928,35",
+              "expr": "INV1 + DH + BFR1 + REMB1",
+              "nom": "BS1",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart = 410 750 − 346 684,35",
+              "expr": "RS1 - BS1",
+              "nom": "T1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la trésorerie de fin d'année 2.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "APP + CC + SUB + EMP + CAF1 - (INV1 + DH + BFR1 + REMB1) + CAF2 - (INV2 + DBFR2 + REMB2 + DIV2)",
+          "etapes": [
+            {
+              "texte": "Besoins année 2 = 12 000 + 356 + 31 275,13 + 15 000",
+              "expr": "INV2 + DBFR2 + REMB2 + DIV2",
+              "nom": "BS2",
+              "unite": "€"
+            },
+            {
+              "texte": "Écart année 2 = 78 000 − 58 631,13",
+              "expr": "CAF2 - BS2",
+              "nom": "E2",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie fin année 2 = 64 065,65 + 19 368,87",
+              "expr": "T1 + E2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Analysez ce plan et proposez une simulation.",
+          "type": "redaction",
+          "attendus": [
+            "Le plan est équilibré les deux années : trésorerie de 64 065,65 € puis 83 434,52 €.",
+            "L'excédent de l'année 1 (64 065,65 €) est important : on pourrait réduire l'emprunt (par exemple de 40 000 €), ce qui diminuerait les intérêts et les remboursements, ou ne pas faire appel au compte courant.",
+            "Simulation à présenter : scénario prudent (CAF réduite de 30 %) pour vérifier que la trésorerie reste positive ; c'est ce que regardera la banque.",
+            "Compléter par un budget de trésorerie mensuel (chapitre B13) : l'équilibre annuel peut cacher des mois négatifs (saisonnalité)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-ecart-plan",
+      "nom": "Écart annuel du plan de financement",
+      "expression": "Écart = Total des ressources − Total des besoins ; Trésorerie de fin = Trésorerie de début + Écart",
+      "termes": [
+        {
+          "symbole": "Ressources",
+          "sens": "CAF, apports, comptes courants, emprunts, subventions, cessions de l'année",
+          "unite": "€"
+        },
+        {
+          "symbole": "Besoins",
+          "sens": "Investissements, augmentation du BFR, capital remboursé, dividendes de l'année",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer si chaque année est équilibrée et suivre la trésorerie cumulée.",
+      "decision": "Ajuster le montage (apports, emprunts, durée, dividendes, calendrier des investissements).",
+      "quand": "Plan de financement sur 3 ans du dossier E5 et du dossier bancaire.",
+      "interpretation": "Écart positif : la trésorerie augmente ; trésorerie cumulée négative : déséquilibre à corriger.",
+      "exemple": {
+        "contexte": "Ressources 80 000 € ; besoins 42 581,10 €.",
+        "variables": {
+          "RES": 80000,
+          "BES": 42581.1
+        },
+        "etapes": [
+          {
+            "texte": "80 000 − 42 581,10",
+            "expr": "RES - BES",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Mettre les intérêts ou les amortissements dans les besoins.",
+        "Oublier de cumuler les écarts d'une année à l'autre."
+      ],
+      "entrainement": {
+        "variables": {
+          "RES": {
+            "min": 20000,
+            "max": 400000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Total des ressources"
+          },
+          "BES": {
+            "min": 20000,
+            "max": 400000,
+            "pas": 500,
+            "unite": "€",
+            "libelle": "Total des besoins"
+          }
+        },
+        "enonce": "Pour une année du plan de financement, les ressources s'élèvent à {RES} et les besoins à {BES}. Calculez l'écart.",
+        "etapes": [
+          {
+            "texte": "Écart = ressources − besoins",
+            "expr": "RES - BES",
+            "nom": "E",
+            "unite": "€"
+          }
+        ],
+        "conclusions": [
+          {
+            "si": "E < 0",
+            "texte": "Écart négatif : la trésorerie diminue ; vérifier qu'elle reste positive en cumulé."
+          },
+          {
+            "si": "E >= 0",
+            "texte": "Écart positif ou nul : l'année est équilibrée."
+          }
+        ],
+        "reponse": "RES - BES",
+        "unite": "€"
+      },
+      "sources": [
+        "Bpifrance Création, le plan de financement initial et à 3 ans (besoins durables couverts par des ressources durables)",
+        "Propulse by CA et BNP Paribas, plan de financement à 3 ans (structure besoins / ressources)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Plan de financement",
+      "definition": "Tableau pluriannuel des besoins et ressources durables d'un projet."
+    },
+    {
+      "terme": "Équilibre financier",
+      "definition": "Situation où les ressources durables couvrent les besoins durables chaque année."
+    },
+    {
+      "terme": "Différé de remboursement",
+      "definition": "Période pendant laquelle l'emprunteur ne rembourse pas (ou seulement les intérêts)."
+    },
+    {
+      "terme": "Scénario prudent",
+      "definition": "Hypothèse d'activité volontairement défavorable pour tester la solidité du projet."
+    },
+    {
+      "terme": "Trésorerie cumulée",
+      "definition": "Trésorerie de fin d'année, somme de la trésorerie de départ et des écarts successifs."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.3.4",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, le plan de financement initial",
+      "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/plan-financement-initial"
+    },
+    {
+      "titre": "Propulse by CA, comment faire un plan de financement prévisionnel ?",
+      "url": "https://propulsebyca.fr/previsionnel-financier/plan-financement"
+    },
+    {
+      "titre": "BNP Paribas, business plan : plan de financement à 3 ans",
+      "url": "https://mabanqueprivee.bnpparibas/rsc/contrib/document/pro/business-plan-plan-de-financement-a-3-ans.pdf"
+    },
+    {
+      "titre": "BRED, mini-guide : établir son plan de financement (2024)",
+      "url": "https://www.bred.fr/medias/pdf/informations-reglementaires/mini-guide-pro-etablir-son-plan-de-financement-10-2024.pdf"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "A3",
+  "livre": "A",
+  "theme": "Thème 1 – Gérer et animer l'équipe",
+  "numero": 3,
+  "titre": "Les sources du droit du travail",
+  "annee": "1re année",
+  "epreuve": "E6 – Management de la production de services (écrit 2 h ou CCF, coef. 3)",
+  "referentiel": [
+    { "code": "S3.2.2.2", "libelle": "Sources du droit du travail", "notions": "Sources du droit du travail ; droit négocié ; partenaires sociaux ; pouvoir de direction ; travail illégal ; infractions ; harcèlement et discrimination" }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Distinguer les **sources du droit du travail** applicables dans l'établissement et leur **articulation**.",
+    "Comprendre le **droit négocié** et le rôle des **partenaires sociaux**.",
+    "Repérer les **évolutions** de la réglementation (ordonnances de 2017).",
+    "Identifier les **limites du pouvoir de direction** de l'employeur.",
+    "Identifier les **infractions** qui engagent la responsabilité pénale de l'employeur (travail dissimulé, marchandage, harcèlement, discrimination) et le rôle de l'**inspection du travail**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Les sources du droit du travail",
+      "blocs": [
+        { "type": "cascade", "titre": "Schéma cliquable : de la règle la plus générale à la plus proche du salarié", "niveaux": [
+          { "libelle": "Sources internationales et européennes", "signe": "1", "explication": "Conventions de l'Organisation internationale du travail (OIT), droit de l'Union européenne (directives sur le temps de travail, l'égalité, la santé et la sécurité)." },
+          { "libelle": "Constitution", "signe": "2", "explication": "Préambule de 1946 : droit à l'emploi, liberté syndicale, droit de grève, participation des travailleurs." },
+          { "libelle": "Lois et règlements (Code du travail)", "signe": "3", "explication": "Règles d'ordre public : durée du travail, SMIC, congés payés, contrat de travail, santé et sécurité." },
+          { "libelle": "Conventions et accords collectifs", "signe": "4", "explication": "Négociés par les partenaires sociaux : **accord de branche** (convention collective nationale des hôtels, cafés, restaurants pour le secteur) et **accord d'entreprise**." },
+          { "libelle": "Usages et engagements unilatéraux", "signe": "5", "explication": "Pratique **générale, constante et fixe** de l'employeur (prime versée chaque année à tous) : elle devient obligatoire tant qu'elle n'est pas dénoncée régulièrement." },
+          { "libelle": "Règlement intérieur", "signe": "6", "explication": "Document écrit fixé par l'employeur : hygiène et sécurité, discipline, sanctions. Obligatoire dans les entreprises d'au moins 50 salariés." },
+          { "libelle": "Contrat de travail", "signe": "7", "explication": "Règles propres à chaque salarié (poste, salaire, clauses)." }
+        ] },
+        { "type": "definition", "terme": "Principe de faveur", "md": "Traditionnellement, quand plusieurs règles s'appliquent, on retient la **plus favorable au salarié** (le contrat de travail ne peut pas prévoir moins que la convention collective, qui ne peut pas prévoir moins que la loi d'ordre public). Ce principe a été **aménagé** par les réformes de 2016 et 2017, qui donnent plus de place à l'accord d'entreprise." },
+        { "type": "averifier", "md": "Le seuil de 50 salariés pour le règlement intérieur (relevé de 20 à 50 par la loi Pacte de 2019) et le numéro de la convention collective HCR (IDCC 1979) n'ont pas été confirmés dans deux sources pendant la rédaction : vérifiez-les sur service-public.fr et Légifrance." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Le droit négocié et les partenaires sociaux",
+      "blocs": [
+        { "type": "definition", "terme": "Partenaires sociaux", "md": "Les **organisations syndicales de salariés** représentatives et les **organisations d'employeurs** (dans l'hôtellerie-restauration, par exemple l'UMIH ou le GHR) qui **négocient** les accords collectifs et participent à la gestion d'organismes sociaux." },
+        { "type": "tableau", "titre": "Branche ou entreprise ? (ordonnance du 22 septembre 2017)", "entetes": ["Bloc", "Qui l'emporte ?", "Exemples de thèmes"], "lignes": [
+          ["**Bloc 1**", "L'**accord de branche** prime, sauf garanties au moins équivalentes dans l'accord d'entreprise", "**Salaires minima hiérarchiques**, classifications, égalité professionnelle, durée minimale du temps partiel, certaines règles des CDD"],
+          ["**Bloc 2**", "La **branche** peut **verrouiller** certains thèmes", "Prévention des risques professionnels, insertion des travailleurs handicapés, primes pour travaux dangereux"],
+          ["**Bloc 3**", "L'**accord d'entreprise** prime (tout le reste)", "Organisation du temps de travail, primes non verrouillées, etc."]
+        ], "note": "Sources : ordonnance n° 2017-1385 (Légifrance) ; Légisocial et Lefebvre Dalloz (articulation en trois blocs). La liste exacte des thèmes a évolué : consultez les articles L2253-1 à L2253-3 du Code du travail." },
+        { "type": "question", "question": "Une prime prévue par la convention HCR peut-elle être supprimée par un accord d'entreprise ?", "reponse": "Cela dépend du **bloc** : si le thème est réservé ou verrouillé par la branche (blocs 1 et 2), l'accord d'entreprise doit offrir des **garanties au moins équivalentes** ; sinon (bloc 3), l'accord d'entreprise **prime**. Les **salaires minima** de la grille HCR, eux, s'imposent (bloc 1)." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Le pouvoir de direction et ses limites",
+      "blocs": [
+        { "type": "texte", "md": "L'employeur dispose d'un **pouvoir de direction** (organiser le travail, donner des ordres), d'un **pouvoir réglementaire** (règlement intérieur) et d'un **pouvoir disciplinaire** (sanctionner, chapitre A4). Ces pouvoirs sont **limités** : les restrictions aux **droits et libertés** des salariés doivent être **justifiées** par la nature de la tâche et **proportionnées** au but recherché." },
+        { "type": "tableau", "titre": "Limites au pouvoir de l'employeur : exemples en CHR", "entetes": ["Situation", "Possible ?", "Pourquoi"], "lignes": [
+          ["Imposer une tenue professionnelle en salle", "**Oui**", "Justifié par l'image et l'hygiène, proportionné"],
+          ["Interdire tout téléphone personnel pendant le service en cuisine", "**Oui**, si proportionné", "Hygiène et sécurité"],
+          ["Vidéosurveiller en permanence le vestiaire du personnel", "**Non**", "Atteinte disproportionnée à la vie privée"],
+          ["Refuser un candidat à cause de son origine, de son âge ou de son apparence", "**Non**", "**Discrimination** (délit)"],
+          ["Fouiller les casiers sans informer ni présence du salarié", "**Non**, hors cas exceptionnels", "Respect de la vie privée"]
+        ] }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Les infractions et le contrôle",
+      "blocs": [
+        { "type": "tableau", "titre": "Infractions engageant la responsabilité pénale de l'employeur", "entetes": ["Infraction", "Définition", "Sanctions"], "lignes": [
+          ["**Travail dissimulé**", "Ne pas déclarer une activité ou un salarié (pas de DPAE, pas de bulletin de paie, heures non déclarées)", "**3 ans** d'emprisonnement et **45 000 €** d'amende pour une personne physique (225 000 € pour une société), plus sanctions administratives et redressement Urssaf"],
+          ["**Prêt de main-d'œuvre illicite**, **marchandage**", "Prêt à but lucratif hors cas autorisés ; prêt causant un préjudice au salarié (chapitre A1)", "Sanctions pénales"],
+          ["**Emploi d'un étranger sans autorisation de travail**", "Embaucher sans vérifier le titre de séjour et de travail", "Sanctions pénales et administratives"],
+          ["**Harcèlement moral**", "Agissements **répétés** qui dégradent les conditions de travail et peuvent porter atteinte aux droits, à la santé ou à l'avenir professionnel du salarié", "Délit ; l'employeur doit aussi **prévenir** et faire cesser le harcèlement"],
+          ["**Harcèlement sexuel**", "Propos ou comportements à connotation sexuelle **répétés**, ou pression grave même unique, en vue d'obtenir un acte sexuel", "Délit"],
+          ["**Discrimination**", "Traitement défavorable fondé sur un **critère interdit** (origine, sexe, âge, apparence physique, état de santé, grossesse, activités syndicales…)", "Délit ; mesure discriminatoire **nulle**"]
+        ] },
+        { "type": "definition", "terme": "Inspection du travail", "md": "Corps de contrôle (rattaché aux DREETS) qui **contrôle** l'application du droit du travail, **conseille** employeurs et salariés et peut **constater** les infractions. L'inspecteur peut entrer dans l'établissement **sans prévenir**, demander les documents (registre du personnel, plannings, bulletins de paie), dresser des **procès-verbaux**, adresser des **mises en demeure**, et décider l'**arrêt temporaire** de travaux en cas de danger grave." },
+        { "type": "classement", "titre": "Exercice interactif : licite ou illicite ?", "categories": ["Licite", "Illicite"], "elements": [
+          { "texte": "Imposer le port de chaussures de sécurité en cuisine", "bonne": 0, "explication": "Justifié par la sécurité et proportionné." },
+          { "texte": "Payer en espèces, sans bulletin de paie, un extra du samedi", "bonne": 1, "explication": "**Travail dissimulé**." },
+          { "texte": "Écarter une candidate parce qu'elle est enceinte", "bonne": 1, "explication": "**Discrimination** (grossesse)." },
+          { "texte": "Afficher le règlement intérieur et le déposer selon les règles", "bonne": 0, "explication": "Obligation de l'employeur." },
+          { "texte": "Humilier régulièrement un commis devant l'équipe", "bonne": 1, "explication": "Peut constituer un **harcèlement moral**." }
+        ] }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Sources : **internationales et européennes**, **Constitution**, **Code du travail**, **conventions et accords collectifs** (branche HCR, entreprise), **usages**, **règlement intérieur**, **contrat de travail**.",
+    "**Principe de faveur** aménagé depuis 2016-2017 ; **trois blocs** (ordonnance du 22/09/2017) : branche prioritaire (salaires minima…), thèmes verrouillables, puis primauté de l'accord d'entreprise.",
+    "**Partenaires sociaux** : syndicats de salariés et organisations d'employeurs ; ils négocient le **droit conventionnel**.",
+    "**Pouvoir de direction** limité : atteintes aux libertés **justifiées et proportionnées**.",
+    "Infractions : **travail dissimulé** (3 ans, 45 000 €), **marchandage**, **harcèlement** moral ou sexuel, **discrimination**.",
+    "**Inspection du travail** : contrôle sans prévenir, procès-verbaux, mises en demeure, arrêt de travaux."
+  ],
+  "pieges": [
+    { "piege": "Croire que l'accord d'entreprise ne peut jamais être moins favorable que la branche.", "correction": "Depuis 2017, il **prime** dans les domaines du bloc 3." },
+    { "piege": "Penser qu'une prime versée depuis des années « par habitude » peut être supprimée du jour au lendemain.", "correction": "C'est un **usage** : il faut le **dénoncer** régulièrement (information, délai)." },
+    { "piege": "Confondre pouvoir de direction et pouvoir absolu.", "correction": "Toute restriction doit être **justifiée** et **proportionnée**." },
+    { "piege": "Ne voir le harcèlement que dans les violences physiques.", "correction": "Il s'agit d'agissements **répétés** qui dégradent les conditions de travail, y compris verbaux." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Sources du droit du travail propres au secteur", "verso": "**Convention collective des hôtels, cafés, restaurants** (accord de branche) et accords d'entreprise." },
+    { "id": "f2", "recto": "Principe de faveur", "verso": "Application de la règle **la plus favorable** au salarié (aménagé depuis 2016-2017)." },
+    { "id": "f3", "recto": "Ordonnance du 22 septembre 2017 : bloc 1", "verso": "La **branche** prime (salaires minima hiérarchiques, classifications…)." },
+    { "id": "f4", "recto": "Partenaires sociaux", "verso": "**Syndicats** de salariés et **organisations d'employeurs**." },
+    { "id": "f5", "recto": "Limite du pouvoir de direction", "verso": "Restrictions aux libertés **justifiées** par la tâche et **proportionnées** au but." },
+    { "id": "f6", "recto": "Sanction pénale du travail dissimulé (personne physique)", "verso": "**3 ans** d'emprisonnement et **45 000 €** d'amende." },
+    { "id": "f7", "recto": "Harcèlement moral", "verso": "Agissements **répétés** dégradant les conditions de travail." },
+    { "id": "f8", "recto": "Pouvoirs de l'inspecteur du travail", "verso": "Visite **sans prévenir**, documents, **procès-verbal**, **mise en demeure**, arrêt de travaux." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "La grille des salaires minima de la convention HCR :", "choix": ["peut être réduite par accord d'entreprise", "s'impose aux entreprises de la branche (bloc 1)", "n'est qu'indicative", "ne concerne que les cadres"], "bonne": 1, "explication": "Les **salaires minima hiérarchiques** relèvent du bloc 1." },
+    { "id": "q2", "question": "Une prime versée chaque année, à tous, avec le même mode de calcul, sans texte, constitue :", "choix": ["une libéralité sans effet", "un usage", "une clause du contrat", "une convention collective"], "bonne": 1, "explication": "Pratique **générale, constante et fixe** : un **usage**." },
+    { "id": "q3", "question": "Le travail dissimulé est puni, pour une personne physique, de :", "choix": ["une simple amende de 1 500 €", "3 ans de prison et 45 000 € d'amende", "un avertissement", "10 ans de prison"], "bonne": 1, "explication": "**3 ans et 45 000 €** (225 000 € pour une société)." },
+    { "id": "q4", "question": "L'inspecteur du travail peut :", "choix": ["entrer dans l'établissement sans prévenir", "condamner lui-même l'employeur à la prison", "licencier un salarié", "fixer les salaires"], "bonne": 0, "explication": "Il **contrôle** ; ce sont les tribunaux qui condamnent." },
+    { "id": "q5", "question": "Refuser d'embaucher un candidat en raison de son âge est :", "choix": ["un choix de gestion libre", "une discrimination", "une sanction disciplinaire", "obligatoire en cuisine"], "bonne": 1, "explication": "L'âge est un **critère interdit**." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Quelle source s'applique ?",
+      "contexte": "Lina, serveuse dans un restaurant de 12 salariés, se pose des questions : (1) son salaire peut-il être inférieur à la grille de la convention HCR ? (2) la « prime de vacances » versée chaque été à tous depuis 6 ans est-elle obligatoire ? (3) le restaurant doit-il avoir un règlement intérieur ?",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Répondez à chaque question en citant la source du droit.", "type": "redaction", "attendus": [ "(1) Non : les salaires minima de la convention collective (accord de branche) s'imposent, et le SMIC (loi) aussi.", "(2) Oui tant qu'elle n'est pas dénoncée : c'est un usage (général, constant, fixe).", "(3) Non : avec 12 salariés, le règlement intérieur n'est pas obligatoire (obligatoire à partir de 50 salariés, seuil à vérifier), mais l'employeur peut fixer des consignes par note de service." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Les consignes du nouveau directeur",
+      "contexte": "Le nouveau directeur d'un hôtel affiche : « 1. Tenue noire obligatoire à la réception. 2. Interdiction de porter des signes religieux visibles pour tout le personnel, y compris en lingerie. 3. Caméras installées dans la salle de pause. 4. Contrôle des sacs à la sortie, à tout moment, sans témoin. »",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Analysez la légalité de chaque consigne.", "type": "redaction", "attendus": [ "1. Licite : tenue justifiée par l'image de l'établissement et proportionnée.", "2. Douteuse : une restriction générale à tout le personnel, y compris sans contact client, paraît disproportionnée ; une clause de neutralité doit figurer au règlement intérieur, être générale et limitée aux salariés en contact avec la clientèle.", "3. Illicite : surveillance permanente d'un lieu de repos, atteinte disproportionnée à la vie privée ; information et consultation préalables obligatoires pour tout dispositif de contrôle.", "4. Illicite en l'état : contrôle des sacs seulement en cas de nécessité (vols, sécurité), avec information du salarié, son accord et la possibilité d'un témoin." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : contrôle de l'inspection du travail au restaurant « La Terrasse »",
+      "contexte": "Un samedi soir, l'inspection du travail contrôle La Terrasse. Elle constate : deux extras sans contrat ni DPAE, payés en espèces ; un commis de 17 ans qui travaille après 23 h ; un plongeur étranger sans titre de travail ; des plannings affichés qui ne correspondent pas aux heures réellement faites. Une salariée déclare aussi subir des remarques humiliantes répétées de la part du second de cuisine.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Qualifiez les infractions et les risques pour l'employeur.", "type": "redaction", "attendus": [ "Extras non déclarés et heures non déclarées : travail dissimulé (3 ans et 45 000 € pour une personne physique, 225 000 € pour une société, redressement Urssaf, sanctions administratives).", "Plongeur sans autorisation de travail : emploi d'un étranger sans titre, infraction pénale.", "Travail de nuit d'un mineur : règles protectrices des jeunes travailleurs non respectées (dérogations limitées et encadrées dans le secteur, à vérifier).", "Remarques humiliantes répétées : harcèlement moral possible ; l'employeur a une obligation de prévention et doit faire cesser les agissements." ] },
+        { "id": "b", "enonce": "Quels sont les pouvoirs de l'inspection et que doit faire l'employeur ?", "type": "redaction", "attendus": [ "L'inspecteur peut dresser des procès-verbaux transmis au procureur, adresser des mises en demeure et saisir l'Urssaf.", "L'employeur doit régulariser : contrats et DPAE, paiement et déclaration des heures, vérification des titres de travail, respect des règles applicables aux mineurs.", "Pour le harcèlement : enquête interne, mesures de protection de la salariée, sanction du second de cuisine si les faits sont établis (chapitre A4), actions de prévention." ] }
+      ]
+    }
+  ],
+  "formules": [],
+  "lexique": [
+    { "terme": "Convention collective", "definition": "Accord négocié entre organisations syndicales et patronales, fixant les conditions de travail d'une branche ou d'une entreprise." },
+    { "terme": "Accord de branche", "definition": "Accord collectif applicable à toutes les entreprises d'un secteur (par exemple les hôtels, cafés, restaurants)." },
+    { "terme": "Usage", "definition": "Pratique générale, constante et fixe de l'employeur, obligatoire tant qu'elle n'est pas dénoncée." },
+    { "terme": "Règlement intérieur", "definition": "Document écrit de l'employeur fixant les règles d'hygiène, de sécurité et de discipline." },
+    { "terme": "Principe de faveur", "definition": "Règle selon laquelle on applique la norme la plus favorable au salarié, aménagée depuis 2016-2017." },
+    { "terme": "Partenaires sociaux", "definition": "Organisations syndicales de salariés et organisations d'employeurs." },
+    { "terme": "Pouvoir de direction", "definition": "Pouvoir de l'employeur d'organiser le travail et de donner des ordres, dans le respect des libertés des salariés." },
+    { "terme": "Harcèlement moral", "definition": "Agissements répétés ayant pour objet ou effet une dégradation des conditions de travail." },
+    { "terme": "Discrimination", "definition": "Traitement défavorable fondé sur un critère interdit par la loi." },
+    { "terme": "Inspection du travail", "definition": "Service de l'État qui contrôle l'application du droit du travail et conseille." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S3.2.2.2", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "Légifrance, ordonnance n° 2017-1385 du 22 septembre 2017 (négociation collective)", "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000035607312" },
+    { "titre": "Légisocial, accord de branche et d'entreprise : les trois blocs", "url": "https://www.legisocial.fr/actualites-sociales/2405-accord-branche-entreprise-notion-3-blocs-ordonnance-macron.html" },
+    { "titre": "Lefebvre Dalloz, rôles respectifs des accords de branche et d'entreprise", "url": "https://open.lefebvre-dalloz.fr/actualites/droit-social/ordonnances-redefinissent-roles-respectifs-accords-branche-entreprise_186309" },
+    { "titre": "Service-public, sanctions de l'employeur en cas de travail illégal (F31490)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31490" },
+    { "titre": "Code du travail numérique, article L8224-1 (travail dissimulé)", "url": "https://code.travail.gouv.fr/code-du-travail/l8224-1" },
+    { "titre": "Éditions Tissot, travail dissimulé : quelles sanctions ?", "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/travail-dissimule-quelles-sont-les-sanctions" }
+  ]
+}

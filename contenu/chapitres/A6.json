@@ -1,0 +1,318 @@
+{
+  "id": "A6",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 6,
+  "titre": "La gestion de l'information",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    { "code": "S4.1.1.2", "libelle": "Gestion de l'information", "notions": "PMS, PGI et système d'information comptable ; contrôle interne ; cycles d'exploitation, d'investissement, de financement ; comptes de résultat comptable et de gestion" }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Définir un **système d'information** et expliquer comment les **applicatifs métiers** (PMS, logiciel de caisse) alimentent le **PGI** et la **comptabilité**.",
+    "Expliquer les **objectifs du contrôle interne** et proposer des **procédures de contrôle** adaptées à un hôtel ou un restaurant.",
+    "Classer une opération dans le **cycle d'exploitation**, d'**investissement** ou de **financement**.",
+    "Citer les **documents de synthèse** obligatoires et lire un **compte de résultat** au format du plan comptable 2025-2026.",
+    "Passer d'un **compte de résultat comptable** à un **compte de résultat de gestion** (tableau de gestion) et dire à quoi sert chacun."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le système d'information de l'établissement",
+      "blocs": [
+        { "type": "definition", "terme": "Système d'information (SI)", "md": "Ensemble organisé de **ressources** (personnes, procédures, logiciels, matériels, données) qui permet de **collecter**, **mémoriser**, **traiter** et **diffuser** l'information utile au fonctionnement et aux décisions de l'entreprise." },
+        { "type": "texte", "md": "Dans un hôtel-restaurant, l'information naît sur le terrain : une réservation, un client qui arrive, une commande en salle, une livraison de denrées, un planning. Elle doit être saisie **une seule fois**, au bon endroit, puis circuler jusqu'à la comptabilité et aux tableaux de bord du directeur." },
+        { "type": "cascade", "titre": "Schéma cliquable : le parcours de l'information, du client au directeur", "niveaux": [
+          { "libelle": "Saisie sur le terrain", "signe": "1", "explication": "Réceptionniste (réservation, arrivée, départ), serveur (commande sur la caisse), chef (bon de commande, réception des marchandises), responsable (planning). C'est la **collecte**." },
+          { "libelle": "Applicatifs métiers : PMS et logiciel de caisse", "signe": "2", "explication": "Le **PMS** gère l'hébergement ; le **logiciel de caisse** gère les ventes de restauration et de bar. Ils **mémorisent** et **traitent** les opérations de la journée (consommations portées sur la note de chambre, encaissements)." },
+          { "libelle": "Transfert vers le PGI et la comptabilité", "signe": "3", "explication": "Les ventes, encaissements, achats et salaires sont transmis, souvent automatiquement après la **clôture de la journée**, vers le **PGI** ou le logiciel comptable, qui produit les **écritures comptables**." },
+          { "libelle": "Documents et tableaux de bord", "signe": "4", "explication": "La comptabilité produit les **comptes annuels** (obligation légale) ; le contrôle de gestion produit les **tableaux de gestion** et indicateurs (taux d'occupation, ticket moyen, ratios) : c'est la **diffusion** pour décider." }
+        ] },
+        { "type": "question", "question": "Pourquoi est-il dangereux de ressaisir à la main, dans la comptabilité, les ventes déjà enregistrées dans la caisse ?", "reponse": "Double saisie = **perte de temps** et **risque d'erreurs** (oublis, fautes de frappe, doublons), et possibilité de **fraude** non détectée. Un SI intégré saisit l'information une seule fois et la transmet automatiquement." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. PMS, logiciel de caisse et PGI",
+      "blocs": [
+        { "type": "definition", "terme": "PMS (Property Management System)", "md": "**Logiciel de gestion hôtelière** qui gère les fonctions de la réception : **réservations**, enregistrement des **arrivées et départs** (check-in, check-out), **attribution et tarification** des chambres, **facturation** du séjour. Il fournit aussi des statistiques (taux d'occupation…)." },
+        { "type": "definition", "terme": "Logiciel de caisse (point de vente)", "md": "Il enregistre les **commandes**, les **additions** et les **encaissements** du restaurant, du bar ou du spa. Relié au PMS, il permet de porter une consommation sur la **note de la chambre**." },
+        { "type": "definition", "terme": "PGI (progiciel de gestion intégré), en anglais ERP", "md": "Progiciel composé de **modules** (comptabilité, achats, stocks, ventes, paie, ressources humaines…) qui s'appuient sur une **base de données unique**. Une donnée saisie dans un module est **immédiatement disponible** dans les autres : pas de double saisie, informations cohérentes, **traçabilité** des opérations." },
+        { "type": "tableau", "titre": "Qui fait quoi ?", "entetes": ["Outil", "Utilisateurs", "Informations traitées", "Ce qu'il transmet"], "lignes": [
+          ["PMS", "Réception, direction", "Réservations, séjours, notes clients, chambres disponibles", "Chiffre d'affaires hébergement, encaissements, statistiques d'occupation"],
+          ["Logiciel de caisse", "Salle, bar", "Commandes, additions, moyens de paiement, offerts", "Chiffre d'affaires restauration par famille de produits, encaissements"],
+          ["PGI ou logiciel comptable", "Comptable, direction, contrôle de gestion", "Écritures, achats, stocks, paie, immobilisations", "Comptes annuels, tableaux de gestion, budgets"]
+        ] },
+        { "type": "attention", "md": "Les noms commerciaux des logiciels changent souvent ; à l'examen, raisonnez sur les **fonctions** (que fait l'outil ? quelles données échange-t-il ?) plutôt que sur une marque." },
+        { "type": "question", "question": "Un client du restaurant de l'hôtel signe l'addition « à mettre sur ma chambre 214 ». Décrivez le circuit de l'information.", "reponse": "Le serveur enregistre la commande dans le **logiciel de caisse** et transfère l'addition sur la **note de la chambre 214** dans le **PMS** (interface caisse-PMS). Au départ, le client règle toute sa note à la réception. Après la clôture de la journée, les ventes (hébergement et restauration) et l'encaissement remontent dans la **comptabilité** (PGI)." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Le contrôle interne",
+      "blocs": [
+        { "type": "definition", "terme": "Contrôle interne (cadre de référence de l'AMF)", "md": "Dispositif de l'entreprise, défini et mis en œuvre sous sa responsabilité, qui vise à assurer :\n- la **conformité aux lois et règlements** ;\n- l'**application des instructions** et orientations de la direction ;\n- le **bon fonctionnement des processus internes**, notamment ceux qui concourent à la **sauvegarde des actifs** ;\n- la **fiabilité des informations financières**.\nIl contribue à la maîtrise des activités, mais ne peut donner une **garantie absolue**." },
+        { "type": "texte", "md": "En hôtellerie-restauration, les risques sont nombreux : erreurs ou vols à la **caisse**, **offerts** non autorisés, denrées et boissons qui disparaissent de l'**économat**, chambres occupées mais non facturées, remises excessives. Le contrôle interne repose sur quelques **principes simples**." },
+        { "type": "tableau", "titre": "Principes de contrôle interne et exemples", "entetes": ["Principe", "Idée", "Exemple en hôtellerie-restauration"], "lignes": [
+          ["**Séparation des fonctions**", "Une même personne ne doit pas à la fois **autoriser** une opération, **détenir** les biens ou l'argent et **enregistrer** l'opération", "Le serveur encaisse ; le responsable de salle compare le total de la caisse aux espèces et cartes ; le comptable enregistre"],
+          ["**Autorisation**", "Les opérations sensibles sont validées par une personne habilitée", "Un offert ou une remise doit être validé par le maître d'hôtel avec son code"],
+          ["**Traçabilité**", "Chaque opération laisse une trace : qui, quoi, quand", "Le logiciel de caisse garde l'historique des annulations ; chaque bon de sortie de l'économat est signé"],
+          ["**Rapprochement et inventaire**", "Comparer ce qui est enregistré avec ce qui existe réellement", "Fond de caisse compté à chaque service ; inventaire physique de la cave chaque mois, comparé au stock théorique"],
+          ["**Procédures écrites**", "Chacun sait ce qu'il doit faire et comment", "Procédure de clôture de caisse, procédure de réception des marchandises"]
+        ] },
+        { "type": "attention", "md": "Dans une petite structure, la séparation complète des fonctions est souvent impossible (peu de salariés). Le dirigeant compense par des **contrôles réguliers et inopinés** (comptages de caisse, inventaires surprises, analyse des annulations)." },
+        { "type": "question", "question": "Dans un bar, le même barman commande les boissons, les réceptionne, les vend et fait l'inventaire. Quel risque ? Que proposez-vous ?", "reponse": "Aucune **séparation des fonctions** : il peut détourner des bouteilles ou des recettes sans que cela se voie. Propositions : réception des livraisons par une autre personne, inventaire mensuel réalisé par le responsable, comparaison de la consommation théorique (ventes enregistrées) et réelle (inventaire), suivi des annulations en caisse." }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Les cycles de l'entreprise",
+      "blocs": [
+        { "type": "texte", "md": "Les opérations d'une entreprise s'inscrivent dans trois **cycles**. Chaque opération provoque des **flux réels** (biens, services) et des **flux monétaires** (encaissements, décaissements), qui ne se produisent pas forcément au même moment." },
+        { "type": "tableau", "titre": "Les trois cycles", "entetes": ["Cycle", "Contenu", "Horizon", "Exemples en hôtellerie-restauration"], "lignes": [
+          ["**Exploitation**", "Activité courante : acheter, produire, vendre, payer le personnel et les charges", "Court terme, se répète chaque jour", "Achat de denrées, ventes de repas et de nuitées, salaires, énergie"],
+          ["**Investissement**", "Acquérir des biens durables utilisés sur plusieurs exercices", "Long terme", "Achat d'un four, rénovation des chambres, logiciel PMS, achat du fonds de commerce"],
+          ["**Financement**", "Se procurer les ressources nécessaires et les rembourser", "Moyen et long terme", "Apport des associés, emprunt bancaire, remboursement d'emprunt, crédit-bail"]
+        ] },
+        { "type": "classement", "titre": "Exercice interactif : à quel cycle appartient chaque opération ?", "categories": ["Exploitation", "Investissement", "Financement"], "elements": [
+          { "texte": "Paiement du fournisseur de viande.", "bonne": 0, "explication": "Achat courant de matières : exploitation." },
+          { "texte": "Achat d'un lave-vaisselle à capot pour la plonge.", "bonne": 1, "explication": "Bien durable utilisé plusieurs années : investissement." },
+          { "texte": "Obtention d'un emprunt de 80 000 € pour rénover la salle.", "bonne": 2, "explication": "Ressource obtenue pour financer l'entreprise : financement." },
+          { "texte": "Encaissement des nuitées d'un groupe de congressistes.", "bonne": 0, "explication": "Vente de l'activité courante : exploitation." },
+          { "texte": "Remboursement mensuel de l'emprunt (capital).", "bonne": 2, "explication": "Remboursement d'une ressource : financement." },
+          { "texte": "Paiement des salaires de l'équipe de salle.", "bonne": 0, "explication": "Charge courante : exploitation." },
+          { "texte": "Achat de la licence du nouveau logiciel de gestion hôtelière (utilisée plusieurs années).", "bonne": 1, "explication": "Immobilisation incorporelle : investissement." }
+        ] },
+        { "type": "texte", "md": "**Règle d'équilibre** : les investissements (long terme) doivent être financés par des **ressources stables** (capitaux propres, emprunts à long terme), et non par la trésorerie de l'exploitation. Le cycle d'exploitation crée parfois un **besoin de financement** à court terme à cause des **décalages** entre encaissements et décaissements (chapitres 13, 14 et B11)." },
+        { "type": "question", "question": "En restauration, les clients paient le plus souvent au comptant alors que les fournisseurs sont payés à 30 jours. Quel est l'effet sur la trésorerie ?", "reponse": "Le décalage joue **en faveur** du restaurant : il encaisse avant de décaisser. Le cycle d'exploitation génère alors une **ressource** de trésorerie (besoin en fonds de roulement faible, voire négatif), à condition que l'activité soit régulière." }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Du système d'information comptable aux comptes annuels",
+      "blocs": [
+        { "type": "definition", "terme": "Comptes annuels (documents de synthèse)", "md": "À la clôture de chaque exercice, l'entreprise établit, au vu des enregistrements comptables et de l'**inventaire**, des comptes annuels qui forment **un tout indissociable** :\n- le **bilan** : ce que l'entreprise possède (actif) et comment c'est financé (passif) ;\n- le **compte de résultat** : produits et charges de l'exercice, donc le bénéfice ou la perte ;\n- l'**annexe** : informations complémentaires (les plus petites sociétés peuvent en être dispensées ou présenter des documents simplifiés)." },
+        { "type": "texte", "md": "Dans le **plan comptable général (PCG)**, les comptes de la **classe 6** enregistrent les **charges** et ceux de la **classe 7** les **produits** : ils alimentent le compte de résultat. Le compte de résultat présente les charges et produits **par nature** (achats, salaires, impôts…), et non par service." },
+        { "type": "tableau", "titre": "Le compte de résultat du PCG (modèle en vigueur pour les exercices ouverts depuis le 1er janvier 2025)", "entetes": ["Niveau", "Contenu principal"], "lignes": [
+          ["Produits d'exploitation − charges d'exploitation = **résultat d'exploitation**", "Chiffre d'affaires, subventions, produits des cessions d'immobilisations ; achats, variation de stocks, autres achats et charges externes (dont loyers et crédit-bail), impôts et taxes, salaires, cotisations sociales, dotations aux amortissements, valeur comptable des immobilisations cédées"],
+          ["Produits financiers − charges financières = **résultat financier**", "Intérêts reçus ; intérêts des emprunts payés"],
+          ["Résultat d'exploitation + résultat financier = **résultat courant avant impôts**", "(plus, le cas échéant, la quote-part des opérations faites en commun)"],
+          ["Produits exceptionnels − charges exceptionnelles = **résultat exceptionnel**", "Uniquement les effets d'un événement **majeur et inhabituel** (et quelques écritures d'origine fiscale)"],
+          ["− Participation des salariés − impôt sur les bénéfices = **bénéfice ou perte**", ""]
+        ] },
+        { "type": "attention", "md": "**Réforme du plan comptable (règlement ANC 2022-06, applicable aux exercices ouverts à compter du 1er janvier 2025)** : le résultat exceptionnel est devenu très rare. Les **cessions d'immobilisations** (vente d'un ancien four, d'un véhicule) et la plupart des pénalités sont désormais en **résultat d'exploitation**. Un manuel édité avant 2024 peut encore présenter l'ancien modèle : en cas de doute, suivez le sujet d'examen." },
+        { "type": "exemple", "titre": "Exemple : compte de résultat simplifié de l'Hôtel des Voyageurs (exercice 2025)", "md": "Produits d'exploitation 920 000 € ; charges d'exploitation 846 000 € ; produits financiers 1 200 € ; charges financières 14 200 € ; pas d'élément exceptionnel ni de participation ; impôt sur les bénéfices 15 000 €.", "variables": { "PE": 920000, "CE": 846000, "PF": 1200, "CF": 14200, "IS": 15000 }, "etapes": [
+          { "texte": "Résultat d'exploitation = 920 000 − 846 000", "expr": "PE - CE", "nom": "RE", "unite": "€" },
+          { "texte": "Résultat financier = 1 200 − 14 200 (négatif : l'hôtel est endetté)", "expr": "PF - CF", "nom": "RF", "unite": "€" },
+          { "texte": "Résultat courant avant impôts = 74 000 + (−13 000)", "expr": "RE + RF", "nom": "RCAI", "unite": "€" },
+          { "texte": "Résultat net (bénéfice) = 61 000 − 15 000", "expr": "RCAI - IS", "unite": "€" }
+        ] }
+      ]
+    },
+    {
+      "id": "c6",
+      "titre": "6. Compte de résultat comptable et compte de résultat de gestion",
+      "blocs": [
+        { "type": "tableau", "titre": "Deux présentations, deux usages", "entetes": ["", "Compte de résultat comptable (PCG)", "Compte de résultat de gestion (tableau de gestion)"], "lignes": [
+          ["Pourquoi ?", "**Obligation légale** ; informer les associés, l'administration fiscale, les banques", "**Piloter** : aider le directeur et les chefs de service à décider"],
+          ["Présentation", "Charges **par nature**, modèle imposé", "**Grandes masses** propres au métier (matières, personnel, frais généraux, coûts d'occupation) ; parfois par service"],
+          ["Fréquence", "Annuelle (clôture de l'exercice)", "Mensuelle, voire hebdomadaire"],
+          ["Soldes clés", "Résultat d'exploitation, résultat courant avant impôts, résultat net", "Marge brute, marge sur coût principal, RBE, résultat courant (chapitre 12)"]
+        ] },
+        { "type": "texte", "md": "Pour construire le tableau de gestion à partir de la comptabilité, on **reclasse** les comptes :\n- **matières consommées** = achats de matières + variation des stocks ;\n- **charges de personnel** = salaires + cotisations sociales ;\n- **frais généraux** = autres achats et charges externes **hors loyers et crédit-bail** + impôts et taxes + autres charges ;\n- **coûts d'occupation** = loyers + redevances de crédit-bail + dotations aux amortissements + intérêts des emprunts." },
+        { "type": "exemple", "titre": "Exemple : reclassement des comptes du restaurant « Le Petit Zinc »", "md": "Comptabilité de l'exercice : CA 540 000 € ; achats de matières 166 000 € ; variation des stocks de matières 2 000 € (stock initial supérieur au stock final) ; autres achats et charges externes 118 000 € dont loyer 42 000 € et redevances de crédit-bail 6 000 € ; impôts et taxes 9 000 € ; salaires 140 000 € ; cotisations sociales 52 000 € ; dotations aux amortissements 21 000 € ; intérêts d'emprunt 4 000 €.", "variables": { "CA": 540000, "ACH": 166000, "VS": 2000, "ACE": 118000, "LOY": 42000, "CB": 6000, "IT": 9000, "SAL": 140000, "COT": 52000, "DOT": 21000, "INT": 4000 }, "etapes": [
+          { "texte": "Matières consommées = 166 000 + 2 000", "expr": "ACH + VS", "nom": "MAT", "unite": "€" },
+          { "texte": "Charges de personnel = 140 000 + 52 000", "expr": "SAL + COT", "nom": "PERS", "unite": "€" },
+          { "texte": "Frais généraux = (118 000 − 42 000 − 6 000) + 9 000", "expr": "ACE - LOY - CB + IT", "nom": "FG", "unite": "€" },
+          { "texte": "Coûts d'occupation = 42 000 + 6 000 + 21 000 + 4 000", "expr": "LOY + CB + DOT + INT", "nom": "OCC", "unite": "€" },
+          { "texte": "RBE = 540 000 − 168 000 − 192 000 − 79 000", "expr": "CA - MAT - PERS - FG", "nom": "RBE", "unite": "€" },
+          { "texte": "Résultat courant (gestion) = 101 000 − 73 000", "expr": "RBE - OCC", "nom": "RCG", "unite": "€" },
+          { "texte": "Contrôle avec la comptabilité : résultat d'exploitation = 540 000 − (166 000 + 2 000 + 118 000 + 9 000 + 140 000 + 52 000 + 21 000)", "expr": "CA - (ACH + VS + ACE + IT + SAL + COT + DOT)", "nom": "RE", "unite": "€" },
+          { "texte": "Résultat courant avant impôts = 32 000 − 4 000 : identique au résultat courant du tableau de gestion", "expr": "RE - INT", "unite": "€" }
+        ] },
+        { "type": "averifier", "md": "Le reclassement présenté (frais généraux sans loyers ni crédit-bail ; coûts d'occupation = loyers + crédit-bail + amortissements + intérêts) suit la présentation de L'Hôtellerie-Restauration utilisée au chapitre 12. Certains manuels rangent aussi les assurances ou la taxe foncière dans les coûts d'occupation : suivez la consigne du sujet." },
+        { "type": "question", "question": "Le comptable de l'hôtel vous remet le compte de résultat annuel en mars. Pourquoi le directeur ne peut-il pas piloter avec ce seul document ?", "reponse": "Il arrive **trop tard** (une fois par an, plusieurs mois après), il est présenté **par nature** et non par grande masse ou par service, et il ne compare pas aux **objectifs**. Le directeur a besoin d'un **tableau de gestion mensuel**, comparé au budget (chapitre 7)." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Un **système d'information** collecte, mémorise, traite et diffuse l'information ; on saisit une seule fois, au plus près du terrain.",
+    "**PMS** : réservations, arrivées, départs, attribution et tarification des chambres, facturation. **Logiciel de caisse** : ventes de restauration et de bar. **PGI** : modules reliés à une **base de données unique**.",
+    "**Contrôle interne** (AMF) : conformité aux lois, application des instructions, bon fonctionnement des processus et **sauvegarde des actifs**, **fiabilité de l'information financière** ; pas de garantie absolue.",
+    "Principes : **séparation des fonctions** (autoriser / détenir / enregistrer), **autorisation**, **traçabilité**, **rapprochements et inventaires**, **procédures écrites**.",
+    "Trois cycles : **exploitation** (courant), **investissement** (biens durables), **financement** (ressources) ; flux réels et flux monétaires décalés.",
+    "**Comptes annuels** = **bilan + compte de résultat + annexe**, un tout indissociable, établis à la clôture au vu des enregistrements et de l'inventaire.",
+    "Compte de résultat PCG : **exploitation**, **financier**, **courant avant impôts**, **exceptionnel** (événement majeur et inhabituel seulement depuis 2025), participation, **impôt** → bénéfice ou perte.",
+    "**Comptable** = obligation légale, par nature, annuel. **Gestion** = pilotage, grandes masses, mensuel. On passe de l'un à l'autre par **reclassement**."
+  ],
+  "pieges": [
+    { "piege": "Confondre PMS et PGI.", "correction": "Le **PMS** est un applicatif **métier** (réception, hébergement) ; le **PGI** est un progiciel **intégré** qui couvre plusieurs fonctions de l'entreprise (comptabilité, achats, paie…) autour d'une base unique." },
+    { "piege": "Dire que le contrôle interne supprime tous les risques.", "correction": "Il ne donne **pas de garantie absolue** ; il réduit et maîtrise les risques." },
+    { "piege": "Ranger l'achat d'un four dans le cycle d'exploitation.", "correction": "Un bien utilisé plusieurs années est un **investissement**." },
+    { "piege": "Ranger le remboursement d'emprunt dans le cycle d'exploitation.", "correction": "Le remboursement du capital relève du **financement** ; seuls les **intérêts** sont une charge (financière)." },
+    { "piege": "Oublier l'annexe dans les comptes annuels.", "correction": "Les comptes annuels comprennent **bilan, compte de résultat et annexe**, qui forment un tout (avec des dispenses pour les plus petites entreprises)." },
+    { "piege": "Classer la vente d'un ancien matériel en résultat exceptionnel (exercice 2025 ou après).", "correction": "Depuis la réforme du PCG, les **cessions d'immobilisations** sont en **résultat d'exploitation** ; l'exceptionnel est réservé aux événements **majeurs et inhabituels**." },
+    { "piege": "Laisser le loyer dans les frais généraux du tableau de gestion.", "correction": "Le loyer et le crédit-bail sont des **coûts d'occupation**, déduits **après** le RBE." },
+    { "piege": "Calculer la variation de stocks à l'envers.", "correction": "Variation des stocks (en charge) = **stock initial − stock final**. Si le stock baisse, on a consommé plus qu'on n'a acheté : la consommation augmente." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Les 4 fonctions d'un système d'information", "verso": "**Collecter, mémoriser, traiter, diffuser** l'information." },
+    { "id": "f2", "recto": "Qu'est-ce qu'un PMS ?", "verso": "**Logiciel de gestion hôtelière** : réservations, arrivées et départs, attribution et tarification des chambres, facturation." },
+    { "id": "f3", "recto": "Caractéristique essentielle d'un PGI", "verso": "Des **modules** reliés à une **base de données unique** : une donnée saisie une fois est disponible partout, en temps réel." },
+    { "id": "f4", "recto": "Les 4 objectifs du contrôle interne (AMF)", "verso": "**Conformité** aux lois ; **application des instructions** de la direction ; **bon fonctionnement des processus** (dont sauvegarde des actifs) ; **fiabilité des informations financières**." },
+    { "id": "f5", "recto": "Séparation des fonctions : quelles fonctions séparer ?", "verso": "**Autoriser**, **détenir** (les biens, l'argent) et **enregistrer** l'opération." },
+    { "id": "f6", "recto": "Cinq principes de contrôle interne", "verso": "**Séparation des fonctions, autorisation, traçabilité, rapprochements et inventaires, procédures écrites.**" },
+    { "id": "f7", "recto": "Les trois cycles de l'entreprise", "verso": "**Exploitation**, **investissement**, **financement**." },
+    { "id": "f8", "recto": "Composition des comptes annuels", "verso": "**Bilan + compte de résultat + annexe**, un tout indissociable." },
+    { "id": "f9", "recto": "Classes de comptes du compte de résultat", "verso": "**Classe 6 : charges** ; **classe 7 : produits**." },
+    { "id": "f10", "recto": "Résultat courant avant impôts (PCG)", "verso": "**Résultat d'exploitation + résultat financier** (+ quote-part des opérations en commun le cas échéant)." },
+    { "id": "f11", "recto": "Résultat exceptionnel depuis le 1er janvier 2025", "verso": "Réservé aux produits et charges liés à un **événement majeur et inhabituel** (et à quelques écritures fiscales)." },
+    { "id": "f12", "recto": "Où vont les cessions d'immobilisations depuis 2025 ?", "verso": "En **résultat d'exploitation**." },
+    { "id": "f13", "recto": "Matières consommées", "verso": "**Achats + variation des stocks (stock initial − stock final)**" },
+    { "id": "f14", "recto": "Coûts d'occupation (reclassement)", "verso": "**Loyers + crédit-bail + dotations aux amortissements + intérêts.**" },
+    { "id": "f15", "recto": "Comptable ou gestion : lequel est obligatoire ?", "verso": "Le compte de résultat **comptable** (obligation légale). Le compte de résultat de **gestion** est un outil interne de pilotage." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Quelle fonction n'est PAS assurée par un PMS ?", "choix": ["Gérer les réservations", "Enregistrer les arrivées et départs", "Établir la paie du personnel", "Facturer le séjour"], "bonne": 2, "explication": "La paie relève du module paie du PGI ou d'un logiciel dédié, pas du PMS." },
+    { "id": "q2", "question": "Ce qui caractérise un PGI :", "choix": ["un logiciel par service, sans lien entre eux", "des modules reliés à une base de données unique", "un tableur partagé", "un logiciel uniquement comptable"], "bonne": 1, "explication": "Intégration : **base de données unique**, données cohérentes et disponibles partout." },
+    { "id": "q3", "question": "Selon l'AMF, le contrôle interne vise notamment :", "choix": ["à garantir l'absence totale de fraude", "la fiabilité des informations financières", "à remplacer le commissaire aux comptes", "à augmenter le chiffre d'affaires"], "bonne": 1, "explication": "La **fiabilité des informations financières** est l'un des quatre objectifs ; aucune garantie absolue n'est possible." },
+    { "id": "q4", "question": "Un offert ne peut être saisi qu'avec le code du maître d'hôtel. C'est un contrôle par :", "choix": ["séparation des fonctions", "autorisation", "inventaire", "rapprochement bancaire"], "bonne": 1, "explication": "Une opération sensible est validée par une personne habilitée : **autorisation**." },
+    { "id": "q5", "question": "Comparer chaque mois le stock de vins compté en cave au stock théorique du logiciel, c'est :", "choix": ["un rapprochement inventaire / stock théorique", "une séparation des fonctions", "une autorisation", "un budget"], "bonne": 0, "explication": "On compare l'enregistré au réel : **rapprochement** par **inventaire**." },
+    { "id": "q6", "question": "L'achat d'une chambre froide neuve relève du cycle :", "choix": ["d'exploitation", "d'investissement", "de financement", "de trésorerie"], "bonne": 1, "explication": "Bien durable : **investissement**." },
+    { "id": "q7", "question": "Un apport en capital des associés relève du cycle :", "choix": ["d'exploitation", "d'investissement", "de financement", "de production"], "bonne": 2, "explication": "Ressource apportée à l'entreprise : **financement**." },
+    { "id": "q8", "question": "Les comptes annuels comprennent :", "choix": ["le bilan et le budget", "le bilan, le compte de résultat et l'annexe", "le compte de résultat et le tableau de bord", "le grand livre et la balance"], "bonne": 1, "explication": "**Bilan, compte de résultat, annexe**, un tout indissociable." },
+    { "id": "q9", "question": "Dans le PCG, les charges sont enregistrées dans les comptes de la classe :", "choix": ["2", "5", "6", "7"], "bonne": 2, "explication": "Classe **6** : charges ; classe 7 : produits." },
+    { "id": "q10", "question": "Résultat d'exploitation 50 000 € ; résultat financier −8 000 €. Résultat courant avant impôts ?", "choix": ["58 000 €", "42 000 €", "50 000 €", "−8 000 €"], "bonne": 1, "explication": "50 000 − 8 000 = **42 000 €**." },
+    { "id": "q11", "question": "En 2025, un restaurant vend son ancien four. Où apparaît le produit de cession ?", "choix": ["En résultat exceptionnel", "En résultat d'exploitation", "En résultat financier", "Il n'apparaît pas"], "bonne": 1, "explication": "Depuis la réforme applicable aux exercices ouverts à compter du 1er janvier 2025 : **résultat d'exploitation**." },
+    { "id": "q12", "question": "Achats de matières 100 000 € ; stock initial 8 000 € ; stock final 5 000 €. Matières consommées ?", "choix": ["97 000 €", "103 000 €", "105 000 €", "100 000 €"], "bonne": 1, "explication": "100 000 + (8 000 − 5 000) = **103 000 €**." },
+    { "id": "q13", "question": "Dans le reclassement vers le tableau de gestion, les dotations aux amortissements vont dans :", "choix": ["les frais généraux", "les charges de personnel", "les coûts d'occupation", "la marge brute"], "bonne": 2, "explication": "**Coûts d'occupation** (avec loyers, crédit-bail et intérêts)." },
+    { "id": "q14", "question": "Le compte de résultat de gestion est :", "choix": ["obligatoire et annuel", "un outil interne de pilotage, souvent mensuel", "déposé au greffe", "établi par l'administration fiscale"], "bonne": 1, "explication": "Il sert à **piloter** ; il n'est pas imposé par la loi." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Lire le compte de résultat de l'Auberge du Moulin",
+      "contexte": "Extrait du compte de résultat de l'Auberge du Moulin pour l'exercice 2025 :\n- total des produits d'exploitation : 735 000 € ;\n- total des charges d'exploitation : 689 500 € ;\n- produits financiers : 500 € ;\n- charges financières : 9 000 € ;\n- résultat exceptionnel : 0 € ;\n- participation des salariés : 0 € ;\n- impôt sur les bénéfices : 6 000 €.",
+      "variables": { "PE": 735000, "CE": 689500, "PF": 500, "CF": 9000, "IS": 6000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le résultat d'exploitation.", "type": "nombre", "unite": "€", "reponse": "PE - CE", "etapes": [ { "texte": "Résultat d'exploitation = 735 000 − 689 500", "expr": "PE - CE", "nom": "RE", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le résultat financier.", "type": "nombre", "unite": "€", "reponse": "PF - CF", "etapes": [ { "texte": "Résultat financier = 500 − 9 000", "expr": "PF - CF", "nom": "RF", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le résultat courant avant impôts.", "type": "nombre", "unite": "€", "reponse": "PE - CE + PF - CF", "etapes": [ { "texte": "RCAI = 45 500 + (−8 500)", "expr": "RE + RF", "nom": "RCAI", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez le résultat net.", "type": "nombre", "unite": "€", "reponse": "PE - CE + PF - CF - IS", "etapes": [ { "texte": "Résultat net = 37 000 − 6 000", "expr": "RCAI - IS", "unite": "€" } ] },
+        { "id": "e", "enonce": "Que signifie un résultat financier négatif pour l'auberge ?", "type": "redaction", "attendus": [ "Les charges financières (surtout des intérêts d'emprunt) dépassent les produits financiers : l'auberge est endettée.", "Ce n'est pas forcément grave si l'emprunt a financé des investissements rentables ; il faut le comparer au résultat d'exploitation." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Du compte de résultat comptable au tableau de gestion",
+      "contexte": "La brasserie « Les Halles Gourmandes » vous transmet les comptes de l'exercice :\n- chiffre d'affaires : 680 000 € ;\n- achats de matières : 206 000 € ; stock initial de matières : 9 000 € ; stock final : 11 000 € ;\n- autres achats et charges externes : 132 000 €, dont loyer 54 000 € et redevance de crédit-bail du matériel 7 200 € ;\n- impôts et taxes : 10 800 € ;\n- salaires : 176 000 € ; cotisations sociales : 66 000 € ;\n- dotations aux amortissements : 18 000 € ;\n- intérêts d'emprunt : 3 000 €.",
+      "variables": { "CA": 680000, "ACH": 206000, "SI": 9000, "SF": 11000, "ACE": 132000, "LOY": 54000, "CB": 7200, "IT": 10800, "SAL": 176000, "COT": 66000, "DOT": 18000, "INT": 3000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le coût des matières consommées.", "type": "nombre", "unite": "€", "reponse": "ACH + SI - SF", "etapes": [ { "texte": "Variation des stocks = stock initial − stock final = 9 000 − 11 000", "expr": "SI - SF", "nom": "VS", "unite": "€" }, { "texte": "Matières consommées = 206 000 + (−2 000) : le stock a augmenté, on a consommé moins qu'acheté", "expr": "ACH + VS", "nom": "MAT", "unite": "€" }, { "texte": "Ratio matières", "expr": "MAT / CA * 100", "unite": "%" } ] },
+        { "id": "b", "enonce": "Calculez les charges de personnel.", "type": "nombre", "unite": "€", "reponse": "SAL + COT", "etapes": [ { "texte": "Charges de personnel = 176 000 + 66 000", "expr": "SAL + COT", "nom": "PERS", "unite": "€" }, { "texte": "Ratio personnel", "expr": "PERS / CA * 100", "unite": "%" } ] },
+        { "id": "c", "enonce": "Calculez les frais généraux.", "type": "nombre", "unite": "€", "reponse": "ACE - LOY - CB + IT", "etapes": [ { "texte": "Frais généraux = (132 000 − 54 000 − 7 200) + 10 800", "expr": "ACE - LOY - CB + IT", "nom": "FG", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez le RBE.", "type": "nombre", "unite": "€", "reponse": "CA - (ACH + SI - SF) - (SAL + COT) - (ACE - LOY - CB + IT)", "etapes": [ { "texte": "Marge brute = 680 000 − 204 000", "expr": "CA - MAT", "nom": "MB", "unite": "€" }, { "texte": "Marge sur coût principal = 476 000 − 242 000", "expr": "MB - PERS", "nom": "MCP", "unite": "€" }, { "texte": "RBE = 234 000 − 81 600", "expr": "MCP - FG", "nom": "RBE", "unite": "€" }, { "texte": "Taux de RBE", "expr": "RBE / CA * 100", "unite": "%" } ] },
+        { "id": "e", "enonce": "Calculez les coûts d'occupation, puis le résultat courant.", "type": "nombre", "unite": "€", "reponse": "CA - (ACH + SI - SF) - (SAL + COT) - (ACE - LOY - CB + IT) - (LOY + CB + DOT + INT)", "etapes": [ { "texte": "Coûts d'occupation = 54 000 + 7 200 + 18 000 + 3 000", "expr": "LOY + CB + DOT + INT", "nom": "OCC", "unite": "€" }, { "texte": "Résultat courant = 152 400 − 82 200", "expr": "RBE - OCC", "nom": "RC", "unite": "€" }, { "texte": "Contrôle : RCAI comptable = CA − toutes les charges d'exploitation − intérêts", "expr": "CA - (ACH + SI - SF + ACE + IT + SAL + COT + DOT) - INT", "unite": "€" } ] },
+        { "id": "f", "enonce": "Expliquez pourquoi le résultat courant du tableau de gestion est égal au résultat courant avant impôts de la comptabilité.", "type": "redaction", "attendus": [ "Ce sont les mêmes charges et les mêmes produits, seulement regroupés autrement (reclassement par grandes masses).", "Le loyer et le crédit-bail sont simplement déplacés des charges externes vers les coûts d'occupation, avec les amortissements et les intérêts." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Contrôle interne au restaurant La Belle Époque",
+      "contexte": "Au restaurant La Belle Époque (12 salariés), le gérant constate que le chiffre d'affaires du bar baisse alors que la fréquentation est stable. Il observe :\n- chaque serveur a le même code d'accès à la caisse et peut annuler une addition ;\n- les offerts sont notés sur un carnet, sans validation ;\n- le barman passe les commandes de boissons, les réceptionne et range la réserve, dont il a la seule clé ;\n- aucun inventaire de la réserve n'est fait depuis six mois.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Identifiez les failles du contrôle interne et les risques associés.", "type": "redaction", "attendus": [ "Codes de caisse partagés et annulations libres : pas de traçabilité, risque de détournement de recettes.", "Offerts sans validation : absence d'autorisation, risque de pertes ou d'abus.", "Le barman commande, réceptionne et garde le stock : absence de séparation des fonctions, risque de vol de boissons.", "Pas d'inventaire : impossible de comparer le stock réel au stock théorique (pas de rapprochement)." ] },
+        { "id": "b", "enonce": "Proposez des procédures de contrôle interne adaptées à une structure de 12 salariés.", "type": "redaction", "attendus": [ "Un code personnel par serveur, annulations et offerts validés par le responsable avec son code ; édition et analyse du rapport des annulations.", "Réception des livraisons par une autre personne que celle qui commande ; double clé ou clé détenue par le responsable.", "Inventaire mensuel de la réserve par le gérant, comparé aux ventes enregistrées (consommation théorique).", "Comptage du fond de caisse à chaque fin de service et rapprochement avec le ticket de clôture.", "Contrôles inopinés du gérant pour compenser la petite taille de l'équipe." ] }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : l'Hôtel du Grand Cerf modernise son système d'information",
+      "contexte": "L'Hôtel du Grand Cerf (3 étoiles, 48 chambres, restaurant de 70 couverts) fonctionne avec un PMS ancien, une caisse non reliée au PMS et une comptabilité tenue par un cabinet qui ressaisit les ventes à partir des rapports papier. Les consommations du restaurant portées sur les chambres sont recopiées à la main par la réception ; le directeur constate des oublis de facturation.\nIl envisage un PMS relié à la caisse et un PGI. Voici l'extrait du compte de résultat de l'exercice 2025 :\n- produits d'exploitation : 1 640 000 €, dont produit de la cession d'un ancien minibus : 9 000 € ;\n- charges d'exploitation : 1 512 000 € ;\n- résultat financier : −21 000 € ;\n- charges exceptionnelles dues à l'inondation de la cave (événement jamais survenu, jugé majeur) : 30 000 € ; aucun produit exceptionnel ;\n- impôt sur les bénéfices : 18 000 €.",
+      "variables": { "PE": 1640000, "CESS": 9000, "CE": 1512000, "RF": -21000, "CEXC": 30000, "IS": 18000 },
+      "questions": [
+        { "id": "a", "enonce": "Identifiez les dysfonctionnements du système d'information actuel et leurs conséquences.", "type": "redaction", "attendus": [ "Caisse non reliée au PMS : recopie manuelle des consommations, oublis de facturation (perte de chiffre d'affaires).", "Ressaisie des ventes par le cabinet comptable : perte de temps, erreurs, informations tardives.", "Pas de base de données unique : informations incohérentes, peu de traçabilité, pilotage difficile." ] },
+        { "id": "b", "enonce": "Montrez ce qu'apporteraient un PMS relié à la caisse et un PGI.", "type": "redaction", "attendus": [ "Interface caisse-PMS : les consommations sont portées automatiquement sur la note de chambre, plus d'oubli.", "Transfert automatique des ventes et encaissements vers la comptabilité du PGI après la clôture journalière : saisie unique, fiabilité, gain de temps.", "Base unique et traçabilité : meilleur contrôle interne et tableaux de bord plus rapides pour le directeur." ] },
+        { "id": "c", "enonce": "Calculez le résultat d'exploitation 2025.", "type": "nombre", "unite": "€", "reponse": "PE - CE", "etapes": [ { "texte": "Résultat d'exploitation = 1 640 000 − 1 512 000 (le produit de cession du minibus est déjà dans les produits d'exploitation, réforme 2025)", "expr": "PE - CE", "nom": "RE", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez le résultat courant avant impôts.", "type": "nombre", "unite": "€", "reponse": "PE - CE + RF", "etapes": [ { "texte": "RCAI = 128 000 + (−21 000)", "expr": "RE + RF", "nom": "RCAI", "unite": "€" } ] },
+        { "id": "e", "enonce": "Calculez le résultat net de l'exercice.", "type": "nombre", "unite": "€", "reponse": "PE - CE + RF - CEXC - IS", "etapes": [ { "texte": "Résultat exceptionnel = 0 − 30 000", "expr": "0 - CEXC", "nom": "REXC", "unite": "€" }, { "texte": "Résultat net = 107 000 + (−30 000) − 18 000", "expr": "RCAI + REXC - IS", "unite": "€" } ] },
+        { "id": "f", "enonce": "Justifiez le classement du produit de cession du minibus et des charges liées à l'inondation.", "type": "redaction", "attendus": [ "Cession du minibus : depuis la réforme du PCG (exercices ouverts à compter du 1er janvier 2025), les cessions d'immobilisations sont en résultat d'exploitation.", "Inondation : événement majeur et inhabituel (jamais survenu, peu probable de se reproduire) : ses charges sont en résultat exceptionnel." ] },
+        { "id": "g", "enonce": "Proposez trois procédures de contrôle interne à prévoir lors du changement de logiciel.", "type": "redaction", "attendus": [ "Codes personnels et droits d'accès selon les fonctions (réception, salle, direction), traçabilité des annulations et remises.", "Rapprochement quotidien des encaissements du PMS et de la caisse avec la banque et les espèces.", "Séparation des fonctions : la personne qui facture n'est pas celle qui valide les remises ni celle qui comptabilise ; contrôle par le directeur des rapports de clôture." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-matieres-consommees",
+      "nom": "Coût des matières consommées",
+      "expression": "Matières consommées = Achats + (Stock initial − Stock final)",
+      "termes": [ { "symbole": "Achats", "sens": "Achats de matières (denrées, boissons) de la période", "unite": "€" }, { "symbole": "Stock initial", "sens": "Valeur du stock au début de la période", "unite": "€" }, { "symbole": "Stock final", "sens": "Valeur du stock à la fin de la période (inventaire)", "unite": "€" } ],
+      "role": "Passer des achats (ce qu'on a payé) à la consommation réelle (ce qu'on a utilisé pour produire les ventes).",
+      "decision": "Calculer un ratio matières juste, contrôler les pertes, décider des actions sur la carte et les achats.",
+      "quand": "À chaque clôture (mois, année), dès qu'il y a un stock de matières : tableau de gestion, ratio matières, contrôle de l'économat.",
+      "interpretation": "Si le stock final est supérieur au stock initial, on a consommé moins qu'acheté (une partie des achats est stockée). Si le stock baisse, la consommation dépasse les achats.",
+      "exemple": { "contexte": "Achats de matières 166 000 € ; stock initial 13 000 € ; stock final 11 000 €.", "variables": { "ACH": 166000, "SI": 13000, "SF": 11000 }, "etapes": [ { "texte": "Variation des stocks = 13 000 − 11 000", "expr": "SI - SF", "nom": "VS", "unite": "€" }, { "texte": "Matières consommées = 166 000 + 2 000", "expr": "ACH + VS", "unite": "€" } ] },
+      "pieges": [ "Calculer stock final − stock initial (signe inversé).", "Utiliser les achats sans tenir compte du stock.", "Oublier de retirer les repas du personnel et les offerts quand le sujet le demande." ],
+      "entrainement": { "variables": { "ACH": { "min": 80000, "max": 400000, "pas": 1000, "unite": "€", "libelle": "Achats de matières" }, "SI": { "min": 4000, "max": 20000, "pas": 500, "unite": "€", "libelle": "Stock initial" }, "SF": { "min": 4000, "max": 20000, "pas": 500, "unite": "€", "libelle": "Stock final" } }, "contraintes": [ "SI != SF" ], "enonce": "Un restaurant a acheté {ACH} de matières. Son stock initial était de {SI} et son stock final de {SF}. Calculez le coût des matières consommées.", "etapes": [ { "texte": "Variation des stocks = stock initial − stock final", "expr": "SI - SF", "nom": "VS", "unite": "€" }, { "texte": "Matières consommées = achats + variation des stocks", "expr": "ACH + VS", "unite": "€" } ], "reponse": "ACH + SI - SF", "unite": "€", "conclusions": [ { "si": "SF > SI", "texte": "Le stock a augmenté : une partie des achats n'a pas été consommée, la consommation est inférieure aux achats." }, { "si": "SF < SI", "texte": "Le stock a baissé : on a puisé dans les réserves, la consommation dépasse les achats." } ] },
+      "sources": ["Plan comptable général (ANC), version 1er janvier 2026, compte 603 « Variation des stocks »", "L'Hôtellerie-Restauration, tableau de gestion restaurant (matières = achats + variation de stocks)"]
+    },
+    {
+      "id": "f-resultat-net",
+      "nom": "Du résultat d'exploitation au résultat net (PCG)",
+      "expression": "Résultat net = Résultat d'exploitation + Résultat financier + Résultat exceptionnel − Participation − Impôt sur les bénéfices",
+      "termes": [ { "symbole": "Résultat d'exploitation", "sens": "Produits d'exploitation − charges d'exploitation", "unite": "€" }, { "symbole": "Résultat financier", "sens": "Produits financiers − charges financières", "unite": "€" }, { "symbole": "Résultat exceptionnel", "sens": "Produits − charges liés à un événement majeur et inhabituel (depuis 2025)", "unite": "€" }, { "symbole": "Participation", "sens": "Participation des salariés aux résultats", "unite": "€" }, { "symbole": "Impôt sur les bénéfices", "sens": "Impôt sur les sociétés de l'exercice", "unite": "€" } ],
+      "role": "Lire le compte de résultat officiel et comprendre d'où vient le bénéfice ou la perte.",
+      "decision": "Repérer si le résultat vient de l'activité (exploitation), de l'endettement (financier) ou d'un événement rare (exceptionnel).",
+      "quand": "Analyse des comptes annuels, études de cas avec un compte de résultat comptable.",
+      "interpretation": "Un bon résultat d'exploitation est le signe d'une activité saine. Un résultat financier très négatif signale un endettement lourd. Un résultat exceptionnel ne doit pas masquer la tendance de l'exploitation.",
+      "exemple": { "contexte": "Résultat d'exploitation 74 000 € ; résultat financier −13 000 € ; résultat exceptionnel 0 € ; participation 0 € ; impôt 15 000 €.", "variables": { "RE": 74000, "RF": -13000, "REXC": 0, "PART": 0, "IS": 15000 }, "etapes": [ { "texte": "Résultat courant avant impôts = 74 000 + (−13 000)", "expr": "RE + RF", "nom": "RCAI", "unite": "€" }, { "texte": "Résultat net = 61 000 + 0 − 0 − 15 000", "expr": "RCAI + REXC - PART - IS", "unite": "€" } ] },
+      "pieges": [ "Additionner le résultat financier alors qu'il est négatif (oublier le signe).", "Classer une cession d'immobilisation en exceptionnel depuis 2025.", "Oublier l'impôt sur les bénéfices." ],
+      "entrainement": { "variables": { "RE": { "min": 20000, "max": 200000, "pas": 1000, "unite": "€", "libelle": "Résultat d'exploitation" }, "RF": { "min": -30000, "max": 2000, "pas": 500, "unite": "€", "libelle": "Résultat financier" }, "REXC": { "min": -20000, "max": 0, "pas": 1000, "unite": "€", "libelle": "Résultat exceptionnel" }, "IS": { "min": 0, "max": 30000, "pas": 500, "unite": "€", "libelle": "Impôt sur les bénéfices" } }, "contraintes": [ "RE + RF + REXC - IS > 0" ], "enonce": "Résultat d'exploitation : {RE} ; résultat financier : {RF} ; résultat exceptionnel : {REXC} ; pas de participation ; impôt sur les bénéfices : {IS}. Calculez le résultat courant avant impôts puis le résultat net.", "etapes": [ { "texte": "Résultat courant avant impôts = résultat d'exploitation + résultat financier", "expr": "RE + RF", "nom": "RCAI", "unite": "€" }, { "texte": "Résultat net = RCAI + résultat exceptionnel − impôt", "expr": "RCAI + REXC - IS", "unite": "€" } ], "reponse": "RE + RF + REXC - IS", "unite": "€" },
+      "sources": ["Plan comptable général (ANC), version 1er janvier 2026, art. 513-5 et modèle de compte de résultat art. 821-2", "Associathèque, « 2025 – Première mise en application du règlement comptable ANC 2022-06 » (décembre 2024)"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Système d'information", "definition": "Ensemble organisé de ressources qui collecte, mémorise, traite et diffuse l'information." },
+    { "terme": "Applicatif métier", "definition": "Logiciel propre à une activité, comme le PMS pour l'hébergement ou la caisse pour la restauration." },
+    { "terme": "PMS", "definition": "Property Management System : logiciel de gestion hôtelière (réservations, arrivées, départs, chambres, facturation)." },
+    { "terme": "PGI", "definition": "Progiciel de gestion intégré (ERP) : modules reliés à une base de données unique." },
+    { "terme": "Contrôle interne", "definition": "Dispositif qui vise la conformité aux lois, l'application des instructions, le bon fonctionnement des processus et la fiabilité de l'information financière (AMF)." },
+    { "terme": "Séparation des fonctions", "definition": "Principe qui confie à des personnes différentes l'autorisation, la détention des biens et l'enregistrement d'une opération." },
+    { "terme": "Traçabilité", "definition": "Possibilité de savoir qui a fait quelle opération, et quand." },
+    { "terme": "Inventaire", "definition": "Comptage physique des biens (stocks…) pour vérifier leur existence et leur valeur." },
+    { "terme": "Cycle d'exploitation", "definition": "Opérations courantes : achats, production, ventes, charges de personnel." },
+    { "terme": "Cycle d'investissement", "definition": "Acquisition de biens durables utilisés sur plusieurs exercices." },
+    { "terme": "Cycle de financement", "definition": "Obtention et remboursement des ressources (apports, emprunts)." },
+    { "terme": "Comptes annuels", "definition": "Bilan, compte de résultat et annexe, établis à la clôture de l'exercice." },
+    { "terme": "Bilan", "definition": "Document qui présente ce que l'entreprise possède (actif) et l'origine de ses ressources (passif) à une date donnée." },
+    { "terme": "Compte de résultat", "definition": "Document qui récapitule les produits et les charges de l'exercice et en déduit le bénéfice ou la perte." },
+    { "terme": "Plan comptable général (PCG)", "definition": "Ensemble des règles et de la liste des comptes de la comptabilité française, fixé par l'Autorité des normes comptables." },
+    { "terme": "Résultat exceptionnel", "definition": "Depuis 2025 : produits et charges directement liés à un événement majeur et inhabituel." },
+    { "terme": "Variation des stocks", "definition": "Différence entre stock initial et stock final, ajoutée aux achats pour obtenir la consommation." },
+    { "terme": "Reclassement", "definition": "Regroupement des comptes de la comptabilité dans les grandes masses du tableau de gestion." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.1.1.2", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "AMF, Cadre de référence des dispositifs de gestion des risques et de contrôle interne – guide valeurs moyennes et petites (2010)", "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/rapports_groupes_travail/Les%20dispositifs%20de%20gestion%20des%20risques%20et%20de%20controle%20interne%20-%20Cadre%20de%20reference%20%20Guide%20de%20mise%20en%20oeuvre%20pour%20les%20valeurs%20moyennes%20et%20petites.pdf" },
+    { "titre": "Wikipédia, « Contrôle interne »", "url": "https://fr.wikipedia.org/wiki/Contr%C3%B4le_interne" },
+    { "titre": "OQLF, fiche « séparation des fonctions »", "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/504988/separation-des-fonctions" },
+    { "titre": "Wikipédia, « Système d'information »", "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information" },
+    { "titre": "Oracle Hospitality, « Qu'est-ce qu'un système de gestion des hôtels (PMS) ? »", "url": "https://www.oracle.com/africa-fr/hospitality/what-is-hotel-pms/" },
+    { "titre": "Lightspeed, « PMS hôtelier et logiciel de caisse : quelle différence ? » (2024)", "url": "https://www.lightspeedhq.com/fr/blog/systeme-de-gestion-hoteliere-et-logiciel-de-caisse-hotelier-quelle-difference/" },
+    { "titre": "Wikipédia, « Progiciel de gestion intégré »", "url": "https://fr.wikipedia.org/wiki/Progiciel_de_gestion_int%C3%A9gr%C3%A9" },
+    { "titre": "Journal du Net, « ERP ou PGI : définition, rôle et caractéristiques »", "url": "https://www.journaldunet.com/web-tech/dictionnaire-du-webmastering/1445212-erp-ou-pgi-definition-role-et-caracteristiques/" },
+    { "titre": "AUNEGe (C. Averseng), Comptabilité générale, partie 1 chapitre 1 : les cycles", "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/63609/mod_folder/content/0/ComptabiliteGeneralePartie1Ch1__V1.pdf" },
+    { "titre": "Académie de Guyane, cours « Cycle d'exploitation et trésorerie »", "url": "https://eco-gestion-hotellerie-lgt.dis.ac-guyane.fr/IMG/pdf/partie_2_cycle_exploitation_et_tresorerie.pdf" },
+    { "titre": "ANC, Plan comptable général, version au 1er janvier 2026", "url": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/2026/PCG--1er-janvier-2026.pdf" },
+    { "titre": "Service-public.fr, « Obligations comptables d'une société commerciale »", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37169" },
+    { "titre": "Associathèque, première application du règlement ANC 2022-06 (décembre 2024)", "url": "https://www.associatheque.fr/fr/fichiers/focus/focus-2025-premiere-mise-application-reglement-comptable-anc-2022-06.pdf" },
+    { "titre": "L'Hôtellerie-Restauration, tableau de gestion restaurant", "url": "https://m.lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/3-2-tableau-restaurant.pdf" }
+  ]
+}

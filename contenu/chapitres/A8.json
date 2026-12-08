@@ -1,0 +1,1874 @@
+{
+  "id": "A8",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 8,
+  "titre": "Le cycle des ventes",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    {
+      "code": "S4.2.1.1",
+      "libelle": "Analyse du cycle ventes",
+      "notions": "Processus et procédure de ventes ; contrôle des ventes, TVA, contrôle des offerts ; gestion des débiteurs ; conditions générales de ventes ; conditions tarifaires ; indicateurs de vente et de fréquentation"
+    }
+  ],
+  "dureeEstimee": "4 h de travail",
+  "objectifs": [
+    "Distinguer le **processus** de vente et les **procédures**, et repérer les **points de vente** et de **facturation** d'un établissement.",
+    "Connaître les **obligations** de l'hôtelier-restaurateur (affichage des prix, note, conditions générales de vente) et distinguer **arrhes** et **acompte**.",
+    "Appliquer le bon **taux de TVA** (règles en vigueur en décembre 2026) et passer du **TTC** au **HT**.",
+    "**Contrôler les ventes et les encaissements** à partir d'un état récapitulatif : offerts, annulations, ventes en compte, écarts de caisse.",
+    "Calculer et interpréter les **indicateurs** hôteliers (taux d'occupation, prix moyen, RevPAR) et de restauration (ticket moyen, taux de rotation).",
+    "**Analyser le chiffre d'affaires** par segment de clientèle et par canal de distribution."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le processus de vente et ses procédures",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **processus de vente** est l'enchaînement des étapes qui transforme une demande du client en chiffre d'affaires encaissé. Une **procédure** est la **règle écrite** qui dit comment réaliser une étape (qui fait quoi, avec quel document, quel contrôle)."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : le processus de vente à l'hôtel et au restaurant",
+          "niveaux": [
+            {
+              "libelle": "Réservation ou commande",
+              "signe": "1",
+              "explication": "Réservation (téléphone, site, plateforme) ou commande en salle. On fixe le **prix**, les **conditions** (annulation, arrhes ou acompte, garantie par carte) : c'est la formation du **contrat**."
+            },
+            {
+              "libelle": "Réalisation de la prestation",
+              "signe": "2",
+              "explication": "Séjour, repas, consommations au bar, room service, spa. Chaque consommation est **enregistrée** au point de vente (caisse, PMS)."
+            },
+            {
+              "libelle": "Facturation",
+              "signe": "3",
+              "explication": "Établissement de la **note** (obligatoire) avec prix TTC de chaque prestation, ventilation de la TVA. Les consommations des clients logés sont portées sur leur **note de chambre**."
+            },
+            {
+              "libelle": "Encaissement",
+              "signe": "4",
+              "explication": "Espèces, carte, virement, paiement par une agence ou une entreprise (**client en compte** : la créance est encaissée plus tard), déduction des arrhes ou acomptes déjà versés."
+            },
+            {
+              "libelle": "Enregistrement et contrôle",
+              "signe": "5",
+              "explication": "Clôture de caisse, **état récapitulatif des ventes**, rapprochement ventes / encaissements, transfert en comptabilité, suivi des **débiteurs** (relances)."
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Points de vente** : réception, restaurant, bar, room service, séminaires, boutique, spa. **Points de facturation** : là où la note est éditée (réception pour les clients logés, caisse du restaurant pour les clients de passage). Plus il y a de points de vente, plus il faut de procédures pour qu'aucune consommation ne soit oubliée."
+        },
+        {
+          "type": "attention",
+          "md": "**Séparation des tâches** (chapitre 6) : la personne qui **émet les factures** ne devrait pas être celle qui **encaisse** et qui valide les **remises**. Sinon, une facture peut être minorée ou annulée et l'argent détourné sans que cela se voie."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Le contrat de vente et les obligations de l'hôtelier-restaurateur",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le contrat se forme par la **rencontre d'une offre et d'une acceptation** : le client accepte le prix et les conditions annoncées. Les **conditions générales de vente (CGV)** précisent les règles : tarifs, modalités de paiement, d'annulation, de modification, garanties demandées."
+        },
+        {
+          "type": "tableau",
+          "titre": "Affichage des prix et note : principales obligations (vérifiées en décembre 2026)",
+          "entetes": [
+            "Restaurant",
+            "Hôtel"
+          ],
+          "lignes": [
+            [
+              "Prix affichés **à l'extérieur** (menus ou carte du jour, pendant le service et au moins à partir de 11 h 30 et 18 h) et **à l'intérieur** (cartes identiques)",
+              "Prix affichés **au lieu de réception** de la clientèle et **à l'extérieur** (notamment prix de la nuitée en chambre double et prestations incluses, comme le petit-déjeuner)"
+            ],
+            [
+              "Prix de **cinq vins** (ou de cinq boissons courantes si l'établissement ne sert pas de vin) affichés à l'extérieur",
+              "L'affichage du prix au dos de la porte de la chambre n'est **plus obligatoire**"
+            ],
+            [
+              "Prix **taxes et service compris** ; mention « boisson comprise » ou non",
+              "Prix **TTC** ; information sur la **taxe de séjour**"
+            ],
+            [
+              "**Note** obligatoire : date, nom et adresse de l'établissement, prix TTC de chaque prestation",
+              "**Note** obligatoire détaillant les prestations"
+            ]
+          ],
+          "note": "Sources : DGCCRF, fiches « Restaurants » (février 2025) et « Hôtels » (mise à jour 2026) ; CCI Paris Île-de-France. Défaut d'affichage des prix en restauration : amende pouvant aller jusqu'à 1 500 € (7 500 € pour une société)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Arrhes ou acompte ?",
+          "entetes": [
+            "",
+            "Arrhes",
+            "Acompte"
+          ],
+          "lignes": [
+            [
+              "Nature",
+              "Somme versée d'avance qui permet à chacun de **se dédire**",
+              "Premier versement d'un **engagement ferme**"
+            ],
+            [
+              "Si le client annule",
+              "Il **perd** les arrhes",
+              "Il reste redevable du prix (le professionnel peut exiger la totalité)"
+            ],
+            [
+              "Si le professionnel annule",
+              "Il rembourse le **double** des arrhes",
+              "Il peut être condamné à verser des dommages et intérêts"
+            ],
+            [
+              "À défaut de précision",
+              "**Toute somme versée d'avance est présumée être des arrhes**",
+              ""
+            ]
+          ],
+          "note": "Source : Service-public.fr, fiche « Acompte, avance, arrhes et avoir » (vérifiée le 5 août 2025) ; Code de la consommation, article L214-1. Il n'existe pas de montant légal d'arrhes en hôtellerie (usage : quelques nuitées pour les longs séjours, selon la DGCCRF)."
+        },
+        {
+          "type": "definition",
+          "terme": "Vices du consentement (Code civil, article 1130)",
+          "md": "Un contrat n'est valable que si le consentement est **libre et éclairé**. Trois vices peuvent entraîner sa **nullité** (relative) s'ils ont été **déterminants** :\n- l'**erreur** sur les qualités essentielles de la prestation (le client croyait réserver une chambre avec vue mer, ce qui était décisif) ;\n- le **dol** : tromperie volontaire (photos d'une piscine qui n'existe plus) ;\n- la **violence** : pression qui force le consentement.\n➜ Pour éviter ces risques : descriptifs exacts, photos à jour, CGV claires et acceptées."
+        },
+        {
+          "type": "texte",
+          "md": "**No-show** (client qui ne se présente pas) et annulations tardives : il n'existe pas de règle légale unique ; l'hôtel applique ses **CGV** acceptées par le client (par exemple, facturation de la première nuit si la réservation était garantie par carte et non annulée dans le délai)."
+        },
+        {
+          "type": "question",
+          "question": "Un client a versé 150 € « pour réserver » trois nuits, sans autre précision. L'hôtel, complet à cause d'une erreur de planning, annule le séjour. Que doit-il au client ?",
+          "reponse": "Sans précision, la somme est présumée être des **arrhes**. Le professionnel qui n'exécute pas la prestation doit rembourser le **double**, soit **300 €**."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. La TVA dans les ventes",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "La **TVA collectée** sur les ventes n'appartient pas à l'entreprise : elle la reverse à l'État. C'est pourquoi le chiffre d'affaires et tous les ratios de gestion se calculent **hors taxes**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Taux de TVA en France métropolitaine (vérifiés en décembre 2026)",
+          "entetes": [
+            "Opération",
+            "Taux"
+          ],
+          "lignes": [
+            [
+              "Repas et boissons **non alcoolisées** consommés **sur place** (restauration)",
+              "**10 %**"
+            ],
+            [
+              "Ventes **à emporter ou à livrer** de produits préparés pour une **consommation immédiate** (sauf alcool)",
+              "**10 %**"
+            ],
+            [
+              "**Boissons alcooliques**, sur place ou à emporter",
+              "**20 %**"
+            ],
+            [
+              "Produits alimentaires à **consommation différée** (contenant hermétique pouvant être conservé), boissons sans alcool vendues fermées à emporter",
+              "**5,5 %**"
+            ],
+            [
+              "**Hébergement** dans un hôtel de tourisme (y compris le petit-déjeuner compris dans le prix de la chambre)",
+              "**10 %**"
+            ]
+          ],
+          "note": "Sources : BOFiP (BOI-TVA-LIQ-30-10-10, article 279 du CGI) ; Service-public.fr Entreprendre, « Taux de TVA dans le secteur de l'hébergement et de l'hôtellerie ». Les taux peuvent être modifiés par une loi de finances : vérifiez-les à la date de l'examen. La Corse et les départements d'outre-mer ont des taux particuliers."
+        },
+        {
+          "type": "averifier",
+          "md": "Le traitement exact du **petit-déjeuner** inclus dans une formule et des forfaits mêlant plusieurs taux (demi-pension avec vin, par exemple) fait l'objet de règles de ventilation détaillées : en cas de doute, suivez les données du sujet."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : ventiler une note de restaurant",
+          "md": "Note TTC : deux menus à 32 € et deux cafés à 2,80 € (10 %), une bouteille de vin à 38 € (20 %).",
+          "variables": {
+            "MENU": 32,
+            "CAFE": 2.8,
+            "VIN": 38
+          },
+          "etapes": [
+            {
+              "texte": "Montant TTC à 10 % = 2 × 32 + 2 × 2,80",
+              "expr": "2 * MENU + 2 * CAFE",
+              "nom": "T10",
+              "unite": "€"
+            },
+            {
+              "texte": "HT à 10 % = 69,60 ÷ 1,10",
+              "expr": "T10 / 1.1",
+              "nom": "H10",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA à 10 % = 69,60 − 63,27",
+              "expr": "T10 - H10",
+              "unite": "€"
+            },
+            {
+              "texte": "HT à 20 % = 38 ÷ 1,20",
+              "expr": "VIN / 1.2",
+              "nom": "H20",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA à 20 % = 38 − 31,67",
+              "expr": "VIN - H20",
+              "unite": "€"
+            },
+            {
+              "texte": "Chiffre d'affaires HT de la table = 63,27 + 31,67",
+              "expr": "H10 + H20",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "On passe du TTC au HT en **divisant** par (1 + taux) : 110 € TTC à 10 % = 100 € HT. Retirer 10 % de 110 € donnerait 99 € : c'est **faux**."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Contrôler les ventes et les encaissements",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Chaque jour, le responsable rapproche ce qui a été **vendu** de ce qui a été **encaissé**. L'**état récapitulatif des ventes** (rapport de clôture de caisse ou du PMS) donne les ventes par famille, par taux de TVA, par mode de règlement, ainsi que les **offerts**, **annulations** et **avoirs**."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : du chiffre d'affaires du jour aux espèces attendues",
+          "niveaux": [
+            {
+              "libelle": "Ventes TTC du jour (état récapitulatif)",
+              "signe": "",
+              "valeur": 4860,
+              "explication": "Toutes les prestations facturées dans la journée."
+            },
+            {
+              "libelle": "Ventes en compte (non encaissées ce jour)",
+              "signe": "−",
+              "valeur": 450,
+              "explication": "Notes portées en chambre, ou facturées à une entreprise ou une agence : elles deviennent des **créances clients** (débiteurs) à suivre."
+            },
+            {
+              "libelle": "Offerts justifiés",
+              "signe": "−",
+              "valeur": 80,
+              "explication": "Prestations offertes, **autorisées** par une personne habilitée et justifiées (geste commercial, repas du personnel selon la procédure)."
+            },
+            {
+              "libelle": "Encaissements attendus",
+              "signe": "=",
+              "valeur": 4330,
+              "total": true,
+              "explication": "Ce que la caisse devrait contenir, tous modes de règlement confondus."
+            },
+            {
+              "libelle": "Paiements par carte (relevé du terminal)",
+              "signe": "−",
+              "valeur": 3420,
+              "explication": "Montant prouvé par le terminal de paiement, puis par la banque."
+            },
+            {
+              "libelle": "Espèces attendues",
+              "signe": "=",
+              "valeur": 910,
+              "total": true,
+              "explication": "À comparer au **comptage réel** de la caisse (hors fond de caisse). Un écart doit être expliqué et suivi."
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Points de vigilance du contrôle des ventes",
+          "entetes": [
+            "Point",
+            "Risque",
+            "Contrôle"
+          ],
+          "lignes": [
+            [
+              "**Taux de TVA**",
+              "Erreur de taux (alcool à 10 %), redressement fiscal",
+              "Paramétrage de la caisse par famille de produits, contrôle de l'état par taux"
+            ],
+            [
+              "**Offerts et remises**",
+              "Détournement, pertes non suivies",
+              "Autorisation par code personnel, motif obligatoire, état mensuel des offerts"
+            ],
+            [
+              "**Annulations** de tickets",
+              "Encaissement non enregistré",
+              "Annulation validée par un responsable, analyse des annulations par serveur"
+            ],
+            [
+              "**Arrhes, acomptes, avoirs**",
+              "Somme encaissée deux fois ou oubliée",
+              "Suivi nominatif, déduction sur la note finale"
+            ],
+            [
+              "**Ventes en compte** (débiteurs)",
+              "Factures impayées, oubli de relance",
+              "Balance des clients, relances régulières, conditions de crédit négociées"
+            ],
+            [
+              "**No-shows, annulations**",
+              "Perte de chiffre d'affaires",
+              "Politique d'annulation dans les CGV, garantie de réservation, suivi du taux de no-show"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Logiciel de caisse sécurisé (obligation fiscale)",
+          "md": "Un professionnel assujetti à la TVA qui enregistre les paiements de clients particuliers avec un logiciel ou un système de caisse doit utiliser un outil qui garantit l'**inaltérabilité**, la **sécurisation**, la **conservation** et l'**archivage** des données (article 286 du CGI). La conformité se prouve par un **certificat** d'un organisme accrédité **ou par une attestation individuelle de l'éditeur** : la loi de finances pour 2026 a rétabli cette seconde possibilité. Sanction en cas de manquement : **7 500 € par système** non conforme."
+        },
+        {
+          "type": "averifier",
+          "md": "**Main courante** : en hôtellerie, ce terme désigne traditionnellement le registre journalier qui récapitule, chambre par chambre, les prestations facturées et les règlements ; il est aujourd'hui produit par le PMS. Je n'ai pas trouvé de définition officielle : demandez la présentation utilisée en cours."
+        },
+        {
+          "type": "question",
+          "question": "Le comptage de la caisse fait apparaître 885 € d'espèces alors que 910 € étaient attendus. Que faire ?",
+          "reponse": "Constater un **écart de caisse de −25 €**, le consigner, rechercher la cause (erreur de rendu de monnaie, offert non saisi, annulation non justifiée, erreur de saisie du mode de paiement), et suivre ces écarts dans le temps par caissier : un écart isolé et faible n'a pas la même signification que des manques répétés."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Les indicateurs de vente et de fréquentation",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Indicateurs de l'hébergement",
+          "entetes": [
+            "Indicateur",
+            "Formule",
+            "Ce qu'il mesure"
+          ],
+          "lignes": [
+            [
+              "**Taux d'occupation (TO)**",
+              "Chambres occupées ÷ chambres disponibles × 100",
+              "Le **remplissage** de l'hôtel"
+            ],
+            [
+              "**Prix moyen par chambre (PM)**, en anglais ADR",
+              "CA hébergement HT ÷ chambres occupées",
+              "Le **prix** réellement obtenu"
+            ],
+            [
+              "**RevPAR** (revenu par chambre disponible)",
+              "CA hébergement HT ÷ chambres disponibles = TO × PM",
+              "La performance qui **combine** remplissage et prix"
+            ],
+            [
+              "**Indice de fréquentation**",
+              "Nombre de clients ÷ chambres occupées",
+              "Le nombre moyen de personnes par chambre (utile pour le petit-déjeuner, le linge, les produits d'accueil)"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Indicateurs de la restauration",
+          "entetes": [
+            "Indicateur",
+            "Formule",
+            "Ce qu'il mesure"
+          ],
+          "lignes": [
+            [
+              "**Ticket moyen** (addition moyenne)",
+              "CA HT ÷ nombre de couverts",
+              "La dépense moyenne par client"
+            ],
+            [
+              "**Taux de rotation des places**",
+              "Couverts servis ÷ nombre de places (par service)",
+              "Combien de fois une place est occupée pendant un service ; il peut dépasser 1 (ou 100 %)"
+            ],
+            [
+              "**Fréquentation**",
+              "Nombre de couverts par service, par jour, par mois",
+              "Le volume d'activité"
+            ],
+            [
+              "**CA par segment ou par canal**",
+              "CA de chaque segment ÷ CA total × 100",
+              "Le poids des clientèles (affaires, loisirs, groupes) et des intermédiaires"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : Hôtel du Parc, 40 chambres, mois de 30 jours",
+          "md": "912 chambres occupées ; CA hébergement HT 87 552 € ; 1 550 clients hébergés.",
+          "variables": {
+            "CH": 40,
+            "J": 30,
+            "OCC": 912,
+            "CAH": 87552,
+            "CLI": 1550
+          },
+          "etapes": [
+            {
+              "texte": "Chambres disponibles = 40 × 30",
+              "expr": "CH * J",
+              "nom": "DISPO",
+              "unite": ""
+            },
+            {
+              "texte": "TO = 912 ÷ 1 200 × 100",
+              "expr": "OCC / DISPO * 100",
+              "nom": "TO",
+              "unite": "%"
+            },
+            {
+              "texte": "PM = 87 552 ÷ 912",
+              "expr": "CAH / OCC",
+              "nom": "PM",
+              "unite": "€"
+            },
+            {
+              "texte": "RevPAR = 87 552 ÷ 1 200 (contrôle : 76 % × 96 €)",
+              "expr": "CAH / DISPO",
+              "unite": "€"
+            },
+            {
+              "texte": "Indice de fréquentation = 1 550 ÷ 912",
+              "expr": "CLI / OCC",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-revpar",
+          "titre": "Calculateur : RevPAR de l'Hôtel du Parc",
+          "valeurs": {
+            "DISPO": 1200,
+            "OCC": 912,
+            "PM": 96
+          }
+        },
+        {
+          "type": "texte",
+          "md": "**Analyser le chiffre d'affaires** :\n- par **segment** : affaires, loisirs, groupes, séminaires (qui remplit l'hôtel, à quel prix ?) ;\n- par **canal** : vente directe, plateformes de réservation, agences, centrale de la chaîne. Les intermédiaires prélèvent une **commission** : un CA de 100 € réalisé par une plateforme qui prend 17 % ne rapporte que 83 € à l'hôtel ;\n- par **période** : jours de la semaine, saison, événements."
+        },
+        {
+          "type": "averifier",
+          "md": "Les taux de commission des plateformes varient selon les contrats (le chiffre de 17 % utilisé dans les exercices est un exemple). Le terme « indice de fréquentation » n'a pas de définition officielle unique : vérifiez celle de votre cours."
+        },
+        {
+          "type": "attention",
+          "md": "Un TO en hausse n'est pas forcément une bonne nouvelle : si le prix moyen baisse plus vite, le **RevPAR** diminue. Il faut toujours lire TO, PM et RevPAR **ensemble**."
+        },
+        {
+          "type": "question",
+          "question": "Un hôtel passe d'un TO de 70 % à 77 % mais son prix moyen descend de 95 € à 90 €. Son RevPAR progresse-t-il ?",
+          "reponse": "RevPAR avant : 0,70 × 95 = **66,50 €** ; après : 0,77 × 90 = **69,30 €**. Il progresse de 2,80 € (+4,2 %) : le gain de remplissage compense la baisse de prix. Il faut toutefois vérifier le coût des clients supplémentaires (commissions, charges variables)."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Processus de vente** : réservation ou commande → prestation → **facturation** (note obligatoire) → **encaissement** → enregistrement et **contrôle**.",
+    "Séparer **facturation** et **encaissement** ; offerts, remises et annulations **autorisés** et tracés.",
+    "Prix affichés à l'extérieur et à l'intérieur (restaurant), à la réception et à l'extérieur (hôtel) ; prix **TTC, service compris**.",
+    "Sans précision, une somme versée d'avance = **arrhes** : le client qui annule les perd, le professionnel qui annule rend le **double**. L'**acompte** engage fermement.",
+    "Vices du consentement : **erreur, dol, violence** → nullité si déterminants.",
+    "TVA (déc. 2026) : **10 %** restauration sur place et à emporter immédiate, **20 %** alcool, **5,5 %** consommation différée, **10 %** hébergement hôtelier. **HT = TTC ÷ (1 + t)**.",
+    "Contrôle quotidien : ventes − ventes en compte − offerts = **encaissements attendus**, à rapprocher des cartes et des espèces comptées.",
+    "**Logiciel de caisse sécurisé** obligatoire (certificat ou attestation de l'éditeur depuis la LF 2026) ; amende 7 500 € par système.",
+    "**TO** = occupées ÷ disponibles ; **PM** = CA héb. HT ÷ occupées ; **RevPAR** = CA héb. HT ÷ disponibles = TO × PM ; **ticket moyen** = CA HT ÷ couverts ; **rotation** = couverts ÷ places."
+  ],
+  "pieges": [
+    {
+      "piege": "Calculer le HT en retirant 10 % du TTC.",
+      "correction": "**HT = TTC ÷ 1,10** (pour un taux de 10 %)."
+    },
+    {
+      "piege": "Appliquer 10 % sur le vin servi au restaurant.",
+      "correction": "Les **boissons alcooliques** sont toujours à **20 %**."
+    },
+    {
+      "piege": "Calculer le prix moyen en divisant par les chambres disponibles.",
+      "correction": "PM ÷ chambres **occupées** ; c'est le **RevPAR** qui se divise par les chambres **disponibles**."
+    },
+    {
+      "piege": "Juger la performance hôtelière sur le seul taux d'occupation.",
+      "correction": "Lire **TO, PM et RevPAR** ensemble (et le coût des canaux)."
+    },
+    {
+      "piege": "Confondre arrhes et acompte.",
+      "correction": "Arrhes = possibilité de se dédire (perte ou double) ; acompte = engagement ferme. Sans précision : **arrhes**."
+    },
+    {
+      "piege": "Oublier les ventes en compte dans le rapprochement de caisse.",
+      "correction": "Les notes portées en chambre ou facturées à une entreprise ne sont **pas encaissées** ce jour : on les déduit avant de comparer."
+    },
+    {
+      "piege": "Calculer le ticket moyen sur le TTC sans le préciser.",
+      "correction": "En gestion, on travaille en **HT** ; si un sujet donne un ticket TTC, le signaler."
+    },
+    {
+      "piege": "Laisser le même salarié facturer, encaisser et accorder les remises.",
+      "correction": "**Séparation des tâches** et autorisation des remises par un responsable."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Les étapes du processus de vente",
+      "verso": "**Réservation/commande, prestation, facturation, encaissement, enregistrement et contrôle.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Processus ou procédure ?",
+      "verso": "**Processus** : enchaînement des étapes. **Procédure** : règle écrite qui décrit comment réaliser une étape."
+    },
+    {
+      "id": "f3",
+      "recto": "Arrhes : si le client annule ? si le professionnel annule ?",
+      "verso": "Le client **perd** les arrhes ; le professionnel rembourse le **double**."
+    },
+    {
+      "id": "f4",
+      "recto": "Somme versée d'avance sans précision",
+      "verso": "Présumée être des **arrhes** (Code de la consommation, L214-1)."
+    },
+    {
+      "id": "f5",
+      "recto": "Les trois vices du consentement",
+      "verso": "**Erreur, dol, violence** (Code civil, art. 1130)."
+    },
+    {
+      "id": "f6",
+      "recto": "TVA sur un repas consommé sur place",
+      "verso": "**10 %** (hors boissons alcooliques)."
+    },
+    {
+      "id": "f7",
+      "recto": "TVA sur les boissons alcooliques",
+      "verso": "**20 %**, sur place ou à emporter."
+    },
+    {
+      "id": "f8",
+      "recto": "TVA sur une nuitée d'hôtel",
+      "verso": "**10 %** (hébergement hôtelier, France métropolitaine)."
+    },
+    {
+      "id": "f9",
+      "recto": "Passer du TTC au HT",
+      "verso": "**HT = TTC ÷ (1 + taux)**"
+    },
+    {
+      "id": "f10",
+      "recto": "Encaissements attendus",
+      "verso": "**Ventes TTC − ventes en compte − offerts justifiés.**"
+    },
+    {
+      "id": "f11",
+      "recto": "Les 4 conditions du logiciel de caisse sécurisé",
+      "verso": "**Inaltérabilité, sécurisation, conservation, archivage** des données."
+    },
+    {
+      "id": "f12",
+      "recto": "Taux d'occupation",
+      "verso": "**Chambres occupées ÷ chambres disponibles × 100**"
+    },
+    {
+      "id": "f13",
+      "recto": "Prix moyen par chambre",
+      "verso": "**CA hébergement HT ÷ chambres occupées**"
+    },
+    {
+      "id": "f14",
+      "recto": "RevPAR",
+      "verso": "**CA hébergement HT ÷ chambres disponibles = TO × PM**"
+    },
+    {
+      "id": "f15",
+      "recto": "Ticket moyen",
+      "verso": "**CA HT ÷ nombre de couverts**"
+    },
+    {
+      "id": "f16",
+      "recto": "Taux de rotation des places",
+      "verso": "**Couverts servis ÷ nombre de places** (par service)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Note TTC de 132 € pour un repas sans alcool consommé sur place. Montant HT ?",
+      "choix": [
+        "118,80 €",
+        "120 €",
+        "110 €",
+        "125,40 €"
+      ],
+      "bonne": 1,
+      "explication": "132 ÷ 1,10 = **120 € HT**."
+    },
+    {
+      "id": "q2",
+      "question": "Une coupe de champagne servie au bar est soumise à la TVA de :",
+      "choix": [
+        "5,5 %",
+        "10 %",
+        "20 %",
+        "exonérée"
+      ],
+      "bonne": 2,
+      "explication": "Boisson alcoolique : **20 %**."
+    },
+    {
+      "id": "q3",
+      "question": "Un client verse 200 € sans précision puis annule. Que peut garder l'hôtel ?",
+      "choix": [
+        "Rien",
+        "Les 200 €",
+        "400 €",
+        "Le prix total du séjour"
+      ],
+      "bonne": 1,
+      "explication": "Somme présumée **arrhes** : le client qui annule les **perd**."
+    },
+    {
+      "id": "q4",
+      "question": "Le prix d'une chambre est présenté avec une photo de vue mer alors que la chambre donne sur le parking. C'est :",
+      "choix": [
+        "une erreur du client",
+        "un dol",
+        "une violence",
+        "un no-show"
+      ],
+      "bonne": 1,
+      "explication": "Tromperie volontaire de l'hôtelier : **dol**."
+    },
+    {
+      "id": "q5",
+      "question": "Hôtel de 50 chambres, mois de 30 jours, 1 050 chambres occupées. TO ?",
+      "choix": [
+        "50 %",
+        "70 %",
+        "105 %",
+        "35 %"
+      ],
+      "bonne": 1,
+      "explication": "1 050 ÷ (50 × 30) = 1 050 ÷ 1 500 = **70 %**."
+    },
+    {
+      "id": "q6",
+      "question": "CA hébergement HT 94 500 € pour 1 050 chambres occupées. Prix moyen ?",
+      "choix": [
+        "63 €",
+        "90 €",
+        "105 €",
+        "94,50 €"
+      ],
+      "bonne": 1,
+      "explication": "94 500 ÷ 1 050 = **90 €**."
+    },
+    {
+      "id": "q7",
+      "question": "TO 70 % et PM 90 €. RevPAR ?",
+      "choix": [
+        "63 €",
+        "128,57 €",
+        "90 €",
+        "160 €"
+      ],
+      "bonne": 0,
+      "explication": "0,70 × 90 = **63 €** (= 94 500 ÷ 1 500)."
+    },
+    {
+      "id": "q8",
+      "question": "Restaurant de 60 places, 102 couverts au déjeuner. Taux de rotation ?",
+      "choix": [
+        "0,59",
+        "1,7",
+        "42",
+        "60 %"
+      ],
+      "bonne": 1,
+      "explication": "102 ÷ 60 = **1,7** : chaque place a été occupée 1,7 fois en moyenne."
+    },
+    {
+      "id": "q9",
+      "question": "CA HT 3 060 € pour 102 couverts. Ticket moyen HT ?",
+      "choix": [
+        "30 €",
+        "33 €",
+        "51 €",
+        "27 €"
+      ],
+      "bonne": 0,
+      "explication": "3 060 ÷ 102 = **30 €**."
+    },
+    {
+      "id": "q10",
+      "question": "Ventes TTC 3 200 € ; notes portées en chambre 300 € ; offerts 50 €. Encaissements attendus ?",
+      "choix": [
+        "3 200 €",
+        "2 850 €",
+        "2 900 €",
+        "3 550 €"
+      ],
+      "bonne": 1,
+      "explication": "3 200 − 300 − 50 = **2 850 €**."
+    },
+    {
+      "id": "q11",
+      "question": "La loi de finances pour 2026 permet de prouver la conformité d'un logiciel de caisse par :",
+      "choix": [
+        "une simple déclaration du commerçant",
+        "un certificat d'organisme accrédité ou une attestation individuelle de l'éditeur",
+        "uniquement un certificat d'organisme accrédité",
+        "aucune preuve n'est exigée"
+      ],
+      "bonne": 1,
+      "explication": "Certificat **ou** attestation de l'éditeur (rétablie par la LF 2026)."
+    },
+    {
+      "id": "q12",
+      "question": "Pourquoi séparer l'émission des factures et l'encaissement ?",
+      "choix": [
+        "Pour aller plus vite",
+        "Pour éviter qu'une même personne puisse minorer une facture et garder l'argent",
+        "Parce que la loi l'impose à tous les restaurants",
+        "Pour payer moins de TVA"
+      ],
+      "bonne": 1,
+      "explication": "Principe de **séparation des tâches** du contrôle interne."
+    },
+    {
+      "id": "q13",
+      "question": "Une réservation via une plateforme à 100 € avec 17 % de commission rapporte à l'hôtel :",
+      "choix": [
+        "117 €",
+        "100 €",
+        "83 €",
+        "17 €"
+      ],
+      "bonne": 2,
+      "explication": "100 × (1 − 0,17) = **83 €** (taux de commission donné à titre d'exemple)."
+    },
+    {
+      "id": "q14",
+      "question": "Un hôtel voit son TO augmenter mais son RevPAR baisser. Cela signifie que :",
+      "choix": [
+        "le prix moyen a baissé plus fortement",
+        "le CA hébergement a augmenté",
+        "le nombre de chambres a augmenté",
+        "c'est impossible"
+      ],
+      "bonne": 0,
+      "explication": "RevPAR = TO × PM : si le RevPAR baisse malgré un TO en hausse, le **prix moyen** a baissé plus que proportionnellement."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Les indicateurs de l'Hôtel des Cèdres",
+      "contexte": "L'Hôtel des Cèdres compte 45 chambres. En avril (30 jours), il a vendu 1 053 chambres pour un CA hébergement HT de 92 664 € et accueilli 1 790 clients.",
+      "variables": {
+        "CH": 45,
+        "J": 30,
+        "OCC": 1053,
+        "CAH": 92664,
+        "CLI": 1790,
+        "DISPO": 1350
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le nombre de chambres disponibles.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "CH * J",
+          "etapes": [
+            {
+              "texte": "Chambres disponibles = 45 × 30",
+              "expr": "CH * J",
+              "nom": "D",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le taux d'occupation.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "OCC / (CH * J) * 100",
+          "etapes": [
+            {
+              "texte": "TO = 1 053 ÷ 1 350 × 100",
+              "expr": "OCC / D * 100",
+              "nom": "TO",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le prix moyen par chambre.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CAH / OCC",
+          "etapes": [
+            {
+              "texte": "PM = 92 664 ÷ 1 053",
+              "expr": "CAH / OCC",
+              "nom": "PM",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le RevPAR.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CAH / (CH * J)",
+          "etapes": [
+            {
+              "texte": "RevPAR = 92 664 ÷ 1 350",
+              "expr": "CAH / D",
+              "unite": "€"
+            },
+            {
+              "texte": "Contrôle : TO × PM",
+              "expr": "TO / 100 * PM",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Calculez l'indice de fréquentation (arrondi à 0,01).",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "CLI / OCC",
+          "etapes": [
+            {
+              "texte": "Indice = 1 790 ÷ 1 053",
+              "expr": "CLI / OCC",
+              "unite": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Ventiler la TVA d'une note de brasserie",
+      "contexte": "Une table de quatre personnes règle une note TTC comprenant :\n- 4 plats du jour à 18,50 € ;\n- 2 bouteilles d'eau minérale servies à table à 5 € ;\n- 1 bouteille de vin à 34 € ;\n- 4 cafés à 2,50 €.\nLes repas, l'eau et les cafés sont soumis à 10 %, le vin à 20 %.",
+      "variables": {
+        "PLAT": 18.5,
+        "EAU": 5,
+        "VIN": 34,
+        "CAFE": 2.5
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le montant TTC soumis au taux de 10 %.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "4 * PLAT + 2 * EAU + 4 * CAFE",
+          "etapes": [
+            {
+              "texte": "TTC à 10 % = 4 × 18,50 + 2 × 5 + 4 × 2,50",
+              "expr": "4 * PLAT + 2 * EAU + 4 * CAFE",
+              "nom": "T10",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le montant HT soumis à 10 %.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(4 * PLAT + 2 * EAU + 4 * CAFE) / 1.1",
+          "etapes": [
+            {
+              "texte": "HT = 94 ÷ 1,10",
+              "expr": "T10 / 1.1",
+              "nom": "H10",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA à 10 %",
+              "expr": "T10 - H10",
+              "nom": "V10",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la TVA sur le vin.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "VIN - VIN / 1.2",
+          "etapes": [
+            {
+              "texte": "HT du vin = 34 ÷ 1,20",
+              "expr": "VIN / 1.2",
+              "nom": "H20",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA à 20 % = 34 − 28,33",
+              "expr": "VIN - H20",
+              "nom": "V20",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le chiffre d'affaires HT de la table.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(4 * PLAT + 2 * EAU + 4 * CAFE) / 1.1 + VIN / 1.2",
+          "etapes": [
+            {
+              "texte": "CA HT = 85,45 + 28,33",
+              "expr": "H10 + H20",
+              "nom": "HT",
+              "unite": "€"
+            },
+            {
+              "texte": "Total TTC de la note (contrôle)",
+              "expr": "T10 + VIN",
+              "unite": "€"
+            },
+            {
+              "texte": "TVA totale collectée",
+              "expr": "V10 + V20",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Rapprochement de caisse au restaurant Le Saint-Clair",
+      "contexte": "État récapitulatif des ventes du jeudi :\n- ventes TTC : 4 860 € ;\n- consommations de clients de l'hôtel portées sur leur note de chambre : 450 € ;\n- offerts autorisés par le maître d'hôtel : 80 € ;\n- paiements par carte (relevé du terminal) : 3 420 €.\nLe comptage de la caisse donne 885 € d'espèces (fond de caisse déjà retiré).",
+      "variables": {
+        "V": 4860,
+        "CPT": 450,
+        "OFF": 80,
+        "CB": 3420,
+        "ESP": 885
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez les encaissements attendus.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "V - CPT - OFF",
+          "etapes": [
+            {
+              "texte": "Encaissements attendus = 4 860 − 450 − 80",
+              "expr": "V - CPT - OFF",
+              "nom": "ATT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez les espèces attendues.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "V - CPT - OFF - CB",
+          "etapes": [
+            {
+              "texte": "Espèces attendues = 4 330 − 3 420",
+              "expr": "ATT - CB",
+              "nom": "EA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'écart de caisse (réel − attendu).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "ESP - (V - CPT - OFF - CB)",
+          "etapes": [
+            {
+              "texte": "Écart = 885 − 910",
+              "expr": "ESP - EA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Proposez une démarche de contrôle et des mesures de prévention.",
+          "type": "redaction",
+          "attendus": [
+            "Recompter, vérifier les tickets et les modes de paiement saisis (carte saisie comme espèces, erreur de rendu de monnaie).",
+            "Vérifier les annulations et les offerts du jour et leurs autorisations.",
+            "Consigner l'écart, le suivre par caissier dans le temps ; alerter si les écarts se répètent.",
+            "Prévention : code personnel par caissier, annulations validées par un responsable, comptages inopinés, séparation entre la personne qui encaisse et celle qui contrôle."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : l'Hôtel Le Belvédère analyse ses ventes",
+      "contexte": "L'Hôtel Le Belvédère (60 chambres) compare le mois de mai N au mois de mai N-1 (31 jours) :\n- N-1 : 1 302 chambres occupées, CA hébergement HT 123 690 € ;\n- N : 1 432 chambres occupées, CA hébergement HT 128 880 €.\nEn N, 572 chambres ont été vendues en direct au prix moyen de 98 € HT ; le reste a été vendu par une plateforme de réservation qui prélève une commission de 17 % du CA HT (taux de son contrat).\nLa directrice se réjouit : « Nous avons gagné 10 points de taux d'occupation. »",
+      "variables": {
+        "CH": 60,
+        "J": 31,
+        "OCC1": 1302,
+        "CA1": 123690,
+        "OCC": 1432,
+        "CA": 128880,
+        "DIR": 572,
+        "PMDIR": 98,
+        "COM": 17
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le taux d'occupation de N-1 et de N.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "OCC / (CH * J) * 100",
+          "etapes": [
+            {
+              "texte": "Chambres disponibles = 60 × 31",
+              "expr": "CH * J",
+              "nom": "D",
+              "unite": ""
+            },
+            {
+              "texte": "TO N-1 = 1 302 ÷ 1 860 × 100",
+              "expr": "OCC1 / D * 100",
+              "nom": "TO1",
+              "unite": "%"
+            },
+            {
+              "texte": "TO N = 1 432 ÷ 1 860 × 100",
+              "expr": "OCC / D * 100",
+              "nom": "TO",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le prix moyen de N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA / OCC",
+          "etapes": [
+            {
+              "texte": "PM N-1 = 123 690 ÷ 1 302",
+              "expr": "CA1 / OCC1",
+              "nom": "PM1",
+              "unite": "€"
+            },
+            {
+              "texte": "PM N = 128 880 ÷ 1 432",
+              "expr": "CA / OCC",
+              "nom": "PM",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la variation du RevPAR entre N-1 et N (en %).",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(CA / (CH * J) - CA1 / (CH * J)) / (CA1 / (CH * J)) * 100",
+          "etapes": [
+            {
+              "texte": "RevPAR N-1 = 123 690 ÷ 1 860",
+              "expr": "CA1 / D",
+              "nom": "R1",
+              "unite": "€"
+            },
+            {
+              "texte": "RevPAR N = 128 880 ÷ 1 860",
+              "expr": "CA / D",
+              "nom": "R",
+              "unite": "€"
+            },
+            {
+              "texte": "Variation = (69,29 − 66,50) ÷ 66,50 × 100",
+              "expr": "(R - R1) / R1 * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le prix moyen des chambres vendues par la plateforme.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(CA - DIR * PMDIR) / (OCC - DIR)",
+          "etapes": [
+            {
+              "texte": "CA direct = 572 × 98",
+              "expr": "DIR * PMDIR",
+              "nom": "CAD",
+              "unite": "€"
+            },
+            {
+              "texte": "CA plateforme = 128 880 − 56 056",
+              "expr": "CA - CAD",
+              "nom": "CAP",
+              "unite": "€"
+            },
+            {
+              "texte": "Chambres plateforme = 1 432 − 572",
+              "expr": "OCC - DIR",
+              "nom": "NP",
+              "unite": ""
+            },
+            {
+              "texte": "PM plateforme = 72 824 ÷ 860",
+              "expr": "CAP / NP",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Calculez la commission versée à la plateforme et le CA hébergement net de commission.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA - (CA - DIR * PMDIR) * COM / 100",
+          "etapes": [
+            {
+              "texte": "Commission = 72 824 × 17 %",
+              "expr": "CAP * COM / 100",
+              "nom": "C",
+              "unite": "€"
+            },
+            {
+              "texte": "CA net de commission = 128 880 − 12 380,08",
+              "expr": "CA - C",
+              "nom": "CANET",
+              "unite": "€"
+            },
+            {
+              "texte": "RevPAR net de commission",
+              "expr": "CANET / D",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "f",
+          "enonce": "Nuancez l'affirmation de la directrice et formulez des recommandations.",
+          "type": "redaction",
+          "attendus": [
+            "Le TO progresse bien de 70 % à 77 % (+7 points, et non 10), mais le prix moyen baisse de 95 € à 90 €.",
+            "Le RevPAR progresse modérément (+4,2 %, de 66,50 € à 69,29 €) : le remplissage compense la baisse de prix.",
+            "Mais 60 % des chambres viennent de la plateforme, à un prix moyen plus bas (84,68 €) et avec 17 % de commission : le CA net (116 499,92 €) donne un RevPAR net d'environ 62,63 €, inférieur au RevPAR brut de N-1.",
+            "Recommandations : développer la vente directe (site, fidélisation, meilleur prix garanti en direct), piloter les prix selon la demande (revenue management), négocier la commission, suivre le RevPAR net et les coûts variables des clients supplémentaires."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-tva",
+      "nom": "Passer du TTC au HT et calculer la TVA",
+      "expression": "HT = TTC ÷ (1 + t) ; TVA = TTC − HT = HT × t",
+      "termes": [
+        {
+          "symbole": "TTC",
+          "sens": "Prix toutes taxes comprises payé par le client",
+          "unite": "€"
+        },
+        {
+          "symbole": "t",
+          "sens": "Taux de TVA en décimal (10 % → 0,10)",
+          "unite": "sans unité"
+        },
+        {
+          "symbole": "HT",
+          "sens": "Prix hors taxes (chiffre d'affaires de l'entreprise)",
+          "unite": "€"
+        }
+      ],
+      "role": "Obtenir le chiffre d'affaires réel de l'entreprise et la TVA collectée à reverser.",
+      "decision": "Calculer des ratios justes, fixer un prix TTC à partir d'un prix HT visé, vérifier la TVA déclarée.",
+      "quand": "Chaque fois qu'un montant est donné TTC (notes, cartes, recettes de caisse).",
+      "interpretation": "Le HT est la seule base valable pour les ratios et la rentabilité. La TVA collectée est une dette envers l'État.",
+      "exemple": {
+        "contexte": "Note de 69,60 € TTC à 10 %.",
+        "variables": {
+          "TTC": 69.6,
+          "TAUX": 10
+        },
+        "etapes": [
+          {
+            "texte": "HT = 69,60 ÷ 1,10",
+            "expr": "TTC / (1 + TAUX / 100)",
+            "nom": "HT",
+            "unite": "€"
+          },
+          {
+            "texte": "TVA = 69,60 − 63,27",
+            "expr": "TTC - HT",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Retirer le pourcentage au lieu de diviser par (1 + t).",
+        "Appliquer 10 % aux boissons alcooliques.",
+        "Calculer les ratios sur le TTC."
+      ],
+      "entrainement": {
+        "variables": {
+          "TTC": {
+            "min": 20,
+            "max": 600,
+            "pas": 0.1,
+            "unite": "€",
+            "libelle": "Montant TTC"
+          },
+          "T": {
+            "min": 1,
+            "max": 3,
+            "pas": 1,
+            "cache": true
+          },
+          "TAUX": {
+            "expr": "(T - 1) * (T - 2) / 2 * 20 + (T - 1) * (3 - T) * 10 + (2 - T) * (3 - T) / 2 * 5.5",
+            "unite": "%",
+            "libelle": "Taux de TVA"
+          }
+        },
+        "enonce": "Une recette de {TTC} TTC est soumise à la TVA au taux de {TAUX}. Calculez le montant hors taxes.",
+        "etapes": [
+          {
+            "texte": "HT = TTC ÷ (1 + taux)",
+            "expr": "TTC / (1 + TAUX / 100)",
+            "nom": "HT",
+            "unite": "€"
+          },
+          {
+            "texte": "TVA collectée = TTC − HT",
+            "expr": "TTC - HT",
+            "unite": "€"
+          }
+        ],
+        "reponse": "TTC / (1 + TAUX / 100)",
+        "unite": "€"
+      },
+      "sources": [
+        "BOFiP, BOI-TVA-LIQ-30-10-10 (article 279 du CGI)",
+        "Service-public.fr Entreprendre, taux de TVA dans l'hébergement et l'hôtellerie (vérifié le 1er janvier 2024)"
+      ],
+      "aVerifier": "Taux en vigueur en décembre 2026 : à vérifier à la date de l'examen (loi de finances)."
+    },
+    {
+      "id": "f-to",
+      "nom": "Taux d'occupation (TO)",
+      "expression": "TO = Chambres occupées ÷ Chambres disponibles × 100",
+      "termes": [
+        {
+          "symbole": "Chambres occupées",
+          "sens": "Nombre de chambres vendues sur la période (somme des nuits)",
+          "unite": "chambres-nuits"
+        },
+        {
+          "symbole": "Chambres disponibles",
+          "sens": "Nombre de chambres × nombre de jours d'ouverture (hors chambres hors service)",
+          "unite": "chambres-nuits"
+        }
+      ],
+      "role": "Mesurer le remplissage de l'hôtel.",
+      "decision": "Ajuster les prix et les actions commerciales selon les périodes ; dimensionner le personnel d'étage.",
+      "quand": "Suivi quotidien, mensuel, annuel ; comparaison avec la concurrence et N-1.",
+      "interpretation": "Un TO élevé est favorable s'il n'est pas obtenu par des prix trop bas : à lire avec le prix moyen et le RevPAR.",
+      "exemple": {
+        "contexte": "40 chambres, 30 jours, 912 chambres occupées.",
+        "variables": {
+          "CH": 40,
+          "J": 30,
+          "OCC": 912
+        },
+        "etapes": [
+          {
+            "texte": "Chambres disponibles = 40 × 30",
+            "expr": "CH * J",
+            "nom": "D",
+            "unite": ""
+          },
+          {
+            "texte": "TO = 912 ÷ 1 200 × 100",
+            "expr": "OCC / D * 100",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier de multiplier les chambres par le nombre de jours.",
+        "Compter les clients au lieu des chambres."
+      ],
+      "entrainement": {
+        "variables": {
+          "CH": {
+            "min": 15,
+            "max": 120,
+            "pas": 1,
+            "libelle": "Nombre de chambres"
+          },
+          "J": {
+            "min": 28,
+            "max": 31,
+            "pas": 1,
+            "libelle": "Jours du mois"
+          },
+          "t": {
+            "min": 40,
+            "max": 95,
+            "pas": 1,
+            "cache": true
+          },
+          "OCC": {
+            "expr": "arrondi(CH * J * t / 100, 0)",
+            "libelle": "Chambres occupées"
+          }
+        },
+        "enonce": "Un hôtel de {CH} chambres a vendu {OCC} chambres sur un mois de {J} jours. Calculez son taux d'occupation.",
+        "etapes": [
+          {
+            "texte": "Chambres disponibles = chambres × jours",
+            "expr": "CH * J",
+            "nom": "D",
+            "unite": ""
+          },
+          {
+            "texte": "TO = chambres occupées ÷ chambres disponibles × 100",
+            "expr": "OCC / D * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "OCC / (CH * J) * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "Insee, définition du taux d'occupation (chambres occupées ÷ chambres offertes)",
+        "CoStar (STR), « Qu'est-ce que le taux d'occupation ? »"
+      ]
+    },
+    {
+      "id": "f-pm",
+      "nom": "Prix moyen par chambre (PM)",
+      "expression": "PM = CA hébergement HT ÷ Chambres occupées",
+      "termes": [
+        {
+          "symbole": "CA hébergement HT",
+          "sens": "Chiffre d'affaires des chambres, hors taxes",
+          "unite": "€"
+        },
+        {
+          "symbole": "Chambres occupées",
+          "sens": "Chambres vendues sur la période",
+          "unite": "chambres-nuits"
+        }
+      ],
+      "role": "Mesurer le prix réellement obtenu par chambre vendue.",
+      "decision": "Évaluer la politique tarifaire, les remises et le poids des canaux à bas prix.",
+      "quand": "Suivi mensuel, analyse par segment et par canal.",
+      "interpretation": "Un PM en baisse peut traduire des promotions, plus de groupes ou plus de ventes par intermédiaires.",
+      "exemple": {
+        "contexte": "CA hébergement HT 87 552 € ; 912 chambres occupées.",
+        "variables": {
+          "CAH": 87552,
+          "OCC": 912
+        },
+        "etapes": [
+          {
+            "texte": "PM = 87 552 ÷ 912",
+            "expr": "CAH / OCC",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Diviser par les chambres disponibles.",
+        "Utiliser le CA TTC."
+      ],
+      "entrainement": {
+        "variables": {
+          "OCC": {
+            "min": 300,
+            "max": 3000,
+            "pas": 1,
+            "libelle": "Chambres occupées"
+          },
+          "p": {
+            "min": 55,
+            "max": 220,
+            "pas": 0.5,
+            "cache": true
+          },
+          "CAH": {
+            "expr": "arrondi(OCC * p, 0)",
+            "unite": "€",
+            "libelle": "CA hébergement HT"
+          }
+        },
+        "enonce": "Un hôtel a réalisé un CA hébergement HT de {CAH} pour {OCC} chambres occupées. Calculez le prix moyen.",
+        "etapes": [
+          {
+            "texte": "PM = CA hébergement HT ÷ chambres occupées",
+            "expr": "CAH / OCC",
+            "unite": "€"
+          }
+        ],
+        "reponse": "CAH / OCC",
+        "unite": "€"
+      },
+      "sources": [
+        "Mews, « Qu'est-ce que le RevPAR » (ADR = recettes chambres ÷ chambres vendues)",
+        "CoStar (STR), « Qu'est-ce que le revenu moyen par chambre disponible ? »"
+      ]
+    },
+    {
+      "id": "f-revpar",
+      "nom": "RevPAR (revenu par chambre disponible)",
+      "expression": "RevPAR = CA hébergement HT ÷ Chambres disponibles = TO × PM",
+      "termes": [
+        {
+          "symbole": "CA hébergement HT",
+          "sens": "Chiffre d'affaires des chambres",
+          "unite": "€"
+        },
+        {
+          "symbole": "Chambres disponibles",
+          "sens": "Chambres × jours d'ouverture",
+          "unite": "chambres-nuits"
+        },
+        {
+          "symbole": "TO, PM",
+          "sens": "Taux d'occupation (en décimal) et prix moyen",
+          "unite": "sans unité, €"
+        }
+      ],
+      "role": "Mesurer la performance de l'hébergement en combinant remplissage et prix.",
+      "decision": "Arbitrer entre baisser les prix pour remplir ou tenir les prix ; comparer des hôtels de tailles différentes.",
+      "quand": "Indicateur central de l'hôtellerie et du revenue management.",
+      "interpretation": "Un RevPAR en hausse signifie que l'hôtel tire plus de revenu de chaque chambre disponible. À compléter par le RevPAR net de commissions.",
+      "exemple": {
+        "contexte": "1 200 chambres disponibles, 912 occupées, prix moyen 96 €.",
+        "variables": {
+          "DISPO": 1200,
+          "OCC": 912,
+          "PM": 96
+        },
+        "etapes": [
+          {
+            "texte": "TO = 912 ÷ 1 200",
+            "expr": "OCC / DISPO * 100",
+            "nom": "TO",
+            "unite": "%"
+          },
+          {
+            "texte": "CA hébergement = 912 × 96",
+            "expr": "OCC * PM",
+            "nom": "CAH",
+            "unite": "€"
+          },
+          {
+            "texte": "RevPAR = 87 552 ÷ 1 200",
+            "expr": "CAH / DISPO",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Multiplier TO (en %) par PM sans diviser par 100.",
+        "Calculer sur le CA TTC."
+      ],
+      "entrainement": {
+        "variables": {
+          "DISPO": {
+            "min": 450,
+            "max": 3600,
+            "pas": 30,
+            "libelle": "Chambres disponibles"
+          },
+          "t": {
+            "min": 45,
+            "max": 95,
+            "pas": 1,
+            "cache": true
+          },
+          "OCC": {
+            "expr": "arrondi(DISPO * t / 100, 0)",
+            "libelle": "Chambres occupées"
+          },
+          "PM": {
+            "min": 55,
+            "max": 220,
+            "pas": 0.5,
+            "unite": "€",
+            "libelle": "Prix moyen"
+          }
+        },
+        "enonce": "Un hôtel offre {DISPO} chambres sur le mois ; il en a vendu {OCC} à un prix moyen de {PM} HT. Calculez son RevPAR.",
+        "etapes": [
+          {
+            "texte": "TO = occupées ÷ disponibles",
+            "expr": "OCC / DISPO * 100",
+            "nom": "TO",
+            "unite": "%"
+          },
+          {
+            "texte": "CA hébergement = occupées × PM",
+            "expr": "OCC * PM",
+            "nom": "CAH",
+            "unite": "€"
+          },
+          {
+            "texte": "RevPAR = CA hébergement ÷ disponibles (= TO × PM)",
+            "expr": "CAH / DISPO",
+            "unite": "€"
+          }
+        ],
+        "reponse": "OCC * PM / DISPO",
+        "unite": "€"
+      },
+      "sources": [
+        "Mews, « Qu'est-ce que le RevPAR et comment le calcule-t-on ? »",
+        "CoStar (STR), « Qu'est-ce que le revenu moyen par chambre disponible ? »"
+      ]
+    },
+    {
+      "id": "f-ticket-moyen",
+      "nom": "Ticket moyen (addition moyenne)",
+      "expression": "Ticket moyen = CA HT ÷ Nombre de couverts",
+      "termes": [
+        {
+          "symbole": "CA HT",
+          "sens": "Chiffre d'affaires restauration hors taxes de la période",
+          "unite": "€"
+        },
+        {
+          "symbole": "Couverts",
+          "sens": "Nombre de clients servis",
+          "unite": "couverts"
+        }
+      ],
+      "role": "Mesurer la dépense moyenne par client.",
+      "decision": "Évaluer la carte, les suggestions de vente, la politique de menus ; décomposer un écart de CA (volume / prix, chapitre 7).",
+      "quand": "Suivi par service, par jour, par mois.",
+      "interpretation": "Un ticket moyen en hausse améliore le CA à fréquentation égale ; il faut surveiller le mix des ventes et le ratio matières.",
+      "exemple": {
+        "contexte": "CA HT 3 060 € ; 102 couverts.",
+        "variables": {
+          "CA": 3060,
+          "COUV": 102
+        },
+        "etapes": [
+          {
+            "texte": "Ticket moyen = 3 060 ÷ 102",
+            "expr": "CA / COUV",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Mélanger CA TTC et CA HT.",
+        "Diviser par le nombre de tables au lieu des couverts."
+      ],
+      "entrainement": {
+        "variables": {
+          "COUV": {
+            "min": 40,
+            "max": 400,
+            "pas": 1,
+            "unite": "couverts",
+            "libelle": "Couverts"
+          },
+          "p": {
+            "min": 12,
+            "max": 80,
+            "pas": 0.5,
+            "cache": true
+          },
+          "CA": {
+            "expr": "arrondi(COUV * p, 0)",
+            "unite": "€",
+            "libelle": "CA HT"
+          }
+        },
+        "enonce": "Un restaurant a réalisé {CA} de CA HT pour {COUV}. Calculez le ticket moyen HT.",
+        "etapes": [
+          {
+            "texte": "Ticket moyen = CA HT ÷ couverts",
+            "expr": "CA / COUV",
+            "unite": "€"
+          }
+        ],
+        "reponse": "CA / COUV",
+        "unite": "€"
+      },
+      "sources": [
+        "Keobiz, « Estimer le CA d'un restaurant : couverts et rotation »",
+        "Mews, « 7 indicateurs de performance à suivre pour son restaurant »"
+      ]
+    },
+    {
+      "id": "f-rotation",
+      "nom": "Taux de rotation des places",
+      "expression": "Taux de rotation = Couverts servis ÷ Nombre de places (par service)",
+      "termes": [
+        {
+          "symbole": "Couverts servis",
+          "sens": "Clients servis pendant le service",
+          "unite": "couverts"
+        },
+        {
+          "symbole": "Places",
+          "sens": "Capacité assise du restaurant",
+          "unite": "places"
+        }
+      ],
+      "role": "Mesurer l'utilisation de la capacité de la salle.",
+      "decision": "Adapter l'offre (formules rapides, réservations, horaires), estimer le CA potentiel d'un concept (B10).",
+      "quand": "Analyse de la fréquentation, étude de faisabilité d'un restaurant.",
+      "interpretation": "Supérieur à 1 : les places sont réutilisées pendant le service. Une rotation forte suppose un service rapide ; un restaurant gastronomique vise plutôt une rotation proche de 1.",
+      "exemple": {
+        "contexte": "60 places, 102 couverts au déjeuner.",
+        "variables": {
+          "COUV": 102,
+          "PL": 60
+        },
+        "etapes": [
+          {
+            "texte": "Taux de rotation = 102 ÷ 60",
+            "expr": "COUV / PL",
+            "unite": "coef"
+          }
+        ]
+      },
+      "pieges": [
+        "Additionner déjeuner et dîner sans le dire.",
+        "Confondre places et tables."
+      ],
+      "entrainement": {
+        "variables": {
+          "PL": {
+            "min": 20,
+            "max": 150,
+            "pas": 1,
+            "libelle": "Nombre de places"
+          },
+          "r": {
+            "min": 50,
+            "max": 250,
+            "pas": 1,
+            "cache": true
+          },
+          "COUV": {
+            "expr": "arrondi(PL * r / 100, 0)",
+            "unite": "couverts",
+            "libelle": "Couverts servis"
+          }
+        },
+        "enonce": "Un restaurant de {PL} places a servi {COUV} pendant le service du déjeuner. Calculez le taux de rotation des places.",
+        "etapes": [
+          {
+            "texte": "Taux de rotation = couverts ÷ places",
+            "expr": "COUV / PL",
+            "unite": "coef"
+          }
+        ],
+        "reponse": "COUV / PL",
+        "unite": "coef"
+      },
+      "sources": [
+        "Keobiz, « Estimer le CA d'un restaurant : couverts et rotation »",
+        "Pennylane, « Taux de remplissage d'un restaurant »"
+      ],
+      "aVerifier": "Le vocabulaire varie (taux de rotation, taux de remplissage) : utilisez celui du sujet."
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Processus de vente",
+      "definition": "Enchaînement des étapes qui transforme une demande du client en chiffre d'affaires encaissé."
+    },
+    {
+      "terme": "Procédure",
+      "definition": "Règle écrite décrivant comment réaliser une tâche et la contrôler."
+    },
+    {
+      "terme": "Conditions générales de vente (CGV)",
+      "definition": "Règles contractuelles proposées par le professionnel : prix, paiement, annulation, garanties."
+    },
+    {
+      "terme": "Arrhes",
+      "definition": "Somme versée d'avance permettant de se dédire : perdue par le client qui annule, restituée au double par le professionnel qui n'exécute pas."
+    },
+    {
+      "terme": "Acompte",
+      "definition": "Premier versement d'un engagement ferme des deux parties."
+    },
+    {
+      "terme": "Dol",
+      "definition": "Tromperie volontaire qui provoque le consentement d'une partie : vice du consentement."
+    },
+    {
+      "terme": "No-show",
+      "definition": "Client qui ne se présente pas sans avoir annulé sa réservation."
+    },
+    {
+      "terme": "TVA collectée",
+      "definition": "TVA facturée aux clients et reversée à l'État."
+    },
+    {
+      "terme": "Offert",
+      "definition": "Prestation donnée gratuitement, qui doit être autorisée et enregistrée."
+    },
+    {
+      "terme": "Avoir",
+      "definition": "Document qui annule tout ou partie d'une facture ou ouvre un crédit au client."
+    },
+    {
+      "terme": "Débiteur",
+      "definition": "Client qui doit une somme à l'entreprise (vente en compte)."
+    },
+    {
+      "terme": "Écart de caisse",
+      "definition": "Différence entre le montant compté en caisse et le montant attendu."
+    },
+    {
+      "terme": "Logiciel de caisse sécurisé",
+      "definition": "Système de caisse garantissant inaltérabilité, sécurisation, conservation et archivage des données (CGI art. 286)."
+    },
+    {
+      "terme": "Taux d'occupation",
+      "definition": "Chambres occupées ÷ chambres disponibles × 100."
+    },
+    {
+      "terme": "Prix moyen par chambre",
+      "definition": "CA hébergement HT ÷ chambres occupées (en anglais ADR)."
+    },
+    {
+      "terme": "RevPAR",
+      "definition": "Revenu par chambre disponible : CA hébergement HT ÷ chambres disponibles."
+    },
+    {
+      "terme": "Ticket moyen",
+      "definition": "CA HT ÷ nombre de couverts."
+    },
+    {
+      "terme": "Taux de rotation",
+      "definition": "Couverts servis ÷ nombre de places, pour un service."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.1.1",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "BOFiP, BOI-TVA-LIQ-30-10-10 (taux réduits, boissons alcooliques, consommation immédiate)",
+      "url": "https://bofip.impots.gouv.fr/bofip/2033-PGP.html/identifiant=BOI-TVA-LIQ-30-10-10-20230802"
+    },
+    {
+      "titre": "Service-public.fr Entreprendre, taux de TVA dans l'hébergement et l'hôtellerie",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37288"
+    },
+    {
+      "titre": "Justice.fr (reprise de Service-public), taux de TVA des produits alimentaires et boissons",
+      "url": "https://www.justice.fr/fiche/taux-tva-produits-alimentaires-boissons"
+    },
+    {
+      "titre": "Service-public.fr, « Acompte, avance, arrhes et avoir : quelles différences ? » (vérifié le 5 août 2025)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10978"
+    },
+    {
+      "titre": "DGCCRF, « Restaurants : droits et obligations des professionnels » (février 2025)",
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/restaurants-droits-et-obligations-des-professionnels"
+    },
+    {
+      "titre": "DGCCRF, « Hôtels : droits et obligations des professionnels »",
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques-et-les-faq/hotels-droits-et-obligations-des-professionnels"
+    },
+    {
+      "titre": "CCI Paris Île-de-France, obligations d'affichage d'un restaurant",
+      "url": "https://entreprises.cci-paris-idf.fr/web/reglementation/activites-reglementees/metiers-de-la-restauration-et-hotellerie/obligations-affichage-restaurant"
+    },
+    {
+      "titre": "Service-public.fr Entreprendre, actualité logiciels de caisse (24 février 2026)",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18087"
+    },
+    {
+      "titre": "impots.gouv.fr, champ d'application de l'obligation de logiciel de caisse sécurisé (mise à jour 2026)",
+      "url": "https://www.impots.gouv.fr/portail/professionnel/questions/quel-est-le-champ-dapplication-de-lobligation-de-detenir-un-logiciel-de"
+    },
+    {
+      "titre": "Insee, définition du taux d'occupation",
+      "url": "https://www.insee.fr/en/metadonnees/definition/c1532"
+    },
+    {
+      "titre": "CoStar (STR), revenu moyen par chambre disponible",
+      "url": "https://www.costar.com/fr-fr/produits/str-benchmark/ressources/blog-exploitation-des-donnees/quest-ce-que-le-revenu-moyen-par"
+    },
+    {
+      "titre": "Mews, « Qu'est-ce que le RevPAR ? »",
+      "url": "https://www.mews.com/fr/blog/qu-est-ce-le-revpar"
+    },
+    {
+      "titre": "Keobiz, estimer le CA d'un restaurant (couverts, rotation)",
+      "url": "https://www.keobiz.fr/fiches-pratiques/estimer-ca-restaurant-couverts-rotation/"
+    }
+  ]
+}

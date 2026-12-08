@@ -1,0 +1,209 @@
+{
+  "id": "B3bis",
+  "livre": "B",
+  "theme": "Thème 1 – Formaliser un projet entrepreneurial",
+  "numero": "3 bis",
+  "titre": "Fiche complémentaire : obligations déclaratives et licences",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    { "code": "S5.1.2.3", "libelle": "Obligations déclaratives et réglementaires", "notions": "Obligations déclaratives ; accueil des personnes à besoins spécifiques ; licences d'exploitation" }
+  ],
+  "dureeEstimee": "1 h 30 de travail",
+  "objectifs": [
+    "Lister les **obligations déclaratives** avant l'ouverture et pendant l'exploitation d'un restaurant ou d'un hôtel.",
+    "Choisir la **licence** adaptée au projet et connaître le **permis d'exploitation**.",
+    "Repérer les règles d'**affichage** (prix, allergènes, origine des viandes, protection des mineurs) et les **registres** obligatoires.",
+    "Connaître les obligations d'**accessibilité** et la **taxe de séjour**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Avant l'ouverture : les déclarations",
+      "blocs": [
+        { "type": "texte", "md": "Cette fiche ne figure pas dans la numérotation du manuel : elle couvre le savoir **S5.1.2.3** du référentiel, indispensable au dossier E5." },
+        { "type": "tableau", "titre": "Les principales démarches avant d'ouvrir (vérifiées en décembre 2026)", "entetes": ["Démarche", "Auprès de", "Quand"], "lignes": [
+          ["Immatriculation de l'entreprise", "Guichet unique en ligne (INPI) (chapitre B2)", "Avant le début d'activité"],
+          ["**Déclaration de débit de boissons** ou de restaurant (Cerfa n° 11542)", "**Mairie** (préfecture de police à Paris)", "**Au moins 15 jours avant** l'ouverture, une mutation ou un transfert"],
+          ["**Déclaration d'activité** manipulant des denrées animales", "**DDPP** (direction départementale de la protection des populations)", "**Avant l'ouverture** (en ligne ou par courrier)"],
+          ["**Permis d'exploitation** (formation)", "Organisme agréé", "Avant la déclaration de licence"],
+          ["Formation à l'**hygiène alimentaire**", "Organisme de formation", "L'exploitant ou au moins un membre du personnel"],
+          ["Autorisations d'ouverture d'un **ERP** (sécurité incendie, accessibilité)", "Mairie, commission de sécurité", "Avant l'ouverture, surtout en cas de travaux"],
+          ["Demande d'**ACRE** si éligible (chapitre B1)", "Urssaf", "Dans les **60 jours** suivant le début d'activité"]
+        ] }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les licences de débit de boissons",
+      "blocs": [
+        { "type": "tableau", "titre": "Quelle licence pour quel établissement ?", "entetes": ["Licence", "Boissons autorisées", "Pour qui"], "lignes": [
+          ["**Licence III**", "Jusqu'à **18°** (vin, bière, cidre…), sur place ou à emporter", "Bar, café"],
+          ["**Licence IV**", "Toutes, y compris **plus de 18°** (rhum, whisky…)", "Bar, café, discothèque ; **aucune création nouvelle** : il faut en **racheter** une"],
+          ["**Petite licence restaurant**", "Jusqu'à **18°**, **à l'occasion des repas**", "Restaurant"],
+          ["**Licence restaurant**", "Toutes, **à l'occasion des repas**", "Restaurant"],
+          ["**Petite** et **grande licence à emporter**", "Jusqu'à 18° ou toutes, à emporter", "Épicerie, caviste, traiteur"]
+        ], "note": "Source : Service-public, fiche F22379 (vérifiée le 27 novembre 2025). Les boissons sans alcool (moins de 1,2°) se vendent sans licence." },
+        { "type": "classement", "titre": "Exercice interactif : quelle licence ?", "categories": ["Petite licence restaurant", "Licence restaurant", "Licence III", "Licence IV"], "elements": [
+          { "texte": "Une crêperie qui sert du cidre et du vin avec les repas, sans alcool fort", "bonne": 0, "explication": "Boissons jusqu'à 18°, avec les repas." },
+          { "texte": "Un restaurant gastronomique qui sert un cognac en digestif après le repas", "bonne": 1, "explication": "Alcool de plus de 18° servi à l'occasion d'un repas." },
+          { "texte": "Un bar à bières artisanales sans restauration", "bonne": 2, "explication": "Boissons jusqu'à 18°, hors repas." },
+          { "texte": "Un bar à cocktails ouvert en soirée", "bonne": 3, "explication": "Spiritueux servis hors repas : licence IV, à racheter." }
+        ] },
+        { "type": "definition", "terme": "Permis d'exploitation", "md": "Formation **obligatoire** pour tout exploitant qui vend de l'alcool à consommer sur place (licences III, IV, restaurant) : au moins **20 heures** sur **3 jours** ; permis valable **10 ans**, renouvelé par une formation d'au moins **6 heures** (7 heures pour les chambres d'hôtes). Les licences sont gratuites, sauf la licence IV (soumise à un droit et achetée à un exploitant)." },
+        { "type": "texte", "md": "**Autres règles utiles** :\n- **Quotas** : pas de nouvelle licence III dans une commune qui compte déjà **un débit (III et IV) pour 450 habitants** (règles assouplies dans les communes touristiques).\n- La licence se **perd** si l'établissement n'est pas exploité pendant **5 ans**.\n- **Nuit** : la licence suffit pour servir sur place la nuit ; la **vente d'alcool à emporter entre 22 h et 8 h** exige un permis spécifique (**PVBAN**). Les établissements qui ferment entre 2 h et 7 h mettent des **éthylotests** à disposition.\n- Les **horaires** d'ouverture et de fermeture des débits de boissons sont fixés localement par arrêté (préfet, maire)." },
+        { "type": "averifier", "md": "Les pages de Service-public ne donnent pas la même durée de formation au PVBAN (7 heures sur une page, environ 20 heures sur une autre). Vérifiez auprès de la préfecture si votre projet prévoit de la vente à emporter la nuit." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Pendant l'exploitation : affichages, registres, accessibilité",
+      "blocs": [
+        { "type": "tableau", "titre": "Affichages obligatoires dans un restaurant ou un bar", "entetes": ["Affichage", "Règle"], "lignes": [
+          ["**Prix**", "À l'extérieur : prix des boissons et produits courants et des menus ; à l'intérieur : liste des boissons et prix, **taxes et service compris**"],
+          ["**Allergènes**", "Sur la carte ou dans un cahier tenu à la disposition des clients"],
+          ["**Origine des viandes**", "Bœuf, porc, volaille, mouton : « Origine : pays » ou « Né et élevé en… / Abattu en… » (amende jusqu'à 7 500 € pour une société)"],
+          ["**Fait maison**", "Mention et logo réservés aux plats cuisinés sur place à partir de produits bruts"],
+          ["**Protection des mineurs**", "Affiche d'interdiction de vente d'alcool aux moins de 18 ans ; vente à un mineur : amende de **7 500 €**"],
+          ["**Licence**", "Pancarte indiquant le type de licence"],
+          ["**Interdiction de fumer**", "Signalisation dans les locaux"]
+        ] },
+        { "type": "attention", "md": "**Pratiques commerciales trompeuses** : une appellation protégée (AOP, IGP, label) ou une mention valorisante (« fait maison », « produits frais », « de la ferme ») ne peut être utilisée que si elle est exacte. Sinon, c'est une **publicité mensongère**, sanctionnée par la DGCCRF." },
+        { "type": "tableau", "titre": "Registres et documents tenus par l'exploitant", "entetes": ["Registre ou document", "Contenu"], "lignes": [
+          ["**Registre unique du personnel**", "Tous les salariés, dans l'ordre des embauches"],
+          ["**Registre de sécurité** (ERP)", "Vérifications des installations, exercices, consignes incendie"],
+          ["**Registre public d'accessibilité**", "Prestations proposées et mesures d'accessibilité, consultable à l'accueil (arrêté du 19 avril 2017)"],
+          ["**Plan de maîtrise sanitaire**", "Traçabilité des denrées, températures, nettoyage (contrôlé par la DDPP)"],
+          ["**Fiche individuelle de police** (hôtels)", "À faire remplir et signer par chaque client **étranger** à son arrivée ; conservée **6 mois**"]
+        ] },
+        { "type": "averifier", "md": "Le référentiel cite un **registre du gibier** parmi les registres particuliers. Ses règles (traçabilité du gibier sauvage) n'ont pas été vérifiées dans deux sources officielles : à voir avec le professeur." },
+        { "type": "definition", "terme": "Accueil des personnes à besoins spécifiques", "md": "Les hôtels et restaurants sont des **établissements recevant du public (ERP)** : ils doivent être **accessibles** aux personnes handicapées (circulation, sanitaires, chambres adaptées dans les hôtels, information). Ils tiennent un **registre public d'accessibilité** et peuvent demander des **dérogations** justifiées. Penser aussi aux besoins **alimentaires** (allergies, régimes) et à l'information claire des clients." }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. La taxe de séjour (hébergement)",
+      "blocs": [
+        { "type": "definition", "terme": "Taxe de séjour", "md": "Taxe **instituée** par une commune ou une intercommunalité touristique. Deux régimes, choisis par la collectivité :\n- **au réel** : payée par le **client**, **collectée par l'hébergeur** (ou la plateforme de réservation) selon le nombre de personnes et de nuits, puis **reversée** à la collectivité ; certaines personnes sont **exonérées** (notamment les **mineurs**) ;\n- **forfaitaire** : payée par l'**hébergeur** lui-même, selon la **capacité d'accueil** et le nombre de nuits de la période, que les chambres soient occupées ou non." },
+        { "type": "exemple", "titre": "Exemple : taxe de séjour au réel à l'Hôtel des Dunes", "md": "Une famille de 2 adultes et 2 enfants mineurs séjourne 4 nuits. Tarif voté par la commune pour la catégorie de l'hôtel : 1,50 € par personne et par nuit.", "variables": { "AD": 2, "ENF": 2, "NUITS": 4, "TARIF": 1.5 }, "etapes": [
+          { "texte": "Nuitées taxées (adultes seulement) = 2 × 4", "expr": "AD * NUITS", "nom": "NT", "unite": "nuitées" },
+          { "texte": "Taxe collectée = 8 × 1,50", "expr": "NT * TARIF", "unite": "€" }
+        ] },
+        { "type": "calculateur", "formule": "f-taxe-sejour", "titre": "Calculateur : taxe de séjour au réel", "valeurs": { "AD": 2, "NUITS": 4, "TARIF": 1.5 } },
+        { "type": "averifier", "md": "Les tarifs, les exonérations exactes et les **taxes additionnelles** (départementale, régionale selon les territoires) dépendent de la délibération de la collectivité : consultez-la pour votre projet." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Avant l'ouverture : **immatriculation** (guichet unique), **déclaration en mairie** de la licence ou du restaurant (**15 jours avant**, Cerfa 11542), **déclaration DDPP** (denrées animales), **permis d'exploitation**, formation **hygiène**.",
+    "Licences : **III** (≤ 18°), **IV** (toutes, **plus de création**, à racheter), **petite licence restaurant** (≤ 18° avec les repas), **licence restaurant** (toutes avec les repas).",
+    "**Permis d'exploitation** : 20 heures, valable **10 ans** ; licence perdue après **5 ans** sans exploitation ; quota **1 débit pour 450 habitants** pour les licences III.",
+    "Affichages : **prix** (taxes et service compris), **allergènes**, **origine des viandes**, **protection des mineurs** (vente d'alcool interdite aux moins de 18 ans, 7 500 € d'amende).",
+    "Registres : **personnel**, **sécurité**, **accessibilité** ; **plan de maîtrise sanitaire** ; **fiche de police** des clients étrangers (6 mois).",
+    "**ERP** : obligation d'**accessibilité** et **registre public d'accessibilité**.",
+    "**Taxe de séjour** au réel : **personnes taxées × nuits × tarif**, collectée par l'hébergeur ; forfaitaire : payée par l'hébergeur selon sa capacité."
+  ],
+  "pieges": [
+    { "piege": "Prévoir de « demander une licence IV » à la mairie.", "correction": "La création de licences IV est **interdite** : il faut en **racheter** une (souvent avec un fonds)." },
+    { "piege": "Croire qu'un restaurant doit avoir une licence IV pour servir un digestif.", "correction": "La **licence restaurant** suffit si l'alcool est servi **à l'occasion des repas**." },
+    { "piege": "Oublier les délais : déclarer la licence la veille de l'ouverture.", "correction": "Déclaration en mairie **au moins 15 jours avant**." },
+    { "piege": "Compter les enfants dans la taxe de séjour au réel.", "correction": "Les **mineurs** sont exonérés au réel." },
+    { "piege": "Utiliser la mention « fait maison » pour des plats assemblés à partir de produits industriels.", "correction": "Mention **réglementée** : sinon pratique commerciale trompeuse." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Délai de déclaration en mairie d'un débit de boissons ou d'un restaurant", "verso": "**Au moins 15 jours avant** l'ouverture (Cerfa n° 11542)." },
+    { "id": "f2", "recto": "Licence III et licence IV", "verso": "**III** : jusqu'à 18° ; **IV** : toutes boissons, **plus de création**, à racheter." },
+    { "id": "f3", "recto": "Licence restaurant", "verso": "Toutes boissons, **uniquement à l'occasion des repas** (petite licence : jusqu'à 18°)." },
+    { "id": "f4", "recto": "Permis d'exploitation", "verso": "Formation de **20 heures** (3 jours), valable **10 ans**, renouvelée par 6 heures." },
+    { "id": "f5", "recto": "Déclaration à la DDPP", "verso": "Obligatoire **avant l'ouverture** pour toute activité manipulant des denrées d'origine animale." },
+    { "id": "f6", "recto": "Quatre affichages obligatoires d'un restaurant", "verso": "**Prix, allergènes, origine des viandes, protection des mineurs** (et licence, interdiction de fumer)." },
+    { "id": "f7", "recto": "Fiche individuelle de police", "verso": "Remplie par chaque client **étranger** d'un hôtel, conservée **6 mois**." },
+    { "id": "f8", "recto": "Taxe de séjour au réel", "verso": "**Personnes taxées × nuits × tarif**, payée par le client, collectée et reversée par l'hébergeur." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Un bar à cocktails sans restauration a besoin :", "choix": ["d'une petite licence restaurant", "d'une licence III", "d'une licence IV", "d'aucune licence"], "bonne": 2, "explication": "Spiritueux hors repas : **licence IV**, à racheter." },
+    { "id": "q2", "question": "La déclaration de licence en mairie se fait :", "choix": ["le jour de l'ouverture", "au moins 15 jours avant l'ouverture", "dans le mois qui suit l'ouverture", "une fois par an"], "bonne": 1, "explication": "**15 jours avant** au moins." },
+    { "id": "q3", "question": "Le permis d'exploitation est valable :", "choix": ["1 an", "5 ans", "10 ans", "à vie"], "bonne": 2, "explication": "**10 ans**, renouvelé par une formation de mise à jour." },
+    { "id": "q4", "question": "Une licence de débit de boissons est perdue si l'établissement n'est pas exploité pendant :", "choix": ["6 mois", "1 an", "3 ans", "5 ans"], "bonne": 3, "explication": "**5 ans**." },
+    { "id": "q5", "question": "3 adultes et 1 enfant passent 2 nuits ; tarif 2 € par personne et par nuit (taxe au réel). Taxe ?", "choix": ["16 €", "12 €", "8 €", "6 €"], "bonne": 1, "explication": "Mineur exonéré : 3 × 2 × 2 = **12 €**." },
+    { "id": "q6", "question": "Qui doit remplir une fiche individuelle de police à l'hôtel ?", "choix": ["Tous les clients", "Les clients étrangers", "Les clients d'affaires", "Les mineurs"], "bonne": 1, "explication": "Les clients **de nationalité étrangère**, y compris de l'Union européenne." },
+    { "id": "q7", "question": "La déclaration à la DDPP concerne :", "choix": ["la licence de boissons", "les activités manipulant des denrées d'origine animale", "la taxe de séjour", "le recrutement"], "bonne": 1, "explication": "Elle permet de programmer les **contrôles sanitaires**." },
+    { "id": "q8", "question": "Vendre de l'alcool à un mineur expose à une amende de :", "choix": ["135 €", "1 500 €", "7 500 €", "75 000 €"], "bonne": 2, "explication": "**7 500 €**, et une interdiction d'exploiter la licence possible." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le calendrier d'ouverture du « Comptoir de Léon »",
+      "contexte": "Léon ouvre une brasserie (plats, vins, bières et digestifs servis avec les repas) le 1er mars. Il a racheté un local nu ; il n'a jamais suivi de formation à l'exploitation d'un débit de boissons.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Quelle licence choisir ?", "type": "redaction", "attendus": [ "Une licence restaurant (grande) : tous les alcools sont servis à l'occasion des repas.", "S'il voulait servir des alcools forts hors repas (bar), il lui faudrait racheter une licence IV." ] },
+        { "id": "b", "enonce": "Établissez la liste des démarches et leur calendrier.", "type": "redaction", "attendus": [ "Suivre la formation au permis d'exploitation (20 heures sur 3 jours) avant la déclaration.", "Déclarer le restaurant et la licence à la mairie au moins 15 jours avant le 1er mars (Cerfa n° 11542).", "Déclarer l'activité à la DDPP avant l'ouverture ; former au moins une personne à l'hygiène alimentaire ; mettre en place le plan de maîtrise sanitaire.", "Immatriculer l'entreprise sur le guichet unique ; vérifier la sécurité incendie et l'accessibilité (ERP) ; ouvrir les registres (personnel, sécurité, accessibilité) ; préparer les affichages." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "La taxe de séjour de la résidence « Les Pins »",
+      "contexte": "En juillet, la résidence Les Pins (taxe de séjour au réel, tarif 1,20 € par personne et par nuit) a hébergé 1 340 nuitées d'adultes et 460 nuitées de mineurs.",
+      "variables": { "NA": 1340, "NM": 460, "TARIF": 1.2 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le nombre total de nuitées.", "type": "nombre", "unite": "nuitées", "reponse": "NA + NM", "etapes": [ { "texte": "1 340 + 460", "expr": "NA + NM", "unite": "nuitées" } ] },
+        { "id": "b", "enonce": "Calculez la taxe de séjour à reverser pour juillet.", "type": "nombre", "unite": "€", "reponse": "NA * TARIF", "etapes": [ { "texte": "Seules les nuitées d'adultes sont taxées : 1 340 × 1,20", "expr": "NA * TARIF", "unite": "€" } ] },
+        { "id": "c", "enonce": "Cette taxe est-elle une charge pour la résidence ?", "type": "redaction", "attendus": [ "Non au réel : elle est payée par les clients ; l'hébergeur la collecte et la reverse à la collectivité (comme un intermédiaire).", "Elle doit apparaître sur la facture et être suivie à part pour être reversée aux dates fixées par la collectivité.", "Au régime forfaitaire, en revanche, elle serait payée par l'hébergeur selon sa capacité et deviendrait une charge." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : mise en conformité de l'Hôtel-Bar du Marché",
+      "contexte": "Sonia reprend l'Hôtel-Bar du Marché (12 chambres, bar ouvert jusqu'à 1 h servant cocktails et bières). Le cédant possède une licence IV mais le bar est fermé depuis 6 ans. La chambre accessible n'existe pas et aucun registre n'est tenu. Les clients étrangers ne remplissent aucune fiche.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Analysez la situation de la licence.", "type": "redaction", "attendus": [ "Le bar sert des cocktails (alcools forts) hors repas : licence IV nécessaire.", "La licence est perdue après 5 ans sans exploitation : fermée depuis 6 ans, elle n'est plus valable.", "Aucune licence IV nouvelle ne pouvant être créée, Sonia doit en racheter une (puis la transférer, avec déclaration en mairie 15 jours avant) ou se limiter à une licence III (boissons jusqu'à 18°) sous réserve du quota.", "Elle doit suivre le permis d'exploitation (20 heures)." ] },
+        { "id": "b", "enonce": "Listez les autres mises en conformité.", "type": "redaction", "attendus": [ "Accessibilité (ERP) : aménager une chambre et des circulations accessibles ou demander une dérogation justifiée ; tenir le registre public d'accessibilité.", "Registres : registre unique du personnel, registre de sécurité ; plan de maîtrise sanitaire si restauration.", "Fiche individuelle de police pour chaque client étranger, conservée 6 mois ; taxe de séjour à collecter et reverser.", "Affichages : prix, licence, protection des mineurs, interdiction de fumer." ] },
+        { "id": "c", "enonce": "Quelles conséquences pour le prix de reprise ?", "type": "redaction", "attendus": [ "La licence IV perdue n'a plus de valeur dans le fonds : à déduire du prix (chapitre B3).", "Le coût du rachat d'une licence et des travaux d'accessibilité s'ajoute aux besoins de financement (chapitre B9).", "Ces points doivent ressortir de l'audit d'acquisition (chapitre B2) avant la signature." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-taxe-sejour",
+      "nom": "Taxe de séjour au réel",
+      "expression": "Taxe de séjour = Nombre de personnes taxées × Nombre de nuits × Tarif par personne et par nuit",
+      "termes": [ { "symbole": "Personnes taxées", "sens": "Clients non exonérés (les mineurs le sont notamment)", "unite": "personnes" }, { "symbole": "Nuits", "sens": "Durée du séjour", "unite": "nuits" }, { "symbole": "Tarif", "sens": "Montant voté par la collectivité pour la catégorie d'hébergement", "unite": "€ par personne et par nuit" } ],
+      "role": "Calculer la taxe à facturer au client et à reverser à la collectivité.",
+      "decision": "Facturer correctement, suivre les sommes à reverser, informer les clients.",
+      "quand": "Hébergement situé dans une commune qui a institué la taxe au réel.",
+      "interpretation": "Montant collecté pour le compte de la collectivité : ce n'est pas un produit de l'hôtel.",
+      "exemple": { "contexte": "2 adultes, 4 nuits, tarif 1,50 €.", "variables": { "AD": 2, "NUITS": 4, "TARIF": 1.5 }, "etapes": [ { "texte": "2 × 4 × 1,50", "expr": "AD * NUITS * TARIF", "unite": "€" } ] },
+      "pieges": [ "Taxer les mineurs.", "Confondre le régime au réel (payé par le client) et le régime forfaitaire (payé par l'hébergeur)." ],
+      "entrainement": { "variables": { "AD": { "min": 1, "max": 6, "pas": 1, "libelle": "Adultes" }, "NUITS": { "min": 1, "max": 14, "pas": 1, "libelle": "Nuits" }, "TARIF": { "min": 0.5, "max": 4, "pas": 0.1, "unite": "€", "libelle": "Tarif par personne et par nuit" } }, "enonce": "{AD} adulte(s) séjournent {NUITS} nuit(s) dans un hôtel où la taxe de séjour au réel est de {TARIF} par personne et par nuit. Calculez la taxe à collecter.", "etapes": [ { "texte": "Taxe = adultes × nuits × tarif", "expr": "AD * NUITS * TARIF", "unite": "€" } ], "reponse": "AD * NUITS * TARIF", "unite": "€" },
+      "sources": ["Collectivites-locales.gouv.fr, guide pratique de la taxe de séjour (régimes au réel et forfaitaire)", "economie.gouv.fr, « Taxe de séjour : quelles sont les obligations des hébergeurs ? » (15/01/2026)"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Licence IV", "definition": "Licence de plein exercice permettant de vendre toutes les boissons sur place ; aucune création nouvelle n'est possible." },
+    { "terme": "Licence restaurant", "definition": "Licence permettant de servir des boissons alcoolisées uniquement à l'occasion des repas." },
+    { "terme": "Permis d'exploitation", "definition": "Attestation de formation obligatoire (20 heures) pour exploiter un débit de boissons ou servir de l'alcool, valable 10 ans." },
+    { "terme": "PVBAN", "definition": "Permis de vente de boissons alcooliques la nuit, exigé pour la vente à emporter entre 22 h et 8 h." },
+    { "terme": "DDPP", "definition": "Direction départementale de la protection des populations : contrôle l'hygiène et la sécurité des aliments." },
+    { "terme": "ERP", "definition": "Établissement recevant du public, soumis aux règles de sécurité incendie et d'accessibilité." },
+    { "terme": "Registre public d'accessibilité", "definition": "Document, consultable à l'accueil, décrivant l'accessibilité de l'établissement et les prestations proposées." },
+    { "terme": "Fiche individuelle de police", "definition": "Fiche remplie par les clients étrangers d'un hébergement, conservée 6 mois." },
+    { "terme": "Taxe de séjour", "definition": "Taxe locale due pour les nuitées touristiques, au réel (payée par le client) ou forfaitaire (payée par l'hébergeur)." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.1.2.3", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "Service-public, licences de débits de boissons (F22379, vérifiée le 27 novembre 2025)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22379" },
+    { "titre": "Service-public, vente d'alcool à consommer sur place la nuit (F22386)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22386" },
+    { "titre": "Service-public, vente d'alcool à emporter la nuit (F37486)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37486" },
+    { "titre": "Service-public, réglementation dans un bar ou un restaurant (F22387)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34287" },
+    { "titre": "CCI Paris Île-de-France, licences et permis d'exploitation ; ouverture et exploitation d'un restaurant", "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/licences-et-permis-dexploitation" },
+    { "titre": "Service-public, accessibilité d'un ERP (F32873, vérifiée le 28 novembre 2025)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32873" },
+    { "titre": "Service-public, fiche individuelle de police (F33458)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33458" },
+    { "titre": "Collectivites-locales.gouv.fr, taxe de séjour", "url": "https://www.collectivites-locales.gouv.fr/taxe-de-sejour" },
+    { "titre": "economie.gouv.fr, taxe de séjour : obligations des hébergeurs", "url": "https://www.economie.gouv.fr/entreprises/taxe-de-sejour-quelles-sont-les-obligations-des-hebergeurs" }
+  ]
+}

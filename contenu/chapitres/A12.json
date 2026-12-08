@@ -1,0 +1,531 @@
+{
+  "id": "A12",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 12,
+  "titre": "La mesure et l'analyse de la performance d'exploitation",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    { "code": "S4.2.2.1", "libelle": "Analyse de la performance d'exploitation", "notions": "Marges, excédent brut d'exploitation, résultat brut d'exploitation, profitabilité, contribution, indicateurs de performance d'exploitation, analyse par variabilité" }
+  ],
+  "dureeEstimee": "3 h de travail",
+  "objectifs": [
+    "Construire et lire le **tableau de gestion** d'un restaurant, du chiffre d'affaires jusqu'au résultat courant.",
+    "Calculer les **marges** (marge brute, marge sur coût principal) et les **ratios** en % du CA HT.",
+    "Distinguer l'**EBE** (comptabilité générale) du **RBE** (gestion hôtelière) et dire lequel utiliser selon la question posée.",
+    "Mesurer la **contribution** d'un service (hébergement, restauration…) au résultat de l'établissement.",
+    "Calculer un taux de **profitabilité** et ne pas le confondre avec la rentabilité.",
+    "Bâtir un **compte de résultat par variabilité** et en tirer seuil de rentabilité, point mort, marge et indice de sécurité, levier opérationnel.",
+    "Rédiger une **analyse argumentée** de la performance et proposer des actions correctives."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Pourquoi mesurer la performance d'exploitation ?",
+      "blocs": [
+        { "type": "texte", "md": "La **performance d'exploitation** mesure la capacité de l'activité courante (vendre des repas, des nuitées, des boissons) à dégager un **surplus** une fois payées les charges de cette activité.\n\nElle ne dit rien, à elle seule, de la façon dont l'établissement est financé (propriétaire ou locataire, emprunts ou capitaux propres) : c'est l'objet de la performance globale (chapitres 14 et 15)." },
+        { "type": "texte", "md": "Le référentiel insiste sur un point : la performance d'exploitation peut se mesurer avec **plusieurs méthodes**, qui ne répondent pas à la même question :\n- les **soldes intermédiaires de gestion** (comptabilité générale, plan comptable) → **EBE** ;\n- le **tableau de gestion** propre à l'hôtellerie-restauration → **marges** et **RBE** ;\n- l'**analyse par variabilité** des charges → **marge sur coût variable** et **seuil de rentabilité**." },
+        { "type": "tableau", "titre": "Trois outils, trois questions", "entetes": ["Outil", "Question à laquelle il répond", "Indicateur clé"], "lignes": [
+          ["Soldes intermédiaires de gestion (SIG)", "Combien l'exploitation rapporte-t-elle, avant amortissements et frais financiers, selon les règles comptables ?", "EBE"],
+          ["Tableau de gestion hôtelier", "Le gestionnaire maîtrise-t-il ses coûts, quel que soit le montage financier ?", "Marge brute, marge sur coût principal, RBE"],
+          ["Compte de résultat par variabilité", "Quel chiffre d'affaires faut-il atteindre pour ne pas perdre d'argent ? Quel risque si l'activité baisse ?", "MCV, seuil de rentabilité, indice de sécurité"]
+        ] },
+        { "type": "question", "question": "Un directeur salarié d'hôtel ne décide ni du loyer ni des emprunts. Quel type d'indicateur faut-il pour juger sa gestion ?", "reponse": "Un indicateur calculé **avant** les charges liées à l'investissement et au financement (loyers, amortissements, intérêts) : c'est le rôle du **RBE**." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Le tableau de gestion d'un restaurant",
+      "blocs": [
+        { "type": "texte", "md": "En restauration, on présente les charges en **grandes masses** et on calcule chaque poste en **% du chiffre d'affaires HT** : c'est ce qui permet de comparer des établissements de tailles différentes." },
+        { "type": "cascade", "titre": "Schéma cliquable : la cascade du tableau de gestion (touchez chaque ligne)", "niveaux": [
+          { "libelle": "Chiffre d'affaires HT", "signe": "", "valeur": 600000, "explication": "Ventes de la période **hors taxes**. Base 100 % de tous les ratios. Responsabilité : toute l'équipe." },
+          { "libelle": "Coût des matières consommées", "signe": "−", "valeur": 180000, "explication": "Achats de denrées et boissons ± variation des stocks, diminués des matières consommées par les repas du personnel et les offerts. Responsable : le chef de cuisine (et le responsable du bar pour les boissons)." },
+          { "libelle": "Marge brute", "signe": "=", "valeur": 420000, "total": true, "explication": "Ce qui reste du CA une fois les matières payées. Elle mesure l'efficacité de l'achat, de la production et du prix de vente." },
+          { "libelle": "Charges de personnel", "signe": "−", "valeur": 222000, "explication": "Salaires et traitements + charges sociales. Responsables : chef de cuisine et responsable de salle (plannings, productivité)." },
+          { "libelle": "Marge sur coût principal", "signe": "=", "valeur": 198000, "total": true, "explication": "Le **coût principal** = matières + personnel : ce sont les deux plus gros postes. La marge sur coût principal = CA − coût principal." },
+          { "libelle": "Frais généraux", "signe": "−", "valeur": 72000, "explication": "Autres achats et charges externes (énergie, entretien, blanchisserie, publicité…), impôts et taxes, autres charges — **sans** les loyers ni les redevances de crédit-bail, rangés plus bas. Responsable : le directeur." },
+          { "libelle": "Résultat brut d'exploitation (RBE)", "signe": "=", "valeur": 126000, "total": true, "explication": "Mesure de la performance **opérationnelle**, indépendante des choix d'investissement et de financement. Sert à évaluer le directeur et à comparer des unités aux montages différents. En anglais : *Gross Operating Profit* (GOP)." },
+          { "libelle": "Coûts d'occupation", "signe": "−", "valeur": 78000, "explication": "Loyers, redevances de crédit-bail, dotations aux amortissements, intérêts des emprunts : ils découlent des décisions des **propriétaires** (investir, louer, emprunter)." },
+          { "libelle": "Résultat courant (avant impôt)", "signe": "=", "valeur": 48000, "total": true, "explication": "Ce qui reste pour rémunérer les apporteurs de capitaux et payer l'impôt, avant les éléments exceptionnels." }
+        ] },
+        { "type": "exemple", "titre": "Exemple : brasserie « Le Comptoir des Halles » (CA HT 600 000 €)", "md": "Chaque poste est rapporté au CA HT.", "variables": { "CA": 600000, "MAT": 180000, "PERS": 222000, "FG": 72000, "OCC": 78000 }, "etapes": [
+          { "texte": "Marge brute = CA HT − coût matières = 600 000 − 180 000", "expr": "CA - MAT", "nom": "MB", "unite": "€" },
+          { "texte": "Ratio matières = 180 000 ÷ 600 000 × 100", "expr": "MAT / CA * 100", "unite": "%" },
+          { "texte": "Coût principal = matières + personnel = 180 000 + 222 000", "expr": "MAT + PERS", "nom": "CP", "unite": "€" },
+          { "texte": "Coût principal en % du CA", "expr": "CP / CA * 100", "unite": "%" },
+          { "texte": "Marge sur coût principal = 600 000 − 402 000", "expr": "CA - CP", "nom": "MCP", "unite": "€" },
+          { "texte": "RBE = marge sur coût principal − frais généraux = 198 000 − 72 000", "expr": "MCP - FG", "nom": "RBE", "unite": "€" },
+          { "texte": "Taux de RBE = 126 000 ÷ 600 000 × 100", "expr": "RBE / CA * 100", "unite": "%" },
+          { "texte": "Résultat courant = RBE − coûts d'occupation = 126 000 − 78 000", "expr": "RBE - OCC", "nom": "RC", "unite": "€" },
+          { "texte": "Résultat courant en % du CA", "expr": "RC / CA * 100", "unite": "%" }
+        ] },
+        { "type": "tableau", "titre": "Repères professionnels indicatifs (restaurants)", "entetes": ["Ratio", "Fourchette repère"], "lignes": [
+          ["Ratio matières (coût matières ÷ CA HT)", "25 à 35 %"],
+          ["Ratio charges de personnel", "30 à 40 %"],
+          ["Ratio frais généraux", "10 à 15 %"]
+        ], "note": "Source : repères de L'Hôtellerie-Restauration repris dans le sujet officiel du bac STHR 2022 (« Fleur de Sel »). Ce sont des ordres de grandeur : ils varient selon le type de restauration (rapide, traditionnelle, gastronomique). À l'examen, utilisez toujours les repères fournis dans le sujet." },
+        { "type": "averifier", "md": "**Classement de certaines charges.** Dans la présentation retenue ici (L'Hôtellerie-Restauration), les impôts et taxes sont dans les frais généraux, et les loyers, le crédit-bail, les amortissements et les intérêts dans les coûts d'occupation. Certains manuels rangent aussi les assurances ou la taxe foncière dans les coûts d'occupation. Vérifiez la présentation utilisée par votre professeur ; à l'examen, suivez celle du sujet." },
+        { "type": "question", "question": "Le ratio matières d'un restaurant passe de 29 % à 33 % alors que la carte n'a pas changé. Citez trois causes possibles.", "reponse": "Hausse du prix d'achat des denrées non répercutée sur les prix de vente ; **pertes** (gaspillage, casse, vol, mauvaise conservation) ; non-respect des **fiches techniques** (portions trop grosses) ; offerts ou repas du personnel non enregistrés ; évolution du mix des ventes vers des plats à faible marge." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. EBE ou RBE : deux mesures à ne pas confondre",
+      "blocs": [
+        { "type": "definition", "terme": "Excédent brut d'exploitation (EBE)", "md": "Solde intermédiaire de gestion du plan comptable général :\n**EBE = valeur ajoutée + subventions d'exploitation − impôts, taxes et versements assimilés − charges de personnel**.\nIl est calculé **avant** les dotations aux amortissements et les charges financières, mais **après** les loyers et redevances de crédit-bail (qui font partie des consommations externes, donc diminuent la valeur ajoutée)." },
+        { "type": "definition", "terme": "Résultat brut d'exploitation (RBE)", "md": "Solde du tableau de gestion hôtelier : il est calculé **avant tous les coûts d'occupation** (loyers, crédit-bail, amortissements, intérêts). Il ne dépend donc **pas** de la façon dont l'établissement occupe ses murs ni de son financement." },
+        { "type": "texte", "md": "**Conséquence :** deux restaurants gérés exactement de la même façon ont le **même RBE**, mais pas forcément le même EBE : celui qui est **locataire** paie un loyer qui diminue son EBE, alors que celui qui est **propriétaire** supporte des amortissements et des intérêts qui, eux, sont situés **après** l'EBE.\n\n➜ L'EBE est utile pour juger l'entreprise (banquier, évaluation du fonds de commerce) ; le RBE est l'outil pour **juger le gestionnaire** et **comparer des unités** d'une chaîne aux montages juridiques et financiers différents." },
+        { "type": "exemple", "titre": "Exemple : deux brasseries identiques, un propriétaire et un locataire", "md": "Même CA HT (700 000 €), même gestion : RBE de 147 000 € chacune. A est propriétaire (amortissements 52 000 €, intérêts 18 000 €). B est locataire (loyer 66 000 €, amortissements des agencements 14 000 €). Cas simplifié : pas de subvention, impôts et taxes déjà dans les frais généraux.", "variables": { "RBE": 147000, "AMA": 52000, "INTA": 18000, "LOYB": 66000, "AMB": 14000 }, "etapes": [
+          { "texte": "EBE de A : aucun loyer à déduire → EBE = RBE", "expr": "RBE", "unite": "€" },
+          { "texte": "EBE de B : le loyer fait partie des charges externes → EBE = RBE − loyer", "expr": "RBE - LOYB", "unite": "€" },
+          { "texte": "Résultat courant de A = RBE − (amortissements + intérêts)", "expr": "RBE - (AMA + INTA)", "unite": "€" },
+          { "texte": "Résultat courant de B = RBE − (loyer + amortissements)", "expr": "RBE - (LOYB + AMB)", "unite": "€" }
+        ] },
+        { "type": "averifier", "md": "Le passage exact de l'EBE au RBE dépend de la présentation (subventions d'exploitation, commissions sur cartes bancaires…). La règle « EBE ≈ RBE − loyers − redevances de crédit-bail » n'est qu'une **simplification** valable dans les cas simples : à confirmer avec votre professeur." },
+        { "type": "question", "question": "Pourquoi un banquier regarde-t-il l'EBE, alors qu'un groupe hôtelier compare ses directeurs sur le RBE ?", "reponse": "Le banquier veut savoir si l'exploitation **dégage assez de ressources** pour rembourser (l'EBE tient compte du loyer réellement payé). Le groupe veut une mesure qui ne dépend **que des décisions du directeur** ; le RBE neutralise loyers, amortissements et intérêts, décidés par les propriétaires." }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Profitabilité et contribution des services",
+      "blocs": [
+        { "type": "definition", "terme": "Taux de profitabilité", "md": "**Taux de profitabilité = résultat ÷ chiffre d'affaires HT × 100**. Il indique combien l'entreprise garde de résultat pour 100 € vendus. Le résultat retenu doit toujours être précisé (RBE, résultat courant, résultat net)." },
+        { "type": "attention", "md": "**Profitabilité ≠ rentabilité.** La profitabilité rapporte un résultat au **chiffre d'affaires** ; la rentabilité rapporte un résultat aux **capitaux investis** (rentabilité économique) ou aux **capitaux propres** (rentabilité financière) – voir chapitre 14. Un hôtel peut être très profitable mais peu rentable s'il a exigé un énorme investissement." },
+        { "type": "definition", "terme": "Contribution d'un service", "md": "Dans un établissement qui a plusieurs services (hébergement, restauration, bar, séminaires…), chaque service a ses propres recettes et ses **charges directes** (matières, personnel du service, frais propres). **Contribution du service = CA du service − charges directes du service**.\nLa somme des contributions doit couvrir les **charges non réparties** (direction, administration, commercial, entretien, énergie…) ; ce qui reste forme le RBE." },
+        { "type": "exemple", "titre": "Exemple : Hôtel-restaurant « Les Remparts »", "md": "Hébergement : CA 820 000 €, charges directes 287 000 €. Restauration : CA 410 000 €, charges directes 385 400 €. Charges non réparties : 236 000 €.", "variables": { "CAH": 820000, "CDH": 287000, "CAR": 410000, "CDR": 385400, "CNR": 236000 }, "etapes": [
+          { "texte": "Contribution hébergement = 820 000 − 287 000", "expr": "CAH - CDH", "nom": "CH", "unite": "€" },
+          { "texte": "Taux de contribution hébergement = contribution ÷ CA du service × 100", "expr": "CH / CAH * 100", "unite": "%" },
+          { "texte": "Contribution restauration = 410 000 − 385 400", "expr": "CAR - CDR", "nom": "CR", "unite": "€" },
+          { "texte": "Taux de contribution restauration", "expr": "CR / CAR * 100", "unite": "%" },
+          { "texte": "RBE = somme des contributions − charges non réparties", "expr": "CH + CR - CNR", "nom": "RBE", "unite": "€" },
+          { "texte": "Taux de RBE = RBE ÷ CA total × 100", "expr": "RBE / (CAH + CAR) * 100", "unite": "%" }
+        ] },
+        { "type": "texte", "md": "**Interprétation :** la restauration contribue peu (6 %), mais sa contribution est **positive** : la fermer ferait perdre 24 600 € qui couvrent une partie des charges non réparties, et l'hôtel perdrait un service attendu par sa clientèle (petit-déjeuner, séminaires, classement). La bonne décision porte plutôt sur les **leviers** : carte, prix, ratio matières, organisation du personnel." },
+        { "type": "averifier", "md": "Le vocabulaire varie selon les manuels : « contribution », « résultat départemental », « marge du département ». Utilisez le terme employé par votre professeur et par le sujet." },
+        { "type": "question", "question": "Un service a une contribution négative. Faut-il le supprimer immédiatement ?", "reponse": "Pas forcément. Il faut d'abord vérifier si sa suppression ferait baisser le CA des autres services (complémentarité), si des charges directes disparaîtraient vraiment, et s'il existe des actions correctives (prix, carte, horaires, productivité). La décision doit comparer le résultat **avec** et **sans** le service." }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. L'analyse par variabilité et le seuil de rentabilité",
+      "blocs": [
+        { "type": "texte", "md": "On classe les charges selon leur comportement quand l'activité varie :\n- **charges variables** : elles évoluent avec le CA ou le nombre de couverts (matières, extras payés à la prestation, commissions de cartes bancaires, blanchisserie au poids…) ;\n- **charges fixes** : elles ne dépendent pas de l'activité à court terme (loyer, amortissements, salaires des permanents, assurances, abonnements) ;\n- **charges semi-variables** : une part fixe et une part variable (énergie, téléphone) ; il faut les **répartir** avant l'analyse." },
+        { "type": "tableau", "titre": "Le compte de résultat par variabilité", "entetes": ["Élément", "Calcul", "% du CA"], "lignes": [
+          ["Chiffre d'affaires HT", "", "100 %"],
+          ["− Charges variables", "", "taux de CV"],
+          ["= Marge sur coût variable (MCV)", "CA − CV", "taux de MCV"],
+          ["− Charges fixes", "", ""],
+          ["= Résultat", "MCV − CF", ""]
+        ] },
+        { "type": "definition", "terme": "Seuil de rentabilité (SR)", "md": "Chiffre d'affaires pour lequel le **résultat est nul** : la MCV couvre exactement les charges fixes.\n**SR = charges fixes ÷ taux de MCV** (en €).\nEn nombre de couverts : **SR = charges fixes ÷ MCV par couvert**." },
+        { "type": "definition", "terme": "Point mort", "md": "Date (ou nombre de jours) à laquelle le SR est atteint, si l'activité est **régulière** sur l'année :\n**Point mort (en jours) = SR ÷ CA annuel × 360**.\nOn retient souvent 360 jours (12 mois de 30 jours) ; certains utilisent 365. Gardez la même base dans tous vos calculs." },
+        { "type": "definition", "terme": "Marge et indice de sécurité", "md": "**Marge de sécurité = CA − SR** : baisse de CA que l'établissement peut supporter avant de perdre de l'argent.\n**Indice de sécurité = marge de sécurité ÷ CA × 100** : la même chose en pourcentage." },
+        { "type": "definition", "terme": "Levier opérationnel", "md": "Il mesure la **sensibilité du résultat** à une variation du CA :\n**Levier = variation relative du résultat ÷ variation relative du CA = MCV ÷ résultat**.\nUn levier de 5 signifie : si le CA baisse de 10 %, le résultat baisse de 50 %. Plus les charges fixes sont lourdes, plus le levier est fort, et plus l'établissement est **risqué**." },
+        { "type": "exemple", "titre": "Exemple : restaurant « Le Bistrot des Quais » (activité régulière, base 360 jours)", "md": "CA HT 540 000 € ; charges variables 216 000 € ; charges fixes 270 000 € ; ticket moyen HT 30 €.", "variables": { "CA": 540000, "CV": 216000, "CF": 270000, "TM": 30 }, "etapes": [
+          { "texte": "MCV = CA − CV = 540 000 − 216 000", "expr": "CA - CV", "nom": "MCV", "unite": "€" },
+          { "texte": "Taux de MCV = 324 000 ÷ 540 000 × 100", "expr": "MCV / CA * 100", "nom": "tMCV", "unite": "%" },
+          { "texte": "Résultat = MCV − CF = 324 000 − 270 000", "expr": "MCV - CF", "nom": "R", "unite": "€" },
+          { "texte": "SR = CF ÷ taux de MCV = 270 000 ÷ 0,60", "expr": "CF / (tMCV / 100)", "nom": "SR", "unite": "€" },
+          { "texte": "MCV par couvert = ticket moyen × taux de MCV = 30 × 0,60", "expr": "TM * tMCV / 100", "nom": "mcvu", "unite": "€" },
+          { "texte": "SR en couverts = 270 000 ÷ 18", "expr": "CF / mcvu", "unite": "couverts" },
+          { "texte": "Point mort = 450 000 ÷ 540 000 × 360 → atteint au bout de 10 mois, fin octobre", "expr": "SR / CA * 360", "unite": "jours" },
+          { "texte": "Marge de sécurité = 540 000 − 450 000", "expr": "CA - SR", "nom": "MS", "unite": "€" },
+          { "texte": "Indice de sécurité = 90 000 ÷ 540 000 × 100", "expr": "MS / CA * 100", "unite": "%" },
+          { "texte": "Levier opérationnel = MCV ÷ résultat = 324 000 ÷ 54 000", "expr": "MCV / R", "unite": "coef" }
+        ] },
+        { "type": "calculateur", "formule": "f-sr", "titre": "Calculateur : modifiez les données du Bistrot des Quais", "valeurs": { "CA": 540000, "tCV": 40, "CF": 270000 } },
+        { "type": "attention", "md": "**Activité saisonnière** : le calcul du point mort par la règle de trois suppose un CA réparti également sur l'année. Si l'activité est saisonnière, on cumule le CA **mois par mois** jusqu'à atteindre le SR." },
+        { "type": "averifier", "md": "Le point mort se calcule ici sur une année de 360 jours. Pour un restaurant fermé une partie de l'année, certains professeurs raisonnent en **jours d'ouverture** : vérifiez la convention attendue." },
+        { "type": "question", "question": "Le Bistrot des Quais a un levier opérationnel de 6. Que devient son résultat si le CA baisse de 10 % ?", "reponse": "Il baisse d'environ 6 × 10 % = **60 %** : de 54 000 € à 21 600 €. Vérification : MCV = 486 000 × 0,60 = 291 600 € ; 291 600 − 270 000 = 21 600 €." }
+      ]
+    },
+    {
+      "id": "c6",
+      "titre": "6. Analyser et rédiger : la méthode",
+      "blocs": [
+        { "type": "texte", "md": "À l'examen, un calcul sans commentaire rapporte peu de points. Pour **analyser** une performance :\n1. **Calculer** les indicateurs demandés (avec la formule écrite et l'unité).\n2. **Comparer** : à l'année précédente, au budget, aux repères de la profession ou d'une autre unité.\n3. **Expliquer** les écarts : prix, volume (fréquentation), mix des ventes, maîtrise des coûts, poids des charges fixes.\n4. **Conclure** sur la performance (satisfaisante ou non, et pourquoi).\n5. **Proposer** des actions concrètes et chiffrées si possible." },
+        { "type": "exemple", "titre": "Exemple de paragraphe d'analyse", "md": "« Le ratio matières atteint 33 %, en haut de la fourchette professionnelle (25 à 35 %), contre 29 % l'an dernier. Cette dérive de 4 points représente environ 24 000 € de marge brute perdue sur un CA de 600 000 €. Elle s'explique probablement par la hausse du prix des produits frais non répercutée sur la carte. Il est recommandé de mettre à jour les fiches techniques, de renégocier avec les fournisseurs et d'ajuster le prix de trois plats à faible marge. »" },
+        { "type": "attention", "md": "Toujours raisonner sur le **CA HT** : la TVA collectée n'appartient pas à l'entreprise. Un ratio calculé sur un CA TTC est faux." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "La performance d'exploitation se mesure par **plusieurs méthodes** : SIG (EBE), tableau de gestion hôtelier (marges, RBE), analyse par variabilité (MCV, SR).",
+    "Tableau de gestion : **CA HT − matières = marge brute − personnel = marge sur coût principal − frais généraux = RBE − coûts d'occupation = résultat courant**.",
+    "**Coût principal = matières + personnel** ; chaque poste s'exprime en **% du CA HT**.",
+    "**EBE** : après loyers, avant amortissements et intérêts. **RBE** : avant tous les coûts d'occupation → juge le **gestionnaire** et compare des unités aux montages différents.",
+    "**Profitabilité = résultat ÷ CA** (≠ rentabilité = résultat ÷ capitaux).",
+    "**Contribution d'un service = CA du service − charges directes** ; la somme des contributions − charges non réparties = RBE.",
+    "**SR = CF ÷ taux de MCV** ; **point mort = SR ÷ CA × 360** ; **marge de sécurité = CA − SR** ; **indice = MS ÷ CA**.",
+    "**Levier opérationnel = MCV ÷ résultat** : plus il est élevé, plus le résultat est sensible à une baisse d'activité.",
+    "Une analyse = **calculer, comparer, expliquer, conclure, proposer**."
+  ],
+  "pieges": [
+    { "piege": "Calculer les ratios sur le CA TTC.", "correction": "Les ratios se calculent toujours sur le **CA HT**." },
+    { "piege": "Confondre EBE et RBE, ou écrire qu'ils sont toujours égaux.", "correction": "L'EBE déduit les loyers et le crédit-bail ; le RBE les place dans les coûts d'occupation. Ils ne sont égaux que si l'établissement n'a ni loyer ni crédit-bail (et dans un cas simplifié)." },
+    { "piege": "Ranger les amortissements dans les frais généraux.", "correction": "Les amortissements sont des **coûts d'occupation** : ils sont déduits **après** le RBE." },
+    { "piege": "Diviser les charges fixes par le taux de charges variables pour obtenir le SR.", "correction": "On divise par le **taux de MCV** (= 1 − taux de CV)." },
+    { "piege": "Oublier de convertir le taux de MCV en décimal (diviser par 60 au lieu de 0,60).", "correction": "SR = 270 000 ÷ **0,60** = 450 000 €, pas 270 000 ÷ 60." },
+    { "piege": "Arrondir le SR en couverts à l'entier inférieur.", "correction": "On arrondit à l'**entier supérieur** : avec un couvert de moins, le résultat est encore négatif." },
+    { "piege": "Calculer le point mort par règle de trois pour un établissement très saisonnier.", "correction": "En cas de saisonnalité, cumuler le CA **mois par mois**." },
+    { "piege": "Confondre profitabilité et rentabilité.", "correction": "Profitabilité : résultat ÷ **CA**. Rentabilité : résultat ÷ **capitaux**." },
+    { "piege": "Proposer de fermer un service parce que sa contribution est faible.", "correction": "Une contribution positive couvre une partie des charges non réparties ; comparer le résultat **avec et sans** le service, et penser aux effets sur les autres services." },
+    { "piege": "Donner un résultat sans phrase d'interprétation.", "correction": "À l'E4, la qualité de l'analyse et l'argumentation sont des critères d'évaluation : chaque calcul doit être commenté." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Formule de la marge brute (restauration)", "verso": "**Marge brute = CA HT − coût des matières consommées**" },
+    { "id": "f2", "recto": "Qu'est-ce que le coût principal ?", "verso": "**Coût matières + charges de personnel** : les deux plus gros postes d'un restaurant." },
+    { "id": "f3", "recto": "Marge sur coût principal", "verso": "**CA HT − coût principal** (ou marge brute − charges de personnel)." },
+    { "id": "f4", "recto": "Comment obtient-on le RBE dans le tableau de gestion ?", "verso": "**Marge sur coût principal − frais généraux** (hors loyers et crédit-bail)." },
+    { "id": "f5", "recto": "Que contiennent les coûts d'occupation ?", "verso": "**Loyers, redevances de crédit-bail, dotations aux amortissements, intérêts des emprunts.**" },
+    { "id": "f6", "recto": "À quoi sert le RBE ?", "verso": "Mesurer la performance **opérationnelle** du gestionnaire, indépendamment de l'investissement et du financement ; **comparer** des unités aux montages juridiques et financiers différents." },
+    { "id": "f7", "recto": "Formule de l'EBE (SIG)", "verso": "**EBE = valeur ajoutée + subventions d'exploitation − impôts et taxes − charges de personnel**" },
+    { "id": "f8", "recto": "Différence essentielle EBE / RBE", "verso": "L'EBE est calculé **après** les loyers et le crédit-bail ; le RBE **avant** tous les coûts d'occupation." },
+    { "id": "f9", "recto": "Taux de profitabilité", "verso": "**Résultat ÷ CA HT × 100** (préciser le résultat retenu)." },
+    { "id": "f10", "recto": "Profitabilité vs rentabilité", "verso": "Profitabilité : résultat ÷ **CA**. Rentabilité : résultat ÷ **capitaux** investis ou propres." },
+    { "id": "f11", "recto": "Contribution d'un service", "verso": "**CA du service − charges directes du service**. La somme des contributions couvre les charges non réparties." },
+    { "id": "f12", "recto": "Marge sur coût variable (MCV)", "verso": "**CA − charges variables** ; taux de MCV = MCV ÷ CA." },
+    { "id": "f13", "recto": "Seuil de rentabilité en valeur", "verso": "**SR = charges fixes ÷ taux de MCV** : CA pour lequel le résultat est nul." },
+    { "id": "f14", "recto": "Seuil de rentabilité en couverts", "verso": "**Charges fixes ÷ MCV par couvert**, arrondi à l'entier **supérieur**." },
+    { "id": "f15", "recto": "Point mort (activité régulière)", "verso": "**SR ÷ CA annuel × 360** jours (même base dans tous les calculs)." },
+    { "id": "f16", "recto": "Marge de sécurité", "verso": "**CA − SR** : baisse de CA supportable avant de perdre de l'argent." },
+    { "id": "f17", "recto": "Indice de sécurité", "verso": "**Marge de sécurité ÷ CA × 100**" },
+    { "id": "f18", "recto": "Levier opérationnel", "verso": "**MCV ÷ résultat** = variation relative du résultat ÷ variation relative du CA." },
+    { "id": "f19", "recto": "Charge semi-variable : que faire ?", "verso": "La **répartir** entre une part fixe et une part variable avant de construire le compte de résultat par variabilité." },
+    { "id": "f20", "recto": "Les 5 temps d'une analyse de performance", "verso": "**Calculer, comparer, expliquer, conclure, proposer.**" }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Sur quelle base calcule-t-on les ratios du tableau de gestion ?", "choix": ["Le CA TTC", "Le CA HT", "Le résultat courant", "La marge brute"], "bonne": 1, "explication": "Les ratios s'expriment en % du **CA HT** ; la TVA n'est pas une ressource de l'entreprise." },
+    { "id": "q2", "question": "CA HT 400 000 €, coût matières 120 000 €. Quelle est la marge brute ?", "choix": ["120 000 €", "280 000 €", "520 000 €", "30 %"], "bonne": 1, "explication": "Marge brute = 400 000 − 120 000 = **280 000 €** (70 % du CA)." },
+    { "id": "q3", "question": "Le coût principal regroupe :", "choix": ["Matières et frais généraux", "Personnel et coûts d'occupation", "Matières et personnel", "Toutes les charges variables"], "bonne": 2, "explication": "Coût principal = **matières + personnel**." },
+    { "id": "q4", "question": "Laquelle de ces charges est un coût d'occupation ?", "choix": ["L'énergie", "Les dotations aux amortissements", "La blanchisserie", "Les charges sociales"], "bonne": 1, "explication": "Les **amortissements** (avec loyers, crédit-bail et intérêts) sont des coûts d'occupation, déduits après le RBE." },
+    { "id": "q5", "question": "Un groupe veut comparer la gestion de ses directeurs d'hôtels, certains propriétaires des murs, d'autres locataires. Quel indicateur choisir ?", "choix": ["L'EBE", "Le résultat net", "Le RBE", "Le résultat courant"], "bonne": 2, "explication": "Le **RBE** ne dépend pas des loyers, amortissements et intérêts : il mesure ce qui relève du directeur." },
+    { "id": "q6", "question": "Deux restaurants ont le même RBE. L'un est locataire, l'autre propriétaire. Lequel a le plus petit EBE (cas simple) ?", "choix": ["Le locataire", "Le propriétaire", "Ils ont le même EBE", "On ne peut pas savoir"], "bonne": 0, "explication": "Le loyer du **locataire** est une charge externe qui diminue l'EBE ; les amortissements et intérêts du propriétaire sont situés après l'EBE." },
+    { "id": "q7", "question": "Résultat 30 000 €, CA HT 500 000 €. Taux de profitabilité ?", "choix": ["6 %", "16,7 %", "0,06 %", "60 %"], "bonne": 0, "explication": "30 000 ÷ 500 000 × 100 = **6 %**." },
+    { "id": "q8", "question": "Le taux de profitabilité rapporte le résultat :", "choix": ["aux capitaux propres", "au total du bilan", "au chiffre d'affaires", "aux charges fixes"], "bonne": 2, "explication": "Profitabilité = résultat ÷ **CA**. Les rapports aux capitaux mesurent la rentabilité." },
+    { "id": "q9", "question": "Restauration : CA 300 000 €, charges directes 285 000 €. La contribution est :", "choix": ["Négative", "15 000 €, soit 5 % du CA du service", "285 000 €", "95 %"], "bonne": 1, "explication": "300 000 − 285 000 = **15 000 €**, soit 5 % : faible mais positive." },
+    { "id": "q10", "question": "CF 120 000 €, taux de MCV 40 %. Seuil de rentabilité ?", "choix": ["48 000 €", "200 000 €", "300 000 €", "3 000 €"], "bonne": 2, "explication": "SR = 120 000 ÷ 0,40 = **300 000 €**." },
+    { "id": "q11", "question": "SR 300 000 €, CA annuel 400 000 € réparti régulièrement. Point mort (base 360 jours) ?", "choix": ["270 jours, fin septembre", "300 jours, fin octobre", "133 jours", "90 jours"], "bonne": 0, "explication": "300 000 ÷ 400 000 × 360 = **270 jours** = 9 mois de 30 jours → fin septembre." },
+    { "id": "q12", "question": "CA 400 000 €, SR 300 000 €. Indice de sécurité ?", "choix": ["33,3 %", "75 %", "25 %", "100 000 €"], "bonne": 2, "explication": "Marge de sécurité 100 000 € ; indice = 100 000 ÷ 400 000 = **25 %** : le CA peut baisser de 25 % avant la perte." },
+    { "id": "q13", "question": "MCV 200 000 €, résultat 40 000 €. Si le CA augmente de 10 %, le résultat augmente d'environ :", "choix": ["10 %", "20 %", "50 %", "5 %"], "bonne": 2, "explication": "Levier = 200 000 ÷ 40 000 = 5 ; 5 × 10 % = **50 %**." },
+    { "id": "q14", "question": "Parmi ces charges, laquelle est plutôt variable pour un restaurant ?", "choix": ["Le loyer", "Le salaire du chef permanent", "Les commissions sur cartes bancaires", "L'assurance"], "bonne": 2, "explication": "Les **commissions** sont proportionnelles aux encaissements, donc à l'activité." },
+    { "id": "q15", "question": "Pour un établissement très saisonnier, le point mort se détermine :", "choix": ["par règle de trois sur 360 jours", "en cumulant le CA mois par mois", "en divisant le SR par 12", "il ne peut pas être calculé"], "bonne": 1, "explication": "La règle de trois suppose une activité régulière ; sinon on **cumule** le CA réel ou prévu mois après mois." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Compléter le tableau de gestion",
+      "contexte": "Le restaurant « La Table du Marché » présente les données de l'exercice N (en € HT) :\n- chiffre d'affaires : 480 000 € ;\n- coût des matières consommées : 139 200 € ;\n- charges de personnel : 177 600 € ;\n- frais généraux : 62 400 € ;\n- coûts d'occupation : 57 600 €.",
+      "variables": { "CA": 480000, "MAT": 139200, "PERS": 177600, "FG": 62400, "OCC": 57600 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez la marge brute.", "type": "nombre", "unite": "€", "reponse": "CA - MAT", "etapes": [ { "texte": "Marge brute = CA HT − coût matières = 480 000 − 139 200", "expr": "CA - MAT", "nom": "MB", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le ratio matières (en %).", "type": "nombre", "unite": "%", "reponse": "MAT / CA * 100", "etapes": [ { "texte": "Ratio matières = 139 200 ÷ 480 000 × 100", "expr": "MAT / CA * 100", "unite": "%" } ] },
+        { "id": "c", "enonce": "Calculez le coût principal.", "type": "nombre", "unite": "€", "reponse": "MAT + PERS", "etapes": [ { "texte": "Coût principal = 139 200 + 177 600", "expr": "MAT + PERS", "nom": "CP", "unite": "€" }, { "texte": "Soit en % du CA", "expr": "CP / CA * 100", "unite": "%" } ] },
+        { "id": "d", "enonce": "Calculez le RBE.", "type": "nombre", "unite": "€", "reponse": "CA - MAT - PERS - FG", "etapes": [ { "texte": "Marge sur coût principal = 480 000 − 316 800", "expr": "CA - CP", "nom": "MCP", "unite": "€" }, { "texte": "RBE = 163 200 − 62 400", "expr": "MCP - FG", "nom": "RBE", "unite": "€" } ] },
+        { "id": "e", "enonce": "Calculez le taux de RBE (en % du CA HT).", "type": "nombre", "unite": "%", "reponse": "(CA - MAT - PERS - FG) / CA * 100", "etapes": [ { "texte": "Taux de RBE = 100 800 ÷ 480 000 × 100", "expr": "RBE / CA * 100", "unite": "%" } ] },
+        { "id": "f", "enonce": "Calculez le résultat courant.", "type": "nombre", "unite": "€", "reponse": "CA - MAT - PERS - FG - OCC", "etapes": [ { "texte": "Résultat courant = 100 800 − 57 600", "expr": "RBE - OCC", "nom": "RC", "unite": "€" }, { "texte": "Soit en % du CA", "expr": "RC / CA * 100", "unite": "%" } ] },
+        { "id": "g", "enonce": "Comparez les ratios de l'établissement aux repères professionnels (matières 25-35 %, personnel 30-40 %, frais généraux 10-15 %) et concluez.", "type": "redaction", "attendus": [ "Ratio matières 29 % : dans la fourchette (plutôt bien maîtrisé).", "Ratio personnel 37 % : dans la fourchette, mais dans sa moitié haute : à surveiller (plannings, productivité).", "Ratio frais généraux 13 % : dans la fourchette.", "Conclusion : RBE de 21 % du CA, gestion opérationnelle satisfaisante ; le résultat courant (9 %) dépend aussi des coûts d'occupation (12 %)." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "EBE ou RBE : propriétaire ou locataire ?",
+      "contexte": "Un groupe possède deux brasseries à l'activité identique : CA HT 700 000 €, coût matières 210 000 €, charges de personnel 259 000 €, frais généraux (hors loyers et crédit-bail, impôts et taxes compris) 84 000 €.\n- Brasserie A, **propriétaire** des murs : amortissements 52 000 €, intérêts d'emprunt 18 000 €.\n- Brasserie B, **locataire** : loyer 66 000 €, amortissements des agencements 14 000 €.\nOn se place dans un cas simplifié : pas de subvention d'exploitation, pas d'autres charges financières.",
+      "variables": { "CA": 700000, "MAT": 210000, "PERS": 259000, "FG": 84000, "AMA": 52000, "INTA": 18000, "LOYB": 66000, "AMB": 14000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le RBE de chaque brasserie.", "type": "nombre", "unite": "€", "reponse": "CA - MAT - PERS - FG", "etapes": [ { "texte": "RBE = CA − matières − personnel − frais généraux = 700 000 − 210 000 − 259 000 − 84 000 (identique pour A et B)", "expr": "CA - MAT - PERS - FG", "nom": "RBE", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le résultat courant de la brasserie A.", "type": "nombre", "unite": "€", "reponse": "CA - MAT - PERS - FG - AMA - INTA", "etapes": [ { "texte": "Coûts d'occupation de A = 52 000 + 18 000", "expr": "AMA + INTA", "nom": "OCCA", "unite": "€" }, { "texte": "Résultat courant A = 147 000 − 70 000", "expr": "RBE - OCCA", "unite": "€" } ] },
+        { "id": "c", "enonce": "Calculez le résultat courant de la brasserie B.", "type": "nombre", "unite": "€", "reponse": "CA - MAT - PERS - FG - LOYB - AMB", "etapes": [ { "texte": "Coûts d'occupation de B = 66 000 + 14 000", "expr": "LOYB + AMB", "nom": "OCCB", "unite": "€" }, { "texte": "Résultat courant B = 147 000 − 80 000", "expr": "RBE - OCCB", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez l'EBE de la brasserie B (cas simplifié).", "type": "nombre", "unite": "€", "reponse": "CA - MAT - PERS - FG - LOYB", "etapes": [ { "texte": "Le loyer est une charge externe : il est déduit avant l'EBE. EBE B = 147 000 − 66 000", "expr": "RBE - LOYB", "unite": "€" }, { "texte": "Pour A, aucun loyer : EBE A = RBE", "expr": "RBE", "unite": "€" } ] },
+        { "id": "e", "enonce": "Le groupe veut verser une prime au directeur le plus performant. Quel indicateur doit-il retenir ? Justifiez.", "type": "redaction", "attendus": [ "Le RBE, identique (147 000 €, 21 % du CA) : les deux directeurs ont la même performance de gestion.", "L'EBE et le résultat courant diffèrent à cause du loyer, des amortissements et des intérêts, qui relèvent de décisions des propriétaires, pas des directeurs.", "Utiliser l'EBE pénaliserait injustement le directeur de B." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Faut-il garder le restaurant de l'hôtel ?",
+      "contexte": "L'hôtel-restaurant « Les Remparts » (3 étoiles) présente :\n- hébergement : CA 820 000 €, charges directes 287 000 € ;\n- restauration : CA 410 000 €, charges directes 385 400 € ;\n- charges non réparties (direction, commercial, entretien, énergie) : 236 000 €.\nLe propriétaire envisage de fermer le restaurant, « qui ne rapporte rien ».",
+      "variables": { "CAH": 820000, "CDH": 287000, "CAR": 410000, "CDR": 385400, "CNR": 236000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez la contribution de l'hébergement.", "type": "nombre", "unite": "€", "reponse": "CAH - CDH", "etapes": [ { "texte": "Contribution hébergement = 820 000 − 287 000", "expr": "CAH - CDH", "nom": "CH", "unite": "€" }, { "texte": "Taux de contribution", "expr": "CH / CAH * 100", "unite": "%" } ] },
+        { "id": "b", "enonce": "Calculez la contribution de la restauration.", "type": "nombre", "unite": "€", "reponse": "CAR - CDR", "etapes": [ { "texte": "Contribution restauration = 410 000 − 385 400", "expr": "CAR - CDR", "nom": "CR", "unite": "€" }, { "texte": "Taux de contribution", "expr": "CR / CAR * 100", "unite": "%" } ] },
+        { "id": "c", "enonce": "Calculez le RBE de l'établissement.", "type": "nombre", "unite": "€", "reponse": "CAH - CDH + CAR - CDR - CNR", "etapes": [ { "texte": "RBE = 533 000 + 24 600 − 236 000", "expr": "CH + CR - CNR", "nom": "RBE", "unite": "€" }, { "texte": "Taux de RBE sur le CA total de 1 230 000 €", "expr": "RBE / (CAH + CAR) * 100", "unite": "%" } ] },
+        { "id": "d", "enonce": "Si le restaurant ferme et que les charges non réparties restent les mêmes, quel serait le RBE (sans effet sur l'hébergement) ?", "type": "nombre", "unite": "€", "reponse": "CAH - CDH - CNR", "etapes": [ { "texte": "RBE sans restauration = 533 000 − 236 000", "expr": "CH - CNR", "unite": "€" } ] },
+        { "id": "e", "enonce": "Conseillez le propriétaire.", "type": "redaction", "attendus": [ "La contribution de la restauration est faible (6 %) mais positive : la fermeture ferait baisser le RBE de 24 600 € (de 321 600 € à 297 000 €).", "Effets indirects : perte d'attractivité pour la clientèle hôtelière (petit-déjeuner, séminaires, clientèle d'affaires), risque sur le taux d'occupation et sur le classement.", "Recommandation : garder le restaurant et améliorer sa contribution (ratio matières, organisation du personnel, carte, prix, offre séminaires)." ] }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : analyse par variabilité du Bistrot des Quais",
+      "contexte": "M. Arnaud, gérant du « Bistrot des Quais » (ouvert toute l'année, activité régulière), vous transmet ses prévisions pour N+1 :\n- 20 000 couverts à 32 € HT de ticket moyen ;\n- charges variables : matières 28 % du CA HT, extras 5 % du CA HT, autres charges variables 3 % du CA HT ;\n- charges fixes : personnel permanent 198 000 €, frais généraux fixes 54 000 €, coûts d'occupation 76 000 €.\nIl craint une baisse de fréquentation de 10 % et vous demande d'évaluer le risque.",
+      "variables": { "COUV": 20000, "TM": 32, "tMAT": 28, "tEXT": 5, "tAUT": 3, "PFIX": 198000, "FGF": 54000, "OCC": 76000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le CA HT prévisionnel.", "type": "nombre", "unite": "€", "reponse": "COUV * TM", "etapes": [ { "texte": "CA HT = 20 000 couverts × 32 €", "expr": "COUV * TM", "nom": "CA", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez la marge sur coût variable.", "type": "nombre", "unite": "€", "reponse": "COUV * TM * (100 - tMAT - tEXT - tAUT) / 100", "etapes": [ { "texte": "Taux de charges variables = 28 + 5 + 3", "expr": "tMAT + tEXT + tAUT", "nom": "tCV", "unite": "%" }, { "texte": "Charges variables = 640 000 × 36 %", "expr": "CA * tCV / 100", "nom": "CV", "unite": "€" }, { "texte": "MCV = 640 000 − 230 400", "expr": "CA - CV", "nom": "MCV", "unite": "€" }, { "texte": "Taux de MCV", "expr": "MCV / CA * 100", "nom": "tMCV", "unite": "%" } ] },
+        { "id": "c", "enonce": "Calculez le résultat prévisionnel.", "type": "nombre", "unite": "€", "reponse": "COUV * TM * (100 - tMAT - tEXT - tAUT) / 100 - PFIX - FGF - OCC", "etapes": [ { "texte": "Charges fixes = 198 000 + 54 000 + 76 000", "expr": "PFIX + FGF + OCC", "nom": "CF", "unite": "€" }, { "texte": "Résultat = 409 600 − 328 000", "expr": "MCV - CF", "nom": "R", "unite": "€" } ] },
+        { "id": "d", "enonce": "Calculez le seuil de rentabilité en valeur.", "type": "nombre", "unite": "€", "reponse": "(PFIX + FGF + OCC) / ((100 - tMAT - tEXT - tAUT) / 100)", "etapes": [ { "texte": "SR = 328 000 ÷ 0,64", "expr": "CF / (tMCV / 100)", "nom": "SR", "unite": "€" } ] },
+        { "id": "e", "enonce": "Calculez le seuil de rentabilité en nombre de couverts (arrondi à l'entier supérieur).", "type": "nombre", "unite": "couverts", "reponse": "plafond((PFIX + FGF + OCC) / (TM * (100 - tMAT - tEXT - tAUT) / 100))", "etapes": [ { "texte": "MCV par couvert = 32 × 0,64", "expr": "TM * tMCV / 100", "nom": "mcvu", "unite": "€" }, { "texte": "328 000 ÷ 20,48 = 16 015,6 → on arrondit au-dessus", "expr": "plafond(CF / mcvu)", "unite": "couverts" } ] },
+        { "id": "f", "enonce": "Calculez le point mort en jours (base 360 jours).", "type": "nombre", "unite": "jours", "reponse": "(PFIX + FGF + OCC) / ((100 - tMAT - tEXT - tAUT) / 100) / (COUV * TM) * 360", "etapes": [ { "texte": "Point mort = 512 500 ÷ 640 000 × 360 = 288,3 jours → 9 mois et 18,3 jours : le SR est atteint vers le 19 octobre", "expr": "SR / CA * 360", "unite": "jours" } ] },
+        { "id": "g", "enonce": "Calculez l'indice de sécurité.", "type": "nombre", "unite": "%", "reponse": "(COUV * TM - (PFIX + FGF + OCC) / ((100 - tMAT - tEXT - tAUT) / 100)) / (COUV * TM) * 100", "etapes": [ { "texte": "Marge de sécurité = 640 000 − 512 500", "expr": "CA - SR", "nom": "MS", "unite": "€" }, { "texte": "Indice de sécurité = 127 500 ÷ 640 000 × 100", "expr": "MS / CA * 100", "unite": "%" } ] },
+        { "id": "h", "enonce": "Calculez le levier opérationnel.", "type": "nombre", "unite": "coef", "reponse": "(COUV * TM * (100 - tMAT - tEXT - tAUT) / 100) / (COUV * TM * (100 - tMAT - tEXT - tAUT) / 100 - PFIX - FGF - OCC)", "etapes": [ { "texte": "Levier = MCV ÷ résultat = 409 600 ÷ 81 600", "expr": "MCV / R", "nom": "LEV", "unite": "coef" } ] },
+        { "id": "i", "enonce": "Calculez le résultat si la fréquentation baisse de 10 % (même ticket moyen).", "type": "nombre", "unite": "€", "reponse": "COUV * 0.9 * TM * (100 - tMAT - tEXT - tAUT) / 100 - PFIX - FGF - OCC", "etapes": [ { "texte": "Nouveau CA = 640 000 × 0,90", "expr": "CA * 0.9", "nom": "CA2", "unite": "€" }, { "texte": "Nouvelle MCV = 576 000 × 0,64", "expr": "CA2 * tMCV / 100", "nom": "MCV2", "unite": "€" }, { "texte": "Nouveau résultat = 368 640 − 328 000", "expr": "MCV2 - CF", "nom": "R2", "unite": "€" }, { "texte": "Variation du résultat en % (contrôle : ≈ levier × −10 %)", "expr": "(R2 - R) / R * 100", "unite": "%" } ] },
+        { "id": "j", "enonce": "Rédigez une note de synthèse pour M. Arnaud : le risque est-il acceptable ? Que proposez-vous ?", "type": "redaction", "attendus": [ "Le bistrot est bénéficiaire (81 600 €, soit 12,75 % du CA) et atteint son SR vers le 19 octobre.", "Indice de sécurité de 19,9 % : le CA peut baisser d'environ 20 % avant la perte ; une baisse de 10 % reste supportable.", "Mais le levier (≈ 5) est élevé : −10 % de fréquentation entraîne −50 % de résultat (40 640 €), à cause du poids des charges fixes (51 % du CA).", "Propositions : rendre des charges plus variables (extras plutôt que permanents en basse saison), agir sur la fréquentation (offre midi, fidélisation, événements), surveiller le ratio matières, revoir le ticket moyen (suggestion de vente)." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-ratio",
+      "nom": "Ratio d'un poste en % du CA",
+      "expression": "Ratio = Poste ÷ CA HT × 100",
+      "termes": [ { "symbole": "Poste", "sens": "Montant de la charge ou de la marge étudiée (matières, personnel, frais généraux, RBE…)", "unite": "€" }, { "symbole": "CA HT", "sens": "Chiffre d'affaires hors taxes de la même période", "unite": "€" } ],
+      "role": "Exprimer chaque poste du tableau de gestion en pourcentage pour comparer des périodes ou des établissements de tailles différentes.",
+      "decision": "Repérer un poste qui dérive (ratio matières, ratio personnel) et déclencher une action corrective.",
+      "quand": "Dès qu'on analyse un tableau de gestion ou qu'on compare à des repères professionnels.",
+      "interpretation": "Pour un poste de charges, un ratio plus faible est meilleur, à qualité égale. Pour une marge ou un résultat, un ratio plus élevé est meilleur. Toujours comparer : N-1, budget, repères du secteur.",
+      "exemple": { "contexte": "Un restaurant a un CA HT de 600 000 € et un coût matières de 180 000 €.", "variables": { "POSTE": 180000, "CA": 600000 }, "etapes": [ { "texte": "Ratio matières = 180 000 ÷ 600 000 × 100", "expr": "POSTE / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Utiliser le CA TTC.", "Comparer des ratios de périodes de longueur différente sans le dire." ],
+      "entrainement": { "variables": { "CA": { "min": 250000, "max": 1200000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "t": { "min": 24, "max": 40, "pas": 1, "unite": "%", "cache": true }, "POSTE": { "expr": "CA * t / 100", "unite": "€", "libelle": "Charges de personnel" } }, "enonce": "Un restaurant réalise un CA HT de {CA} et supporte {POSTE} de charges de personnel. Calculez le ratio de charges de personnel.", "etapes": [ { "texte": "Ratio = charges de personnel ÷ CA HT × 100", "expr": "POSTE / CA * 100", "unite": "%" } ], "reponse": "POSTE / CA * 100", "unite": "%", "conclusions": [ { "si": "t > 40", "texte": "Au-dessus de la fourchette repère (30 à 40 %) : ratio élevé, vérifier plannings et productivité." }, { "si": "t >= 30", "et": "t <= 40", "texte": "Dans la fourchette repère de 30 à 40 % : comparer avec N-1 et le budget." }, { "si": "t < 30", "texte": "Sous la fourchette repère : bonne productivité, ou sous-effectif à vérifier (qualité de service)." } ] },
+      "sources": ["Sujet bac STHR 2022 (Éduscol)", "L'Hôtellerie-Restauration, tableau de gestion restaurant"]
+    },
+    {
+      "id": "f-marge-brute",
+      "nom": "Marge brute",
+      "expression": "Marge brute = CA HT − Coût des matières consommées",
+      "termes": [ { "symbole": "CA HT", "sens": "Chiffre d'affaires hors taxes", "unite": "€" }, { "symbole": "Coût matières", "sens": "Achats de denrées et boissons ± variation de stock, diminués des consommations du personnel et des offerts", "unite": "€" } ],
+      "role": "Mesurer ce qui reste après avoir payé les matières : efficacité des achats, de la production et des prix de vente.",
+      "decision": "Fixer les prix de vente, renégocier les achats, faire respecter les fiches techniques.",
+      "quand": "Premier niveau du tableau de gestion ; analyse de la carte.",
+      "interpretation": "Un taux de marge brute élevé (ratio matières faible) est favorable. Une baisse signale une hausse du coût des denrées, des pertes ou des portions non maîtrisées.",
+      "exemple": { "contexte": "CA HT 600 000 €, coût matières 180 000 €.", "variables": { "CA": 600000, "MAT": 180000 }, "etapes": [ { "texte": "Marge brute = 600 000 − 180 000", "expr": "CA - MAT", "nom": "MB", "unite": "€" }, { "texte": "Taux de marge brute = 420 000 ÷ 600 000 × 100", "expr": "MB / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Oublier la variation de stock dans le coût matières.", "Confondre marge brute et RBE." ],
+      "entrainement": { "variables": { "CA": { "min": 200000, "max": 1000000, "pas": 5000, "unite": "€", "libelle": "CA HT" }, "t": { "min": 22, "max": 38, "pas": 1, "unite": "%", "cache": true }, "MAT": { "expr": "arrondi(CA * t / 100, -2)", "unite": "€", "libelle": "Coût matières" } }, "enonce": "CA HT : {CA} ; coût des matières consommées : {MAT}. Calculez la marge brute.", "etapes": [ { "texte": "Marge brute = CA HT − coût matières", "expr": "CA - MAT", "nom": "MB", "unite": "€" }, { "texte": "Taux de marge brute", "expr": "MB / CA * 100", "unite": "%" } ], "reponse": "CA - MAT", "unite": "€" },
+      "sources": ["L'Hôtellerie-Restauration, tableau de gestion restaurant", "Sujet bac STHR 2022 (Éduscol)"]
+    },
+    {
+      "id": "f-cout-principal",
+      "nom": "Coût principal et marge sur coût principal",
+      "expression": "Coût principal = Matières + Personnel ; Marge sur coût principal = CA HT − Coût principal",
+      "termes": [ { "symbole": "Matières", "sens": "Coût des matières consommées", "unite": "€" }, { "symbole": "Personnel", "sens": "Salaires + charges sociales", "unite": "€" }, { "symbole": "CA HT", "sens": "Chiffre d'affaires hors taxes", "unite": "€" } ],
+      "role": "Suivre les deux plus gros postes d'un restaurant ensemble : on peut accepter un ratio matières plus élevé si le personnel est plus faible (produits élaborés), et inversement.",
+      "decision": "Arbitrer entre « faire » (personnel) et « acheter élaboré » (matières), dimensionner les équipes.",
+      "quand": "Dans le tableau de gestion, entre marge brute et RBE.",
+      "interpretation": "Plus le coût principal est faible en % du CA, plus il reste pour couvrir frais généraux et coûts d'occupation.",
+      "exemple": { "contexte": "CA HT 600 000 €, matières 180 000 €, personnel 222 000 €.", "variables": { "CA": 600000, "MAT": 180000, "PERS": 222000 }, "etapes": [ { "texte": "Coût principal = 180 000 + 222 000", "expr": "MAT + PERS", "nom": "CP", "unite": "€" }, { "texte": "Coût principal en % du CA", "expr": "CP / CA * 100", "unite": "%" }, { "texte": "Marge sur coût principal = 600 000 − 402 000", "expr": "CA - CP", "nom": "MCP", "unite": "€" }, { "texte": "Taux de marge sur coût principal", "expr": "MCP / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Ajouter les frais généraux au coût principal.", "Calculer la marge sur coût principal à partir du CA TTC." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 1000000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "tm": { "min": 24, "max": 35, "pas": 1, "cache": true }, "tp": { "min": 30, "max": 40, "pas": 1, "cache": true }, "MAT": { "expr": "CA * tm / 100", "unite": "€", "libelle": "Matières" }, "PERS": { "expr": "CA * tp / 100", "unite": "€", "libelle": "Personnel" } }, "enonce": "CA HT : {CA} ; matières : {MAT} ; personnel : {PERS}. Calculez la marge sur coût principal.", "etapes": [ { "texte": "Coût principal = matières + personnel", "expr": "MAT + PERS", "nom": "CP", "unite": "€" }, { "texte": "Marge sur coût principal = CA HT − coût principal", "expr": "CA - CP", "nom": "MCP", "unite": "€" }, { "texte": "En % du CA", "expr": "MCP / CA * 100", "unite": "%" } ], "reponse": "CA - MAT - PERS", "unite": "€" },
+      "sources": ["L'Hôtellerie-Restauration, tableau de gestion restaurant", "Sujet bac STHR 2022 (Éduscol)"]
+    },
+    {
+      "id": "f-rbe",
+      "nom": "Résultat brut d'exploitation (RBE)",
+      "expression": "RBE = Marge sur coût principal − Frais généraux",
+      "termes": [ { "symbole": "Marge sur coût principal", "sens": "CA HT − (matières + personnel)", "unite": "€" }, { "symbole": "Frais généraux", "sens": "Autres charges d'exploitation, hors loyers, crédit-bail, amortissements et intérêts", "unite": "€" } ],
+      "role": "Mesurer la performance opérationnelle du gestionnaire, indépendamment des décisions d'investissement et de financement.",
+      "decision": "Évaluer un directeur, comparer des unités d'une chaîne (propriétaires ou locataires), vérifier qu'un emplacement peut supporter ses coûts d'occupation.",
+      "quand": "Tableau de gestion hôtelier ; comparaison entre établissements ; étude de faisabilité (le RBE doit couvrir les coûts d'occupation).",
+      "interpretation": "Le RBE doit être positif et suffisant pour couvrir les coûts d'occupation. Un taux de RBE en hausse traduit une meilleure maîtrise des coûts ou une meilleure activité.",
+      "exemple": { "contexte": "Marge sur coût principal 198 000 €, frais généraux 72 000 €, CA HT 600 000 €.", "variables": { "MCP": 198000, "FG": 72000, "CA": 600000 }, "etapes": [ { "texte": "RBE = 198 000 − 72 000", "expr": "MCP - FG", "nom": "RBE", "unite": "€" }, { "texte": "Taux de RBE = 126 000 ÷ 600 000 × 100", "expr": "RBE / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Déduire les loyers ou les amortissements avant le RBE.", "Confondre RBE et EBE." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 1200000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "tm": { "min": 25, "max": 34, "pas": 1, "cache": true }, "tp": { "min": 31, "max": 39, "pas": 1, "cache": true }, "tf": { "min": 10, "max": 15, "pas": 1, "cache": true }, "MAT": { "expr": "CA * tm / 100", "unite": "€", "libelle": "Matières" }, "PERS": { "expr": "CA * tp / 100", "unite": "€", "libelle": "Personnel" }, "FG": { "expr": "CA * tf / 100", "unite": "€", "libelle": "Frais généraux" } }, "enonce": "CA HT : {CA} ; matières : {MAT} ; personnel : {PERS} ; frais généraux : {FG}. Calculez le RBE et son taux.", "etapes": [ { "texte": "Marge brute = CA − matières", "expr": "CA - MAT", "nom": "MB", "unite": "€" }, { "texte": "Marge sur coût principal = marge brute − personnel", "expr": "MB - PERS", "nom": "MCP", "unite": "€" }, { "texte": "RBE = marge sur coût principal − frais généraux", "expr": "MCP - FG", "nom": "RBE", "unite": "€" }, { "texte": "Taux de RBE", "expr": "RBE / CA * 100", "unite": "%" } ], "reponse": "CA - MAT - PERS - FG", "unite": "€" },
+      "sources": ["L'Hôtellerie-Restauration, tableau de gestion restaurant", "Sujet bac STHR 2022 (Éduscol)"]
+    },
+    {
+      "id": "f-resultat-courant",
+      "nom": "Résultat courant (tableau de gestion)",
+      "expression": "Résultat courant = RBE − Coûts d'occupation",
+      "termes": [ { "symbole": "RBE", "sens": "Résultat brut d'exploitation", "unite": "€" }, { "symbole": "Coûts d'occupation", "sens": "Loyers + crédit-bail + amortissements + intérêts", "unite": "€" } ],
+      "role": "Mesurer ce que l'exploitation laisse une fois payés les coûts liés aux murs, aux équipements et au financement.",
+      "decision": "Juger si le montage (location, achat, emprunt) est supportable ; décider d'un investissement.",
+      "quand": "Dernier niveau du tableau de gestion, avant éléments exceptionnels et impôt.",
+      "interpretation": "Un RBE positif mais un résultat courant négatif signifie que la gestion couvre ses coûts mais que les coûts d'occupation sont trop lourds (loyer élevé, endettement).",
+      "exemple": { "contexte": "RBE 126 000 € ; loyer 48 000 €, amortissements 25 000 €, intérêts 5 000 €.", "variables": { "RBE": 126000, "LOY": 48000, "AM": 25000, "INT": 5000 }, "etapes": [ { "texte": "Coûts d'occupation = 48 000 + 25 000 + 5 000", "expr": "LOY + AM + INT", "nom": "OCC", "unite": "€" }, { "texte": "Résultat courant = 126 000 − 78 000", "expr": "RBE - OCC", "unite": "€" } ] },
+      "pieges": [ "Oublier les intérêts d'emprunt dans les coûts d'occupation.", "Y inclure l'impôt sur les bénéfices." ],
+      "entrainement": { "variables": { "RBE": { "min": 40000, "max": 250000, "pas": 1000, "unite": "€", "libelle": "RBE" }, "LOY": { "min": 20000, "max": 90000, "pas": 1000, "unite": "€", "libelle": "Loyer" }, "AM": { "min": 5000, "max": 40000, "pas": 500, "unite": "€", "libelle": "Amortissements" }, "INT": { "min": 0, "max": 15000, "pas": 500, "unite": "€", "libelle": "Intérêts" } }, "enonce": "RBE : {RBE} ; loyer : {LOY} ; amortissements : {AM} ; intérêts d'emprunt : {INT}. Calculez le résultat courant.", "etapes": [ { "texte": "Coûts d'occupation = loyer + amortissements + intérêts", "expr": "LOY + AM + INT", "nom": "OCC", "unite": "€" }, { "texte": "Résultat courant = RBE − coûts d'occupation", "expr": "RBE - OCC", "nom": "RC", "unite": "€" } ], "reponse": "RBE - LOY - AM - INT", "unite": "€", "conclusions": [ { "si": "RBE - LOY - AM - INT < 0", "texte": "Résultat courant négatif : la gestion dégage un RBE, mais les coûts d'occupation sont trop lourds." }, { "si": "RBE - LOY - AM - INT >= 0", "texte": "Le RBE couvre les coûts d'occupation." } ] },
+      "sources": ["L'Hôtellerie-Restauration, tableau de gestion restaurant", "Sujet bac STHR 2022 (Éduscol)"]
+    },
+    {
+      "id": "f-ebe",
+      "nom": "Excédent brut d'exploitation (EBE)",
+      "expression": "EBE = Valeur ajoutée + Subventions d'exploitation − Impôts, taxes et versements assimilés − Charges de personnel",
+      "termes": [ { "symbole": "Valeur ajoutée", "sens": "Production (ou marge) − consommations en provenance des tiers (dont loyers et crédit-bail)", "unite": "€" }, { "symbole": "Subventions d'exploitation", "sens": "Aides reçues pour l'exploitation", "unite": "€" }, { "symbole": "Impôts et taxes", "sens": "Impôts liés à l'exploitation (hors impôt sur les bénéfices)", "unite": "€" }, { "symbole": "Charges de personnel", "sens": "Salaires + charges sociales", "unite": "€" } ],
+      "role": "Mesurer, selon les règles comptables, les ressources dégagées par l'exploitation avant amortissements et frais financiers.",
+      "decision": "Apprécier la capacité de l'entreprise à rembourser ses emprunts et à investir ; base fréquente d'évaluation d'un fonds de commerce (multiple de l'EBE).",
+      "quand": "Lecture des soldes intermédiaires de gestion (comptes annuels), dialogue avec un banquier ou un repreneur.",
+      "interpretation": "Un EBE négatif signifie que l'exploitation ne couvre même pas ses charges courantes : situation grave. On le compare au CA (taux d'EBE) et aux annuités d'emprunt.",
+      "exemple": { "contexte": "Valeur ajoutée 380 000 €, subventions 4 000 €, impôts et taxes 12 000 €, charges de personnel 250 000 €.", "variables": { "VA": 380000, "SUB": 4000, "IT": 12000, "PERS": 250000 }, "etapes": [ { "texte": "EBE = 380 000 + 4 000 − 12 000 − 250 000", "expr": "VA + SUB - IT - PERS", "unite": "€" } ] },
+      "pieges": [ "Retrancher les amortissements (ils viennent après l'EBE).", "Oublier les subventions d'exploitation.", "Croire que l'EBE ne dépend pas du loyer." ],
+      "entrainement": { "variables": { "VA": { "min": 200000, "max": 800000, "pas": 5000, "unite": "€", "libelle": "Valeur ajoutée" }, "SUB": { "min": 0, "max": 10000, "pas": 500, "unite": "€", "libelle": "Subventions d'exploitation" }, "IT": { "min": 5000, "max": 25000, "pas": 500, "unite": "€", "libelle": "Impôts et taxes" }, "tp": { "min": 55, "max": 75, "pas": 1, "cache": true }, "PERS": { "expr": "arrondi(VA * tp / 100, -3)", "unite": "€", "libelle": "Charges de personnel" } }, "enonce": "Valeur ajoutée : {VA} ; subventions d'exploitation : {SUB} ; impôts et taxes : {IT} ; charges de personnel : {PERS}. Calculez l'EBE.", "etapes": [ { "texte": "EBE = VA + subventions − impôts et taxes − charges de personnel", "expr": "VA + SUB - IT - PERS", "unite": "€" } ], "reponse": "VA + SUB - IT - PERS", "unite": "€" },
+      "sources": ["Insee, définition de l'EBE", "L'Hôtellerie-Restauration, « Mesurer la rentabilité de son hôtel avec l'EBE » (2025)"]
+    },
+    {
+      "id": "f-profitabilite",
+      "nom": "Taux de profitabilité",
+      "expression": "Taux de profitabilité = Résultat ÷ CA HT × 100",
+      "termes": [ { "symbole": "Résultat", "sens": "Résultat retenu (RBE, résultat courant, résultat net) : toujours le préciser", "unite": "€" }, { "symbole": "CA HT", "sens": "Chiffre d'affaires hors taxes", "unite": "€" } ],
+      "role": "Mesurer la part du chiffre d'affaires qui se transforme en résultat.",
+      "decision": "Comparer la performance commerciale et la maîtrise des coûts dans le temps ou entre établissements.",
+      "quand": "Analyse de la performance d'exploitation ; ne pas confondre avec la rentabilité (chapitre 14).",
+      "interpretation": "Plus il est élevé, mieux c'est. Il se lit avec le niveau de risque et d'investissement : une forte profitabilité peut cacher une faible rentabilité si les capitaux investis sont énormes.",
+      "exemple": { "contexte": "Résultat courant 48 000 €, CA HT 600 000 €.", "variables": { "R": 48000, "CA": 600000 }, "etapes": [ { "texte": "Taux de profitabilité = 48 000 ÷ 600 000 × 100", "expr": "R / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Ne pas préciser le résultat utilisé.", "Diviser par les capitaux propres (c'est la rentabilité financière)." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 1500000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "t": { "min": -4, "max": 15, "pas": 0.5, "cache": true }, "R": { "expr": "arrondi(CA * t / 100, -2)", "unite": "€", "libelle": "Résultat courant" } }, "enonce": "Un hôtel réalise un CA HT de {CA} et un résultat courant de {R}. Calculez son taux de profitabilité.", "etapes": [ { "texte": "Taux de profitabilité = résultat ÷ CA HT × 100", "expr": "R / CA * 100", "unite": "%" } ], "reponse": "R / CA * 100", "unite": "%" },
+      "sources": ["Agicap, glossaire « taux de profitabilité »", "Indy, guide « taux de profitabilité »"]
+    },
+    {
+      "id": "f-contribution",
+      "nom": "Contribution d'un service",
+      "expression": "Contribution = CA du service − Charges directes du service",
+      "termes": [ { "symbole": "CA du service", "sens": "Recettes HT du service (hébergement, restauration, bar…)", "unite": "€" }, { "symbole": "Charges directes", "sens": "Charges propres au service : matières, personnel du service, frais spécifiques", "unite": "€" } ],
+      "role": "Mesurer ce que chaque service apporte pour couvrir les charges communes (non réparties) et former le RBE.",
+      "decision": "Développer, réorganiser ou, en dernier recours, fermer un service ; répartir les efforts commerciaux.",
+      "quand": "Établissement à plusieurs services (hôtel-restaurant, restaurant avec bar et traiteur…).",
+      "interpretation": "Contribution positive : le service aide à couvrir les charges communes. Négative : il consomme plus qu'il n'apporte ; analyser avant de décider (effets sur les autres services).",
+      "exemple": { "contexte": "Restauration d'un hôtel : CA 410 000 €, charges directes 385 400 €.", "variables": { "CAS": 410000, "CD": 385400 }, "etapes": [ { "texte": "Contribution = 410 000 − 385 400", "expr": "CAS - CD", "nom": "C", "unite": "€" }, { "texte": "Taux de contribution = 24 600 ÷ 410 000 × 100", "expr": "C / CAS * 100", "unite": "%" } ] },
+      "pieges": [ "Imputer au service une part des charges communes (elles sont « non réparties »).", "Fermer un service à contribution positive." ],
+      "entrainement": { "variables": { "CAS": { "min": 150000, "max": 900000, "pas": 5000, "unite": "€", "libelle": "CA du service" }, "t": { "min": 30, "max": 105, "pas": 1, "cache": true }, "CD": { "expr": "arrondi(CAS * t / 100, -2)", "unite": "€", "libelle": "Charges directes" } }, "enonce": "Un service réalise un CA de {CAS} pour des charges directes de {CD}. Calculez sa contribution et son taux de contribution.", "etapes": [ { "texte": "Contribution = CA du service − charges directes", "expr": "CAS - CD", "nom": "C", "unite": "€" }, { "texte": "Taux de contribution = contribution ÷ CA du service × 100", "expr": "C / CAS * 100", "unite": "%" } ], "reponse": "CAS - CD", "unite": "€", "conclusions": [ { "si": "CAS - CD < 0", "texte": "Contribution négative : le service ne couvre pas ses propres charges ; analyser causes et effets sur les autres services avant toute décision." }, { "si": "CAS - CD >= 0", "texte": "Contribution positive : le service participe à la couverture des charges non réparties." } ] },
+      "sources": ["L'Hôtellerie-Restauration, tableau de synthèse des résultats (départements)", "STR / USALI, directives de communication des données P&L"],
+      "aVerifier": "Le vocabulaire (contribution, résultat départemental) varie selon les manuels."
+    },
+    {
+      "id": "f-mcv",
+      "nom": "Marge sur coût variable (MCV) et taux de MCV",
+      "expression": "MCV = CA HT − Charges variables ; Taux de MCV = MCV ÷ CA HT × 100",
+      "termes": [ { "symbole": "CA HT", "sens": "Chiffre d'affaires hors taxes", "unite": "€" }, { "symbole": "Charges variables", "sens": "Charges qui évoluent avec l'activité", "unite": "€" } ],
+      "role": "Mesurer ce que l'activité dégage pour couvrir les charges fixes ; base du seuil de rentabilité.",
+      "decision": "Choisir les produits à pousser (forte MCV), fixer un prix plancher, décider d'une offre promotionnelle.",
+      "quand": "Compte de résultat par variabilité, seuil de rentabilité, choix de gamme.",
+      "interpretation": "Plus le taux de MCV est élevé, plus chaque euro de CA supplémentaire améliore le résultat.",
+      "exemple": { "contexte": "CA HT 540 000 €, charges variables 216 000 €.", "variables": { "CA": 540000, "CV": 216000 }, "etapes": [ { "texte": "MCV = 540 000 − 216 000", "expr": "CA - CV", "nom": "MCV", "unite": "€" }, { "texte": "Taux de MCV = 324 000 ÷ 540 000 × 100", "expr": "MCV / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Inclure des charges fixes dans les charges variables.", "Oublier de répartir les charges semi-variables." ],
+      "entrainement": { "variables": { "CA": { "min": 250000, "max": 1000000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "t": { "min": 25, "max": 50, "pas": 1, "cache": true }, "CV": { "expr": "CA * t / 100", "unite": "€", "libelle": "Charges variables" } }, "enonce": "CA HT : {CA} ; charges variables : {CV}. Calculez la MCV et le taux de MCV.", "etapes": [ { "texte": "MCV = CA − charges variables", "expr": "CA - CV", "nom": "MCV", "unite": "€" }, { "texte": "Taux de MCV = MCV ÷ CA × 100", "expr": "MCV / CA * 100", "unite": "%" } ], "reponse": "CA - CV", "unite": "€" },
+      "sources": ["Bpifrance Création, « seuil de rentabilité »", "CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »"]
+    },
+    {
+      "id": "f-sr",
+      "nom": "Seuil de rentabilité (en valeur)",
+      "expression": "SR = Charges fixes ÷ Taux de MCV",
+      "termes": [ { "symbole": "Charges fixes", "sens": "Charges indépendantes de l'activité à court terme", "unite": "€" }, { "symbole": "Taux de MCV", "sens": "MCV ÷ CA, en décimal (60 % → 0,60)", "unite": "sans unité" } ],
+      "role": "Trouver le chiffre d'affaires minimum pour couvrir toutes les charges (résultat nul).",
+      "decision": "Valider la faisabilité d'un projet, fixer un objectif commercial, mesurer le risque d'exploitation.",
+      "quand": "Prévisions, création ou reprise, analyse du risque après une hausse des charges fixes.",
+      "interpretation": "CA > SR : bénéfice. CA < SR : perte. Plus le SR est bas par rapport au CA, plus l'établissement est en sécurité.",
+      "exemple": { "contexte": "Charges fixes 270 000 €, taux de MCV 60 %, CA HT 540 000 €.", "variables": { "CF": 270000, "tMCV": 60, "CA": 540000 }, "etapes": [ { "texte": "SR = 270 000 ÷ 0,60", "expr": "CF / (tMCV / 100)", "nom": "SR", "unite": "€" }, { "texte": "Écart avec le CA prévu = 540 000 − 450 000", "expr": "CA - SR", "unite": "€" } ] },
+      "pieges": [ "Diviser par le taux de charges variables.", "Diviser par 60 au lieu de 0,60.", "Comparer un SR HT à un CA TTC." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 900000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "tCV": { "min": 28, "max": 48, "pas": 1, "unite": "%", "libelle": "Charges variables (% du CA)" }, "CF": { "min": 120000, "max": 450000, "pas": 2000, "unite": "€", "libelle": "Charges fixes" } }, "contraintes": [ "CF < CA * (100 - tCV) / 100 * 1.25", "CF > CA * (100 - tCV) / 100 * 0.6" ], "enonce": "Un restaurant réalise un CA HT de {CA}. Ses charges variables représentent {tCV} du CA HT et ses charges fixes s'élèvent à {CF}. Calculez le seuil de rentabilité.", "etapes": [ { "texte": "Taux de MCV = 100 % − taux de charges variables", "expr": "100 - tCV", "nom": "tMCV", "unite": "%" }, { "texte": "SR = charges fixes ÷ taux de MCV (en décimal)", "expr": "CF / (tMCV / 100)", "nom": "SR", "unite": "€" }, { "texte": "Écart entre CA prévu et SR", "expr": "CA - SR", "unite": "€" } ], "reponse": "CF / ((100 - tCV) / 100)", "unite": "€", "conclusions": [ { "si": "CA > CF / ((100 - tCV) / 100)", "texte": "Le CA dépasse le SR : l'établissement est bénéficiaire." }, { "si": "CA <= CF / ((100 - tCV) / 100)", "texte": "Le CA n'atteint pas le SR : l'établissement est en perte ; il faut augmenter l'activité, la MCV ou réduire les charges fixes." } ] },
+      "sources": ["Bpifrance Création, « seuil de rentabilité »", "CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »"]
+    },
+    {
+      "id": "f-sr-quantite",
+      "nom": "Seuil de rentabilité en quantité (couverts, nuitées)",
+      "expression": "SR (quantité) = Charges fixes ÷ MCV unitaire",
+      "termes": [ { "symbole": "Charges fixes", "sens": "Charges fixes de la période", "unite": "€" }, { "symbole": "MCV unitaire", "sens": "Prix de vente HT unitaire − coût variable unitaire (ou ticket moyen × taux de MCV)", "unite": "€ par couvert" } ],
+      "role": "Traduire le SR en objectif concret pour l'équipe : nombre de couverts ou de nuitées à vendre.",
+      "decision": "Fixer des objectifs de fréquentation, juger un concept (capacité × rotation suffisante ?).",
+      "quand": "Restauration (couverts), hébergement (nuitées), événement (participants).",
+      "interpretation": "Comparer au nombre de couverts possible (places × rotations × jours d'ouverture) : si le SR en approche, le projet est fragile.",
+      "exemple": { "contexte": "Charges fixes 270 000 €, ticket moyen HT 30 €, coût variable par couvert 12 €.", "variables": { "CF": 270000, "PV": 30, "CVU": 12 }, "etapes": [ { "texte": "MCV unitaire = 30 − 12", "expr": "PV - CVU", "nom": "mcvu", "unite": "€" }, { "texte": "SR = 270 000 ÷ 18 (arrondi à l'entier supérieur)", "expr": "plafond(CF / mcvu)", "unite": "couverts" } ] },
+      "pieges": [ "Arrondir à l'entier inférieur.", "Utiliser le prix TTC." ],
+      "entrainement": { "variables": { "PV": { "min": 14, "max": 60, "pas": 1, "unite": "€", "libelle": "Ticket moyen HT" }, "t": { "min": 30, "max": 45, "pas": 1, "cache": true }, "CVU": { "expr": "arrondi(PV * t / 100, 2)", "unite": "€", "libelle": "Coût variable par couvert" }, "CF": { "min": 90000, "max": 400000, "pas": 1000, "unite": "€", "libelle": "Charges fixes" } }, "enonce": "Ticket moyen HT : {PV} ; coût variable par couvert : {CVU} ; charges fixes annuelles : {CF}. Combien de couverts faut-il servir pour atteindre le seuil de rentabilité ?", "etapes": [ { "texte": "MCV unitaire = ticket moyen − coût variable unitaire", "expr": "PV - CVU", "nom": "mcvu", "unite": "€" }, { "texte": "SR = CF ÷ MCV unitaire, arrondi à l'entier supérieur", "expr": "plafond(CF / mcvu)", "unite": "couverts" } ], "reponse": "plafond(CF / (PV - CVU))", "unite": "couverts" },
+      "sources": ["CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »", "La finance pour tous, « Point mort et seuil de rentabilité »"]
+    },
+    {
+      "id": "f-point-mort",
+      "nom": "Point mort (date d'atteinte du SR)",
+      "expression": "Point mort (jours) = SR ÷ CA annuel × 360",
+      "termes": [ { "symbole": "SR", "sens": "Seuil de rentabilité", "unite": "€" }, { "symbole": "CA annuel", "sens": "CA HT de l'année, supposé régulier", "unite": "€" }, { "symbole": "360", "sens": "Convention : 12 mois de 30 jours (365 possible : garder la même base)", "unite": "jours" } ],
+      "role": "Savoir à quelle date de l'année l'établissement commence à gagner de l'argent.",
+      "decision": "Apprécier le risque (point mort tardif = peu de marge), organiser la trésorerie, choisir des dates de fermeture.",
+      "quand": "Activité régulière sur l'année. En cas de saisonnalité, cumul mensuel du CA.",
+      "interpretation": "Plus le point mort est tôt dans l'année, mieux c'est. Un point mort en novembre ou décembre signale une situation fragile.",
+      "exemple": { "contexte": "SR 450 000 €, CA annuel 540 000 €.", "variables": { "SR": 450000, "CA": 540000 }, "etapes": [ { "texte": "Point mort = 450 000 ÷ 540 000 × 360 = 300 jours = 10 mois → fin octobre", "expr": "SR / CA * 360", "unite": "jours" } ] },
+      "pieges": [ "Appliquer la règle de trois à une activité saisonnière.", "Mélanger base 360 et base 365." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 900000, "pas": 10000, "unite": "€", "libelle": "CA annuel HT" }, "r": { "min": 55, "max": 97, "pas": 1, "cache": true }, "SR": { "expr": "arrondi(CA * r / 100, -3)", "unite": "€", "libelle": "Seuil de rentabilité" } }, "enonce": "Seuil de rentabilité : {SR} ; CA annuel HT (activité régulière) : {CA}. Calculez le point mort en jours (base 360).", "etapes": [ { "texte": "Point mort = SR ÷ CA × 360", "expr": "SR / CA * 360", "nom": "PM", "unite": "jours" }, { "texte": "Nombre de mois de 30 jours", "expr": "SR / CA * 12", "unite": "mois" } ], "reponse": "SR / CA * 360", "unite": "jours" },
+      "sources": ["Bpifrance Création, « seuil de rentabilité »", "La finance pour tous, « Point mort et seuil de rentabilité »"]
+    },
+    {
+      "id": "f-marge-securite",
+      "nom": "Marge de sécurité",
+      "expression": "Marge de sécurité = CA HT − SR",
+      "termes": [ { "symbole": "CA HT", "sens": "Chiffre d'affaires réalisé ou prévu", "unite": "€" }, { "symbole": "SR", "sens": "Seuil de rentabilité", "unite": "€" } ],
+      "role": "Mesurer en euros la baisse de chiffre d'affaires que l'établissement peut supporter sans perte.",
+      "decision": "Évaluer le risque d'une baisse d'activité (travaux, concurrence, saison).",
+      "quand": "Après le calcul du SR.",
+      "interpretation": "Positive et importante : confortable. Faible : fragile. Négative : l'établissement est déjà en perte.",
+      "exemple": { "contexte": "CA 540 000 €, SR 450 000 €.", "variables": { "CA": 540000, "SR": 450000 }, "etapes": [ { "texte": "Marge de sécurité = 540 000 − 450 000", "expr": "CA - SR", "unite": "€" } ] },
+      "pieges": [ "Confondre marge de sécurité et marge sur coût variable." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 900000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "r": { "min": 60, "max": 98, "pas": 1, "cache": true }, "SR": { "expr": "arrondi(CA * r / 100, -3)", "unite": "€", "libelle": "Seuil de rentabilité" } }, "enonce": "CA HT : {CA} ; seuil de rentabilité : {SR}. Calculez la marge de sécurité.", "etapes": [ { "texte": "Marge de sécurité = CA − SR", "expr": "CA - SR", "unite": "€" } ], "reponse": "CA - SR", "unite": "€" },
+      "sources": ["CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »", "Spendesk, « Seuil de rentabilité : définition, formules »"]
+    },
+    {
+      "id": "f-indice-securite",
+      "nom": "Indice de sécurité",
+      "expression": "Indice de sécurité = Marge de sécurité ÷ CA HT × 100",
+      "termes": [ { "symbole": "Marge de sécurité", "sens": "CA − SR", "unite": "€" }, { "symbole": "CA HT", "sens": "Chiffre d'affaires réalisé ou prévu", "unite": "€" } ],
+      "role": "Exprimer en pourcentage la baisse de CA supportable avant la perte.",
+      "decision": "Comparer le risque de plusieurs établissements ou de plusieurs scénarios.",
+      "quand": "Après le calcul du SR et de la marge de sécurité.",
+      "interpretation": "Un indice de 20 % signifie que le CA peut baisser de 20 % avant d'atteindre la perte. Un indice faible (moins de 10 %) traduit une situation fragile (repère indicatif, à vérifier avec le professeur).",
+      "exemple": { "contexte": "Marge de sécurité 90 000 €, CA 540 000 €.", "variables": { "MS": 90000, "CA": 540000 }, "etapes": [ { "texte": "Indice = 90 000 ÷ 540 000 × 100", "expr": "MS / CA * 100", "unite": "%" } ] },
+      "pieges": [ "Diviser par le SR au lieu du CA." ],
+      "entrainement": { "variables": { "CA": { "min": 300000, "max": 900000, "pas": 10000, "unite": "€", "libelle": "CA HT" }, "r": { "min": 60, "max": 98, "pas": 1, "cache": true }, "SR": { "expr": "arrondi(CA * r / 100, -3)", "unite": "€", "libelle": "Seuil de rentabilité" } }, "enonce": "CA HT : {CA} ; seuil de rentabilité : {SR}. Calculez l'indice de sécurité.", "etapes": [ { "texte": "Marge de sécurité = CA − SR", "expr": "CA - SR", "nom": "MS", "unite": "€" }, { "texte": "Indice de sécurité = MS ÷ CA × 100", "expr": "MS / CA * 100", "unite": "%" } ], "reponse": "(CA - SR) / CA * 100", "unite": "%" },
+      "sources": ["CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »", "Spendesk, « Seuil de rentabilité : définition, formules »"],
+      "aVerifier": "Le repère « moins de 10 % = fragile » est indicatif."
+    },
+    {
+      "id": "f-levier",
+      "nom": "Levier opérationnel (levier d'exploitation)",
+      "expression": "Levier = (ΔRésultat ÷ Résultat) ÷ (ΔCA ÷ CA) = MCV ÷ Résultat",
+      "termes": [ { "symbole": "MCV", "sens": "Marge sur coût variable", "unite": "€" }, { "symbole": "Résultat", "sens": "Résultat (MCV − charges fixes), positif", "unite": "€" } ],
+      "role": "Mesurer la sensibilité du résultat à une variation d'activité.",
+      "decision": "Évaluer le risque d'exploitation, arbitrer entre charges fixes (permanents, investissements) et charges variables (extras, sous-traitance).",
+      "quand": "Après le compte de résultat par variabilité ; scénarios de hausse ou de baisse d'activité.",
+      "interpretation": "Levier 4 : +10 % de CA → +40 % de résultat, mais −10 % de CA → −40 %. Plus le levier est élevé (près du SR), plus le résultat est volatil et le risque fort.",
+      "exemple": { "contexte": "MCV 324 000 €, charges fixes 270 000 €.", "variables": { "MCV": 324000, "CF": 270000 }, "etapes": [ { "texte": "Résultat = 324 000 − 270 000", "expr": "MCV - CF", "nom": "R", "unite": "€" }, { "texte": "Levier = 324 000 ÷ 54 000", "expr": "MCV / R", "nom": "L", "unite": "coef" }, { "texte": "Effet d'une baisse de CA de 10 % sur le résultat", "expr": "-10 * L", "unite": "%" } ] },
+      "pieges": [ "Appliquer la formule quand le résultat est négatif ou nul (elle n'a plus de sens).", "Oublier que l'effet joue dans les deux sens." ],
+      "entrainement": { "variables": { "MCV": { "min": 150000, "max": 600000, "pas": 5000, "unite": "€", "libelle": "MCV" }, "r": { "min": 55, "max": 92, "pas": 1, "cache": true }, "CF": { "expr": "arrondi(MCV * r / 100, -3)", "unite": "€", "libelle": "Charges fixes" }, "VAR": { "min": 5, "max": 20, "pas": 5, "unite": "%", "libelle": "Baisse de CA envisagée" } }, "contraintes": [ "MCV - CF > 0" ], "enonce": "MCV : {MCV} ; charges fixes : {CF}. Calculez le levier opérationnel, puis l'effet sur le résultat d'une baisse de CA de {VAR}.", "etapes": [ { "texte": "Résultat = MCV − CF", "expr": "MCV - CF", "nom": "R", "unite": "€" }, { "texte": "Levier = MCV ÷ résultat", "expr": "MCV / R", "nom": "L", "unite": "coef" }, { "texte": "Variation du résultat ≈ − levier × baisse du CA", "expr": "-L * VAR", "unite": "%" }, { "texte": "Contrôle : nouveau résultat = MCV × (1 − baisse) − CF", "expr": "MCV * (1 - VAR / 100) - CF", "unite": "€" } ], "reponse": "MCV / (MCV - CF)", "unite": "coef" },
+      "sources": ["CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »", "Vérification par le calcul : ΔR/R ÷ ΔCA/CA = MCV/R lorsque les charges fixes sont constantes (test automatique)"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Chiffre d'affaires HT", "definition": "Montant des ventes de la période, hors TVA ; base de tous les ratios." },
+    { "terme": "Coût des matières consommées", "definition": "Achats de denrées et boissons ± variation des stocks, diminués des consommations du personnel et des offerts." },
+    { "terme": "Marge brute", "definition": "CA HT − coût des matières consommées." },
+    { "terme": "Coût principal", "definition": "Coût matières + charges de personnel (en anglais *prime cost*)." },
+    { "terme": "Marge sur coût principal", "definition": "CA HT − coût principal." },
+    { "terme": "Frais généraux", "definition": "Charges d'exploitation autres que matières, personnel et coûts d'occupation (énergie, entretien, publicité, impôts et taxes…)." },
+    { "terme": "Résultat brut d'exploitation (RBE)", "definition": "Marge sur coût principal − frais généraux ; performance opérationnelle avant coûts d'occupation (en anglais *Gross Operating Profit*)." },
+    { "terme": "Coûts d'occupation", "definition": "Loyers, redevances de crédit-bail, amortissements et intérêts : charges liées aux décisions d'investissement et de financement." },
+    { "terme": "Excédent brut d'exploitation (EBE)", "definition": "Solde intermédiaire de gestion : valeur ajoutée + subventions d'exploitation − impôts et taxes − charges de personnel." },
+    { "terme": "Valeur ajoutée", "definition": "Richesse créée par l'entreprise : production (ou marge) − consommations en provenance des tiers." },
+    { "terme": "Profitabilité", "definition": "Rapport entre un résultat et le chiffre d'affaires." },
+    { "terme": "Contribution", "definition": "CA d'un service − charges directes de ce service ; participe à la couverture des charges non réparties." },
+    { "terme": "Charges non réparties", "definition": "Charges communes à tout l'établissement (direction, administration, commercial, entretien, énergie) non affectées aux services." },
+    { "terme": "Charge variable", "definition": "Charge qui évolue avec le niveau d'activité." },
+    { "terme": "Charge fixe", "definition": "Charge indépendante du niveau d'activité à court terme." },
+    { "terme": "Charge semi-variable", "definition": "Charge comprenant une part fixe et une part variable, à répartir avant l'analyse." },
+    { "terme": "Marge sur coût variable (MCV)", "definition": "CA − charges variables." },
+    { "terme": "Seuil de rentabilité", "definition": "CA pour lequel le résultat est nul : charges fixes ÷ taux de MCV." },
+    { "terme": "Point mort", "definition": "Date ou durée nécessaire pour atteindre le seuil de rentabilité." },
+    { "terme": "Marge de sécurité", "definition": "CA − seuil de rentabilité." },
+    { "terme": "Indice de sécurité", "definition": "Marge de sécurité ÷ CA × 100." },
+    { "terme": "Levier opérationnel", "definition": "Sensibilité du résultat à la variation du CA : MCV ÷ résultat." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.2.1", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "Arrêté du 30 mars 2026, définition de l'épreuve E4", "url": "https://referentiels-professionnels.eduscol.education.fr/referentiels_BTS/BTS_Management_hotellerie_restauration2027.pdf" },
+    { "titre": "Sujet officiel bac STHR 2022 « Fleur de Sel » (tableau de gestion, ratios repères)", "url": "https://eduscol.education.fr/document/48683/download" },
+    { "titre": "L'Hôtellerie-Restauration, tableau de gestion restaurant (RBE, coûts d'occupation)", "url": "https://m.lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/3-2-tableau-restaurant.pdf" },
+    { "titre": "L'Hôtellerie-Restauration, budgets et reporting", "url": "https://lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/budgets-et-reporting.pdf" },
+    { "titre": "L'Hôtellerie-Restauration, « Mesurer la rentabilité de son hôtel avec l'EBE » (2025)", "url": "https://www.lhotellerie-restauration.fr/sos-experts/mesurer-la-rentabilite-de-son-hotel-avec-l-ebe" },
+    { "titre": "Insee, définition de l'excédent brut d'exploitation", "url": "https://www.insee.fr/fr/metadonnees/definition/c1835" },
+    { "titre": "Bpifrance Création, seuil de rentabilité", "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/seuil-rentabilite" },
+    { "titre": "La finance pour tous, point mort et seuil de rentabilité", "url": "https://www.lafinancepourtous.com/pratique/vie-pro/creer-son-entreprise/points-cles-de-la-gestion-dune-entreprise/point-mort-et-seuil-de-rentabilite-de-quoi-s-agit-il-et-comment-les-calculer/" },
+    { "titre": "CERPEG (académie de Versailles), fiche « Les coûts et le seuil de rentabilité »", "url": "https://cerpeg.ac-versailles.fr/IMG/pdf/couts_et_seuil_de_rentabilite.pdf" }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "id": "A1",
+  "livre": "A",
+  "theme": "Thème 1 – Gérer et animer l'équipe",
+  "numero": 1,
+  "titre": "La diversité des relations contractuelles",
+  "annee": "1re année",
+  "epreuve": "E6 – Management de la production de services (écrit 2 h ou CCF, coef. 3)",
+  "referentiel": [
+    {
+      "code": "S3.2.1.2",
+      "libelle": "Diversité des relations contractuelles",
+      "notions": "Contrats de travail ; autres relations contractuelles ; requalification du contrat de travail ; prêt de main-d'œuvre"
+    }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Connaître les caractéristiques des différents **contrats de travail** et leurs **conditions de validité** (fond et forme).",
+    "Étudier les **formalités** d'embauche selon le contrat (clauses, **période d'essai**).",
+    "**Contrôler la validité** des clauses négociées (non-concurrence, mobilité…).",
+    "Distinguer le contrat de travail des **autres contrats** (intérim, groupement d'employeurs, sous-traitance, prestation de service).",
+    "Illustrer la **requalification** (salariat déguisé, CDD irrégulier) et les conséquences du **prêt de main-d'œuvre**."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le contrat de travail et ses conditions de validité",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Contrat de travail",
+          "md": "Contrat par lequel une personne (le **salarié**) s'engage à travailler pour le compte d'une autre (l'**employeur**), **sous sa subordination**, en échange d'une **rémunération**. Trois éléments le caractérisent : une **prestation de travail**, une **rémunération** et un **lien de subordination** (l'employeur donne des ordres, contrôle et peut sanctionner)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Conditions de validité",
+          "entetes": [
+            "Conditions de fond",
+            "Conditions de forme"
+          ],
+          "lignes": [
+            [
+              "**Consentement** libre et éclairé (pas d'erreur, de dol ni de violence)",
+              "**CDI à temps plein** : l'écrit n'est pas obligatoire, mais l'employeur doit remettre un document écrit reprenant les informations essentielles ; en pratique on rédige un contrat"
+            ],
+            [
+              "**Capacité** des parties (majeur, ou mineur autorisé)",
+              "**CDD**, **temps partiel**, intérim : **écrit obligatoire** avec des mentions précises"
+            ],
+            [
+              "**Contenu licite** (pas de travail dissimulé, de discrimination…)",
+              "Contrat rédigé **en français**"
+            ],
+            [
+              "Respect de l'ordre public social (salaire minimum, durée du travail)",
+              "**Déclaration préalable à l'embauche** (DPAE) à l'Urssaf avant la prise de poste"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Période d'essai",
+          "md": "Période au début du contrat pendant laquelle chaque partie peut rompre **librement** (en respectant un délai de prévenance). Elle doit être **prévue dans le contrat**. En CDI, durée maximale légale : **2 mois** pour les ouvriers et employés, **3 mois** pour les agents de maîtrise et techniciens, **4 mois** pour les cadres ; elle peut être **renouvelée une fois** si un accord de branche le prévoit et si le salarié l'accepte par écrit (totaux maximum : 4, 6 et 8 mois). La convention collective peut prévoir des durées plus courtes."
+        },
+        {
+          "type": "averifier",
+          "md": "Les durées de période d'essai de la convention collective des hôtels, cafés, restaurants (HCR) n'ont pas été vérifiées dans deux sources : consultez-la (Légifrance) avant de rédiger un contrat dans votre dossier."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. La diversité des contrats de travail",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Les principaux contrats en hôtellerie-restauration",
+          "entetes": [
+            "Contrat",
+            "Caractéristiques"
+          ],
+          "lignes": [
+            [
+              "**CDI** (contrat à durée indéterminée)",
+              "**Forme normale** de la relation de travail ; temps plein ou temps partiel (écrit obligatoire pour le temps partiel)"
+            ],
+            [
+              "**CDD** (durée déterminée)",
+              "Uniquement pour une **tâche précise et temporaire** (remplacement, accroissement temporaire d'activité…) ; **jamais** pour un emploi durable lié à l'activité normale, ni pour remplacer un gréviste ; écrit obligatoire, motif précis, transmis au salarié **dans les 2 jours ouvrables**"
+            ],
+            [
+              "**CDD saisonnier**",
+              "Pour des tâches qui se répètent chaque année à la même période (saison touristique) ; prend fin avec la saison"
+            ],
+            [
+              "**CDD d'usage** (« extra »)",
+              "Autorisé dans les secteurs où il est d'usage de ne pas recourir au CDI, dont l'**hôtellerie-restauration** (extras pour un banquet, un événement)"
+            ],
+            [
+              "**Contrats en alternance**",
+              "Apprentissage, professionnalisation : formation et travail en entreprise"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "titre": "Les règles clés du CDD (vérifiées en décembre 2026)",
+          "entetes": [
+            "Règle",
+            "Contenu"
+          ],
+          "lignes": [
+            [
+              "Durée maximale",
+              "**18 mois**, renouvellements compris, dans le cas général (9 mois en attente d'un salarié en CDI, 24 mois dans certains cas)"
+            ],
+            [
+              "Renouvellements",
+              "**2 fois** à défaut d'accord de branche fixant un autre nombre"
+            ],
+            [
+              "Indemnité de fin de contrat (« de précarité »)",
+              "Au moins **10 %** de la rémunération brute totale ; **pas due** notamment pour les CDD **saisonniers** et **d'usage**"
+            ],
+            [
+              "Sanctions",
+              "CDD **sans écrit** : amende de 3 750 € ; CDD sans motif précis ou pour un emploi permanent : **requalification en CDI**"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : indemnité de fin de CDD d'un réceptionniste",
+          "md": "CDD de remplacement de 5 mois ; salaire brut 2 050 € par mois ; prime de 300 € pendant le contrat.",
+          "variables": {
+            "SAL": 2050,
+            "MOIS": 5,
+            "PRIME": 300
+          },
+          "etapes": [
+            {
+              "texte": "Rémunération brute totale = 2 050 × 5 + 300",
+              "expr": "SAL * MOIS + PRIME",
+              "nom": "RB",
+              "unite": "€"
+            },
+            {
+              "texte": "Indemnité de fin de contrat = 10 550 × 10 %",
+              "expr": "RB * 0.1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-precarite",
+          "titre": "Calculateur : indemnité de fin de CDD",
+          "valeurs": {
+            "RB": 10550
+          }
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : quel contrat ?",
+          "categories": [
+            "CDI",
+            "CDD de remplacement",
+            "CDD saisonnier",
+            "CDD d'usage (extra)"
+          ],
+          "elements": [
+            {
+              "texte": "Un serveur engagé pour un mariage de 200 couverts le samedi soir",
+              "bonne": 3,
+              "explication": "Mission ponctuelle, usage du secteur : extra."
+            },
+            {
+              "texte": "Une gouvernante qui remplace une collègue en congé de maternité",
+              "bonne": 1,
+              "explication": "Remplacement d'un salarié absent."
+            },
+            {
+              "texte": "Un commis de cuisine pour la saison d'été dans un hôtel de bord de mer",
+              "bonne": 2,
+              "explication": "Activité qui revient chaque année : saisonnier."
+            },
+            {
+              "texte": "Un chef de partie recruté pour le fonctionnement permanent du restaurant",
+              "bonne": 0,
+              "explication": "Emploi durable de l'activité normale : CDI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Les clauses du contrat",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Clauses fréquentes et conditions de validité",
+          "entetes": [
+            "Clause",
+            "Objet",
+            "Conditions de validité"
+          ],
+          "lignes": [
+            [
+              "**Non-concurrence**",
+              "Interdire au salarié, après son départ, de travailler chez un concurrent",
+              "Indispensable à l'entreprise, **limitée dans le temps et l'espace**, tenant compte de l'emploi, avec une **contrepartie financière**"
+            ],
+            [
+              "**Mobilité**",
+              "Permettre de muter le salarié dans un autre établissement",
+              "**Zone géographique précise** ; mise en œuvre de bonne foi"
+            ],
+            [
+              "**Dédit-formation**",
+              "Faire rembourser une formation coûteuse si le salarié part tôt",
+              "Formation au-delà des obligations de l'employeur, montant proportionné, convention écrite avant la formation"
+            ],
+            [
+              "**Exclusivité**",
+              "Interdire un autre emploi pendant le contrat",
+              "Justifiée et proportionnée ; inapplicable à temps partiel sauf exception"
+            ]
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les conditions des clauses ci-dessus viennent de la jurisprudence de la Cour de cassation, synthétisée par les manuels. Vérifiez-les avec votre professeur pour les détails (montant de la contrepartie, cas particuliers)."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Les autres relations contractuelles et leurs risques",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Travailler avec des personnes qui ne sont pas vos salariés",
+          "entetes": [
+            "Relation",
+            "Principe",
+            "Qui est l'employeur ?"
+          ],
+          "lignes": [
+            [
+              "**Travail temporaire (intérim)**",
+              "Une entreprise de travail temporaire (ETT) met un intérimaire à disposition (contrat de mise à disposition avec l'établissement, contrat de mission avec l'intérimaire)",
+              "L'**ETT**"
+            ],
+            [
+              "**Groupement d'employeurs**",
+              "Plusieurs entreprises s'associent pour employer ensemble un salarié (par exemple un plongeur partagé entre deux restaurants saisonniers)",
+              "Le **groupement**"
+            ],
+            [
+              "**Sous-traitance**, **prestation de service**",
+              "Une entreprise extérieure réalise une prestation (nettoyage des chambres, blanchisserie, sécurité) avec son propre personnel",
+              "L'**entreprise prestataire**"
+            ],
+            [
+              "**Travailleur indépendant** (micro-entrepreneur)",
+              "Un indépendant réalise une mission sans subordination",
+              "**Personne** : pas de contrat de travail"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "Requalification",
+          "md": "Le juge (conseil de prud'hommes) donne au contrat sa **vraie qualification**, quel que soit le nom choisi par les parties :\n- **salariat déguisé** : un « indépendant » qui travaille en réalité **sous la subordination** de l'établissement (horaires imposés, ordres, contrôle) est requalifié **salarié** ; l'employeur s'expose aussi au délit de **travail dissimulé** ;\n- **CDD irrégulier** (motif absent, emploi permanent, durée dépassée) : requalifié en **CDI**, avec une indemnité d'au moins un mois de salaire."
+        },
+        {
+          "type": "definition",
+          "terme": "Prêt de main-d'œuvre",
+          "md": "Mettre ses salariés à la disposition d'une autre entreprise. **À but lucratif**, il est **interdit** sauf dans les cas prévus par la loi (intérim, groupement…) ; s'il cause un **préjudice** au salarié ou élude la loi, c'est le **délit de marchandage**. À **but non lucratif** (refacturation au coût réel), il est possible avec l'accord du salarié et une convention de mise à disposition."
+        },
+        {
+          "type": "question",
+          "question": "Un restaurant fait travailler chaque week-end un « serveur auto-entrepreneur » qui suit les horaires et les consignes du maître d'hôtel. Quel est le risque ?",
+          "reponse": "Le lien de **subordination** est établi (horaires, ordres, contrôle) : le contrat peut être **requalifié en contrat de travail**. Le restaurant devrait alors payer salaires, cotisations et indemnités, et risque des poursuites pour **travail dissimulé**. Il fallait l'engager comme **extra** (CDD d'usage)."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Contrat de travail = **prestation de travail + rémunération + lien de subordination**.",
+    "Validité : **consentement, capacité, contenu licite** ; écrit obligatoire pour le **CDD**, le **temps partiel**, l'intérim ; **DPAE** avant l'embauche.",
+    "Période d'essai CDI : **2 / 3 / 4 mois** (employés / maîtrise / cadres), renouvelable **une fois** si accord de branche et accord écrit du salarié.",
+    "**CDI** = forme normale. **CDD** : tâche temporaire, **18 mois** maximum en général, **2 renouvellements** à défaut d'accord de branche, indemnité de **10 %** (sauf saisonnier, usage).",
+    "Clauses : **non-concurrence** (limitée, contrepartie financière), **mobilité** (zone précise), dédit-formation.",
+    "Autres relations : **intérim**, **groupement d'employeurs**, **sous-traitance**, **indépendant**.",
+    "**Requalification** : salariat déguisé, CDD irrégulier → CDI. **Prêt de main-d'œuvre lucratif interdit** (délit de marchandage)."
+  ],
+  "pieges": [
+    {
+      "piege": "Utiliser un CDD pour pourvoir un poste permanent.",
+      "correction": "Interdit : le CDD est réservé aux tâches **temporaires** ; sinon **requalification en CDI**."
+    },
+    {
+      "piege": "Verser l'indemnité de précarité à un saisonnier ou à un extra.",
+      "correction": "Elle n'est **pas due** pour les CDD **saisonniers** et **d'usage** (sauf disposition plus favorable)."
+    },
+    {
+      "piege": "Renouveler la période d'essai sans clause ni accord écrit du salarié.",
+      "correction": "Le renouvellement doit être **prévu** (accord de branche, contrat) et **accepté par écrit**."
+    },
+    {
+      "piege": "Croire que le nom du contrat suffit à écarter le salariat.",
+      "correction": "Le juge regarde la **réalité** : s'il y a subordination, c'est un **contrat de travail**."
+    },
+    {
+      "piege": "Insérer une clause de non-concurrence sans contrepartie financière.",
+      "correction": "Elle est **nulle** sans contrepartie financière."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Trois éléments du contrat de travail",
+      "verso": "**Prestation de travail, rémunération, lien de subordination.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Lien de subordination",
+      "verso": "Pouvoir de l'employeur de **donner des ordres**, d'en **contrôler** l'exécution et de **sanctionner**."
+    },
+    {
+      "id": "f3",
+      "recto": "Période d'essai maximale en CDI (sans renouvellement)",
+      "verso": "**2 mois** employés, **3 mois** agents de maîtrise, **4 mois** cadres."
+    },
+    {
+      "id": "f4",
+      "recto": "Durée maximale et renouvellements d'un CDD (cas général)",
+      "verso": "**18 mois**, **2 renouvellements** à défaut d'accord de branche."
+    },
+    {
+      "id": "f5",
+      "recto": "Indemnité de fin de CDD",
+      "verso": "**10 %** de la rémunération brute totale ; pas due pour les CDD **saisonniers** et **d'usage**."
+    },
+    {
+      "id": "f6",
+      "recto": "CDD d'usage en HCR",
+      "verso": "Contrat d'**extra** autorisé dans l'hôtellerie-restauration pour des missions ponctuelles."
+    },
+    {
+      "id": "f7",
+      "recto": "Conditions de la clause de non-concurrence",
+      "verso": "Intérêt de l'entreprise, **limitée dans le temps et l'espace**, **contrepartie financière**."
+    },
+    {
+      "id": "f8",
+      "recto": "Délit de marchandage",
+      "verso": "Prêt de main-d'œuvre à **but lucratif** qui cause un **préjudice** au salarié ou élude la loi."
+    },
+    {
+      "id": "f9",
+      "recto": "Délai de transmission d'un CDD au salarié",
+      "verso": "**2 jours ouvrables** suivant l'embauche."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Ce qui distingue le contrat de travail d'un contrat de prestation de service :",
+      "choix": [
+        "la rémunération",
+        "le lien de subordination",
+        "l'écrit",
+        "la durée"
+      ],
+      "bonne": 1,
+      "explication": "La **subordination** est le critère décisif."
+    },
+    {
+      "id": "q2",
+      "question": "Un CDD peut être utilisé pour :",
+      "choix": [
+        "remplacer un salarié en grève",
+        "pourvoir un emploi permanent",
+        "remplacer un salarié en congé maladie",
+        "éviter une période d'essai"
+      ],
+      "bonne": 2,
+      "explication": "Le **remplacement** d'un absent est un motif autorisé."
+    },
+    {
+      "id": "q3",
+      "question": "CDD de 4 mois à 2 000 € brut par mois. Indemnité de fin de contrat ?",
+      "choix": [
+        "200 €",
+        "800 €",
+        "2 000 €",
+        "8 000 €"
+      ],
+      "bonne": 1,
+      "explication": "8 000 × 10 % = **800 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Période d'essai maximale d'un employé en CDI, renouvellement compris :",
+      "choix": [
+        "2 mois",
+        "3 mois",
+        "4 mois",
+        "6 mois"
+      ],
+      "bonne": 2,
+      "explication": "2 mois renouvelables une fois : **4 mois**."
+    },
+    {
+      "id": "q5",
+      "question": "Une clause de non-concurrence sans contrepartie financière est :",
+      "choix": [
+        "valable",
+        "nulle",
+        "valable si elle dure moins d'un an",
+        "valable pour les cadres"
+      ],
+      "bonne": 1,
+      "explication": "La contrepartie est une **condition de validité**."
+    },
+    {
+      "id": "q6",
+      "question": "Dans l'intérim, l'employeur de l'intérimaire est :",
+      "choix": [
+        "l'hôtel utilisateur",
+        "l'entreprise de travail temporaire",
+        "France Travail",
+        "l'intérimaire lui-même"
+      ],
+      "bonne": 1,
+      "explication": "L'**ETT** emploie et paie l'intérimaire."
+    },
+    {
+      "id": "q7",
+      "question": "Un CDD conclu sans écrit :",
+      "choix": [
+        "est valable",
+        "est réputé conclu pour une durée indéterminée (requalification)",
+        "est nul et le salarié ne touche rien",
+        "devient un contrat d'intérim"
+      ],
+      "bonne": 1,
+      "explication": "Il peut être **requalifié en CDI**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le CDD de Léa, réceptionniste",
+      "contexte": "Léa est embauchée en CDD pour remplacer une réceptionniste en congé parental pendant 8 mois. Salaire brut : 1 950 € par mois ; prime de fin d'année versée pendant le contrat : 400 €.",
+      "variables": {
+        "SAL": 1950,
+        "MOIS": 8,
+        "PRIME": 400
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la rémunération brute totale du contrat.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "SAL * MOIS + PRIME",
+          "etapes": [
+            {
+              "texte": "1 950 × 8 + 400",
+              "expr": "SAL * MOIS + PRIME",
+              "nom": "RB",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez l'indemnité de fin de contrat.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(SAL * MOIS + PRIME) * 0.1",
+          "etapes": [
+            {
+              "texte": "16 000 × 10 %",
+              "expr": "RB * 0.1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Quelles mentions doit comporter son contrat ?",
+          "type": "redaction",
+          "attendus": [
+            "Écrit obligatoire, transmis dans les 2 jours ouvrables.",
+            "Motif précis (remplacement) avec le nom et la qualification de la salariée remplacée ; date de fin ou durée minimale ; éventuelle clause de renouvellement.",
+            "Poste, rémunération, durée de la période d'essai, convention collective applicable, caisses de retraite complémentaire et de prévoyance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Contrôler les clauses d'un contrat de chef de cuisine",
+      "contexte": "Le contrat de CDI proposé au chef de cuisine du restaurant « Le Belvédère » (Lyon) prévoit : (1) une période d'essai de 4 mois renouvelable une fois ; (2) une clause de mobilité « dans tout établissement que la société pourrait ouvrir » ; (3) une clause de non-concurrence de 2 ans dans le département du Rhône, sans indemnité ; (4) un dédit-formation pour une formation en pâtisserie de 6 000 € payée par l'employeur.",
+      "variables": {
+        "FORM": 6000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Analysez la validité de chaque clause.",
+          "type": "redaction",
+          "attendus": [
+            "(1) Période d'essai : 4 mois est le maximum pour un cadre ; le renouvellement n'est possible que si un accord de branche le prévoit et avec l'accord écrit du salarié ; à vérifier aussi dans la convention HCR.",
+            "(2) Mobilité : invalide, car la zone géographique n'est pas définie précisément (« tout établissement que la société pourrait ouvrir »).",
+            "(3) Non-concurrence : nulle sans contrepartie financière, même si la durée et la zone peuvent être raisonnables.",
+            "(4) Dédit-formation : possible si la formation dépasse les obligations de l'employeur, si une convention écrite est signée avant la formation et si le montant à rembourser est proportionné."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : les « renforts » de l'Hôtel des Cimes",
+      "contexte": "L'Hôtel des Cimes (station de ski) emploie pour l'hiver : (A) 6 serveurs en CDD de décembre à avril, chaque année depuis 5 ans ; (B) un plongeur « micro-entrepreneur » qui travaille 35 heures par semaine selon un planning fixé par le chef ; (C) des extras pour les soirées de gala ; (D) le personnel de nettoyage des chambres d'une société spécialisée ; (E) deux salariés « prêtés » par un hôtel voisin fermé l'hiver, qui facture leur salaire majoré de 25 %.",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Qualifiez chaque relation et identifiez les risques juridiques.",
+          "type": "redaction",
+          "attendus": [
+            "(A) CDD saisonniers : licites car liés à la saison ; pas d'indemnité de précarité ; vérifier la reconduction prévue par la convention collective.",
+            "(B) Salariat déguisé : subordination (planning, ordres) ; risque de requalification en contrat de travail et de travail dissimulé (redressement Urssaf, sanctions pénales).",
+            "(C) CDD d'usage (extras) : licites en HCR pour des missions ponctuelles ; écrit obligatoire.",
+            "(D) Prestation de service : licite si la société prestataire encadre son personnel ; l'hôtel ne doit pas donner d'ordres directs (sinon risque de prêt de main-d'œuvre illicite).",
+            "(E) Prêt de main-d'œuvre à but lucratif (majoration de 25 %) : illicite ; risque de délit de marchandage ; il faudrait refacturer au coût réel avec l'accord des salariés et une convention."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Proposez une organisation conforme pour le plongeur et les salariés prêtés.",
+          "type": "redaction",
+          "attendus": [
+            "Plongeur : CDD saisonnier ou CDD d'usage selon la nature du besoin, ou CDI si le poste est permanent.",
+            "Salariés de l'hôtel voisin : prêt à but non lucratif (refacturation au coût exact), avenant signé par chaque salarié, convention de mise à disposition ; ou création d'un groupement d'employeurs entre les deux hôtels, qui partageraient du personnel selon leurs saisons."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-precarite",
+      "nom": "Indemnité de fin de CDD (indemnité de précarité)",
+      "expression": "Indemnité = 10 % × rémunération brute totale versée pendant le contrat",
+      "termes": [
+        {
+          "symbole": "Rémunération brute totale",
+          "sens": "Salaires bruts, primes et accessoires versés pendant tout le CDD",
+          "unite": "€"
+        }
+      ],
+      "role": "Compenser la précarité de la situation du salarié en CDD.",
+      "decision": "Chiffrer le coût réel d'un CDD par rapport à un CDI ; vérifier le solde de tout compte.",
+      "quand": "À la fin d'un CDD qui ne se poursuit pas en CDI (sauf exceptions : saisonnier, usage, refus d'un CDI équivalent…).",
+      "interpretation": "Un CDD coûte au moins 10 % de plus en rémunération qu'un CDI de même durée.",
+      "exemple": {
+        "contexte": "Rémunération brute totale : 10 550 €.",
+        "variables": {
+          "RB": 10550
+        },
+        "etapes": [
+          {
+            "texte": "10 550 × 10 %",
+            "expr": "RB * 0.1",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "L'appliquer à un CDD saisonnier ou d'usage.",
+        "Oublier les primes dans la base."
+      ],
+      "entrainement": {
+        "variables": {
+          "SAL": {
+            "min": 1800,
+            "max": 3500,
+            "pas": 10,
+            "unite": "€",
+            "libelle": "Salaire brut mensuel"
+          },
+          "MOIS": {
+            "min": 1,
+            "max": 18,
+            "pas": 1,
+            "libelle": "Durée (mois)"
+          },
+          "PRIME": {
+            "min": 0,
+            "max": 1000,
+            "pas": 50,
+            "unite": "€",
+            "libelle": "Primes"
+          }
+        },
+        "enonce": "Un CDD de remplacement dure {MOIS} mois avec un salaire brut de {SAL} par mois et {PRIME} de primes. Calculez l'indemnité de fin de contrat.",
+        "etapes": [
+          {
+            "texte": "Rémunération brute totale",
+            "expr": "SAL * MOIS + PRIME",
+            "nom": "RB",
+            "unite": "€"
+          },
+          {
+            "texte": "Indemnité = 10 %",
+            "expr": "RB * 0.1",
+            "unite": "€"
+          }
+        ],
+        "reponse": "(SAL * MOIS + PRIME) * 0.1",
+        "unite": "€"
+      },
+      "sources": [
+        "Résultats de recherche concordants (service-public F36, CFDT, Tissot) : 10 % de la rémunération brute totale",
+        "Légisocial, « Contrats CDD : indemnité de précarité, les cas où elle n'est pas versée » (saisonnier, usage)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Contrat de travail",
+      "definition": "Contrat par lequel un salarié travaille pour un employeur, sous sa subordination, contre rémunération."
+    },
+    {
+      "terme": "Lien de subordination",
+      "definition": "Pouvoir de l'employeur de donner des ordres, d'en contrôler l'exécution et de sanctionner."
+    },
+    {
+      "terme": "CDD d'usage",
+      "definition": "CDD autorisé dans certains secteurs, dont l'hôtellerie-restauration, pour des emplois où l'usage exclut le CDI (extras)."
+    },
+    {
+      "terme": "Période d'essai",
+      "definition": "Début du contrat pendant lequel chaque partie peut rompre librement."
+    },
+    {
+      "terme": "DPAE",
+      "definition": "Déclaration préalable à l'embauche, faite à l'Urssaf avant la prise de poste."
+    },
+    {
+      "terme": "Requalification",
+      "definition": "Décision du juge qui donne à un contrat sa véritable nature (par exemple CDD en CDI)."
+    },
+    {
+      "terme": "Travail dissimulé",
+      "definition": "Fait de ne pas déclarer une activité ou un salarié (ou de dissimuler des heures)."
+    },
+    {
+      "terme": "Délit de marchandage",
+      "definition": "Prêt de main-d'œuvre à but lucratif causant un préjudice au salarié ou éludant la loi."
+    },
+    {
+      "terme": "Groupement d'employeurs",
+      "definition": "Association d'entreprises qui emploie des salariés mis à la disposition de ses membres."
+    },
+    {
+      "terme": "Clause de non-concurrence",
+      "definition": "Clause qui limite l'activité du salarié chez un concurrent après la rupture, contre une contrepartie financière."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S3.2.1.2",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Service-public, conclusion d'un CDD (F36, vérifiée le 21 août 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36"
+    },
+    {
+      "titre": "Code du travail numérique, durée maximale d'un CDD (01/01/2025)",
+      "url": "https://code.travail.gouv.fr/contribution/quelle-peut-etre-la-duree-maximale-dun-cdd"
+    },
+    {
+      "titre": "Code du travail numérique, article L1243-13-1 (deux renouvellements)",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l1243-13-1"
+    },
+    {
+      "titre": "Légisocial, indemnité de précarité : cas où elle n'est pas versée",
+      "url": "https://www.legisocial.fr/paie-remuneration/organisation-paie-cas-particuliers/contrats-cdd-indemnite-precarite-connaissez-cas-n-versee.html"
+    },
+    {
+      "titre": "Service-public, plusieurs périodes d'essai chez le même employeur ? (F13892)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13892"
+    },
+    {
+      "titre": "Éditions Tissot, durée de la période d'essai",
+      "url": "https://www.editions-tissot.fr/guide/duree-periode-dessai"
+    }
+  ]
+}

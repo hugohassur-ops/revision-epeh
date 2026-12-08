@@ -1,0 +1,821 @@
+{
+  "id": "B4",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 4,
+  "titre": "Les principaux modes de gestion",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.1.1",
+      "libelle": "Principaux modes de gestion",
+      "notions": "Management par mandat de gestion, franchise, location (contrat de location), propriété"
+    }
+  ],
+  "dureeEstimee": "2 h de travail",
+  "objectifs": [
+    "**Comparer** les modes de gestion d'un hôtel ou d'un restaurant : propriété, location-gérance, mandat de gestion, franchise.",
+    "Identifier les **protagonistes** de chaque contrat, leur **statut** et leurs **missions**.",
+    "Détailler les caractéristiques du **contrat de franchise**, très utilisé en restauration.",
+    "Calculer et comparer le **coût** des redevances selon le mode de gestion."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Qui possède, qui exploite, qui prend le risque ?",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Un établissement réunit trois choses qui peuvent appartenir à des personnes différentes : les **murs** (l'immeuble), le **fonds de commerce** (chapitre B3) et l'**exploitation** (la gestion quotidienne). Le **mode de gestion** dit qui détient quoi, qui dirige, et **qui supporte le risque**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les quatre modes de gestion du référentiel",
+          "entetes": [
+            "Mode",
+            "Protagonistes",
+            "Qui exploite et prend le risque ?",
+            "Rémunération"
+          ],
+          "lignes": [
+            [
+              "**Propriété** (exploitation directe)",
+              "Le propriétaire-exploitant (du fonds, parfois aussi des murs)",
+              "Le propriétaire, seul",
+              "Il garde tout le résultat"
+            ],
+            [
+              "**Location-gérance** (gérance libre)",
+              "Le **loueur** du fonds et le **locataire-gérant**",
+              "Le **locataire-gérant**, à ses **risques et périls**, commerçant indépendant",
+              "Le locataire-gérant verse une **redevance** (fixe, variable ou mixte) au loueur"
+            ],
+            [
+              "**Mandat de gestion** (contrat de gestion hôtelière)",
+              "Le **propriétaire** (mandant) et la **société de gestion** (mandataire), souvent une chaîne",
+              "Le **propriétaire** garde l'essentiel du risque ; le mandataire gère **en son nom et pour son compte**",
+              "Le mandataire perçoit une **redevance de base** (% du CA) et une **redevance incitative** (% du résultat)"
+            ],
+            [
+              "**Franchise**",
+              "Le **franchiseur** (tête de réseau) et le **franchisé**",
+              "Le **franchisé**, entrepreneur indépendant, propriétaire de son fonds",
+              "Le franchisé paie un **droit d'entrée** et des **redevances** (% du CA)"
+            ]
+          ]
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : reconnaître le mode de gestion",
+          "categories": [
+            "Propriété",
+            "Location-gérance",
+            "Mandat de gestion",
+            "Franchise"
+          ],
+          "elements": [
+            {
+              "texte": "Un investisseur possède un hôtel et confie sa gestion à une grande chaîne, rémunérée par un pourcentage du CA et du résultat.",
+              "bonne": 2,
+              "explication": "Le gestionnaire agit pour le compte du propriétaire : mandat de gestion."
+            },
+            {
+              "texte": "Pierre exploite le café de Mme Durand, à ses risques, et lui verse 2 000 € HT par mois.",
+              "bonne": 1,
+              "explication": "Exploitation du fonds d'autrui contre redevance : location-gérance."
+            },
+            {
+              "texte": "Amina a acheté son restaurant et le dirige elle-même.",
+              "bonne": 0,
+              "explication": "Exploitation directe par la propriétaire du fonds."
+            },
+            {
+              "texte": "Julien ouvre une boulangerie-café sous une enseigne nationale, contre un droit d'entrée et 5 % de son CA.",
+              "bonne": 3,
+              "explication": "Marque, savoir-faire et assistance contre redevances : franchise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. La location-gérance",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Location-gérance (gérance libre)",
+          "md": "Contrat par lequel le propriétaire d'un fonds (le **loueur**) confie son exploitation à un **locataire-gérant**, commerçant **indépendant** qui l'exploite **à ses risques et périls** et lui verse une **redevance**. Depuis le **21 juillet 2019**, le loueur n'a plus besoin d'avoir exploité le fonds pendant 2 ans."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les règles essentielles (Bpifrance Création, octobre 2026)",
+          "entetes": [
+            "Point",
+            "Règle"
+          ],
+          "lignes": [
+            [
+              "Publicité",
+              "Avis dans un **journal d'annonces légales** dans les **15 jours** de la signature (et à la fin du contrat)"
+            ],
+            [
+              "Locataire-gérant",
+              "Immatriculé au **RCS** et au **RNE** ; il devient l'**employeur** du personnel pendant le contrat"
+            ],
+            [
+              "Redevance",
+              "Fixée librement (fixe, proportionnelle au CA ou mixte), soumise à la **TVA à 20 %** ; **charge déductible** pour le locataire-gérant"
+            ],
+            [
+              "Solidarité du loueur",
+              "Jusqu'à la **publication**, le loueur est **solidairement responsable** des dettes d'exploitation du locataire-gérant"
+            ],
+            [
+              "Fin du contrat",
+              "Le fonds revient au loueur, **sans indemnité** en principe pour le locataire-gérant ; pas de renouvellement automatique"
+            ]
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Le Code de commerce (article L144-7) prolonge la solidarité du loueur **6 mois après la publication** ; ce délai n'apparaît pas sur la page Bpifrance consultée. Vérifiez-le sur Légifrance ou avec le professeur."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi la location-gérance convient-elle à un jeune professionnel qui a peu d'apport ?",
+          "reponse": "Il exploite un fonds **sans l'acheter** : pas de prix de cession à financer, une clientèle existante dès le départ, et la possibilité de **tester** l'affaire avant un éventuel rachat. En contrepartie, il paie une redevance, prend le risque d'exploitation et ne se constitue **pas de patrimoine** (il rend le fonds à la fin)."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Le mandat de gestion (hôtellerie)",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Mandat de gestion hôtelière",
+          "md": "Contrat par lequel un **propriétaire** (investisseur, foncière, particulier) confie la **gestion** de son hôtel à un **opérateur** spécialisé (souvent une chaîne) qui agit **pour son compte**. Le propriétaire garde la **propriété** et l'essentiel du **risque économique** ; l'opérateur apporte son **savoir-faire**, sa **marque** et son **système de distribution**. C'est un mode de **développement sans investissement** pour les grandes chaînes."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : rémunération du gestionnaire de l'Hôtel Panorama",
+          "md": "CA HT de l'hôtel : 3 200 000 € ; résultat brut d'exploitation (RBE) : 960 000 €. Redevance de base : 3 % du CA ; redevance incitative : 8 % du RBE.",
+          "variables": {
+            "CA": 3200000,
+            "RBE": 960000,
+            "TB": 0.03,
+            "TI": 0.08
+          },
+          "etapes": [
+            {
+              "texte": "Redevance de base = 3 200 000 × 3 %",
+              "expr": "CA * TB",
+              "nom": "RB",
+              "unite": "€"
+            },
+            {
+              "texte": "Redevance incitative = 960 000 × 8 %",
+              "expr": "RBE * TI",
+              "nom": "RI",
+              "unite": "€"
+            },
+            {
+              "texte": "Rémunération totale du gestionnaire = 96 000 + 76 800",
+              "expr": "RB + RI",
+              "nom": "TOT",
+              "unite": "€"
+            },
+            {
+              "texte": "Part revenant au propriétaire = 960 000 − 172 800",
+              "expr": "RBE - TOT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les taux de redevance et la durée des contrats (souvent longue, de l'ordre de 15 à 25 ans selon des cabinets spécialisés) varient fortement selon les contrats : les taux des exemples sont pédagogiques."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. La franchise",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Contrat de franchise",
+          "md": "Contrat par lequel un **franchiseur** met à la disposition d'un **franchisé**, commerçant **indépendant**, trois éléments indissociables :\n- sa **marque** et ses **signes distinctifs** (enseigne, décor) ;\n- un **savoir-faire** éprouvé, secret et transmissible (recettes, organisation, méthodes) ;\n- une **assistance** continue (formation, conseil, centrale d'achat, communication).\nEn contrepartie, le franchisé paie un **droit d'entrée** et des **redevances** périodiques, et respecte les **normes** du réseau."
+        },
+        {
+          "type": "definition",
+          "terme": "Document d'information précontractuelle (DIP, loi Doubin)",
+          "md": "Le franchiseur doit remettre au futur franchisé, **au moins 20 jours** avant la signature du contrat (ou avant tout versement d'argent), un **DIP** accompagné du projet de contrat : présentation du réseau, de ses résultats, de l'état du marché, des conditions financières et de la durée du contrat (Code de commerce, art. L330-3)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Avantages et inconvénients de la franchise pour le franchisé",
+          "entetes": [
+            "Avantages",
+            "Inconvénients"
+          ],
+          "lignes": [
+            [
+              "Notoriété immédiate de la marque",
+              "Droit d'entrée et redevances sur le CA, même en cas de perte"
+            ],
+            [
+              "Concept testé : risque d'échec plus faible",
+              "Liberté limitée : carte, prix, fournisseurs, décor imposés"
+            ],
+            [
+              "Formation et assistance, achats groupés",
+              "Dépendance aux décisions et à l'image du réseau"
+            ],
+            [
+              "Banques souvent plus confiantes",
+              "Clauses de non-concurrence, durée d'engagement"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : coût annuel de la franchise pour un restaurant",
+          "md": "CA HT prévu : 850 000 €. Redevance de fonctionnement : 5 % du CA HT ; redevance de communication : 2 % du CA HT. Droit d'entrée : 30 000 € HT payé à la signature.",
+          "variables": {
+            "CA": 850000,
+            "TR": 0.05,
+            "TP": 0.02,
+            "DE": 30000
+          },
+          "etapes": [
+            {
+              "texte": "Redevance de fonctionnement = 850 000 × 5 %",
+              "expr": "CA * TR",
+              "nom": "R1",
+              "unite": "€"
+            },
+            {
+              "texte": "Redevance de communication = 850 000 × 2 %",
+              "expr": "CA * TP",
+              "nom": "R2",
+              "unite": "€"
+            },
+            {
+              "texte": "Redevances annuelles = 42 500 + 17 000",
+              "expr": "R1 + R2",
+              "nom": "RA",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût de la première année (avec le droit d'entrée) = 59 500 + 30 000",
+              "expr": "RA + DE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-redevances-franchise",
+          "titre": "Calculateur : redevances annuelles de franchise",
+          "valeurs": {
+            "CA": 850000,
+            "TAUX": 7
+          }
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Murs, fonds et exploitation peuvent appartenir à des personnes différentes ; le mode de gestion dit **qui exploite** et **qui prend le risque**.",
+    "**Propriété** : le propriétaire exploite lui-même et garde tout le résultat.",
+    "**Location-gérance** : le **locataire-gérant** exploite le fonds du loueur **à ses risques**, verse une **redevance** (TVA 20 %), publie un avis dans les **15 jours** ; il ne devient pas propriétaire.",
+    "**Mandat de gestion** : un **opérateur** gère l'hôtel **pour le compte** du propriétaire, qui garde le risque ; rémunération = **redevance de base (% CA) + redevance incitative (% résultat)**.",
+    "**Franchise** : **marque + savoir-faire + assistance** contre **droit d'entrée + redevances** ; franchisé **indépendant** ; **DIP** remis **20 jours** avant la signature (loi Doubin).",
+    "**Redevances de franchise = CA HT × taux** (fonctionnement + communication)."
+  ],
+  "pieges": [
+    {
+      "piege": "Dire que le franchisé est salarié du franchiseur.",
+      "correction": "Il est **commerçant indépendant**, propriétaire de son entreprise et de son fonds."
+    },
+    {
+      "piege": "Confondre location-gérance et mandat de gestion.",
+      "correction": "Location-gérance : le **gérant** prend le risque et paie une redevance. Mandat : le **propriétaire** garde le risque et **rémunère** le gestionnaire."
+    },
+    {
+      "piege": "Oublier que les redevances de franchise sont dues même si l'établissement perd de l'argent.",
+      "correction": "Elles sont calculées sur le **CA**, pas sur le résultat."
+    },
+    {
+      "piege": "Croire que le locataire-gérant récupère la valeur qu'il a créée.",
+      "correction": "En principe, il rend le fonds **sans indemnité** à la fin du contrat."
+    },
+    {
+      "piege": "Signer un contrat de franchise dès la première rencontre.",
+      "correction": "Le **DIP** doit être remis **au moins 20 jours** avant la signature ou tout versement."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Les trois éléments apportés par le franchiseur",
+      "verso": "**Marque, savoir-faire, assistance.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Ce que paie le franchisé",
+      "verso": "Un **droit d'entrée** et des **redevances** (souvent en % du CA)."
+    },
+    {
+      "id": "f3",
+      "recto": "DIP (loi Doubin)",
+      "verso": "Document d'information précontractuelle remis **20 jours** au moins avant la signature."
+    },
+    {
+      "id": "f4",
+      "recto": "Location-gérance : qui prend le risque ?",
+      "verso": "Le **locataire-gérant**, commerçant indépendant, qui verse une redevance au loueur."
+    },
+    {
+      "id": "f5",
+      "recto": "Publicité d'une location-gérance",
+      "verso": "Avis dans un **journal d'annonces légales** dans les **15 jours** de la signature."
+    },
+    {
+      "id": "f6",
+      "recto": "Mandat de gestion : rémunération du gestionnaire",
+      "verso": "**Redevance de base** (% du CA) + **redevance incitative** (% du résultat)."
+    },
+    {
+      "id": "f7",
+      "recto": "Mandat de gestion : qui garde le risque ?",
+      "verso": "Le **propriétaire** (mandant)."
+    },
+    {
+      "id": "f8",
+      "recto": "TVA sur une redevance de location-gérance",
+      "verso": "**20 %** (taux normal)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Dans une location-gérance, le risque d'exploitation est supporté par :",
+      "choix": [
+        "le loueur",
+        "le locataire-gérant",
+        "la banque",
+        "l'État"
+      ],
+      "bonne": 1,
+      "explication": "Le locataire-gérant exploite **à ses risques et périls**."
+    },
+    {
+      "id": "q2",
+      "question": "Le franchisé est :",
+      "choix": [
+        "un salarié du franchiseur",
+        "un commerçant indépendant",
+        "un mandataire du franchiseur",
+        "un associé obligatoire du franchiseur"
+      ],
+      "bonne": 1,
+      "explication": "Il est **indépendant**."
+    },
+    {
+      "id": "q3",
+      "question": "Le DIP doit être remis au moins :",
+      "choix": [
+        "8 jours avant la signature",
+        "20 jours avant la signature",
+        "2 mois avant la signature",
+        "après la signature"
+      ],
+      "bonne": 1,
+      "explication": "**20 jours** (loi Doubin)."
+    },
+    {
+      "id": "q4",
+      "question": "CA HT 600 000 € ; redevances de franchise 6 % au total. Montant annuel ?",
+      "choix": [
+        "3 600 €",
+        "36 000 €",
+        "60 000 €",
+        "100 000 €"
+      ],
+      "bonne": 1,
+      "explication": "600 000 × 6 % = **36 000 €**."
+    },
+    {
+      "id": "q5",
+      "question": "Une chaîne qui se développe sans acheter d'hôtels, en les gérant pour des investisseurs, utilise :",
+      "choix": [
+        "la location-gérance",
+        "le mandat de gestion",
+        "la propriété",
+        "la franchise uniquement"
+      ],
+      "bonne": 1,
+      "explication": "Le **mandat de gestion** dissocie propriété et gestion."
+    },
+    {
+      "id": "q6",
+      "question": "La redevance de location-gérance est soumise à la TVA au taux de :",
+      "choix": [
+        "5,5 %",
+        "10 %",
+        "20 %",
+        "0 %"
+      ],
+      "bonne": 2,
+      "explication": "Taux **normal** de 20 %."
+    },
+    {
+      "id": "q7",
+      "question": "Le gestionnaire perçoit 2 % d'un CA de 4 000 000 € et 10 % d'un RBE de 1 200 000 €. Rémunération ?",
+      "choix": [
+        "80 000 €",
+        "120 000 €",
+        "200 000 €",
+        "520 000 €"
+      ],
+      "bonne": 2,
+      "explication": "80 000 + 120 000 = **200 000 €**."
+    },
+    {
+      "id": "q8",
+      "question": "À la fin d'une location-gérance, le locataire-gérant :",
+      "choix": [
+        "devient propriétaire du fonds",
+        "reçoit toujours une indemnité",
+        "rend le fonds, en principe sans indemnité",
+        "garde la clientèle"
+      ],
+      "bonne": 2,
+      "explication": "Il **restitue** le fonds."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Franchise ou indépendant ? Le projet de Nora",
+      "contexte": "Nora prévoit un CA HT de 520 000 € pour un restaurant de burgers. Le réseau qu'elle étudie demande un droit d'entrée de 25 000 € HT, une redevance de 4 % du CA HT et une redevance de communication de 1,5 % du CA HT.",
+      "variables": {
+        "CA": 520000,
+        "DE": 25000,
+        "TR": 0.04,
+        "TP": 0.015
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez les redevances annuelles.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA * (TR + TP)",
+          "etapes": [
+            {
+              "texte": "Fonctionnement = 520 000 × 4 %",
+              "expr": "CA * TR",
+              "nom": "R1",
+              "unite": "€"
+            },
+            {
+              "texte": "Communication = 520 000 × 1,5 %",
+              "expr": "CA * TP",
+              "nom": "R2",
+              "unite": "€"
+            },
+            {
+              "texte": "Total = 20 800 + 7 800",
+              "expr": "R1 + R2",
+              "nom": "RA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le coût total de la franchise la première année.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA * (TR + TP) + DE",
+          "etapes": [
+            {
+              "texte": "28 600 + 25 000",
+              "expr": "RA + DE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Que doit obtenir Nora avant de s'engager ?",
+          "type": "redaction",
+          "attendus": [
+            "Le DIP et le projet de contrat, au moins 20 jours avant la signature ou tout versement.",
+            "Elle doit l'analyser : résultats des franchisés, état du marché local, durée, clauses de non-concurrence, investissements exigés.",
+            "Elle doit aussi faire sa propre étude de marché locale (le franchiseur ne la fait pas à sa place)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Location-gérance du bar « Le Narval »",
+      "contexte": "Mathis, 26 ans, peut prendre en location-gérance le bar Le Narval. Redevance : 1 800 € HT par mois plus 2 % du CA HT annuel. CA HT prévu : 240 000 €. Autres charges prévues (achats, personnel, frais) hors redevance : 168 000 €.",
+      "variables": {
+        "FIXE": 1800,
+        "TV": 0.02,
+        "CA": 240000,
+        "CH": 168000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la redevance annuelle HT.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "FIXE * 12 + CA * TV",
+          "etapes": [
+            {
+              "texte": "Part fixe = 1 800 × 12",
+              "expr": "FIXE * 12",
+              "nom": "PF",
+              "unite": "€"
+            },
+            {
+              "texte": "Part variable = 240 000 × 2 %",
+              "expr": "CA * TV",
+              "nom": "PV",
+              "unite": "€"
+            },
+            {
+              "texte": "Redevance annuelle = 21 600 + 4 800",
+              "expr": "PF + PV",
+              "nom": "RED",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le résultat prévisionnel avant rémunération de Mathis.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA - CH - (FIXE * 12 + CA * TV)",
+          "etapes": [
+            {
+              "texte": "240 000 − 168 000 − 26 400",
+              "expr": "CA - CH - RED",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Présentez les avantages et les risques de ce mode de gestion pour Mathis.",
+          "type": "redaction",
+          "attendus": [
+            "Avantages : pas de prix d'achat du fonds à financer ; clientèle existante ; possibilité de tester avant de racheter ; liberté de gestion.",
+            "Risques : il exploite à ses risques ; la redevance fixe est due même si le CA baisse ; il ne se constitue pas de patrimoine et rend le fonds sans indemnité.",
+            "Le résultat de 45 600 € doit rémunérer Mathis et ses cotisations sociales : à comparer avec un salaire de responsable de bar.",
+            "Formalités : immatriculation au RCS et au RNE, publication dans un journal d'annonces légales dans les 15 jours, permis d'exploitation (licence)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : quel mode de gestion pour l'Hôtel Mirabeau ?",
+      "contexte": "Une famille propriétaire des murs et du fonds de l'Hôtel Mirabeau (60 chambres) ne veut plus l'exploiter. Elle hésite entre : (A) un mandat de gestion avec une chaîne : redevance de base 3 % du CA, redevance incitative 10 % du RBE ; (B) une location-gérance à un exploitant indépendant : redevance fixe de 300 000 € HT par an. Prévisions : CA HT 2 600 000 €, RBE avant redevance de gestion 780 000 €.",
+      "variables": {
+        "CA": 2600000,
+        "RBE": 780000,
+        "TB": 0.03,
+        "TI": 0.1,
+        "LG": 300000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Option A : calculez la rémunération de la chaîne.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA * TB + RBE * TI",
+          "etapes": [
+            {
+              "texte": "Base = 2 600 000 × 3 %",
+              "expr": "CA * TB",
+              "nom": "RB",
+              "unite": "€"
+            },
+            {
+              "texte": "Incitative = 780 000 × 10 %",
+              "expr": "RBE * TI",
+              "nom": "RI",
+              "unite": "€"
+            },
+            {
+              "texte": "Total = 78 000 + 78 000",
+              "expr": "RB + RI",
+              "nom": "TOT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Option A : calculez ce qui revient à la famille (avant charges de propriété).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RBE - (CA * TB + RBE * TI)",
+          "etapes": [
+            {
+              "texte": "780 000 − 156 000",
+              "expr": "RBE - TOT",
+              "nom": "PA",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez l'écart entre l'option A et la redevance de l'option B.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "RBE - (CA * TB + RBE * TI) - LG",
+          "etapes": [
+            {
+              "texte": "624 000 − 300 000",
+              "expr": "PA - LG",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Conseillez la famille.",
+          "type": "redaction",
+          "attendus": [
+            "Option A rapporte davantage si les prévisions se réalisent (624 000 € contre 300 000 €, soit 324 000 € de plus), mais la famille garde le risque : si le RBE baisse, son revenu baisse ; elle reste employeur du personnel en principe.",
+            "Option B donne un revenu fixe et sûr (300 000 €) sans gérer : le risque passe au locataire-gérant ; mais la famille dépend de sa solvabilité (solidarité jusqu'à la publication) et de la façon dont il entretient le fonds.",
+            "Critères de choix : goût du risque, besoin de revenus réguliers, qualité de la chaîne (marque, distribution), durée d'engagement, entretien de l'hôtel.",
+            "Les montants de l'option A sont des prévisions ; l'option B est contractuelle."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-redevances-franchise",
+      "nom": "Redevances annuelles de franchise",
+      "expression": "Redevances annuelles = CA HT × taux total des redevances (fonctionnement + communication)",
+      "termes": [
+        {
+          "symbole": "CA HT",
+          "sens": "Chiffre d'affaires hors taxes du franchisé",
+          "unite": "€"
+        },
+        {
+          "symbole": "Taux total",
+          "sens": "Somme des taux de redevance prévus au contrat",
+          "unite": "%"
+        }
+      ],
+      "role": "Chiffrer le coût récurrent de l'appartenance au réseau.",
+      "decision": "Comparer franchise et création indépendante ; intégrer la charge au compte de résultat prévisionnel (chapitre B10).",
+      "quand": "Étude d'un projet en franchise ou d'un contrat de gestion rémunéré au CA.",
+      "interpretation": "Charge variable, due même en cas de perte : elle doit être compensée par un CA ou des marges supérieurs grâce à la marque et au savoir-faire.",
+      "exemple": {
+        "contexte": "CA HT 850 000 € ; redevances 7 % au total.",
+        "variables": {
+          "CA": 850000,
+          "TAUX": 7
+        },
+        "etapes": [
+          {
+            "texte": "850 000 × 7 %",
+            "expr": "CA * TAUX / 100",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Calculer la redevance sur le CA TTC au lieu du CA HT (selon le contrat).",
+        "Oublier le droit d'entrée la première année."
+      ],
+      "entrainement": {
+        "variables": {
+          "CA": {
+            "min": 200000,
+            "max": 2000000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "CA HT"
+          },
+          "TAUX": {
+            "min": 3,
+            "max": 10,
+            "pas": 0.5,
+            "unite": "%",
+            "libelle": "Taux total des redevances"
+          }
+        },
+        "enonce": "Un franchisé réalise un CA HT de {CA}. Le contrat prévoit des redevances totales de {TAUX} du CA HT. Calculez les redevances annuelles.",
+        "etapes": [
+          {
+            "texte": "Redevances = CA HT × taux",
+            "expr": "CA * TAUX / 100",
+            "unite": "€"
+          }
+        ],
+        "reponse": "CA * TAUX / 100",
+        "unite": "€"
+      },
+      "sources": [
+        "Toute-la-franchise et Observatoire de la franchise : droit d'entrée, redevances et DIP (loi Doubin)",
+        "Copeps, « Différences entre contrat de gestion et contrat de franchise hôtelière » (redevances en % du CA)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Mode de gestion",
+      "definition": "Organisation des relations entre propriétaire des murs, propriétaire du fonds et exploitant."
+    },
+    {
+      "terme": "Location-gérance",
+      "definition": "Contrat par lequel le propriétaire d'un fonds confie son exploitation à un locataire-gérant indépendant, à ses risques, contre une redevance."
+    },
+    {
+      "terme": "Locataire-gérant",
+      "definition": "Commerçant indépendant qui exploite le fonds d'autrui à ses risques et périls."
+    },
+    {
+      "terme": "Mandat de gestion",
+      "definition": "Contrat par lequel un opérateur gère un hôtel pour le compte de son propriétaire, contre une rémunération."
+    },
+    {
+      "terme": "Redevance incitative",
+      "definition": "Part de la rémunération d'un gestionnaire calculée sur le résultat de l'établissement."
+    },
+    {
+      "terme": "Franchise",
+      "definition": "Contrat par lequel un franchiseur transmet marque, savoir-faire et assistance à un franchisé indépendant contre droit d'entrée et redevances."
+    },
+    {
+      "terme": "Droit d'entrée",
+      "definition": "Somme payée par le franchisé à la signature pour rejoindre le réseau."
+    },
+    {
+      "terme": "DIP",
+      "definition": "Document d'information précontractuelle remis au futur franchisé au moins 20 jours avant la signature (loi Doubin)."
+    },
+    {
+      "terme": "Savoir-faire",
+      "definition": "Ensemble de connaissances pratiques, éprouvées, secrètes et transmissibles du franchiseur."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.1.1",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, la location-gérance (octobre 2026)",
+      "url": "https://bpifrance-creation.fr/encyclopedie/differentes-facons-dentreprendre/entreprendre-autrement/location-gerance"
+    },
+    {
+      "titre": "Justice.fr, règles de la location-gérance d'un fonds de commerce",
+      "url": "https://www.justice.fr/fiche/regles-location-gerance-fonds-commerce"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, location-gérance ou gérance-mandat hôtelière",
+      "url": "https://www.lhotellerie-restauration.fr/actualite/location-gerance-ou-gerance-mandat-hoteliere-le-grand-match-de-la-gestion-hoteliere"
+    },
+    {
+      "titre": "CMS, contrat de gestion hôtelière : dissociation capital et gestion",
+      "url": "https://cms.law/fr/fra/a-la-une/contrat-de-gestion-hoteliere-la-dissociation-capital-gestion-portee-a-son-paroxysme"
+    },
+    {
+      "titre": "Copeps, contrat de gestion et contrat de franchise hôtelière",
+      "url": "https://copeps.fr/actualites/de-contrats-de-gestion-ou-de-franchise-hotelier/"
+    },
+    {
+      "titre": "Observatoire de la franchise, loi Doubin et DIP",
+      "url": "https://www.observatoiredelafranchise.fr/dictionnaire-franchise/definition-loi-doubin-23.htm"
+    },
+    {
+      "titre": "Toute-la-franchise, fiche pratique sur la loi Doubin",
+      "url": "https://www.toute-la-franchise.com/article-fiche-pratique-la-loi-doubin"
+    }
+  ]
+}

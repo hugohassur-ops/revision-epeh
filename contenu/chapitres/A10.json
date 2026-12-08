@@ -1,0 +1,1641 @@
+{
+  "id": "A10",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 10,
+  "titre": "Le cycle social",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    {
+      "code": "S4.2.1.3",
+      "libelle": "Analyse du cycle social",
+      "notions": "Processus de paie, formes de rémunération, cotisations sociales, masse salariale, besoin permanent et besoin temporaire, productivité cible, coûts cachés"
+    }
+  ],
+  "dureeEstimee": "3 h 30 de travail",
+  "objectifs": [
+    "Décrire le **processus de paie** et ses acteurs (salariés, organismes sociaux, administration).",
+    "Identifier les **formes de rémunération** en hôtellerie-restauration et contrôler l'application des textes (convention collective HCR, contrat de travail).",
+    "Calculer des **heures supplémentaires** selon la convention HCR et un **coût employeur**.",
+    "Mesurer et analyser la **masse salariale** : ratio de personnel, coût horaire, **productivité**.",
+    "Distinguer **besoin permanent** et **besoin temporaire** et utiliser une **productivité cible** pour les plannings.",
+    "Repérer les **coûts cachés** (absentéisme, accidents du travail, rotation du personnel) et montrer l'intérêt de les réduire."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le cycle social et le processus de paie",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **cycle social** regroupe toutes les opérations liées au personnel : recrutement, contrats, temps de travail, **paie**, **déclarations** et **paiement des cotisations**. C'est souvent le **premier poste de charges** d'un hôtel ou d'un restaurant (chapitre 12 : ratio de personnel de l'ordre de 30 à 40 %)."
+        },
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : le processus de paie mensuel",
+          "niveaux": [
+            {
+              "libelle": "Collecte des éléments variables",
+              "signe": "1",
+              "explication": "Heures réellement travaillées (plannings, pointage), **heures supplémentaires**, absences (congés, maladie), primes, repas pris (avantage en nature), pourboires déclarés."
+            },
+            {
+              "libelle": "Calcul du salaire brut",
+              "signe": "2",
+              "explication": "Salaire de base (au moins le **minimum conventionnel** et le **SMIC**) + heures supplémentaires majorées + primes + avantages en nature."
+            },
+            {
+              "libelle": "Cotisations sociales",
+              "signe": "3",
+              "explication": "Cotisations **salariales** (retenues sur le brut) et **patronales** (payées en plus par l'employeur) : maladie, retraite, chômage, CSG-CRDS…"
+            },
+            {
+              "libelle": "Net à payer et bulletin",
+              "signe": "4",
+              "explication": "Brut − cotisations salariales − prélèvement à la source de l'impôt − éventuelles déductions (avantages en nature non versés en argent) = **net à payer**, remis avec le **bulletin de paie**."
+            },
+            {
+              "libelle": "Déclaration sociale nominative (DSN)",
+              "signe": "5",
+              "explication": "Chaque mois, l'employeur transmet en ligne (net-entreprises.fr) la **DSN** qui déclare salaires et cotisations, au plus tard le **5 ou le 15 du mois suivant** selon sa situation."
+            },
+            {
+              "libelle": "Paiements et comptabilisation",
+              "signe": "6",
+              "explication": "Virement des salaires (fin de mois), paiement des cotisations aux organismes (le mois suivant), enregistrement en comptabilité (comptes de charges de personnel)."
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "**Effet sur la trésorerie** : les salaires sont payés en fin de mois, les cotisations le mois suivant. Ce décalage soulage un peu la trésorerie, mais il ne faut pas « oublier » qu'une dette sociale est due : un retard de paiement entraîne des majorations."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi le contrôle des heures réellement travaillées est-il un point clé du contrôle interne du cycle social ?",
+          "reponse": "Parce que les heures déterminent le salaire et les **heures supplémentaires majorées** : des heures non contrôlées peuvent être surpayées (fraude, erreur) ou au contraire non payées (risque de **litige** et de redressement). On rapproche planning prévu, pointage et paie."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les formes de rémunération en hôtellerie-restauration",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Composantes de la rémunération (valeurs vérifiées en décembre 2026)",
+          "entetes": [
+            "Élément",
+            "Règle",
+            "Point de vigilance"
+          ],
+          "lignes": [
+            [
+              "**Salaire de base**",
+              "Au moins le minimum de la grille de la convention collective HCR et le **SMIC** : **12,31 € brut de l'heure depuis le 1er juin 2026** (12,02 € du 1er janvier au 31 mai 2026)",
+              "Le SMIC est revalorisé au 1er janvier et en cours d'année si l'inflation dépasse 2 %"
+            ],
+            [
+              "**Heures supplémentaires** (convention HCR)",
+              "Au-delà de 35 h : **+10 %** de la 36e à la 39e heure, **+20 %** de la 40e à la 43e, **+50 %** à partir de la 44e",
+              "Beaucoup de contrats HCR à temps plein sont à 39 h : 4 heures majorées chaque semaine"
+            ],
+            [
+              "**Avantage en nature nourriture**",
+              "Évalué à **un minimum garanti par repas : 4,35 € depuis le 1er juin 2026** (4,25 € auparavant)",
+              "Il s'ajoute au brut (soumis à cotisations)"
+            ],
+            [
+              "**Primes**",
+              "Prévues par le contrat, la convention ou un usage (prime d'objectif, de fin d'année…)",
+              "Soumises à cotisations"
+            ],
+            [
+              "**Pourboires**",
+              "Versés volontairement par les clients ; **exonérés d'impôt sur le revenu et de cotisations jusqu'au 31 décembre 2028**, sous conditions (salariés en contact avec la clientèle, rémunération ne dépassant pas 1,6 SMIC)",
+              "Exonération temporaire : vérifier sa prolongation"
+            ]
+          ],
+          "note": "Sources : Service-public.fr et info.gouv.fr (SMIC 2026) ; circulaire CNAV 2026-16 (avantage en nature au 1er juin 2026) ; BOFiP et Service-public Entreprendre (pourboires, loi de finances pour 2026) ; DREETS Bourgogne-Franche-Comté et éditeurs de paie (majorations HCR)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : semaine de 44 heures d'un chef de partie payé 14 € brut de l'heure",
+          "md": "Calcul des heures au-delà de 35 h selon les majorations de la convention HCR.",
+          "variables": {
+            "T": 14,
+            "H": 44
+          },
+          "etapes": [
+            {
+              "texte": "35 heures au taux normal = 35 × 14",
+              "expr": "35 * T",
+              "nom": "BASE",
+              "unite": "€"
+            },
+            {
+              "texte": "4 heures (36e à 39e) à +10 % = 4 × 14 × 1,10",
+              "expr": "4 * T * 1.1",
+              "nom": "HS10",
+              "unite": "€"
+            },
+            {
+              "texte": "4 heures (40e à 43e) à +20 % = 4 × 14 × 1,20",
+              "expr": "4 * T * 1.2",
+              "nom": "HS20",
+              "unite": "€"
+            },
+            {
+              "texte": "1 heure (44e) à +50 % = 1 × 14 × 1,50",
+              "expr": "(H - 43) * T * 1.5",
+              "nom": "HS50",
+              "unite": "€"
+            },
+            {
+              "texte": "Salaire brut de la semaine",
+              "expr": "BASE + HS10 + HS20 + HS50",
+              "nom": "BRUT",
+              "unite": "€"
+            },
+            {
+              "texte": "Surcoût des majorations par rapport à 44 heures au taux normal",
+              "expr": "BRUT - H * T",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les majorations HCR présentées sont celles du **décompte hebdomadaire**. En cas d'aménagement du temps de travail sur l'année, les seuils sont exprimés en heures annuelles et les sources ne concordent pas toutes sur une tranche intermédiaire : suivez le sujet ou votre cours. La convention peut aussi prévoir un repos compensateur à la place du paiement."
+        },
+        {
+          "type": "question",
+          "question": "Un serveur sous contrat de 39 heures est payé 12,10 € brut de l'heure en juillet 2026. Que constatez-vous ?",
+          "reponse": "Le taux est **inférieur au SMIC** en vigueur depuis le 1er juin 2026 (12,31 €) : l'employeur doit le relever au moins au SMIC (et au minimum de la grille HCR correspondant au niveau du poste), sous peine de sanctions et de rappels de salaire."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Cotisations et coût employeur",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Coût employeur",
+          "md": "**Coût employeur = salaire brut + cotisations patronales**. C'est ce que le salarié coûte réellement à l'entreprise. La **masse salariale** d'un établissement est la somme des coûts employeurs (salaires bruts + charges sociales patronales)."
+        },
+        {
+          "type": "texte",
+          "md": "Les taux de cotisations dépendent du niveau de salaire (les salaires proches du SMIC bénéficient d'allègements), de l'effectif et du statut. **À l'examen, le sujet donne toujours le taux à appliquer** : on ne les apprend pas par cœur."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : coût employeur mensuel d'une réceptionniste",
+          "md": "Salaire brut mensuel : 2 150 €. Hypothèses du sujet : cotisations salariales 22 % du brut, cotisations patronales 30 % du brut (taux simplifiés).",
+          "variables": {
+            "BRUT": 2150,
+            "TS": 22,
+            "TP": 30
+          },
+          "etapes": [
+            {
+              "texte": "Cotisations salariales = 2 150 × 22 %",
+              "expr": "BRUT * TS / 100",
+              "nom": "CS",
+              "unite": "€"
+            },
+            {
+              "texte": "Net avant impôt = 2 150 − 473",
+              "expr": "BRUT - CS",
+              "unite": "€"
+            },
+            {
+              "texte": "Cotisations patronales = 2 150 × 30 %",
+              "expr": "BRUT * TP / 100",
+              "nom": "CPAT",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût employeur = 2 150 + 645",
+              "expr": "BRUT + CPAT",
+              "nom": "COUT",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût employeur annuel (12 mois)",
+              "expr": "COUT * 12",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les taux de 22 % et 30 % sont des **hypothèses pédagogiques** : les taux réels varient (allègements de cotisations, réforme des allègements en 2026). Utilisez toujours les taux donnés dans le sujet."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Analyser la masse salariale et la productivité",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Indicateurs du cycle social",
+          "entetes": [
+            "Indicateur",
+            "Formule",
+            "Usage"
+          ],
+          "lignes": [
+            [
+              "**Ratio de personnel**",
+              "Masse salariale ÷ CA HT × 100",
+              "Poids du personnel dans le CA (chapitre 12)"
+            ],
+            [
+              "**Coût horaire moyen**",
+              "Masse salariale ÷ heures travaillées",
+              "Effet des salaires, des majorations et des cotisations"
+            ],
+            [
+              "**Productivité horaire**",
+              "CA HT ÷ heures travaillées",
+              "Efficacité du travail ; base des plannings"
+            ],
+            [
+              "**Productivité physique**",
+              "Couverts servis (ou chambres nettoyées) ÷ heures travaillées",
+              "Organisation du service, charge de travail"
+            ],
+            [
+              "**Effectif en équivalent temps plein (ETP)**",
+              "Heures travaillées ÷ heures d'un temps plein",
+              "Comparer des équipes avec temps partiels et extras"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : brasserie « Les Halles du Port » sur l'année",
+          "md": "CA HT : 1 200 000 €. Salaires bruts : 330 000 € ; cotisations patronales : 99 000 €. Heures travaillées : 26 000. Couverts servis : 48 000.",
+          "variables": {
+            "CA": 1200000,
+            "SAL": 330000,
+            "CPAT": 99000,
+            "H": 26000,
+            "COUV": 48000
+          },
+          "etapes": [
+            {
+              "texte": "Masse salariale = 330 000 + 99 000",
+              "expr": "SAL + CPAT",
+              "nom": "MS",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio de personnel = 429 000 ÷ 1 200 000 × 100",
+              "expr": "MS / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Coût horaire moyen = 429 000 ÷ 26 000",
+              "expr": "MS / H",
+              "unite": "€"
+            },
+            {
+              "texte": "Productivité horaire = 1 200 000 ÷ 26 000",
+              "expr": "CA / H",
+              "nom": "PROD",
+              "unite": "€"
+            },
+            {
+              "texte": "Couverts par heure travaillée = 48 000 ÷ 26 000",
+              "expr": "COUV / H",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Lecture** : si la masse salariale augmente plus vite que le CA, le ratio de personnel se dégrade. Il faut distinguer l'effet **coût horaire** (hausse du SMIC, heures supplémentaires, ancienneté) de l'effet **heures** (sureffectif, mauvaise planification, baisse de productivité)."
+        },
+        {
+          "type": "question",
+          "question": "Le ratio de personnel passe de 34 % à 37 % alors que le coût horaire est stable. Où chercher la cause ?",
+          "reponse": "Si le coût horaire est stable, ce sont les **heures** qui ont augmenté plus vite que le CA : la **productivité** a baissé. Pistes : plannings non adaptés à la fréquentation, baisse d'activité sans réduction des heures, absentéisme compensé par des remplacements, nouveaux salariés en formation."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Besoin permanent, besoin temporaire et productivité cible",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "L'activité d'un hôtel ou d'un restaurant varie selon le jour, le service et la saison. On distingue :\n- le **besoin permanent** : l'effectif nécessaire même quand l'activité est au plus bas, assuré par des **CDI** ;\n- le **besoin temporaire** : les heures supplémentaires d'activité (week-ends, saison, événements), couvertes par des **heures supplémentaires**, des **CDD saisonniers**, des **extras** ou de l'intérim (chapitres 1 et 4 pour les contrats).\nLa **productivité cible** (CA ou couverts par heure) permet de calculer les heures nécessaires à partir des prévisions (chapitre 7)."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : planning de salle du samedi soir",
+          "md": "Prévision : 180 couverts. Productivité cible de la salle : 9 couverts par heure travaillée. Personnel permanent présent : 3 serveurs × 6 heures.",
+          "variables": {
+            "COUV": 180,
+            "PC": 9,
+            "NPERM": 3,
+            "HPERM": 6
+          },
+          "etapes": [
+            {
+              "texte": "Heures de salle nécessaires = 180 ÷ 9",
+              "expr": "COUV / PC",
+              "nom": "HN",
+              "unite": "h"
+            },
+            {
+              "texte": "Heures fournies par les permanents = 3 × 6",
+              "expr": "NPERM * HPERM",
+              "nom": "HP",
+              "unite": "h"
+            },
+            {
+              "texte": "Heures d'extras à prévoir = 20 − 18",
+              "expr": "HN - HP",
+              "unite": "h"
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "Une productivité **trop élevée** n'est pas un objectif en soi : elle dégrade la qualité de service, les conditions de travail et finit par augmenter l'absentéisme et les départs (coûts cachés). La productivité cible doit rester **réaliste**."
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "titre": "6. Les coûts cachés du personnel",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Coûts cachés",
+          "md": "Coûts qui n'apparaissent pas sur une ligne précise de la comptabilité mais qui naissent de **dysfonctionnements** : **absentéisme**, **accidents du travail**, **rotation du personnel** (départs et remplacements), **défauts de qualité**, écarts de productivité. La méthode des coûts cachés a été développée par Henri Savall et l'ISEOR. Ils se composent de **surcharges** (heures de remplacement, recrutement, formation) et de **pertes de produits** (clients mal servis, ventes manquées)."
+        },
+        {
+          "type": "tableau",
+          "titre": "Mesurer les principaux dysfonctionnements",
+          "entetes": [
+            "Indicateur",
+            "Formule",
+            "Coûts cachés associés"
+          ],
+          "lignes": [
+            [
+              "**Taux d'absentéisme**",
+              "Heures d'absence non prévues ÷ heures de travail théoriques × 100",
+              "Remplacements en extras, heures supplémentaires, désorganisation, qualité dégradée"
+            ],
+            [
+              "**Taux de rotation du personnel** (turnover)",
+              "[(entrées + sorties) ÷ 2] ÷ effectif moyen × 100",
+              "Recrutement, formation, période d'adaptation, perte de savoir-faire"
+            ],
+            [
+              "**Accidents du travail**",
+              "Nombre, jours d'arrêt, taux de fréquence",
+              "Arrêts, remplacements, hausse des cotisations accidents du travail"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : dysfonctionnements de l'Hôtel des Remparts sur l'année",
+          "md": "Heures de travail théoriques : 21 600 ; heures d'absence non prévues : 864. Effectif moyen : 24 salariés ; 9 entrées et 11 sorties. Hypothèses : une heure d'absence est remplacée par un extra à 22 € de l'heure ; chaque départ coûte 1 500 € (recrutement et formation).",
+          "variables": {
+            "HT": 21600,
+            "HA": 864,
+            "EFF": 24,
+            "ENT": 9,
+            "SOR": 11,
+            "CX": 22,
+            "CD": 1500
+          },
+          "etapes": [
+            {
+              "texte": "Taux d'absentéisme = 864 ÷ 21 600 × 100",
+              "expr": "HA / HT * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Taux de rotation = [(9 + 11) ÷ 2] ÷ 24 × 100",
+              "expr": "(ENT + SOR) / 2 / EFF * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Coût de remplacement des absences = 864 × 22",
+              "expr": "HA * CX",
+              "nom": "C1",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût des départs = 11 × 1 500",
+              "expr": "SOR * CD",
+              "nom": "C2",
+              "unite": "€"
+            },
+            {
+              "texte": "Coûts cachés estimés (hors pertes de qualité)",
+              "expr": "C1 + C2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Le dénominateur du taux de rotation varie selon les sources (effectif moyen, effectif de début de période) ; les coûts de remplacement et de départ sont des hypothèses de l'exemple."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi un directeur a-t-il intérêt à investir dans l'accueil des nouveaux salariés et les conditions de travail ?",
+          "reponse": "Pour réduire les **coûts cachés** : moins de départs (recrutement, formation), moins d'absentéisme et d'accidents (remplacements), meilleure productivité et qualité de service. Ces gains améliorent la **performance** et sont souvent supérieurs au coût des actions."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Cycle social : éléments variables → **brut** → cotisations → **net** → **DSN** mensuelle (5 ou 15 du mois suivant) → paiements et comptabilisation.",
+    "**SMIC : 12,31 € brut de l'heure depuis le 1er juin 2026** ; le salaire respecte aussi le minimum de la grille HCR.",
+    "Heures supplémentaires HCR (hebdomadaire) : **+10 %** (36e à 39e), **+20 %** (40e à 43e), **+50 %** (44e et plus).",
+    "Avantage en nature repas HCR : **un minimum garanti par repas (4,35 € depuis le 1er juin 2026)**. Pourboires exonérés jusqu'au **31 décembre 2028** sous conditions.",
+    "**Coût employeur = brut + cotisations patronales** ; masse salariale = somme des coûts employeurs.",
+    "Indicateurs : **ratio de personnel**, **coût horaire**, **productivité** (CA ou couverts par heure), ETP.",
+    "**Besoin permanent** (CDI) et **besoin temporaire** (heures supplémentaires, saisonniers, extras) ; heures nécessaires = activité ÷ productivité cible.",
+    "**Coûts cachés** : absentéisme, accidents du travail, rotation du personnel, non-qualité ; **absentéisme = heures d'absence ÷ heures théoriques** ; **rotation = [(entrées + sorties) ÷ 2] ÷ effectif moyen**."
+  ],
+  "pieges": [
+    {
+      "piege": "Confondre salaire brut et coût employeur.",
+      "correction": "**Coût employeur = brut + cotisations patronales.**"
+    },
+    {
+      "piege": "Appliquer +25 % aux heures supplémentaires en HCR comme dans le Code du travail par défaut.",
+      "correction": "La convention HCR prévoit **10 %, 20 %, 50 %** selon les tranches (décompte hebdomadaire)."
+    },
+    {
+      "piege": "Utiliser un SMIC périmé.",
+      "correction": "Depuis le **1er juin 2026** : **12,31 €** ; vérifier la date de l'exercice."
+    },
+    {
+      "piege": "Analyser la masse salariale sans distinguer l'effet heures et l'effet coût horaire.",
+      "correction": "Masse salariale = **heures × coût horaire** : identifier lequel des deux a varié."
+    },
+    {
+      "piege": "Chercher la productivité la plus élevée possible.",
+      "correction": "Une productivité **réaliste** préserve la qualité et limite les coûts cachés."
+    },
+    {
+      "piege": "Oublier que les cotisations sont payées le mois suivant.",
+      "correction": "Décalage de **trésorerie**, mais **dette sociale** à provisionner et à payer à l'échéance."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Étapes du processus de paie",
+      "verso": "**Éléments variables, brut, cotisations, net et bulletin, DSN, paiements et comptabilisation.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Échéance de la DSN mensuelle",
+      "verso": "Le **5 ou le 15 du mois suivant** selon la situation de l'employeur (net-entreprises.fr)."
+    },
+    {
+      "id": "f3",
+      "recto": "SMIC horaire brut en décembre 2026",
+      "verso": "**12,31 €** (depuis le 1er juin 2026)."
+    },
+    {
+      "id": "f4",
+      "recto": "Majorations des heures supplémentaires HCR",
+      "verso": "**+10 %** de la 36e à la 39e heure, **+20 %** de la 40e à la 43e, **+50 %** au-delà."
+    },
+    {
+      "id": "f5",
+      "recto": "Avantage en nature repas en HCR",
+      "verso": "**1 minimum garanti par repas** : 4,35 € depuis le 1er juin 2026."
+    },
+    {
+      "id": "f6",
+      "recto": "Pourboires : régime en 2026",
+      "verso": "Exonérés d'impôt et de cotisations **jusqu'au 31 décembre 2028**, sous conditions (contact clientèle, rémunération ≤ 1,6 SMIC)."
+    },
+    {
+      "id": "f7",
+      "recto": "Coût employeur",
+      "verso": "**Salaire brut + cotisations patronales.**"
+    },
+    {
+      "id": "f8",
+      "recto": "Ratio de personnel",
+      "verso": "**Masse salariale ÷ CA HT × 100**"
+    },
+    {
+      "id": "f9",
+      "recto": "Productivité horaire",
+      "verso": "**CA HT ÷ heures travaillées**"
+    },
+    {
+      "id": "f10",
+      "recto": "Besoin permanent / temporaire",
+      "verso": "**Permanent** : activité minimale (CDI). **Temporaire** : pics (heures sup, saisonniers, extras, intérim)."
+    },
+    {
+      "id": "f11",
+      "recto": "Taux d'absentéisme",
+      "verso": "**Heures d'absence non prévues ÷ heures théoriques × 100**"
+    },
+    {
+      "id": "f12",
+      "recto": "Taux de rotation du personnel",
+      "verso": "**[(Entrées + sorties) ÷ 2] ÷ effectif moyen × 100**"
+    },
+    {
+      "id": "f13",
+      "recto": "Les coûts cachés (Savall, ISEOR)",
+      "verso": "Coûts des dysfonctionnements : **absentéisme, accidents du travail, rotation du personnel, non-qualité, écarts de productivité** ; surcharges + pertes de produits."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Le coût employeur d'un salarié payé 2 000 € brut avec 30 % de cotisations patronales est :",
+      "choix": [
+        "1 400 €",
+        "2 000 €",
+        "2 600 €",
+        "3 000 €"
+      ],
+      "bonne": 2,
+      "explication": "2 000 + 600 = **2 600 €**."
+    },
+    {
+      "id": "q2",
+      "question": "En HCR (décompte hebdomadaire), la 38e heure est majorée de :",
+      "choix": [
+        "10 %",
+        "20 %",
+        "25 %",
+        "50 %"
+      ],
+      "bonne": 0,
+      "explication": "De la 36e à la 39e heure : **+10 %**."
+    },
+    {
+      "id": "q3",
+      "question": "La 41e heure est majorée de :",
+      "choix": [
+        "10 %",
+        "20 %",
+        "25 %",
+        "50 %"
+      ],
+      "bonne": 1,
+      "explication": "De la 40e à la 43e heure : **+20 %**."
+    },
+    {
+      "id": "q4",
+      "question": "Un cuisinier payé 13 € travaille 39 h. Coût des 4 heures supplémentaires (hors cotisations) ?",
+      "choix": [
+        "52 €",
+        "57,20 €",
+        "62,40 €",
+        "78 €"
+      ],
+      "bonne": 1,
+      "explication": "4 × 13 × 1,10 = **57,20 €**."
+    },
+    {
+      "id": "q5",
+      "question": "Le SMIC horaire brut applicable en octobre 2026 est de :",
+      "choix": [
+        "11,88 €",
+        "12,02 €",
+        "12,31 €",
+        "12,50 €"
+      ],
+      "bonne": 2,
+      "explication": "**12,31 €** depuis le 1er juin 2026."
+    },
+    {
+      "id": "q6",
+      "question": "Masse salariale 360 000 € ; CA HT 1 000 000 €. Ratio de personnel ?",
+      "choix": [
+        "3,6 %",
+        "36 %",
+        "27,8 %",
+        "64 %"
+      ],
+      "bonne": 1,
+      "explication": "360 000 ÷ 1 000 000 = **36 %**."
+    },
+    {
+      "id": "q7",
+      "question": "CA HT 900 000 € ; 20 000 heures travaillées. Productivité horaire ?",
+      "choix": [
+        "45 €",
+        "22,22 €",
+        "4,5 €",
+        "450 €"
+      ],
+      "bonne": 0,
+      "explication": "900 000 ÷ 20 000 = **45 €** par heure."
+    },
+    {
+      "id": "q8",
+      "question": "240 couverts prévus ; productivité cible 12 couverts par heure. Heures nécessaires ?",
+      "choix": [
+        "12 h",
+        "20 h",
+        "28,8 h",
+        "2 880 h"
+      ],
+      "bonne": 1,
+      "explication": "240 ÷ 12 = **20 heures**."
+    },
+    {
+      "id": "q9",
+      "question": "1 000 heures d'absence sur 25 000 heures théoriques. Taux d'absentéisme ?",
+      "choix": [
+        "2,5 %",
+        "4 %",
+        "25 %",
+        "0,04 %"
+      ],
+      "bonne": 1,
+      "explication": "1 000 ÷ 25 000 × 100 = **4 %**."
+    },
+    {
+      "id": "q10",
+      "question": "Effectif moyen 20 ; 6 entrées ; 8 sorties. Taux de rotation ?",
+      "choix": [
+        "70 %",
+        "35 %",
+        "30 %",
+        "40 %"
+      ],
+      "bonne": 1,
+      "explication": "[(6 + 8) ÷ 2] ÷ 20 = 7 ÷ 20 = **35 %**."
+    },
+    {
+      "id": "q11",
+      "question": "Lequel n'est PAS un coût caché du personnel ?",
+      "choix": [
+        "Le recrutement d'un remplaçant après une démission",
+        "Les heures d'extras pour remplacer un absent",
+        "Le loyer du restaurant",
+        "La baisse de qualité due à une équipe désorganisée"
+      ],
+      "bonne": 2,
+      "explication": "Le **loyer** est un coût d'occupation visible, sans lien avec un dysfonctionnement du personnel."
+    },
+    {
+      "id": "q12",
+      "question": "La DSN est :",
+      "choix": [
+        "une déclaration annuelle des impôts",
+        "la déclaration mensuelle en ligne des salaires et cotisations",
+        "le bulletin de paie",
+        "un contrat de travail"
+      ],
+      "bonne": 1,
+      "explication": "**Déclaration sociale nominative**, mensuelle, sur net-entreprises.fr."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Payer les heures d'une semaine chargée",
+      "contexte": "Lors d'une semaine de séminaire, un commis de cuisine payé 12,60 € brut de l'heure travaille 46 heures. Le restaurant applique la convention HCR (décompte hebdomadaire).",
+      "variables": {
+        "T": 12.6,
+        "H": 46
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la rémunération des 35 premières heures.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "35 * T",
+          "etapes": [
+            {
+              "texte": "35 × 12,60",
+              "expr": "35 * T",
+              "nom": "BASE",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la rémunération des heures de la 36e à la 43e.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "4 * T * 1.1 + 4 * T * 1.2",
+          "etapes": [
+            {
+              "texte": "4 h à +10 % = 4 × 12,60 × 1,10",
+              "expr": "4 * T * 1.1",
+              "nom": "A",
+              "unite": "€"
+            },
+            {
+              "texte": "4 h à +20 % = 4 × 12,60 × 1,20",
+              "expr": "4 * T * 1.2",
+              "nom": "B",
+              "unite": "€"
+            },
+            {
+              "texte": "Total des heures de la 36e à la 43e",
+              "expr": "A + B",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la rémunération des heures au-delà de la 43e.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(H - 43) * T * 1.5",
+          "etapes": [
+            {
+              "texte": "3 h à +50 % = 3 × 12,60 × 1,50",
+              "expr": "(H - 43) * T * 1.5",
+              "nom": "C",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le salaire brut de la semaine.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "35 * T + 4 * T * 1.1 + 4 * T * 1.2 + (H - 43) * T * 1.5",
+          "etapes": [
+            {
+              "texte": "Brut = 441 + 115,92 + 56,70",
+              "expr": "BASE + A + B + C",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Le taux de 12,60 € est-il conforme en juillet 2026 ?",
+          "type": "redaction",
+          "attendus": [
+            "Oui : il est supérieur au SMIC horaire de 12,31 € en vigueur depuis le 1er juin 2026.",
+            "Il faut aussi vérifier qu'il respecte le minimum de la grille HCR pour le niveau du poste de commis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Analyser la masse salariale de l'Hôtel du Lac",
+      "contexte": "Données de l'Hôtel du Lac :\n- N-1 : CA HT 2 100 000 € ; salaires bruts 560 000 € ; cotisations patronales 168 000 € ; heures travaillées 44 000.\n- N : CA HT 2 180 000 € ; salaires bruts 600 000 € ; cotisations patronales 180 000 € ; heures travaillées 47 500.",
+      "variables": {
+        "CA1": 2100000,
+        "SAL1": 560000,
+        "CP1": 168000,
+        "H1": 44000,
+        "CA": 2180000,
+        "SAL": 600000,
+        "CP": 180000,
+        "H": 47500
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la masse salariale et le ratio de personnel de N.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(SAL + CP) / CA * 100",
+          "etapes": [
+            {
+              "texte": "Masse salariale N-1 = 560 000 + 168 000",
+              "expr": "SAL1 + CP1",
+              "nom": "MS1",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio N-1",
+              "expr": "MS1 / CA1 * 100",
+              "nom": "R1",
+              "unite": "%"
+            },
+            {
+              "texte": "Masse salariale N = 600 000 + 180 000",
+              "expr": "SAL + CP",
+              "nom": "MS",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio N",
+              "expr": "MS / CA * 100",
+              "nom": "R",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le coût horaire moyen de N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(SAL + CP) / H",
+          "etapes": [
+            {
+              "texte": "Coût horaire N-1 = 728 000 ÷ 44 000",
+              "expr": "MS1 / H1",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût horaire N = 780 000 ÷ 47 500",
+              "expr": "MS / H",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la productivité horaire de N.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "CA / H",
+          "etapes": [
+            {
+              "texte": "Productivité N-1 = 2 100 000 ÷ 44 000",
+              "expr": "CA1 / H1",
+              "unite": "€"
+            },
+            {
+              "texte": "Productivité N = 2 180 000 ÷ 47 500",
+              "expr": "CA / H",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Analysez l'évolution et proposez des actions.",
+          "type": "redaction",
+          "attendus": [
+            "Le ratio de personnel passe de 34,67 % à 35,78 % : la masse salariale (+7,1 %) progresse plus vite que le CA (+3,8 %).",
+            "Le coût horaire est presque stable (16,55 € puis 16,42 €) : la hausse vient des heures (+8 %), donc d'une baisse de productivité (47,73 € puis 45,89 € de CA par heure).",
+            "Actions : adapter les plannings à la fréquentation avec une productivité cible, mieux utiliser les extras sur les pics, analyser l'absentéisme et la rotation (heures de formation et de remplacement)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Les coûts cachés de la brasserie « Le Comptoir »",
+      "contexte": "La brasserie emploie en moyenne 18 salariés. Sur l'année : 12 embauches et 14 départs ; 18 900 heures de travail théoriques ; 1 134 heures d'absence non prévues, toutes remplacées par des extras payés 21 € de l'heure (coût employeur). La direction estime à 1 200 € le coût de recrutement et de formation d'un remplaçant.",
+      "variables": {
+        "EFF": 18,
+        "ENT": 12,
+        "SOR": 14,
+        "HT": 18900,
+        "HA": 1134,
+        "CX": 21,
+        "CD": 1200
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le taux d'absentéisme.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "HA / HT * 100",
+          "etapes": [
+            {
+              "texte": "Absentéisme = 1 134 ÷ 18 900 × 100",
+              "expr": "HA / HT * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le taux de rotation du personnel.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(ENT + SOR) / 2 / EFF * 100",
+          "etapes": [
+            {
+              "texte": "Rotation = [(12 + 14) ÷ 2] ÷ 18 × 100",
+              "expr": "(ENT + SOR) / 2 / EFF * 100",
+              "unite": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Estimez les coûts cachés (remplacement des absences et départs).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "HA * CX + SOR * CD",
+          "etapes": [
+            {
+              "texte": "Remplacement des absences = 1 134 × 21",
+              "expr": "HA * CX",
+              "nom": "C1",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût des départs = 14 × 1 200",
+              "expr": "SOR * CD",
+              "nom": "C2",
+              "unite": "€"
+            },
+            {
+              "texte": "Total estimé",
+              "expr": "C1 + C2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Proposez un plan d'action pour réduire ces coûts cachés.",
+          "type": "redaction",
+          "attendus": [
+            "Analyser les causes : entretiens de départ, conditions de travail, horaires coupés, plannings tardifs, rémunération, management.",
+            "Améliorer l'intégration des nouveaux (parrainage, formation) et la fidélisation (plannings connus à l'avance, primes, évolution).",
+            "Prévenir l'absentéisme et les accidents (ergonomie, gestes et postures, prévention des risques).",
+            "Suivre les indicateurs chaque mois et chiffrer les gains attendus."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : piloter le personnel du restaurant « La Terrasse »",
+      "contexte": "Le restaurant « La Terrasse » (120 places) prépare le planning d'août. Prévisions : 4 650 couverts à 27 € HT. Objectif de productivité : 42 € de CA HT par heure travaillée.\nLe personnel permanent (CDI à 39 heures) fournit 2 340 heures dans le mois pour un salaire brut total de 31 200 € ; les cotisations patronales sont de 30 % du brut (hypothèse du sujet).\nLes heures complémentaires seront couvertes par des extras au coût employeur de 20 € de l'heure.\nEn août N-1, le ratio de personnel était de 38 %.",
+      "variables": {
+        "COUV": 4650,
+        "TM": 27,
+        "PROD": 42,
+        "HPERM": 2340,
+        "BRUT": 31200,
+        "TP": 30,
+        "CX": 20,
+        "PLACES": 120
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le CA HT prévu et les heures nécessaires (arrondies à l'heure supérieure).",
+          "type": "nombre",
+          "unite": "h",
+          "reponse": "plafond(COUV * TM / PROD)",
+          "etapes": [
+            {
+              "texte": "CA HT = 4 650 × 27",
+              "expr": "COUV * TM",
+              "nom": "CA",
+              "unite": "€"
+            },
+            {
+              "texte": "Heures nécessaires = 125 550 ÷ 42, arrondi au-dessus",
+              "expr": "plafond(CA / PROD)",
+              "nom": "HN",
+              "unite": "h"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le nombre d'heures d'extras à prévoir.",
+          "type": "nombre",
+          "unite": "h",
+          "reponse": "plafond(COUV * TM / PROD) - HPERM",
+          "etapes": [
+            {
+              "texte": "Heures d'extras = 2 990 − 2 340",
+              "expr": "HN - HPERM",
+              "nom": "HX",
+              "unite": "h"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la masse salariale prévue d'août.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "BRUT * (1 + TP / 100) + (plafond(COUV * TM / PROD) - HPERM) * CX",
+          "etapes": [
+            {
+              "texte": "Coût des permanents = 31 200 × 1,30",
+              "expr": "BRUT * (1 + TP / 100)",
+              "nom": "CPERM",
+              "unite": "€"
+            },
+            {
+              "texte": "Coût des extras = 650 × 20",
+              "expr": "HX * CX",
+              "nom": "CEX",
+              "unite": "€"
+            },
+            {
+              "texte": "Masse salariale = 40 560 + 13 000",
+              "expr": "CPERM + CEX",
+              "nom": "MS",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez le ratio de personnel prévu.",
+          "type": "nombre",
+          "unite": "%",
+          "reponse": "(BRUT * (1 + TP / 100) + (plafond(COUV * TM / PROD) - HPERM) * CX) / (COUV * TM) * 100",
+          "etapes": [
+            {
+              "texte": "Ratio = 53 560 ÷ 125 550 × 100",
+              "expr": "MS / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Coût horaire moyen prévu",
+              "expr": "MS / HN",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Commentez ces prévisions et proposez des points de vigilance pour la gestion du personnel en août.",
+          "type": "redaction",
+          "attendus": [
+            "Le ratio prévu (42,66 %) dépasse celui d'août N-1 (38 %) et la fourchette repère de 30 à 40 % : le coût du personnel permanent pèse lourd.",
+            "Les extras couvrent bien le besoin temporaire ; vérifier que leur planification suit la fréquentation (jours de pointe, météo pour une terrasse).",
+            "Les CDI à 39 h génèrent 4 heures majorées de 10 % par semaine : les intégrer au coût ; contrôler le respect du SMIC (12,31 €) et de la grille HCR, les repos, et le décompte des heures.",
+            "Pistes : relever le ticket moyen, ajuster la productivité cible de façon réaliste, limiter les coûts cachés (absentéisme estival, départs en saison)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-heures-sup-hcr",
+      "nom": "Rémunération des heures supplémentaires (convention HCR, décompte hebdomadaire)",
+      "expression": "Brut de la semaine = 35 × T + 4 × T × 1,10 + 4 × T × 1,20 + (H − 43) × T × 1,50 (si H ≥ 44)",
+      "termes": [
+        {
+          "symbole": "T",
+          "sens": "Taux horaire brut",
+          "unite": "€ par heure"
+        },
+        {
+          "symbole": "H",
+          "sens": "Heures travaillées dans la semaine",
+          "unite": "heures"
+        }
+      ],
+      "role": "Calculer le salaire d'une semaine avec heures supplémentaires et leur surcoût.",
+      "decision": "Arbitrer entre heures supplémentaires, embauche d'un extra ou réorganisation du planning.",
+      "quand": "Paie, budget de personnel, contrôle des plannings.",
+      "interpretation": "Au-delà de 43 heures, chaque heure coûte 50 % de plus : les longues semaines sont coûteuses et posent des questions de santé et de respect des durées maximales.",
+      "exemple": {
+        "contexte": "Taux 14 € ; 44 heures.",
+        "variables": {
+          "T": 14,
+          "H": 44
+        },
+        "etapes": [
+          {
+            "texte": "35 h normales",
+            "expr": "35 * T",
+            "nom": "B",
+            "unite": "€"
+          },
+          {
+            "texte": "4 h à +10 % et 4 h à +20 %",
+            "expr": "4 * T * 1.1 + 4 * T * 1.2",
+            "nom": "M",
+            "unite": "€"
+          },
+          {
+            "texte": "Heures à +50 %",
+            "expr": "(H - 43) * T * 1.5",
+            "nom": "C",
+            "unite": "€"
+          },
+          {
+            "texte": "Brut de la semaine",
+            "expr": "B + M + C",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Majorer à partir de la 40e heure seulement.",
+        "Appliquer les majorations sur toutes les heures et pas seulement sur celles de la tranche."
+      ],
+      "entrainement": {
+        "variables": {
+          "T": {
+            "min": 12.31,
+            "max": 18,
+            "pas": 0.01,
+            "unite": "€",
+            "libelle": "Taux horaire brut"
+          },
+          "H": {
+            "min": 44,
+            "max": 48,
+            "pas": 1,
+            "libelle": "Heures de la semaine"
+          }
+        },
+        "enonce": "Un salarié payé {T} brut de l'heure travaille {H} heures dans la semaine (convention HCR, décompte hebdomadaire). Calculez son salaire brut de la semaine.",
+        "etapes": [
+          {
+            "texte": "35 heures au taux normal",
+            "expr": "35 * T",
+            "nom": "B",
+            "unite": "€"
+          },
+          {
+            "texte": "Heures de la 36e à la 39e à +10 %",
+            "expr": "4 * T * 1.1",
+            "nom": "M1",
+            "unite": "€"
+          },
+          {
+            "texte": "Heures de la 40e à la 43e à +20 %",
+            "expr": "4 * T * 1.2",
+            "nom": "M2",
+            "unite": "€"
+          },
+          {
+            "texte": "Heures au-delà de la 43e à +50 %",
+            "expr": "(H - 43) * T * 1.5",
+            "nom": "M3",
+            "unite": "€"
+          },
+          {
+            "texte": "Brut de la semaine",
+            "expr": "B + M1 + M2 + M3",
+            "unite": "€"
+          }
+        ],
+        "reponse": "35 * T + 4 * T * 1.1 + 4 * T * 1.2 + (H - 43) * T * 1.5",
+        "unite": "€"
+      },
+      "sources": [
+        "DREETS Bourgogne-Franche-Comté, fiche restauration (35-39 h : +10 % ; 39-43 h : +20 % ; au-delà : +50 %)",
+        "Skello et Factorial, heures supplémentaires HCR 2026 ; Legisocial (convention HCR IDCC 1979)"
+      ],
+      "aVerifier": "Décompte hebdomadaire uniquement ; en cas d'annualisation, suivre l'accord applicable."
+    },
+    {
+      "id": "f-masse-salariale",
+      "nom": "Masse salariale, ratio de personnel et coût horaire",
+      "expression": "Masse salariale = Salaires bruts + Cotisations patronales ; Ratio = Masse salariale ÷ CA HT × 100 ; Coût horaire = Masse salariale ÷ Heures",
+      "termes": [
+        {
+          "symbole": "Salaires bruts",
+          "sens": "Total des salaires bruts de la période",
+          "unite": "€"
+        },
+        {
+          "symbole": "Cotisations patronales",
+          "sens": "Charges sociales à la charge de l'employeur",
+          "unite": "€"
+        },
+        {
+          "symbole": "Heures",
+          "sens": "Heures réellement travaillées",
+          "unite": "heures"
+        }
+      ],
+      "role": "Mesurer le poids du personnel et son coût unitaire.",
+      "decision": "Ajuster les effectifs, les plannings, la politique salariale ; comparer aux repères et au budget.",
+      "quand": "Tableau de bord mensuel, analyse annuelle, budget.",
+      "interpretation": "Une hausse du ratio vient soit du coût horaire, soit des heures (productivité) : décomposer avant de conclure.",
+      "exemple": {
+        "contexte": "Salaires 330 000 € ; cotisations patronales 99 000 € ; CA HT 1 200 000 € ; 26 000 heures.",
+        "variables": {
+          "SAL": 330000,
+          "CPAT": 99000,
+          "CA": 1200000,
+          "H": 26000
+        },
+        "etapes": [
+          {
+            "texte": "Masse salariale",
+            "expr": "SAL + CPAT",
+            "nom": "MS",
+            "unite": "€"
+          },
+          {
+            "texte": "Ratio de personnel",
+            "expr": "MS / CA * 100",
+            "unite": "%"
+          },
+          {
+            "texte": "Coût horaire",
+            "expr": "MS / H",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier les cotisations patronales.",
+        "Rapporter au CA TTC."
+      ],
+      "entrainement": {
+        "variables": {
+          "CA": {
+            "min": 300000,
+            "max": 3000000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "CA HT"
+          },
+          "t": {
+            "min": 22,
+            "max": 32,
+            "pas": 1,
+            "cache": true
+          },
+          "SAL": {
+            "expr": "arrondi(CA * t / 100, -3)",
+            "unite": "€",
+            "libelle": "Salaires bruts"
+          },
+          "tp": {
+            "min": 20,
+            "max": 35,
+            "pas": 1,
+            "cache": true
+          },
+          "CPAT": {
+            "expr": "arrondi(SAL * tp / 100, -2)",
+            "unite": "€",
+            "libelle": "Cotisations patronales"
+          }
+        },
+        "enonce": "CA HT : {CA} ; salaires bruts : {SAL} ; cotisations patronales : {CPAT}. Calculez le ratio de personnel.",
+        "etapes": [
+          {
+            "texte": "Masse salariale = salaires bruts + cotisations patronales",
+            "expr": "SAL + CPAT",
+            "nom": "MS",
+            "unite": "€"
+          },
+          {
+            "texte": "Ratio = masse salariale ÷ CA HT × 100",
+            "expr": "MS / CA * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "(SAL + CPAT) / CA * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, budgets et reporting (masse salariale, productivité horaire)",
+        "Référentiel BTS MHR, S4.2.1.3 (masse salariale, indicateurs de gestion)"
+      ]
+    },
+    {
+      "id": "f-productivite",
+      "nom": "Productivité horaire et heures nécessaires",
+      "expression": "Productivité = CA HT (ou couverts) ÷ Heures travaillées ; Heures nécessaires = Activité prévue ÷ Productivité cible",
+      "termes": [
+        {
+          "symbole": "CA HT ou couverts",
+          "sens": "Activité réalisée ou prévue",
+          "unite": "€ ou couverts"
+        },
+        {
+          "symbole": "Heures travaillées",
+          "sens": "Heures de tout le personnel concerné",
+          "unite": "heures"
+        },
+        {
+          "symbole": "Productivité cible",
+          "sens": "Objectif réaliste fixé par la direction",
+          "unite": "€ ou couverts par heure"
+        }
+      ],
+      "role": "Mesurer l'efficacité du travail et dimensionner les plannings.",
+      "decision": "Fixer les heures de chaque service, recourir aux extras, réorganiser les postes.",
+      "quand": "Plannings hebdomadaires, budget de personnel, analyse des écarts.",
+      "interpretation": "Une productivité en baisse alourdit le ratio de personnel ; une productivité trop élevée dégrade la qualité et les conditions de travail.",
+      "exemple": {
+        "contexte": "180 couverts prévus ; 9 couverts par heure.",
+        "variables": {
+          "COUV": 180,
+          "PC": 9
+        },
+        "etapes": [
+          {
+            "texte": "Heures nécessaires = 180 ÷ 9",
+            "expr": "COUV / PC",
+            "unite": "h"
+          }
+        ]
+      },
+      "pieges": [
+        "Diviser les heures par le CA.",
+        "Arrondir les heures nécessaires à l'entier inférieur."
+      ],
+      "entrainement": {
+        "variables": {
+          "COUV": {
+            "min": 60,
+            "max": 400,
+            "pas": 5,
+            "unite": "couverts",
+            "libelle": "Couverts prévus"
+          },
+          "PC": {
+            "min": 6,
+            "max": 15,
+            "pas": 1,
+            "libelle": "Productivité cible (couverts par heure)"
+          },
+          "NP": {
+            "min": 2,
+            "max": 6,
+            "pas": 1,
+            "libelle": "Serveurs permanents"
+          },
+          "HP": {
+            "min": 4,
+            "max": 7,
+            "pas": 1,
+            "libelle": "Heures de chaque permanent"
+          }
+        },
+        "enonce": "Un service prévoit {COUV}. La productivité cible est de {PC} couverts par heure. {NP} serveurs permanents travaillent chacun {HP} heures. Combien d'heures d'extras faut-il prévoir (0 si aucune, arrondi au-dessus) ?",
+        "etapes": [
+          {
+            "texte": "Heures nécessaires = couverts ÷ productivité cible",
+            "expr": "COUV / PC",
+            "nom": "HN",
+            "unite": "h"
+          },
+          {
+            "texte": "Heures des permanents",
+            "expr": "NP * HP",
+            "nom": "HPM",
+            "unite": "h"
+          },
+          {
+            "texte": "Heures d'extras = max(0, nécessaires − permanents), arrondi au-dessus",
+            "expr": "max(0, plafond(HN - HPM))",
+            "unite": "h"
+          }
+        ],
+        "reponse": "max(0, plafond(COUV / PC - NP * HP))",
+        "unite": "h"
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, budgets et reporting (objectif de productivité, heures complémentaires)",
+        "Référentiel BTS MHR, S4.2.1.3 (productivité cible pour les plannings)"
+      ]
+    },
+    {
+      "id": "f-absenteisme-rotation",
+      "nom": "Taux d'absentéisme et taux de rotation du personnel",
+      "expression": "Absentéisme = Heures d'absence non prévues ÷ Heures théoriques × 100 ; Rotation = [(Entrées + Sorties) ÷ 2] ÷ Effectif moyen × 100",
+      "termes": [
+        {
+          "symbole": "Heures d'absence",
+          "sens": "Absences non prévues (maladie, accidents, absences injustifiées)",
+          "unite": "heures"
+        },
+        {
+          "symbole": "Heures théoriques",
+          "sens": "Heures prévues aux contrats sur la période",
+          "unite": "heures"
+        },
+        {
+          "symbole": "Entrées, sorties",
+          "sens": "Embauches et départs de la période",
+          "unite": "personnes"
+        },
+        {
+          "symbole": "Effectif moyen",
+          "sens": "Moyenne des effectifs de la période",
+          "unite": "personnes"
+        }
+      ],
+      "role": "Mesurer les dysfonctionnements à l'origine des coûts cachés.",
+      "decision": "Lancer des actions sur les conditions de travail, l'intégration, la fidélisation.",
+      "quand": "Bilan social, tableau de bord RH, analyse des coûts cachés.",
+      "interpretation": "Des taux élevés signalent des coûts cachés importants (remplacements, recrutement, formation, qualité dégradée).",
+      "exemple": {
+        "contexte": "864 h d'absence sur 21 600 h théoriques ; effectif moyen 24 ; 9 entrées ; 11 sorties.",
+        "variables": {
+          "HA": 864,
+          "HT": 21600,
+          "EFF": 24,
+          "ENT": 9,
+          "SOR": 11
+        },
+        "etapes": [
+          {
+            "texte": "Absentéisme",
+            "expr": "HA / HT * 100",
+            "unite": "%"
+          },
+          {
+            "texte": "Rotation",
+            "expr": "(ENT + SOR) / 2 / EFF * 100",
+            "unite": "%"
+          }
+        ]
+      },
+      "pieges": [
+        "Calculer l'absentéisme en jours pour des salariés à temps partiel.",
+        "Diviser entrées + sorties par l'effectif sans diviser par 2."
+      ],
+      "entrainement": {
+        "variables": {
+          "EFF": {
+            "min": 8,
+            "max": 60,
+            "pas": 1,
+            "libelle": "Effectif moyen"
+          },
+          "ENT": {
+            "min": 1,
+            "max": 30,
+            "pas": 1,
+            "libelle": "Entrées"
+          },
+          "SOR": {
+            "min": 1,
+            "max": 30,
+            "pas": 1,
+            "libelle": "Sorties"
+          }
+        },
+        "contraintes": [
+          "ENT + SOR <= 2 * EFF"
+        ],
+        "enonce": "Effectif moyen : {EFF} salariés ; {ENT} entrées et {SOR} sorties dans l'année. Calculez le taux de rotation du personnel.",
+        "etapes": [
+          {
+            "texte": "Mouvements moyens = (entrées + sorties) ÷ 2",
+            "expr": "(ENT + SOR) / 2",
+            "nom": "M",
+            "unite": ""
+          },
+          {
+            "texte": "Rotation = mouvements moyens ÷ effectif moyen × 100",
+            "expr": "M / EFF * 100",
+            "unite": "%"
+          }
+        ],
+        "reponse": "(ENT + SOR) / 2 / EFF * 100",
+        "unite": "%"
+      },
+      "sources": [
+        "DARES (taux de rotation = demi-somme des taux d'entrée et de sortie), d'après Sage et Travail-industrie",
+        "Culture RH, Skello (taux d'absentéisme en heures)"
+      ],
+      "aVerifier": "Le dénominateur du taux de rotation varie selon les sources."
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Cycle social",
+      "definition": "Ensemble des opérations liées au personnel : contrats, temps de travail, paie, déclarations et cotisations."
+    },
+    {
+      "terme": "Salaire brut",
+      "definition": "Rémunération avant déduction des cotisations salariales."
+    },
+    {
+      "terme": "Cotisations salariales",
+      "definition": "Prélèvements sociaux retenus sur le salaire brut du salarié."
+    },
+    {
+      "terme": "Cotisations patronales",
+      "definition": "Charges sociales payées par l'employeur en plus du salaire brut."
+    },
+    {
+      "terme": "Coût employeur",
+      "definition": "Salaire brut + cotisations patronales."
+    },
+    {
+      "terme": "Masse salariale",
+      "definition": "Total des coûts employeurs (salaires bruts + charges patronales) d'une période."
+    },
+    {
+      "terme": "DSN",
+      "definition": "Déclaration sociale nominative : déclaration mensuelle en ligne des salaires et cotisations."
+    },
+    {
+      "terme": "SMIC",
+      "definition": "Salaire minimum interprofessionnel de croissance : 12,31 € brut de l'heure depuis le 1er juin 2026."
+    },
+    {
+      "terme": "Minimum garanti",
+      "definition": "Valeur de référence légale (4,35 € depuis le 1er juin 2026) servant notamment à évaluer l'avantage repas en HCR."
+    },
+    {
+      "terme": "Avantage en nature",
+      "definition": "Bien ou service fourni gratuitement au salarié (repas, logement), intégré au salaire brut."
+    },
+    {
+      "terme": "Heures supplémentaires",
+      "definition": "Heures effectuées au-delà de la durée légale de 35 h, majorées (en HCR : 10 %, 20 %, 50 %)."
+    },
+    {
+      "terme": "Extra",
+      "definition": "Salarié embauché pour une courte durée afin de faire face à un surcroît d'activité ponctuel (CDD d'usage)."
+    },
+    {
+      "terme": "Équivalent temps plein (ETP)",
+      "definition": "Nombre de postes à temps plein correspondant aux heures travaillées."
+    },
+    {
+      "terme": "Absentéisme",
+      "definition": "Absences non prévues des salariés ; taux = heures d'absence ÷ heures théoriques."
+    },
+    {
+      "terme": "Rotation du personnel",
+      "definition": "Renouvellement des salariés (turnover) : [(entrées + sorties) ÷ 2] ÷ effectif moyen."
+    },
+    {
+      "terme": "Coûts cachés",
+      "definition": "Coûts des dysfonctionnements (absentéisme, accidents, rotation, non-qualité) non visibles directement en comptabilité."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.2.1.3",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "info.gouv.fr, « Le SMIC revalorisé le 1er juin 2026 »",
+      "url": "https://www.info.gouv.fr/actualite/le-smic-revalorise-le-1er-juin-2026"
+    },
+    {
+      "titre": "Service-public.fr, actualité « Salaire minimum » (juin 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18916"
+    },
+    {
+      "titre": "Assurance retraite (CNAV), circulaire 2026-16 du 12 juin 2026 (avantage en nature au 1er juin 2026)",
+      "url": "https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2026_16_12062026.pdf"
+    },
+    {
+      "titre": "Service-public Entreprendre, actualité pourboires (loi de finances pour 2026)",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18726"
+    },
+    {
+      "titre": "Service-public Entreprendre, déclaration sociale nominative (DSN)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F34059"
+    },
+    {
+      "titre": "Net-entreprises, charte DSN (échéances du 5 et du 15)",
+      "url": "https://www.net-entreprises.fr/media/documentation/charte-dsn.pdf"
+    },
+    {
+      "titre": "DREETS Bourgogne-Franche-Comté, fiche restauration (heures supplémentaires HCR)",
+      "url": "https://bourgogne-franche-comte.dreets.gouv.fr/sites/bourgogne-franche-comte.dreets.gouv.fr/IMG/pdf/fiche_jop_restauration_1.pdf"
+    },
+    {
+      "titre": "Legisocial, convention HCR (IDCC 1979) : heures supplémentaires",
+      "url": "https://www.legisocial.fr/conventions-collectives-nationales/1979-hotels-cafes-restaurants/heures-supplementaires-temps-partiel.html"
+    },
+    {
+      "titre": "La Vie des idées (2024) et Institut Sapiens (2018), coûts cachés selon l'ISEOR",
+      "url": "https://laviedesidees.fr/Reduire-les-couts-annuels-de-l-absenteisme-des-rotations-et-des-accidents-du"
+    },
+    {
+      "titre": "Sage, taux de rotation du personnel (définition DARES)",
+      "url": "https://www.sage.com/fr-fr/blog/glossaire/taux-de-rotation-du-personnel-definition/"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, budgets et reporting (productivité, personnel permanent et complémentaire)",
+      "url": "https://lhotellerie-restauration.fr/PublishedFiles/Inline/gestion/budgets-et-reporting.pdf"
+    }
+  ]
+}

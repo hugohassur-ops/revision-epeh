@@ -1,0 +1,670 @@
+{
+  "id": "B7",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 7,
+  "titre": "Les opportunités du projet",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.2.1",
+      "libelle": "Les opportunités du projet",
+      "notions": "Facteurs de succès ; aides à l'entrepreneuriat"
+    }
+  ],
+  "dureeEstimee": "1 h 30 de travail",
+  "objectifs": [
+    "Repérer les **facteurs personnels et professionnels de succès** d'un projet (adhésion familiale, pertinence du concept, emplacement…).",
+    "Montrer que ces facteurs **varient dans le temps et dans l'espace**.",
+    "Comparer des options (emplacements, concepts) avec une **grille multicritère pondérée**.",
+    "Repérer les **partenaires, dispositifs et aides** adaptés au projet (subventions, formations, parrainage, pépinières, statut d'étudiant-entrepreneur)."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Les facteurs de succès d'un projet",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Facteurs personnels et professionnels (référentiel)",
+          "entetes": [
+            "Famille de facteurs",
+            "Exemples en hôtellerie-restauration"
+          ],
+          "lignes": [
+            [
+              "**Personnels**",
+              "Motivation et résistance à la charge de travail ; **adhésion familiale** (horaires, week-ends, apport, emprunt sur le patrimoine) ; santé ; capacité à se remettre en cause"
+            ],
+            [
+              "**Compétences**",
+              "Expérience du métier (cuisine, réception) **et** de la gestion (achats, personnel, chiffres) ; formation ; réseau professionnel"
+            ],
+            [
+              "**Concept**",
+              "**Pertinence** de l'offre par rapport aux attentes de la clientèle ciblée ; positionnement clair ; prix cohérents"
+            ],
+            [
+              "**Emplacement**",
+              "Visibilité, flux de passants, accessibilité, stationnement, concurrence proche, loyer supportable"
+            ],
+            [
+              "**Financiers**",
+              "Apport suffisant, financement adapté, trésorerie de démarrage (chapitres B9 à B13)"
+            ],
+            [
+              "**Partenaires**",
+              "Fournisseurs fiables, banque, expert-comptable, réseau d'accompagnement"
+            ]
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Ces facteurs varient dans le temps et dans l'espace** :\n- **dans le temps** : une tendance (cuisine végétale, vente à emporter, livraison, sobriété) peut porter un concept puis s'essouffler ; une crise ou des travaux dans la rue modifient la fréquentation ;\n- **dans l'espace** : un concept qui réussit en centre-ville d'une grande ville peut échouer dans une petite commune (clientèle, prix acceptables, saisonnalité touristique)."
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi le référentiel cite-t-il l'« adhésion familiale » parmi les facteurs de succès ?",
+          "reponse": "Un hôtel ou un restaurant impose des **horaires lourds** (soirs, week-ends, saison) et engage souvent le **patrimoine** familial (apport, caution, emprunt). Sans le soutien de la famille, la pression personnelle et financière met le projet en danger. La famille est aussi parfois **main-d'œuvre** d'appoint."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Choisir entre plusieurs options : la grille multicritère pondérée",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Grille multicritère pondérée",
+          "md": "Outil d'aide à la décision qui compare plusieurs options (emplacements, locaux, concepts) :\n1. lister les **critères** importants ;\n2. donner à chacun un **poids** (coefficient) selon son importance ;\n3. **noter** chaque option sur chaque critère (par exemple sur 10) ;\n4. calculer la **note pondérée** : **somme des (note × poids) ÷ somme des poids**."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : deux locaux pour le salon de thé de Camille",
+          "md": "Critères et poids : flux de passants (poids 4), loyer (poids 3), surface et terrasse (poids 2), concurrence (poids 1). Local A (centre-ville) : notes 9, 4, 6, 5. Local B (quartier résidentiel) : notes 6, 8, 8, 7.",
+          "variables": {
+            "P1": 4,
+            "P2": 3,
+            "P3": 2,
+            "P4": 1,
+            "A1": 9,
+            "A2": 4,
+            "A3": 6,
+            "A4": 5,
+            "B1": 6,
+            "B2": 8,
+            "B3": 8,
+            "B4": 7
+          },
+          "etapes": [
+            {
+              "texte": "Local A : (9 × 4 + 4 × 3 + 6 × 2 + 5 × 1) ÷ (4 + 3 + 2 + 1)",
+              "expr": "(A1 * P1 + A2 * P2 + A3 * P3 + A4 * P4) / (P1 + P2 + P3 + P4)",
+              "unite": ""
+            },
+            {
+              "texte": "Local B : (6 × 4 + 8 × 3 + 8 × 2 + 7 × 1) ÷ 10",
+              "expr": "(B1 * P1 + B2 * P2 + B3 * P3 + B4 * P4) / (P1 + P2 + P3 + P4)",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "Le local B obtient **7,1** contre **6,5** pour A : malgré un meilleur emplacement, A est pénalisé par son loyer. **Attention** : le résultat dépend des **poids** choisis ; testez d'autres pondérations et confrontez le résultat aux chiffres (CA attendu, loyer, seuil de rentabilité)."
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-grille",
+          "titre": "Calculateur : note pondérée (quatre critères)",
+          "valeurs": {
+            "N1": 9,
+            "N2": 4,
+            "N3": 6,
+            "N4": 5,
+            "P1": 4,
+            "P2": 3,
+            "P3": 2,
+            "P4": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Les partenaires et les aides adaptés au projet",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Dispositifs d'accompagnement (vérifiés en décembre 2026)",
+          "entetes": [
+            "Dispositif",
+            "Ce qu'il apporte",
+            "Pour qui"
+          ],
+          "lignes": [
+            [
+              "**Subventions** (région, intercommunalité, commune)",
+              "Aide financière non remboursable, souvent liée au territoire (maintien d'un commerce, tourisme rural)",
+              "Selon les règles locales"
+            ],
+            [
+              "**Prêt d'honneur** (Initiative France, Réseau Entreprendre)",
+              "Prêt personnel à taux zéro, sans garantie, et parrainage",
+              "Créateurs et repreneurs (chapitre B1)"
+            ],
+            [
+              "**ACRE, ARCE**",
+              "Exonération partielle de cotisations ; capital pour les demandeurs d'emploi",
+              "Publics ciblés (chapitre B1)"
+            ],
+            [
+              "**Formations** (CCI, organismes agréés)",
+              "Gestion, permis d'exploitation, hygiène, préparation à la création",
+              "Tous"
+            ],
+            [
+              "**Parrainage**",
+              "Un chef d'entreprise expérimenté conseille bénévolement le créateur",
+              "Souvent lié au prêt d'honneur"
+            ],
+            [
+              "**Pépinières, incubateurs**",
+              "Locaux, services partagés, réseau et conseil pendant les premières années",
+              "Jeunes entreprises"
+            ],
+            [
+              "**Statut national d'étudiant-entrepreneur (SNEE)**",
+              "Accompagnement par deux tuteurs (réseau **PEPITE**), maintien du statut étudiant, possibilité de remplacer un stage par le projet",
+              "Étudiants et jeunes diplômés titulaires du bac ; statut d'un an renouvelable"
+            ]
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les aides locales (régions, intercommunalités) changent souvent : recherchez celles de votre territoire au moment du dossier E5 (site de la région, CCI, Bpifrance Création)."
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : facteur personnel, professionnel ou lié au projet ?",
+          "categories": [
+            "Personnel",
+            "Professionnel (compétences)",
+            "Lié au projet (concept, lieu)"
+          ],
+          "elements": [
+            {
+              "texte": "Le conjoint accepte de cautionner l'emprunt.",
+              "bonne": 0,
+              "explication": "Adhésion familiale : facteur personnel."
+            },
+            {
+              "texte": "Dix ans d'expérience comme second de cuisine.",
+              "bonne": 1,
+              "explication": "Compétence métier."
+            },
+            {
+              "texte": "Un local à l'angle de deux rues piétonnes très passantes.",
+              "bonne": 2,
+              "explication": "Emplacement."
+            },
+            {
+              "texte": "Une formation en gestion suivie à la CCI.",
+              "bonne": 1,
+              "explication": "Compétence de gestion."
+            },
+            {
+              "texte": "Une carte végétale dans un quartier étudiant sans offre équivalente.",
+              "bonne": 2,
+              "explication": "Pertinence du concept par rapport à la clientèle locale."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Facteurs de succès : **personnels** (motivation, **adhésion familiale**), **compétences** (métier et gestion), **concept** pertinent, **emplacement**, **finances**, **partenaires**.",
+    "Ces facteurs **varient dans le temps** (tendances, crises) **et dans l'espace** (clientèle, prix, saisonnalité).",
+    "**Note pondérée = Σ (note × poids) ÷ Σ poids** : outil pour comparer des options ; le résultat dépend des poids.",
+    "Aides : **subventions**, **prêt d'honneur**, **ACRE/ARCE**, **formations**, **parrainage**, **pépinières**, **statut d'étudiant-entrepreneur** (PEPITE)."
+  ],
+  "pieges": [
+    {
+      "piege": "Ne citer que des facteurs financiers.",
+      "correction": "Le référentiel insiste sur les facteurs **personnels** (adhésion familiale) et **professionnels**."
+    },
+    {
+      "piege": "Oublier de diviser par la somme des poids.",
+      "correction": "La note pondérée se ramène sur la même échelle que les notes (ici sur 10)."
+    },
+    {
+      "piege": "Présenter un facteur de succès comme valable partout et toujours.",
+      "correction": "Il faut l'adapter au **lieu** et au **moment**."
+    },
+    {
+      "piege": "Confondre subvention et prêt d'honneur.",
+      "correction": "La subvention ne se rembourse pas ; le prêt d'honneur **se rembourse** (sans intérêts)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Trois facteurs de succès cités par le référentiel",
+      "verso": "**Adhésion familiale, pertinence du concept, emplacement.**"
+    },
+    {
+      "id": "f2",
+      "recto": "Pourquoi les facteurs de succès varient-ils ?",
+      "verso": "**Dans le temps** (tendances, conjoncture) et **dans l'espace** (clientèle, prix, saison)."
+    },
+    {
+      "id": "f3",
+      "recto": "Note pondérée",
+      "verso": "**Σ (note × poids) ÷ Σ poids**"
+    },
+    {
+      "id": "f4",
+      "recto": "Statut national d'étudiant-entrepreneur",
+      "verso": "Accompagnement **PEPITE** (deux tuteurs), statut étudiant maintenu, **un an renouvelable**."
+    },
+    {
+      "id": "f5",
+      "recto": "Pépinière d'entreprises",
+      "verso": "Locaux, services partagés et conseil pour les jeunes entreprises."
+    },
+    {
+      "id": "f6",
+      "recto": "Parrainage",
+      "verso": "Accompagnement bénévole du créateur par un chef d'entreprise expérimenté."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Lequel est un facteur personnel de succès ?",
+      "choix": [
+        "L'emplacement du local",
+        "L'adhésion de la famille au projet",
+        "Le taux d'intérêt",
+        "La concurrence"
+      ],
+      "bonne": 1,
+      "explication": "**Adhésion familiale**."
+    },
+    {
+      "id": "q2",
+      "question": "Notes 8 et 5 ; poids 3 et 1. Note pondérée ?",
+      "choix": [
+        "6,5",
+        "7,25",
+        "13",
+        "5,75"
+      ],
+      "bonne": 1,
+      "explication": "(8 × 3 + 5 × 1) ÷ 4 = 29 ÷ 4 = **7,25**."
+    },
+    {
+      "id": "q3",
+      "question": "Le statut d'étudiant-entrepreneur est accordé :",
+      "choix": [
+        "à vie",
+        "pour une année universitaire, renouvelable",
+        "pour 5 ans",
+        "uniquement aux docteurs"
+      ],
+      "bonne": 1,
+      "explication": "**Un an**, renouvelable."
+    },
+    {
+      "id": "q4",
+      "question": "Une subvention régionale :",
+      "choix": [
+        "se rembourse avec intérêts",
+        "se rembourse sans intérêts",
+        "ne se rembourse pas",
+        "est un prêt bancaire"
+      ],
+      "bonne": 2,
+      "explication": "Aide **non remboursable** (sous conditions)."
+    },
+    {
+      "id": "q5",
+      "question": "Un concept de bar de plage qui réussit à Biarritz échouerait peut-être à Lille. Cela illustre :",
+      "choix": [
+        "la variation des facteurs de succès dans l'espace",
+        "l'effet de levier",
+        "la saisonnalité de la TVA",
+        "la franchise"
+      ],
+      "bonne": 0,
+      "explication": "Les facteurs dépendent du **lieu**."
+    },
+    {
+      "id": "q6",
+      "question": "Dans une grille pondérée, augmenter le poids du critère « loyer » :",
+      "choix": [
+        "ne change rien",
+        "peut changer le classement des options",
+        "supprime les autres critères",
+        "double toutes les notes"
+      ],
+      "bonne": 1,
+      "explication": "Le résultat **dépend des poids**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Identifier les facteurs de succès de Mathis",
+      "contexte": "Mathis, 25 ans, titulaire d'un BTS MHR, a travaillé 4 ans en salle dans une brasserie. Il veut ouvrir un bar à vins avec planches de produits locaux dans sa ville natale, où sa famille est connue. Sa compagne travaille à temps plein et ne souhaite pas s'impliquer. Il a 15 000 € d'économies.",
+      "variables": {
+        "APPORT": 15000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Classez les forces et les points de vigilance de Mathis.",
+          "type": "redaction",
+          "attendus": [
+            "Forces : formation BTS MHR (gestion), expérience en salle, réseau local et notoriété familiale, concept de produits locaux dans l'air du temps.",
+            "Vigilance : expérience limitée en gestion d'entreprise et en achats de vins ; apport modeste ; adhésion familiale partielle (compagne non impliquée, mais il faut qu'elle accepte les horaires et les risques).",
+            "À vérifier : pertinence du concept dans la ville (concurrence, clientèle, prix acceptables) et emplacement."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Quelles aides et quels partenaires lui proposer ?",
+          "type": "redaction",
+          "attendus": [
+            "Prêt d'honneur et parrainage (Initiative France ou Réseau Entreprendre) pour renforcer l'apport et rassurer la banque.",
+            "Formation (CCI) en gestion et permis d'exploitation obligatoire pour la licence.",
+            "ACRE s'il remplit une condition (moins de 26 ans : jusqu'à 25 ans révolus ; demandeur d'emploi…), à demander dans les 60 jours ; aides locales de la commune ou de la région."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Trois emplacements pour un restaurant de quartier",
+      "contexte": "Critères et poids : flux et visibilité (5), loyer (3), stationnement (2). Notes sur 10 : emplacement 1 : 9, 3, 4 ; emplacement 2 : 7, 7, 6 ; emplacement 3 : 5, 9, 9.",
+      "variables": {
+        "P1": 5,
+        "P2": 3,
+        "P3": 2,
+        "E11": 9,
+        "E12": 3,
+        "E13": 4,
+        "E21": 7,
+        "E22": 7,
+        "E23": 6,
+        "E31": 5,
+        "E32": 9,
+        "E33": 9
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la note pondérée de l'emplacement 1.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "(E11 * P1 + E12 * P2 + E13 * P3) / (P1 + P2 + P3)",
+          "etapes": [
+            {
+              "texte": "(9 × 5 + 3 × 3 + 4 × 2) ÷ 10",
+              "expr": "(E11 * P1 + E12 * P2 + E13 * P3) / (P1 + P2 + P3)",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la note pondérée de l'emplacement 2.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "(E21 * P1 + E22 * P2 + E23 * P3) / (P1 + P2 + P3)",
+          "etapes": [
+            {
+              "texte": "(7 × 5 + 7 × 3 + 6 × 2) ÷ 10",
+              "expr": "(E21 * P1 + E22 * P2 + E23 * P3) / (P1 + P2 + P3)",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la note pondérée de l'emplacement 3.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "(E31 * P1 + E32 * P2 + E33 * P3) / (P1 + P2 + P3)",
+          "etapes": [
+            {
+              "texte": "(5 × 5 + 9 × 3 + 9 × 2) ÷ 10",
+              "expr": "(E31 * P1 + E32 * P2 + E33 * P3) / (P1 + P2 + P3)",
+              "unite": ""
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Quel emplacement retenir ? Quelles limites a cette méthode ?",
+          "type": "redaction",
+          "attendus": [
+            "Emplacement 3 (7,0) devant l'emplacement 2 (6,8) et l'emplacement 1 (6,2).",
+            "L'écart entre 3 et 2 est faible : le choix est sensible aux poids et aux notes, qui restent subjectifs.",
+            "Il faut compléter par des chiffres : CA attendu selon le flux, loyer, seuil de rentabilité de chaque option."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : le projet de food-truck de Sarah, étudiante",
+      "contexte": "Sarah, en 2e année de BTS MHR, veut lancer un food-truck de cuisine réunionnaise sur les marchés et dans une zone d'activités. Ses parents tiennent un restaurant et la soutiennent. Elle n'a pas d'apport.",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Analysez les facteurs de succès du projet et leur variation dans le temps et dans l'espace.",
+          "type": "redaction",
+          "attendus": [
+            "Atouts : adhésion familiale forte et savoir-faire familial ; formation en cours ; concept original (cuisine régionale) ; investissement plus faible qu'un restaurant.",
+            "Faiblesses : absence d'apport et d'expérience de gestion ; dépendance aux autorisations d'emplacement (marchés, zone d'activités).",
+            "Temps : tendance favorable à la restauration nomade et aux cuisines du monde, mais forte concurrence et saisonnalité (météo, été).",
+            "Espace : succès lié aux lieux de passage (zone d'activités le midi, marchés) ; le concept peut se déplacer pour tester plusieurs lieux."
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Proposez un plan d'accompagnement.",
+          "type": "redaction",
+          "attendus": [
+            "Statut national d'étudiant-entrepreneur (PEPITE) : tuteurs, maintien du statut étudiant, test du projet pendant les études.",
+            "Micro-entreprise pour démarrer simplement (chapitre B6), à condition de surveiller le seuil et le niveau de charges.",
+            "Prêt d'honneur et parrainage ; éventuellement microcrédit ; aides régionales aux jeunes créateurs ; ACRE (18 à 25 ans), à demander dans les 60 jours.",
+            "Formations : hygiène alimentaire (obligatoire), permis d'exploitation si vente d'alcool ; déclaration à la DDPP."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-grille",
+      "nom": "Note pondérée d'une grille multicritère",
+      "expression": "Note pondérée = (N1 × P1 + N2 × P2 + N3 × P3 + N4 × P4) ÷ (P1 + P2 + P3 + P4)",
+      "termes": [
+        {
+          "symbole": "N",
+          "sens": "Note de l'option sur chaque critère (par exemple sur 10)",
+          "unite": "points"
+        },
+        {
+          "symbole": "P",
+          "sens": "Poids (coefficient) de chaque critère",
+          "unite": "nombre"
+        }
+      ],
+      "role": "Comparer objectivement plusieurs options selon des critères d'importance différente.",
+      "decision": "Choisir un emplacement, un local, un fournisseur, un concept, un mode de gestion.",
+      "quand": "Phase d'élaboration du projet, avant de chiffrer en détail les meilleures options.",
+      "interpretation": "La meilleure note pondérée désigne l'option la plus conforme aux priorités ; un écart faible appelle une analyse complémentaire.",
+      "exemple": {
+        "contexte": "Notes 9, 4, 6, 5 ; poids 4, 3, 2, 1.",
+        "variables": {
+          "N1": 9,
+          "N2": 4,
+          "N3": 6,
+          "N4": 5,
+          "P1": 4,
+          "P2": 3,
+          "P3": 2,
+          "P4": 1
+        },
+        "etapes": [
+          {
+            "texte": "(9 × 4 + 4 × 3 + 6 × 2 + 5 × 1) ÷ 10",
+            "expr": "(N1 * P1 + N2 * P2 + N3 * P3 + N4 * P4) / (P1 + P2 + P3 + P4)",
+            "unite": ""
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier de diviser par la somme des poids.",
+        "Choisir les poids après avoir vu les notes pour favoriser une option."
+      ],
+      "entrainement": {
+        "variables": {
+          "N1": {
+            "min": 1,
+            "max": 10,
+            "pas": 1,
+            "libelle": "Note critère 1"
+          },
+          "N2": {
+            "min": 1,
+            "max": 10,
+            "pas": 1,
+            "libelle": "Note critère 2"
+          },
+          "N3": {
+            "min": 1,
+            "max": 10,
+            "pas": 1,
+            "libelle": "Note critère 3"
+          },
+          "N4": {
+            "min": 1,
+            "max": 10,
+            "pas": 1,
+            "libelle": "Note critère 4"
+          },
+          "P1": {
+            "min": 1,
+            "max": 5,
+            "pas": 1,
+            "libelle": "Poids 1"
+          },
+          "P2": {
+            "min": 1,
+            "max": 5,
+            "pas": 1,
+            "libelle": "Poids 2"
+          },
+          "P3": {
+            "min": 1,
+            "max": 5,
+            "pas": 1,
+            "libelle": "Poids 3"
+          },
+          "P4": {
+            "min": 1,
+            "max": 5,
+            "pas": 1,
+            "libelle": "Poids 4"
+          }
+        },
+        "enonce": "Une option obtient les notes {N1}, {N2}, {N3} et {N4} sur quatre critères dont les poids sont {P1}, {P2}, {P3} et {P4}. Calculez sa note pondérée (sur 10).",
+        "etapes": [
+          {
+            "texte": "Somme des notes × poids",
+            "expr": "N1 * P1 + N2 * P2 + N3 * P3 + N4 * P4",
+            "nom": "S",
+            "unite": ""
+          },
+          {
+            "texte": "Divisée par la somme des poids",
+            "expr": "S / (P1 + P2 + P3 + P4)",
+            "unite": ""
+          }
+        ],
+        "reponse": "(N1 * P1 + N2 * P2 + N3 * P3 + N4 * P4) / (P1 + P2 + P3 + P4)",
+        "unite": ""
+      },
+      "sources": [
+        "Université libre de Bruxelles, cours d'analyse multicritère (somme pondérée)",
+        "Mendoza-Mendoza et al. (2019), sélection de l'emplacement de locaux commerciaux par critères pondérés (Redalyc)"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Facteur clé de succès",
+      "definition": "Élément dont dépend fortement la réussite d'un projet (compétences, concept, emplacement…)."
+    },
+    {
+      "terme": "Adhésion familiale",
+      "definition": "Soutien de l'entourage au projet : acceptation des contraintes, aide, engagement du patrimoine."
+    },
+    {
+      "terme": "Grille multicritère",
+      "definition": "Tableau qui compare des options sur plusieurs critères pondérés."
+    },
+    {
+      "terme": "Subvention",
+      "definition": "Aide financière non remboursable accordée sous conditions par une collectivité ou un organisme."
+    },
+    {
+      "terme": "Parrainage",
+      "definition": "Accompagnement bénévole d'un créateur par un chef d'entreprise expérimenté."
+    },
+    {
+      "terme": "Incubateur",
+      "definition": "Structure qui accompagne un projet avant et juste après la création."
+    },
+    {
+      "terme": "PEPITE",
+      "definition": "Pôle étudiant pour l'innovation, le transfert et l'entrepreneuriat : accompagne les étudiants-entrepreneurs."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.2.1 (facteurs de succès, aides)",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Service-public, statut national étudiant-entrepreneur (F32313, vérifiée le 23 juin 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32313"
+    },
+    {
+      "titre": "Ministère de l'Enseignement supérieur, statut national étudiant-entrepreneur",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/fr/statut-national-etudiant-entrepreneur-46412"
+    },
+    {
+      "titre": "Bpifrance Création, statut national d'étudiant-entrepreneur",
+      "url": "https://bpifrance-creation.fr/encyclopedie/porteur-projet-preparation-droits-obligations/situation-droits-obligations/statut"
+    },
+    {
+      "titre": "Mendoza-Mendoza et al. (2019), choix d'emplacement de locaux commerciaux (Redalyc)",
+      "url": "https://www.redalyc.org/journal/206/20663246012/20663246012.pdf"
+    },
+    {
+      "titre": "ULB, cours d'analyse multicritère",
+      "url": "https://cafesig.ulb.ac.be/mod/resource/view.php?id=1359"
+    }
+  ]
+}

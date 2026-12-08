@@ -1,0 +1,336 @@
+{
+  "id": "A5",
+  "livre": "A",
+  "theme": "Thème 2 – Pilotage de l'unité de production de services",
+  "numero": 5,
+  "titre": "Les processus managériaux",
+  "annee": "1re année",
+  "epreuve": "E4 – Pilotage de la production de services (écrit 3 h, coef. 5)",
+  "referentiel": [
+    { "code": "S4.1.1.1", "libelle": "Processus décisionnel", "notions": "Décisions stratégiques et opérationnelles, démarche stratégique, conduite du changement, management du risque" }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Expliquer le **rôle du manager** et le **processus managérial** (diriger, mobiliser, contrôler) avec ses horizons de temps.",
+    "Classer une décision en **stratégique**, **tactique** ou **opérationnelle** et justifier.",
+    "Mener un **diagnostic stratégique** (SWOT) et identifier la **stratégie générique** d'un établissement.",
+    "Repérer les **mécanismes de coordination** utilisés dans une unité de restauration ou d'hébergement.",
+    "Proposer une démarche de **conduite du changement** qui anticipe les résistances.",
+    "Identifier les **risques** d'un établissement, calculer leur **criticité** et proposer un **traitement** adapté."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le manager et le processus managérial",
+      "blocs": [
+        { "type": "texte", "md": "**Manager**, c'est obtenir des résultats **avec et par les autres** : le manager fixe le cap, organise le travail, entraîne son équipe et vérifie que les objectifs sont atteints.\n\nDans une unité de restauration, le directeur de restaurant, le maître d'hôtel ou le chef de cuisine exercent des fonctions managériales à des niveaux différents." },
+        { "type": "cascade", "titre": "Schéma cliquable : les trois fonctions du processus managérial (référentiel)", "niveaux": [
+          { "libelle": "Diriger", "signe": "1", "explication": "Fixer les **objectifs** et la direction à suivre, prendre les **décisions**, organiser les activités et répartir les ressources. *Exemple : le directeur décide d'ouvrir le restaurant le dimanche midi et fixe un objectif de 80 couverts.*" },
+          { "libelle": "Mobiliser", "signe": "2", "explication": "Donner envie à l'équipe de s'engager : **communiquer**, **motiver**, **coordonner**, former. *Exemple : expliquer à l'équipe pourquoi le dimanche est stratégique, organiser un roulement équitable, prévoir une prime.*" },
+          { "libelle": "Contrôler", "signe": "3", "explication": "Comparer les **résultats** aux objectifs, analyser les **écarts** et décider des actions correctives. *Exemple : suivre chaque semaine le nombre de couverts et le ratio de personnel du dimanche.*" }
+        ] },
+        { "type": "texte", "md": "Ces fonctions s'exercent sur deux **horizons de temps** :\n- le **long terme** : choix qui engagent l'avenir de l'entreprise (concept, investissements, marchés) ;\n- le **court terme** : gestion quotidienne de l'exploitation (plannings, commandes, service).\n\nPlus on monte dans la hiérarchie, plus la part du long terme augmente." },
+        { "type": "question", "question": "Un chef de cuisine compare chaque semaine le coût matières réel au coût prévu. Quelle fonction managériale exerce-t-il ?", "reponse": "Il **contrôle** : il compare un résultat à un objectif pour repérer un écart et le corriger." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Décisions stratégiques, tactiques et opérationnelles",
+      "blocs": [
+        { "type": "texte", "md": "**Décider**, c'est choisir une solution parmi plusieurs possibles pour atteindre un objectif. Le théoricien du management **Igor Ansoff** classe les décisions selon leur objet en trois catégories." },
+        { "type": "tableau", "titre": "La typologie d'Ansoff", "entetes": ["Critère", "Décision stratégique", "Décision tactique (administrative)", "Décision opérationnelle"], "lignes": [
+          ["Objet", "Relations de l'entreprise avec son **environnement** : marchés, concept, développement", "**Gestion des ressources** : organisation, moyens humains, matériels, financiers", "**Exploitation courante**"],
+          ["Horizon", "Long terme", "Moyen et court terme", "Très court terme"],
+          ["Décideur", "Direction générale, propriétaires", "Directions fonctionnelles, directeur d'établissement", "Responsables d'unité, chefs de service, voire employés"],
+          ["Information utilisée", "Surtout **externe** (environnement)", "Surtout **interne**", "Interne, souvent répétitive"],
+          ["Réversibilité, risque", "Peu réversible, risque élevé", "Risque maîtrisable, erreurs corrigeables", "Facilement réversible, souvent programmable (procédures)"],
+          ["Exemple en hôtellerie-restauration", "Ouvrir un second restaurant, passer sous enseigne de franchise", "Changer de logiciel de caisse, réorganiser les plannings du service", "Commander les denrées de demain, affecter les rangs du soir"]
+        ] },
+        { "type": "classement", "titre": "Exercice interactif : classez chaque décision", "categories": ["Stratégique", "Tactique", "Opérationnelle"], "elements": [
+          { "texte": "Un hôtel 3 étoiles décide de monter en gamme pour obtenir la 4e étoile dans trois ans.", "bonne": 0, "explication": "Positionnement sur le marché, long terme, direction : stratégique." },
+          { "texte": "Le maître d'hôtel affecte les serveurs aux rangs pour le service du soir.", "bonne": 2, "explication": "Exploitation courante, très court terme : opérationnelle." },
+          { "texte": "La direction met en place un plan de formation à la vente additionnelle pour toute l'équipe de salle.", "bonne": 1, "explication": "Gestion des ressources humaines, moyen terme : tactique." },
+          { "texte": "Le chef passe la commande de poisson pour le lendemain.", "bonne": 2, "explication": "Décision répétitive d'exploitation : opérationnelle." },
+          { "texte": "Un groupe de restauration décide de se lancer dans la livraison à domicile sous une nouvelle marque.", "bonne": 0, "explication": "Nouveau marché, nouvelle offre : stratégique." },
+          { "texte": "Le directeur remplace le système de réservation par un logiciel en ligne.", "bonne": 1, "explication": "Choix de moyens au service des objectifs, horizon moyen terme : tactique." }
+        ] },
+        { "type": "attention", "md": "Le même sujet peut donner lieu à des décisions des trois niveaux. « Développer la clientèle d'affaires » est stratégique ; « embaucher un commercial » est tactique ; « relancer par téléphone les entreprises du parc d'activités cette semaine » est opérationnel." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. La démarche stratégique",
+      "blocs": [
+        { "type": "texte", "md": "La **stratégie** est l'ensemble des choix à long terme qui permettent à l'entreprise d'atteindre ses **objectifs stratégiques** (croissance, rentabilité, image, pérennité…) en obtenant un **avantage concurrentiel** durable.\n\nLa démarche stratégique suit quatre temps : **diagnostic**, **choix**, **mise en œuvre** (déclinaison en objectifs et budgets, voir chapitre 7), **contrôle**." },
+        { "type": "definition", "terme": "Diagnostic SWOT (ou FFOM)", "md": "Outil qui croise :\n- l'analyse **interne** : **forces** (*Strengths*) et **faiblesses** (*Weaknesses*) de l'entreprise, qu'elle peut maîtriser ;\n- l'analyse **externe** : **opportunités** (*Opportunities*) et **menaces** (*Threats*) de l'environnement, qu'elle subit.\nBut : s'appuyer sur ses forces pour saisir les opportunités, et réduire ses faiblesses face aux menaces." },
+        { "type": "tableau", "titre": "Exemple : SWOT d'un hôtel-restaurant familial de 30 chambres en bord de lac", "entetes": ["", "Positif", "Négatif"], "lignes": [
+          ["**Interne**", "Forces : emplacement exceptionnel, cuisine du terroir réputée, équipe fidèle", "Faiblesses : chambres vieillissantes, pas de réservation en ligne, forte saisonnalité"],
+          ["**Externe**", "Opportunités : essor du tourisme de proximité, demande de séminaires « au vert »", "Menaces : nouvel hôtel de chaîne à 5 km, hausse du prix de l'énergie, pénurie de personnel"]
+        ] },
+        { "type": "definition", "terme": "Les stratégies génériques de Michael Porter", "md": "Pour obtenir un avantage concurrentiel sur un domaine d'activité, l'entreprise choisit l'une de ces voies :\n- **domination par les coûts** : avoir des coûts plus bas que les concurrents pour pratiquer des prix plus bas (ex. : hôtellerie économique standardisée, restauration rapide) ;\n- **différenciation** : proposer une offre unique, reconnue et valorisée par le client, qui justifie un prix plus élevé (ex. : restaurant gastronomique, hôtel de charme) ;\n- **concentration** (focalisation, niche) : se consacrer à une cible étroite, par les coûts ou par la différenciation (ex. : restaurant végétal haut de gamme, hôtel réservé aux cyclotouristes)." },
+        { "type": "question", "question": "À partir du SWOT de l'hôtel du lac, proposez une orientation stratégique.", "reponse": "Exemple de réponse : jouer la **différenciation** en valorisant l'emplacement et la cuisine (forces) pour capter la demande de séminaires et de tourisme de proximité (opportunités), ce qui suppose de rénover les chambres et d'ouvrir la réservation en ligne (corriger les faiblesses), pour se distinguer de l'hôtel de chaîne (menace) plutôt que de l'affronter sur les prix." }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Structurer les activités et coordonner",
+      "blocs": [
+        { "type": "texte", "md": "Pour Henry **Mintzberg**, la structure d'une organisation est la façon de **découper le travail** en tâches, puis de **coordonner** ces tâches. Dans un restaurant, le travail est découpé entre cuisine, salle, bar, plonge, administration ; il faut ensuite que tout s'enchaîne au moment du service." },
+        { "type": "cascade", "titre": "Schéma cliquable : les cinq mécanismes de coordination de Mintzberg", "niveaux": [
+          { "libelle": "Ajustement mutuel", "signe": "1", "explication": "Coordination par la **communication informelle** entre les personnes. Adapté aux petites équipes et aux situations imprévues. *Ex. : au « coup de feu », le cuisinier et le serveur s'arrangent directement au passe.*" },
+          { "libelle": "Supervision directe", "signe": "2", "explication": "Un **responsable** répartit le travail et donne des **instructions**. *Ex. : le chef de cuisine annonce les bons et distribue les tâches ; le maître d'hôtel affecte les rangs.*" },
+          { "libelle": "Standardisation des procédés", "signe": "3", "explication": "On fixe **la manière de faire** le travail. *Ex. : fiches techniques, procédures d'accueil, standards de mise en place d'une chaîne hôtelière.*" },
+          { "libelle": "Standardisation des résultats", "signe": "4", "explication": "On fixe **les résultats à atteindre**, sans imposer la méthode. *Ex. : objectif de ticket moyen, de taux de satisfaction, de ratio matières.*" },
+          { "libelle": "Standardisation des qualifications", "signe": "5", "explication": "On coordonne par la **formation** des personnes, qui savent ce qu'elles ont à faire. *Ex. : un chef de partie diplômé et expérimenté n'a pas besoin d'instructions détaillées.*" }
+        ] },
+        { "type": "texte", "md": "Toute organisation combine plusieurs mécanismes, mais l'un d'eux domine souvent. Certains auteurs, reprenant Mintzberg, ajoutent un sixième mécanisme : la **standardisation des normes** (valeurs et culture partagées)." },
+        { "type": "question", "question": "Une chaîne de restauration rapide ouvre de nombreux restaurants avec des équipes peu expérimentées. Quel mécanisme de coordination doit-elle privilégier ? Pourquoi ?", "reponse": "La **standardisation des procédés** (procédures très détaillées, gestes et temps standardisés), complétée par la **standardisation des résultats** (objectifs par restaurant) : elle garantit une qualité identique partout avec un personnel vite formé." }
+      ]
+    },
+    {
+      "id": "c5",
+      "titre": "5. Conduire le changement",
+      "blocs": [
+        { "type": "texte", "md": "Une décision stratégique ou tactique entraîne souvent un **changement** : nouveau logiciel, nouvelle carte, nouveaux horaires, fusion d'équipes. Le psychologue **Kurt Lewin** explique que tout changement résulte d'un équilibre entre des **forces motrices** (qui poussent au changement) et des **forces résistantes** (qui le freinent)." },
+        { "type": "cascade", "titre": "Schéma cliquable : les trois phases du changement selon Lewin", "niveaux": [
+          { "libelle": "Décristallisation (dégel)", "signe": "1", "explication": "Remettre en cause les habitudes : expliquer **pourquoi** changer, partager le constat, écouter les inquiétudes. Lewin a montré que la **discussion en petits groupes** réduit fortement la résistance." },
+          { "libelle": "Changement (mouvement)", "signe": "2", "explication": "Mettre en place les nouvelles pratiques : **former**, accompagner, tester, ajuster." },
+          { "libelle": "Recristallisation (regel)", "signe": "3", "explication": "Ancrer la nouvelle pratique pour qu'elle devienne la norme : procédures mises à jour, suivi, reconnaissance des efforts. Sans cette étape, les anciennes habitudes reviennent." }
+        ] },
+        { "type": "tableau", "titre": "Pourquoi les salariés résistent-ils au changement ?", "entetes": ["Origine", "Causes fréquentes"], "lignes": [
+          ["Individuelle", "Peur de l'inconnu et de ne pas savoir faire ; attachement aux habitudes ; crainte de perdre des avantages (horaires, pourboires, statut) ; désaccord sur le diagnostic ; conflit de valeurs"],
+          ["Collective et organisationnelle", "Normes du groupe, culture d'immobilisme, conflits internes, mauvais souvenirs de changements ratés, manque de moyens (temps, formation, matériel)"]
+        ] },
+        { "type": "texte", "md": "**Leviers d'accompagnement** à utiliser en priorité : **communication** (expliquer le sens), **formation**, **participation** des salariés à la conception du changement. La **négociation**, voire la contrainte, n'interviennent qu'en dernier recours, quand la résistance défend des intérêts et que le délai est court." },
+        { "type": "averifier", "md": "La classification des causes individuelles (cognitive, idéologique, politique, psychologique, socio-économique) vient d'un seul support de cours consulté. Le principe (causes individuelles et collectives, leviers de communication, formation, participation) est confirmé par plusieurs sources." },
+        { "type": "question", "question": "Un restaurant remplace les bons papier par des tablettes en salle. Les serveurs les plus anciens refusent. Que proposez-vous ?", "reponse": "Phase de **dégel** : réunion pour expliquer les gains (moins d'erreurs, service plus rapide, moins d'allers-retours) et écouter les craintes. **Changement** : formation par petits groupes, binômes avec un serveur à l'aise, période d'essai où les deux systèmes coexistent. **Recristallisation** : mettre à jour la procédure de service, suivre les erreurs de commande, valoriser les progrès." }
+      ]
+    },
+    {
+      "id": "c6",
+      "titre": "6. Le management du risque",
+      "blocs": [
+        { "type": "definition", "terme": "Risque", "md": "Selon la norme internationale ISO 31000, le risque est l'**effet de l'incertitude sur les objectifs**. Il s'exprime par un **événement** possible, ses **conséquences** (gravité) et sa **vraisemblance** (probabilité)." },
+        { "type": "tableau", "titre": "La diversité des risques en hôtellerie-restauration", "entetes": ["Type de risque", "Exemples"], "lignes": [
+          ["Économique", "Baisse de fréquentation, hausse du prix des matières premières ou de l'énergie, nouveau concurrent"],
+          ["Géopolitique", "Conflit ou instabilité qui fait chuter la clientèle internationale, tensions sur les approvisionnements"],
+          ["Écologique et sanitaire", "Épidémie, canicule, inondation, pollution ; intoxication alimentaire"],
+          ["Institutionnel et juridique", "Nouvelle réglementation (hygiène, affichage, accessibilité), fermeture administrative, litige"],
+          ["Technique", "Panne de chambre froide ou de four, incendie, dégât des eaux"],
+          ["Informatique", "Cyberattaque sur le logiciel de réservation, panne du PMS ou de la caisse, fuite de données clients"],
+          ["Humain", "Départ du chef, pénurie de personnel, accident du travail"],
+          ["Image", "Avis négatifs en ligne, polémique sur les réseaux sociaux"]
+        ] },
+        { "type": "cascade", "titre": "Schéma cliquable : la démarche de management du risque", "niveaux": [
+          { "libelle": "Identifier les risques", "signe": "1", "explication": "Lister les événements qui pourraient empêcher d'atteindre les objectifs (« quels sont nos points faibles ? »), par type de risque." },
+          { "libelle": "Évaluer et hiérarchiser", "signe": "2", "explication": "Noter la **probabilité** et la **gravité** de chaque risque, calculer la **criticité** = probabilité × gravité, puis classer les risques : c'est la **cartographie des risques**." },
+          { "libelle": "Traiter", "signe": "3", "explication": "Pour chaque risque prioritaire, choisir une réponse : **éviter** (supprimer la cause ou renoncer à l'activité), **réduire** (baisser la probabilité ou la gravité), **transférer** (assurance, sous-traitance), **accepter** en surveillant." },
+          { "libelle": "Suivre", "signe": "4", "explication": "Surveiller l'évolution des risques et l'efficacité des actions, repérer les nouveaux risques, mettre à jour la cartographie." }
+        ] },
+        { "type": "exemple", "titre": "Exemple : criticité de la panne de chambre froide (échelles de 1 à 4)", "md": "Le restaurant estime la probabilité d'une panne à 3 (fréquente : matériel ancien) et la gravité à 3 (perte des denrées, service perturbé).", "variables": { "P": 3, "G": 3 }, "etapes": [
+          { "texte": "Criticité = probabilité × gravité = 3 × 3", "expr": "P * G", "unite": "" }
+        ] },
+        { "type": "texte", "md": "**Traitement possible** : **réduire** la probabilité (contrat de maintenance, alarme de température, remplacement programmé) et la gravité (procédure de transfert des denrées, accord avec un fournisseur de dépannage) ; **transférer** la perte financière (assurance bris de machine et perte de marchandises)." },
+        { "type": "averifier", "md": "Les échelles de notation (1 à 4, 1 à 5…) et les seuils de priorité sont fixés par chaque entreprise. À l'examen, utilisez toujours la grille fournie dans le sujet." },
+        { "type": "question", "question": "Pourquoi un hôtel assure-t-il son bâtiment contre l'incendie, alors qu'il a déjà installé des détecteurs et des extincteurs ?", "reponse": "Les équipements **réduisent** la probabilité et la gravité, mais ne suppriment pas le risque. L'assurance **transfère** à l'assureur la conséquence financière qui resterait trop lourde pour l'entreprise. Les deux réponses se complètent." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Le **processus managérial** : **diriger** (objectifs, décisions), **mobiliser** (motiver, coordonner), **contrôler** (comparer résultats et objectifs), sur le **long** et le **court terme**.",
+    "Ansoff : décisions **stratégiques** (environnement, long terme, direction), **tactiques** (gestion des ressources, moyen terme), **opérationnelles** (exploitation courante, très court terme).",
+    "Démarche stratégique : **diagnostic** (SWOT : forces et faiblesses internes, opportunités et menaces externes), **choix**, **mise en œuvre**, **contrôle**.",
+    "Porter : **domination par les coûts**, **différenciation**, **concentration** (niche).",
+    "Mintzberg : coordination par **ajustement mutuel**, **supervision directe**, standardisation des **procédés**, des **résultats**, des **qualifications** (+ des normes selon certains auteurs).",
+    "Lewin : **décristallisation**, **changement**, **recristallisation** ; agir sur les **forces résistantes** par la communication, la formation, la participation.",
+    "Risque = **effet de l'incertitude sur les objectifs** ; **criticité = probabilité × gravité** ; traiter : **éviter, réduire, transférer, accepter** ; puis **suivre**."
+  ],
+  "pieges": [
+    { "piege": "Classer une décision selon le seul titre du décideur.", "correction": "Regarder d'abord l'**objet** (environnement, ressources, exploitation) et l'**horizon** ; le niveau hiérarchique n'est qu'un indice." },
+    { "piege": "Mettre « nouveau concurrent » dans les faiblesses du SWOT.", "correction": "Un concurrent fait partie de l'**environnement externe** : c'est une **menace**. Les faiblesses sont **internes**." },
+    { "piege": "Écrire qu'un hôtel suit à la fois la domination par les coûts et la différenciation sur la même offre.", "correction": "Porter recommande de choisir **une** stratégie par domaine d'activité ; vouloir tout faire expose à n'avoir aucun avantage net." },
+    { "piege": "Confondre standardisation des procédés et des résultats.", "correction": "Procédés : on impose **comment** faire (fiche technique). Résultats : on impose **quoi** atteindre (objectif chiffré)." },
+    { "piege": "Résumer la conduite du changement à « informer les salariés ».", "correction": "Il faut les **trois phases** de Lewin et plusieurs leviers : expliquer, former, faire participer, puis ancrer et suivre." },
+    { "piege": "Additionner probabilité et gravité.", "correction": "La criticité est le **produit** : probabilité × gravité." },
+    { "piege": "Proposer uniquement l'assurance pour traiter un risque.", "correction": "L'assurance **transfère** la conséquence financière ; il faut aussi **réduire** le risque (prévention), surtout quand il touche la sécurité des personnes." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Les trois fonctions du processus managérial (référentiel)", "verso": "**Diriger**, **mobiliser**, **contrôler**." },
+    { "id": "f2", "recto": "Décision stratégique : objet, horizon, décideur", "verso": "Relations avec l'**environnement** ; **long terme** ; **direction générale**." },
+    { "id": "f3", "recto": "Décision tactique", "verso": "**Gestion des ressources** (organisation, moyens) ; moyen terme ; directions fonctionnelles ou directeur d'établissement." },
+    { "id": "f4", "recto": "Décision opérationnelle", "verso": "**Exploitation courante**, très court terme, souvent répétitive et programmable." },
+    { "id": "f5", "recto": "Que signifie SWOT ?", "verso": "**Strengths** (forces), **Weaknesses** (faiblesses) : internes ; **Opportunities** (opportunités), **Threats** (menaces) : externes." },
+    { "id": "f6", "recto": "Les trois stratégies génériques de Porter", "verso": "**Domination par les coûts**, **différenciation**, **concentration** (niche, par les coûts ou par la différenciation)." },
+    { "id": "f7", "recto": "Les étapes de la démarche stratégique", "verso": "**Diagnostic**, **choix**, **mise en œuvre**, **contrôle**." },
+    { "id": "f8", "recto": "Les 5 mécanismes de coordination de Mintzberg", "verso": "**Ajustement mutuel**, **supervision directe**, standardisation des **procédés**, des **résultats**, des **qualifications**." },
+    { "id": "f9", "recto": "Fiche technique : quel mécanisme de coordination ?", "verso": "**Standardisation des procédés** (elle fixe la manière de faire)." },
+    { "id": "f10", "recto": "Les trois phases du changement selon Lewin", "verso": "**Décristallisation** (dégel), **changement**, **recristallisation** (regel)." },
+    { "id": "f11", "recto": "Leviers prioritaires face à la résistance au changement", "verso": "**Communication**, **formation**, **participation** ; négociation ou contrainte en dernier recours." },
+    { "id": "f12", "recto": "Définition du risque (ISO 31000)", "verso": "**Effet de l'incertitude sur les objectifs.**" },
+    { "id": "f13", "recto": "Formule de la criticité", "verso": "**Criticité = probabilité × gravité**" },
+    { "id": "f14", "recto": "Les quatre façons de traiter un risque", "verso": "**Éviter**, **réduire**, **transférer**, **accepter** (en surveillant)." },
+    { "id": "f15", "recto": "Les étapes du management du risque", "verso": "**Identifier**, **évaluer et hiérarchiser**, **traiter**, **suivre**." },
+    { "id": "f16", "recto": "Différence entre forces motrices et forces résistantes (Lewin)", "verso": "Les forces **motrices** poussent au changement ; les forces **résistantes** le freinent. Affaiblir les résistances est souvent plus efficace que pousser plus fort." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Le directeur d'un hôtel compare chaque mois le taux d'occupation réel au budget. Quelle fonction managériale exerce-t-il ?", "choix": ["Diriger", "Mobiliser", "Contrôler", "Recruter"], "bonne": 2, "explication": "Comparer résultats et objectifs, c'est **contrôler**." },
+    { "id": "q2", "question": "« Racheter un deuxième établissement en centre-ville » est une décision :", "choix": ["opérationnelle", "tactique", "stratégique", "programmable"], "bonne": 2, "explication": "Elle engage l'entreprise à long terme sur son marché : **stratégique**." },
+    { "id": "q3", "question": "« Établir le planning des femmes de chambre de la semaine prochaine » est une décision :", "choix": ["stratégique", "tactique", "opérationnelle", "politique"], "bonne": 2, "explication": "Exploitation courante à très court terme : **opérationnelle**." },
+    { "id": "q4", "question": "Les décisions stratégiques s'appuient surtout sur des informations :", "choix": ["internes et répétitives", "externes, issues de l'environnement", "comptables uniquement", "fournies par les clients au service"], "bonne": 1, "explication": "Elles portent sur la relation avec l'**environnement** : marché, concurrence, réglementation." },
+    { "id": "q5", "question": "Dans un SWOT, « l'ouverture d'un centre de congrès à 500 m de l'hôtel » est :", "choix": ["une force", "une faiblesse", "une opportunité", "une menace"], "bonne": 2, "explication": "Élément **externe** favorable : **opportunité**." },
+    { "id": "q6", "question": "Dans un SWOT, « un personnel de salle peu formé à l'anglais » est :", "choix": ["une force", "une faiblesse", "une opportunité", "une menace"], "bonne": 1, "explication": "Élément **interne** défavorable : **faiblesse**." },
+    { "id": "q7", "question": "Une chaîne d'hôtels économiques aux chambres identiques et très automatisées suit plutôt une stratégie de :", "choix": ["différenciation", "domination par les coûts", "concentration par la différenciation", "diversification"], "bonne": 1, "explication": "Standardisation et automatisation pour des coûts bas : **domination par les coûts**." },
+    { "id": "q8", "question": "Un restaurant de cuisine japonaise haut de gamme réservé aux amateurs avertis suit une stratégie de :", "choix": ["domination par les coûts", "concentration (niche) par la différenciation", "domination par la différenciation de masse", "intégration verticale"], "bonne": 1, "explication": "Cible étroite et offre unique : **concentration** fondée sur la **différenciation**." },
+    { "id": "q9", "question": "Le respect strict des fiches techniques en cuisine relève de :", "choix": ["l'ajustement mutuel", "la supervision directe", "la standardisation des procédés", "la standardisation des qualifications"], "bonne": 2, "explication": "La fiche technique fixe **comment** réaliser le plat : **standardisation des procédés**." },
+    { "id": "q10", "question": "Pendant le coup de feu, cuisiniers et serveurs se coordonnent en se parlant directement. C'est :", "choix": ["l'ajustement mutuel", "la supervision directe", "la standardisation des résultats", "la standardisation des normes"], "bonne": 0, "explication": "Communication informelle entre les personnes : **ajustement mutuel**." },
+    { "id": "q11", "question": "Dans le modèle de Lewin, la phase où l'on explique pourquoi changer et où l'on remet en cause les habitudes est :", "choix": ["la recristallisation", "la décristallisation", "le mouvement", "l'évaluation"], "bonne": 1, "explication": "**Décristallisation** (dégel) : préparer les esprits au changement." },
+    { "id": "q12", "question": "Probabilité 2, gravité 4 (échelles de 1 à 4). Criticité ?", "choix": ["6", "8", "2", "16"], "bonne": 1, "explication": "Criticité = 2 × 4 = **8**." },
+    { "id": "q13", "question": "Souscrire une assurance perte d'exploitation, c'est :", "choix": ["éviter le risque", "réduire le risque", "transférer le risque", "accepter le risque"], "bonne": 2, "explication": "La conséquence financière est **transférée** à l'assureur." },
+    { "id": "q14", "question": "Un restaurant renonce à servir des huîtres crues l'été pour supprimer un risque sanitaire. Il choisit de :", "choix": ["éviter le risque", "réduire le risque", "transférer le risque", "accepter le risque"], "bonne": 0, "explication": "Il supprime l'activité à l'origine du risque : **évitement**." },
+    { "id": "q15", "question": "Selon la norme ISO 31000, un risque est :", "choix": ["un événement forcément négatif", "l'effet de l'incertitude sur les objectifs", "une perte financière assurée", "une faute de gestion"], "bonne": 1, "explication": "Le risque est l'**effet de l'incertitude sur les objectifs** ; cet effet peut être négatif ou positif." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Classer les décisions de l'hôtel des Tilleuls",
+      "contexte": "Mme Garnier dirige l'hôtel des Tilleuls (45 chambres, restaurant de 60 places). Voici quatre décisions prises ce mois-ci :\n1. Adhérer à une chaîne volontaire d'hôtels indépendants pour gagner en visibilité.\n2. Remplacer les fiches de réservation papier par un logiciel de gestion hôtelière (PMS).\n3. Ajouter un extra au petit-déjeuner du samedi prochain.\n4. Créer une offre « séminaires » pour attirer la clientèle d'affaires en semaine.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Classez chaque décision (stratégique, tactique ou opérationnelle) en justifiant avec deux critères.", "type": "redaction", "attendus": [
+          "1 : stratégique (positionnement sur le marché, long terme, décidé par la direction ou les propriétaires).",
+          "2 : tactique (choix de moyens, gestion des ressources, moyen terme).",
+          "3 : opérationnelle (exploitation courante, très court terme, facilement réversible).",
+          "4 : stratégique (nouveau segment de clientèle, nouvelle offre, long terme)."
+        ] },
+        { "id": "b", "enonce": "Pour la décision 2, indiquez quelle fonction managériale Mme Garnier devra exercer six mois après la mise en place.", "type": "redaction", "attendus": [
+          "Contrôler : vérifier que les objectifs du changement sont atteints (moins d'erreurs de réservation, gain de temps, ventes en ligne).",
+          "Comparer les résultats aux objectifs et décider d'actions correctives si besoin (formation complémentaire, paramétrage)."
+        ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Cartographie des risques de L'Atelier du Port",
+      "contexte": "Le restaurant L'Atelier du Port note ses risques sur deux échelles de 1 (faible) à 4 (très élevé) :\n- intoxication alimentaire : probabilité 2, gravité 4 ;\n- panne de la chambre froide : probabilité 3, gravité 3 ;\n- départ du chef de cuisine : probabilité 2, gravité 3 ;\n- cyberattaque sur le système de réservation : probabilité 1, gravité 3 ;\n- forte hausse du prix de l'énergie : probabilité 4, gravité 2.\nLa direction traite en priorité les risques dont la criticité est au moins égale à 8.",
+      "variables": { "P1": 2, "G1": 4, "P2": 3, "G2": 3, "P3": 2, "G3": 3, "P4": 1, "G4": 3, "P5": 4, "G5": 2 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez la criticité de l'intoxication alimentaire.", "type": "nombre", "unite": "", "reponse": "P1 * G1", "etapes": [ { "texte": "Criticité = probabilité × gravité = 2 × 4", "expr": "P1 * G1", "nom": "C1", "unite": "" } ] },
+        { "id": "b", "enonce": "Calculez la criticité de la panne de chambre froide.", "type": "nombre", "unite": "", "reponse": "P2 * G2", "etapes": [ { "texte": "Criticité = 3 × 3", "expr": "P2 * G2", "nom": "C2", "unite": "" } ] },
+        { "id": "c", "enonce": "Calculez la criticité du départ du chef.", "type": "nombre", "unite": "", "reponse": "P3 * G3", "etapes": [ { "texte": "Criticité = 2 × 3", "expr": "P3 * G3", "nom": "C3", "unite": "" } ] },
+        { "id": "d", "enonce": "Calculez la criticité de la hausse du prix de l'énergie.", "type": "nombre", "unite": "", "reponse": "P5 * G5", "etapes": [ { "texte": "Criticité = 4 × 2", "expr": "P5 * G5", "nom": "C5", "unite": "" }, { "texte": "Pour mémoire, cyberattaque : 1 × 3", "expr": "P4 * G4", "unite": "" } ] },
+        { "id": "e", "enonce": "Classez les risques et proposez un traitement pour chaque risque prioritaire.", "type": "redaction", "attendus": [
+          "Ordre : chambre froide (9), puis intoxication (8) et énergie (8), puis départ du chef (6), puis cyberattaque (3). Trois risques sont prioritaires (≥ 8).",
+          "Chambre froide : réduire (maintenance préventive, alarme de température, remplacement programmé) et transférer (assurance perte de marchandises).",
+          "Intoxication : réduire (plan de maîtrise sanitaire, traçabilité, formation à l'hygiène, autocontrôles) ; transférer la conséquence financière (responsabilité civile) ; la gravité impose une prévention stricte.",
+          "Énergie : réduire (contrat à prix fixe, équipements économes, extinction des appareils inutilisés) ; ajuster les prix si nécessaire."
+        ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "moyen",
+      "titre": "Coordination dans une brasserie et dans une chaîne",
+      "contexte": "Comparez deux établissements :\n- « Chez Léon », brasserie indépendante de 15 salariés : le patron est présent à chaque service, donne les consignes et règle les problèmes au fil de l'eau ; en cuisine, les cuisiniers s'organisent entre eux.\n- « Burger Express », chaîne de restauration rapide de plusieurs centaines de restaurants : chaque geste est décrit dans un manuel, les temps de préparation sont chronométrés et chaque restaurant a des objectifs mensuels de chiffre d'affaires et de satisfaction.",
+      "variables": {},
+      "questions": [
+        { "id": "a", "enonce": "Identifiez les mécanismes de coordination dominants dans chaque établissement.", "type": "redaction", "attendus": [
+          "Chez Léon : supervision directe (le patron donne les consignes) et ajustement mutuel (les cuisiniers s'organisent entre eux).",
+          "Burger Express : standardisation des procédés (manuel, gestes et temps standardisés) et standardisation des résultats (objectifs mensuels par restaurant)."
+        ] },
+        { "id": "b", "enonce": "Expliquez pourquoi ces choix sont adaptés à chaque structure.", "type": "redaction", "attendus": [
+          "Petite structure : la supervision directe et l'ajustement mutuel suffisent et donnent de la souplesse.",
+          "Grande chaîne dispersée : la standardisation garantit une qualité homogène partout, avec un personnel rapidement formé, et permet de contrôler à distance."
+        ] }
+      ]
+    },
+    {
+      "id": "e4",
+      "niveau": "examen",
+      "titre": "Type examen : l'hôtel Le Belvédère passe au numérique",
+      "contexte": "L'hôtel Le Belvédère (4 étoiles, 62 chambres, restaurant gastronomique) appartient à un propriétaire indépendant. Face à l'arrivée d'un hôtel de chaîne moderne dans la ville et aux avis clients qui critiquent l'attente à la réception, la direction décide :\n- d'installer un nouveau logiciel de gestion hôtelière (PMS) relié à la réservation en ligne ;\n- de proposer l'enregistrement en ligne (check-in digital) et la clé sur smartphone ;\n- de réorganiser la réception (moins de tâches administratives, plus de conseil client).\nLes réceptionnistes, dont plusieurs ont plus de 15 ans d'ancienneté, s'inquiètent : « On va nous remplacer par une application ». La direction estime le risque d'échec du projet à une probabilité de 3 et une gravité de 4 (échelles de 1 à 4).",
+      "variables": { "P": 3, "G": 4 },
+      "questions": [
+        { "id": "a", "enonce": "Qualifiez la décision de passer au numérique (type de décision selon Ansoff) en justifiant.", "type": "redaction", "attendus": [
+          "Décision tactique pour le choix du logiciel et la réorganisation (moyens, moyen terme), au service d'une orientation stratégique (réponse à la concurrence, amélioration de l'expérience client).",
+          "Justification avec au moins deux critères : objet, horizon, décideur, nature de l'information."
+        ] },
+        { "id": "b", "enonce": "Réalisez un diagnostic SWOT succinct de l'hôtel à partir du contexte.", "type": "redaction", "attendus": [
+          "Forces : 4 étoiles, restaurant gastronomique, équipe expérimentée et fidèle.",
+          "Faiblesses : attente à la réception, outils informatiques dépassés, avis clients négatifs sur l'accueil.",
+          "Opportunités : attentes des clients pour le numérique (check-in en ligne), réservation en ligne.",
+          "Menaces : nouvel hôtel de chaîne moderne, influence des avis en ligne."
+        ] },
+        { "id": "c", "enonce": "Quelle stratégie générique l'hôtel doit-il privilégier face à l'hôtel de chaîne ? Justifiez.", "type": "redaction", "attendus": [
+          "La différenciation : s'appuyer sur la gastronomie, le caractère et un accueil personnalisé (le numérique libère du temps pour le conseil).",
+          "Ne pas affronter la chaîne sur les coûts, où elle a l'avantage (volume, standardisation)."
+        ] },
+        { "id": "d", "enonce": "Calculez la criticité du risque d'échec du projet.", "type": "nombre", "unite": "", "reponse": "P * G", "etapes": [ { "texte": "Criticité = probabilité × gravité = 3 × 4", "expr": "P * G", "unite": "" } ] },
+        { "id": "e", "enonce": "Proposez un plan de conduite du changement en vous appuyant sur le modèle de Lewin.", "type": "redaction", "attendus": [
+          "Identifier les causes de résistance : peur de perdre son emploi ou son rôle, peur de ne pas maîtriser l'outil, attachement aux habitudes.",
+          "Décristallisation : expliquer le sens (concurrence, avis clients), rassurer sur l'emploi et le nouveau rôle de conseil, écouter en petits groupes.",
+          "Changement : formation au PMS, référents parmi les réceptionnistes, phase de test, participation à la définition des nouvelles procédures.",
+          "Recristallisation : nouvelles fiches de poste et procédures, suivi d'indicateurs (temps d'attente, avis clients), valorisation des réussites.",
+          "Traitement du risque (criticité 12, élevée) : réduire par la formation et un déploiement progressif ; prévoir une procédure de secours en cas de panne."
+        ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-criticite",
+      "nom": "Criticité d'un risque",
+      "expression": "Criticité = Probabilité × Gravité",
+      "termes": [ { "symbole": "Probabilité", "sens": "Vraisemblance que l'événement se produise, notée sur une échelle (souvent de 1 à 4 ou de 1 à 5)", "unite": "note sans unité" }, { "symbole": "Gravité", "sens": "Importance des conséquences si l'événement se produit (impact), notée sur la même logique", "unite": "note sans unité" } ],
+      "role": "Hiérarchiser les risques pour concentrer les efforts de prévention sur les plus critiques.",
+      "decision": "Choisir les risques à traiter en priorité et le type de traitement (éviter, réduire, transférer, accepter).",
+      "quand": "Lors de la cartographie des risques d'un établissement ou d'un projet (ouverture, travaux, nouveau logiciel).",
+      "interpretation": "Plus la criticité est élevée, plus le risque est prioritaire. À criticité égale, un risque de forte gravité (sécurité des personnes) appelle une prévention renforcée même s'il est rare.",
+      "exemple": { "contexte": "Panne de chambre froide : probabilité 3, gravité 3, sur des échelles de 1 à 4.", "variables": { "P": 3, "G": 3 }, "etapes": [ { "texte": "Criticité = 3 × 3", "expr": "P * G", "unite": "" }, { "texte": "Criticité maximale possible avec ces échelles = 4 × 4", "expr": "4 * 4", "unite": "" } ] },
+      "pieges": [ "Additionner probabilité et gravité au lieu de les multiplier.", "Comparer des criticités calculées avec des échelles différentes.", "Négliger un risque grave mais rare parce que sa criticité est moyenne." ],
+      "entrainement": { "variables": { "P": { "min": 1, "max": 4, "pas": 1, "unite": "", "libelle": "Probabilité (1 à 4)" }, "G": { "min": 1, "max": 4, "pas": 1, "unite": "", "libelle": "Gravité (1 à 4)" } }, "enonce": "Un hôtel évalue le risque de dégât des eaux : probabilité {P}, gravité {G} (échelles de 1 à 4). La direction traite en priorité les risques de criticité au moins égale à 8. Calculez la criticité.", "etapes": [ { "texte": "Criticité = probabilité × gravité", "expr": "P * G", "nom": "C", "unite": "" } ], "reponse": "P * G", "unite": "", "conclusions": [ { "si": "P * G >= 8", "texte": "Criticité d'au moins 8 : risque prioritaire selon la grille de l'hôtel, à traiter par un plan d'action." }, { "si": "P * G < 8", "et": "G >= 4", "texte": "Risque non prioritaire selon la grille, mais gravité maximale : prévoir quand même des mesures de prévention et une assurance." }, { "si": "P * G < 8", "et": "G < 4", "texte": "Risque non prioritaire selon la grille : l'accepter en le surveillant, ou le réduire si l'action coûte peu." } ] },
+      "sources": ["AMUE, fiche outil « Les risques projet » (2017)", "AMRAE, « La cartographie : un outil de gestion des risques »"],
+      "aVerifier": "Les échelles et le seuil de priorité (ici 8) dépendent de l'entreprise : à l'examen, utilisez ceux du sujet."
+    }
+  ],
+  "lexique": [
+    { "terme": "Management", "definition": "Action d'obtenir des résultats avec et par les autres : diriger, mobiliser, contrôler." },
+    { "terme": "Processus managérial", "definition": "Enchaînement des fonctions du manager : diriger, mobiliser, contrôler, sur le long et le court terme." },
+    { "terme": "Décision stratégique", "definition": "Décision qui engage les relations de l'entreprise avec son environnement, à long terme (Ansoff)." },
+    { "terme": "Décision tactique", "definition": "Décision de gestion des ressources (organisation, moyens), à moyen terme ; aussi appelée administrative." },
+    { "terme": "Décision opérationnelle", "definition": "Décision d'exploitation courante, à très court terme, souvent répétitive." },
+    { "terme": "Stratégie", "definition": "Ensemble des choix à long terme qui permettent d'atteindre les objectifs de l'entreprise grâce à un avantage concurrentiel." },
+    { "terme": "Avantage concurrentiel", "definition": "Supériorité durable sur les concurrents, par les coûts ou par la différenciation." },
+    { "terme": "SWOT", "definition": "Outil de diagnostic : forces et faiblesses (internes), opportunités et menaces (externes). En français : FFOM." },
+    { "terme": "Domination par les coûts", "definition": "Stratégie générique : coûts plus bas que les concurrents pour pratiquer des prix plus bas." },
+    { "terme": "Différenciation", "definition": "Stratégie générique : offre unique, reconnue et valorisée par le client." },
+    { "terme": "Concentration", "definition": "Stratégie générique (focalisation, niche) : se consacrer à une cible étroite, par les coûts ou la différenciation." },
+    { "terme": "Coordination", "definition": "Manière d'articuler les tâches découpées dans l'organisation (Mintzberg)." },
+    { "terme": "Ajustement mutuel", "definition": "Coordination par communication informelle entre les personnes." },
+    { "terme": "Supervision directe", "definition": "Coordination par les instructions d'un responsable." },
+    { "terme": "Standardisation", "definition": "Coordination par des normes fixées à l'avance : des procédés, des résultats, des qualifications (et des normes)." },
+    { "terme": "Résistance au changement", "definition": "Ensemble des réactions individuelles ou collectives qui freinent un changement." },
+    { "terme": "Décristallisation", "definition": "Première phase du changement (Lewin) : remettre en cause les habitudes et préparer le changement." },
+    { "terme": "Recristallisation", "definition": "Dernière phase du changement (Lewin) : ancrer la nouvelle pratique comme norme." },
+    { "terme": "Risque", "definition": "Effet de l'incertitude sur les objectifs (ISO 31000)." },
+    { "terme": "Criticité", "definition": "Niveau de priorité d'un risque : probabilité × gravité." },
+    { "terme": "Cartographie des risques", "definition": "Représentation des risques d'une organisation classés selon leur probabilité et leur gravité." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S4.1.1.1", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "AUNEGe (E. Loubaresse), Initiation au management : structures et modes de coordination selon Mintzberg", "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/19324/mod_folder/content/0/initiation-management-chap-2-lecon-1-cours-v3.pdf" },
+    { "titre": "AUNEGe (E. Loubaresse), Initiation au management : l'apport de Kurt Lewin à la gestion du changement", "url": "https://moodle.luniversitenumerique.fr/pluginfile.php/14797/mod_folder/content/0/initiation-management-chap-4-lecon-2-cours-v4.pdf" },
+    { "titre": "Université de Béjaïa, cours « La décision dans l'entreprise » (typologie d'Ansoff)", "url": "https://elearning.univ-bejaia.dz/mod/resource/view.php?id=192327" },
+    { "titre": "Université de Béjaïa, cours sur les types de décisions d'Ansoff", "url": "https://elearning.univ-bejaia.dz/mod/resource/view.php?id=376277" },
+    { "titre": "Université de Béjaïa, « Les causes de la résistance au changement »", "url": "https://elearning.univ-bejaia.dz/mod/resource/view.php?id=371161" },
+    { "titre": "Bpifrance Création, « SWOT : outil d'analyse stratégique » (2025)", "url": "https://bpifrance-creation.fr/encyclopedie/letude-marche/outils-danalyse/swot-outil-danalyse-strategique" },
+    { "titre": "Wikipédia, « SWOT (méthode d'analyse) »", "url": "https://fr.wikipedia.org/wiki/SWOT_(m%C3%A9thode_d%27analyse)" },
+    { "titre": "Wikipédia, « Stratégies génériques de Porter »", "url": "https://fr.wikipedia.org/wiki/Strat%C3%A9gies_g%C3%A9n%C3%A9riques_de_Porter" },
+    { "titre": "J. Cruz, « Entreprises & stratégies : le regain des stratégies génériques » (travail universitaire, RERO DOC / SONAR)", "url": "https://sonar.ch/documents/313925/files/TDEE_84.pdf?download" },
+    { "titre": "ISO 31000:2018, Management du risque, définitions (extrait public)", "url": "https://cdn.standards.iteh.ai/samples/65694/46da001516374e08b20b2b2e7a8bddd9/ISO-31000-2018.pdf" },
+    { "titre": "AMUE, fiche outil « Les risques projet » (criticité, traitement)", "url": "https://testamuehttps.amue.fr/fileadmin/amue/CDC/FichesOutils/Fiche_Outil_GP_Memo_fiche_risques.pdf" },
+    { "titre": "AMRAE, « La cartographie : un outil de gestion des risques »", "url": "https://amrae.fr/sites/default/files/docs_amrae/2025-03/La%20Cartographie%20un%20outil%20de%20gestion%20des%20risques%20light.pdf" },
+    { "titre": "Swim Legal, « Gestion du risque en entreprise » (éviter, réduire, transférer, accepter)", "url": "https://www.swim.legal/blog/gestion-du-risque-entreprise-etapes-bonnes-pratiques" }
+  ]
+}

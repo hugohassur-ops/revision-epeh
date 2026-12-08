@@ -1,0 +1,1088 @@
+{
+  "id": "B3",
+  "livre": "B",
+  "theme": "Thème 1 – Formaliser un projet entrepreneurial",
+  "numero": 3,
+  "titre": "Évaluer un fonds de commerce",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.1.2.1",
+      "libelle": "Évaluer un fonds de commerce",
+      "notions": "Fonds de commerce, fonds commercial ; évaluation du fonds de commerce et prix de cession"
+    }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Distinguer la notion **juridique** de **fonds de commerce** et la notion **comptable** de **fonds commercial**.",
+    "Identifier les **éléments** d'un fonds de commerce d'hôtel ou de restaurant.",
+    "Évaluer un fonds par une **méthode statique** (barème appliqué au chiffre d'affaires passé) et une **méthode dynamique** (fondée sur la rentabilité).",
+    "Montrer que la **valeur** dépend de la méthode, et la distinguer du **prix de cession**.",
+    "Calculer les **droits d'enregistrement** payés lors de l'achat d'un fonds."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le fonds de commerce : notion juridique",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Fonds de commerce",
+          "md": "Ensemble des **biens mobiliers**, **corporels** et **incorporels**, réunis par un commerçant pour attirer et conserver une **clientèle**. La loi n'en donne pas de définition, mais le Code de commerce (articles L141-5 et L142-2) énumère ses éléments. Sans clientèle, il n'y a pas de fonds de commerce : c'est son **élément essentiel**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les éléments du fonds de commerce d'un hôtel-restaurant",
+          "entetes": [
+            "Catégorie",
+            "Éléments",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "**Incorporels**",
+              "**Clientèle** et achalandage",
+              "Habitués, clientèle d'affaires, avis en ligne"
+            ],
+            [
+              "",
+              "**Nom commercial** et **enseigne**",
+              "« Hôtel du Port »"
+            ],
+            [
+              "",
+              "**Droit au bail**",
+              "Droit de rester dans les locaux loués et d'obtenir le renouvellement du bail commercial"
+            ],
+            [
+              "",
+              "**Licences** et autorisations",
+              "Licence de débit de boissons (chapitre B3 bis)"
+            ],
+            [
+              "",
+              "Marques, site internet, nom de domaine",
+              "Marque déposée d'un concept"
+            ],
+            [
+              "**Corporels**",
+              "**Matériel** et **mobilier**",
+              "Fours, chambres froides, literie, mobilier de salle"
+            ],
+            [
+              "",
+              "**Marchandises** (stocks)",
+              "Vins en cave, denrées"
+            ]
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "**Ne font pas partie du fonds** : les **murs** (l'immeuble, qui se vend à part), les **créances** et les **dettes** du vendeur. En revanche, certains contrats sont **transférés** à l'acheteur : **contrats de travail**, **bail commercial**, **contrats d'assurance** (chapitre B2)."
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : élément du fonds de commerce ou non ?",
+          "categories": [
+            "Élément incorporel",
+            "Élément corporel",
+            "Hors du fonds"
+          ],
+          "elements": [
+            {
+              "texte": "La clientèle fidèle de la brasserie",
+              "bonne": 0,
+              "explication": "Élément **essentiel**, incorporel."
+            },
+            {
+              "texte": "La licence de débit de boissons",
+              "bonne": 0,
+              "explication": "Autorisation administrative rattachée au fonds : incorporel."
+            },
+            {
+              "texte": "Le piano de cuisson et les chambres froides",
+              "bonne": 1,
+              "explication": "Matériel : corporel."
+            },
+            {
+              "texte": "Les murs de l'établissement, propriété du vendeur",
+              "bonne": 2,
+              "explication": "L'immeuble n'est **pas** un élément du fonds : vente séparée (« murs et fonds »)."
+            },
+            {
+              "texte": "Le droit au bail commercial",
+              "bonne": 0,
+              "explication": "Incorporel, souvent très précieux (emplacement)."
+            },
+            {
+              "texte": "Une dette fournisseur du vendeur",
+              "bonne": 2,
+              "explication": "Les dettes restent au vendeur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Le fonds commercial : notion comptable",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Fonds commercial (compte 207)",
+          "md": "Dans le plan comptable général, le **fonds commercial** regroupe les **éléments incorporels** du fonds de commerce **acquis** qui **ne sont pas évalués et inscrits séparément** au bilan (essentiellement la **clientèle** et l'achalandage). C'est une **immobilisation incorporelle**."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : décomposer le prix d'achat d'un fonds",
+          "md": "Achat d'un fonds de restaurant pour 300 000 €. L'acte détaille : droit au bail 90 000 €, matériel et mobilier 55 000 €, licence 12 000 €.",
+          "variables": {
+            "PRIX": 300000,
+            "BAIL": 90000,
+            "MAT": 55000,
+            "LIC": 12000
+          },
+          "etapes": [
+            {
+              "texte": "Éléments évalués séparément = 90 000 + 55 000 + 12 000",
+              "expr": "BAIL + MAT + LIC",
+              "nom": "SEP",
+              "unite": "€"
+            },
+            {
+              "texte": "Fonds commercial (compte 207) = 300 000 − 157 000",
+              "expr": "PRIX - SEP",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "md": "**Amortissement** : le fonds commercial est **présumé avoir une durée d'utilisation non limitée** ; il n'est alors **pas amorti** mais il fait l'objet d'un **test de dépréciation**. Les petites entreprises peuvent choisir de l'amortir sur **10 ans** (PCG, art. 214-3). Le matériel, lui, s'amortit normalement (chapitre A13)."
+        },
+        {
+          "type": "averifier",
+          "md": "Les règles **fiscales** d'amortissement du fonds commercial diffèrent des règles comptables (déduction temporaire pour certains fonds acquis jusqu'en 2029 selon des cabinets d'avocats). Ce point dépasse le programme : demandez à votre professeur s'il doit être connu."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Évaluer le fonds : deux méthodes, deux valeurs",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Il n'existe **pas de valeur unique** d'un fonds de commerce : chaque méthode donne une valeur, et l'on **croise** plusieurs méthodes pour obtenir une **fourchette**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Méthode statique et méthode dynamique",
+          "entetes": [
+            "",
+            "Méthode statique (fondée sur le passé)",
+            "Méthode dynamique (fondée sur la rentabilité)"
+          ],
+          "lignes": [
+            [
+              "Principe",
+              "Appliquer un **coefficient** (barème professionnel) au **chiffre d'affaires moyen** des 3 derniers exercices",
+              "Appliquer un **multiple** à la **rentabilité** de l'affaire (EBE retraité) ou capitaliser le bénéfice"
+            ],
+            [
+              "Formule",
+              "**Valeur = CA moyen × coefficient du barème**",
+              "**Valeur = EBE retraité × coefficient multiplicateur**"
+            ],
+            [
+              "Avantage",
+              "Simple, reflète les usages du marché",
+              "Tient compte de ce que l'affaire **rapporte** ; préférée par les banques"
+            ],
+            [
+              "Limite",
+              "Ignore la rentabilité : un CA élevé avec de faibles marges est surévalué",
+              "Sensible aux **retraitements** et au choix du coefficient"
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "terme": "EBE retraité",
+          "md": "EBE corrigé pour représenter ce que gagnerait **un repreneur normal** : on déduit une **rémunération normale de l'exploitant** si elle n'est pas comptée en charges (entreprise individuelle), on corrige un **loyer** anormal, on supprime les charges ou produits exceptionnels ou propres au cédant."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : évaluer le fonds du restaurant « Le Saint-Clair »",
+          "md": "CA HT des trois derniers exercices : 620 000 €, 650 000 € et 680 000 €. Barème retenu : 70 % du CA HT moyen. EBE moyen : 140 000 €, dont il faut déduire une rémunération normale de l'exploitant de 40 000 € (entreprise individuelle). Coefficient multiplicateur retenu : 4.",
+          "variables": {
+            "CA1": 620000,
+            "CA2": 650000,
+            "CA3": 680000,
+            "COEF": 0.7,
+            "EBE": 140000,
+            "REM": 40000,
+            "MULT": 4
+          },
+          "etapes": [
+            {
+              "texte": "CA HT moyen = (620 000 + 650 000 + 680 000) ÷ 3",
+              "expr": "(CA1 + CA2 + CA3) / 3",
+              "nom": "CAM",
+              "unite": "€"
+            },
+            {
+              "texte": "Méthode statique : 650 000 × 70 %",
+              "expr": "CAM * COEF",
+              "nom": "V1",
+              "unite": "€"
+            },
+            {
+              "texte": "EBE retraité = 140 000 − 40 000",
+              "expr": "EBE - REM",
+              "nom": "EBER",
+              "unite": "€"
+            },
+            {
+              "texte": "Méthode dynamique : 100 000 × 4",
+              "expr": "EBER * MULT",
+              "nom": "V2",
+              "unite": "€"
+            },
+            {
+              "texte": "Valeur moyenne des deux méthodes = (455 000 + 400 000) ÷ 2",
+              "expr": "(V1 + V2) / 2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-fonds-bareme",
+          "titre": "Calculateur : méthode statique (barème)",
+          "valeurs": {
+            "CAM": 650000,
+            "COEF": 0.7
+          }
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-fonds-ebe",
+          "titre": "Calculateur : méthode dynamique (EBE retraité)",
+          "valeurs": {
+            "EBE": 140000,
+            "REM": 40000,
+            "MULT": 4
+          }
+        },
+        {
+          "type": "averifier",
+          "md": "Les **coefficients** varient selon l'activité, l'emplacement, l'année et la source (barèmes professionnels, experts) : les cabinets citent par exemple 50 % à 120 % du CA HT pour un restaurant traditionnel. Les coefficients des exemples sont **pédagogiques**. Vérifiez aussi avec votre professeur le vocabulaire exact de votre manuel (« statique » et « dynamique »)."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Valeur, prix de cession et droits d'enregistrement",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Valeur et prix de cession",
+          "md": "La **valeur** est une **estimation** obtenue par des méthodes. Le **prix de cession** est le montant **réellement payé**, fixé par la **négociation** : il dépend aussi de l'urgence du vendeur, du nombre d'acheteurs intéressés, des conditions de paiement, des travaux à prévoir, de l'accompagnement proposé par le cédant, de la conjoncture."
+        },
+        {
+          "type": "definition",
+          "terme": "Droits d'enregistrement (article 719 du CGI)",
+          "md": "L'acte de vente d'un fonds de commerce est soumis à des droits, payés en principe par l'**acheteur**, calculés **par tranches** sur le prix (marchandises neuves exclues) :\n- **0 %** jusqu'à **23 000 €** ;\n- **3 %** de **23 000 € à 200 000 €** ;\n- **5 %** au-delà de **200 000 €**.\n*Barème vérifié en décembre 2026.*"
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : droits sur l'achat du Saint-Clair au prix négocié de 430 000 €",
+          "md": "Le calcul se fait tranche par tranche, comme l'impôt sur le revenu.",
+          "variables": {
+            "P": 430000,
+            "S1": 23000,
+            "S2": 200000
+          },
+          "etapes": [
+            {
+              "texte": "Tranche de 23 000 € à 200 000 € : 177 000 × 3 %",
+              "expr": "(200000 - 23000) * 0.03",
+              "nom": "T1",
+              "unite": "€"
+            },
+            {
+              "texte": "Tranche au-delà de 200 000 € : (430 000 − 200 000) × 5 %",
+              "expr": "(P - 200000) * 0.05",
+              "nom": "T2",
+              "unite": "€"
+            },
+            {
+              "texte": "Droits d'enregistrement = 5 310 + 11 500",
+              "expr": "T1 + T2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-droits-fonds",
+          "titre": "Calculateur : droits d'enregistrement d'un fonds",
+          "valeurs": {
+            "P": 430000
+          }
+        },
+        {
+          "type": "question",
+          "question": "Pourquoi le repreneur doit-il prévoir les droits d'enregistrement dans son plan de financement ?",
+          "reponse": "Ils s'**ajoutent** au prix (ici 16 810 € pour 430 000 €), comme les honoraires de l'avocat ou du notaire : ce sont des **besoins** à financer dès le départ (chapitre B9)."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**Fonds de commerce** (juridique) : biens **corporels** (matériel, mobilier, marchandises) et **incorporels** (clientèle, nom, enseigne, droit au bail, licences) ; la **clientèle** est l'élément essentiel.",
+    "Hors du fonds : **murs**, **créances** et **dettes** ; contrats de travail, bail et assurances sont transférés.",
+    "**Fonds commercial** (comptable, compte 207) : éléments incorporels acquis **non évalués séparément** ; présumé à durée non limitée (non amorti, test de dépréciation ; option 10 ans pour les petites entreprises).",
+    "**Méthode statique** : **CA HT moyen des 3 derniers exercices × coefficient du barème**.",
+    "**Méthode dynamique** : **EBE retraité × multiple** (rentabilité).",
+    "La valeur dépend de la méthode ; on **croise** pour obtenir une fourchette. Le **prix de cession** résulte de la négociation.",
+    "**Droits d'enregistrement** : **0 %** jusqu'à 23 000 €, **3 %** jusqu'à 200 000 €, **5 %** au-delà, par tranches."
+  ],
+  "pieges": [
+    {
+      "piege": "Inclure les murs dans le fonds de commerce.",
+      "correction": "L'immeuble se vend à part : on parle de vente « **murs et fonds** » quand les deux sont cédés."
+    },
+    {
+      "piege": "Appliquer 5 % à tout le prix dès qu'il dépasse 200 000 €.",
+      "correction": "Le calcul est **par tranches** : 0 % puis 3 % puis 5 % sur chaque fraction."
+    },
+    {
+      "piege": "Confondre fonds de commerce et fonds commercial.",
+      "correction": "Le fonds commercial n'est que la **part incorporelle non évaluée séparément** du prix d'achat."
+    },
+    {
+      "piege": "Prendre l'EBE comptable d'une entreprise individuelle sans retraitement.",
+      "correction": "Déduire une **rémunération normale** de l'exploitant, non comptée en charges."
+    },
+    {
+      "piege": "Présenter la valeur calculée comme le prix.",
+      "correction": "Le **prix** se **négocie** ; la valeur n'est qu'une base de discussion."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Élément essentiel du fonds de commerce",
+      "verso": "La **clientèle** (et l'achalandage)."
+    },
+    {
+      "id": "f2",
+      "recto": "Trois éléments incorporels d'un fonds de restaurant",
+      "verso": "**Clientèle, droit au bail, licence** (aussi nom commercial, enseigne)."
+    },
+    {
+      "id": "f3",
+      "recto": "Ce qui n'appartient pas au fonds de commerce",
+      "verso": "**Murs, créances, dettes.**"
+    },
+    {
+      "id": "f4",
+      "recto": "Fonds commercial (compte 207)",
+      "verso": "Éléments incorporels **acquis** non **évalués séparément** au bilan."
+    },
+    {
+      "id": "f5",
+      "recto": "Méthode statique",
+      "verso": "**CA HT moyen des 3 derniers exercices × coefficient du barème**"
+    },
+    {
+      "id": "f6",
+      "recto": "Méthode dynamique",
+      "verso": "**EBE retraité × multiple** (rentabilité)"
+    },
+    {
+      "id": "f7",
+      "recto": "Barème des droits d'enregistrement d'un fonds",
+      "verso": "**0 %** ≤ 23 000 € ; **3 %** de 23 000 à 200 000 € ; **5 %** au-delà (par tranches)."
+    },
+    {
+      "id": "f8",
+      "recto": "Valeur ou prix de cession ?",
+      "verso": "**Valeur** = estimation ; **prix** = résultat de la **négociation**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Lequel n'est PAS un élément du fonds de commerce ?",
+      "choix": [
+        "Le droit au bail",
+        "La clientèle",
+        "Les murs de l'établissement",
+        "Le matériel de cuisine"
+      ],
+      "bonne": 2,
+      "explication": "L'immeuble est **hors du fonds**."
+    },
+    {
+      "id": "q2",
+      "question": "CA HT des 3 derniers exercices : 400 000, 420 000 et 440 000 €. Barème 60 %. Valeur ?",
+      "choix": [
+        "252 000 €",
+        "264 000 €",
+        "420 000 €",
+        "756 000 €"
+      ],
+      "bonne": 0,
+      "explication": "Moyenne 420 000 € × 60 % = **252 000 €**."
+    },
+    {
+      "id": "q3",
+      "question": "EBE 90 000 €, rémunération normale de l'exploitant 30 000 €, multiple 4. Valeur ?",
+      "choix": [
+        "360 000 €",
+        "240 000 €",
+        "480 000 €",
+        "120 000 €"
+      ],
+      "bonne": 1,
+      "explication": "(90 000 − 30 000) × 4 = **240 000 €**."
+    },
+    {
+      "id": "q4",
+      "question": "Droits d'enregistrement sur un fonds acheté 100 000 € :",
+      "choix": [
+        "3 000 €",
+        "5 000 €",
+        "2 310 €",
+        "0 €"
+      ],
+      "bonne": 2,
+      "explication": "(100 000 − 23 000) × 3 % = **2 310 €**."
+    },
+    {
+      "id": "q5",
+      "question": "Le fonds commercial au bilan correspond :",
+      "choix": [
+        "à tout le prix du fonds",
+        "aux éléments incorporels acquis non évalués séparément",
+        "aux murs",
+        "au stock de marchandises"
+      ],
+      "bonne": 1,
+      "explication": "Définition du **compte 207**."
+    },
+    {
+      "id": "q6",
+      "question": "La méthode statique a pour principale limite :",
+      "choix": [
+        "d'ignorer la rentabilité de l'affaire",
+        "d'être trop compliquée",
+        "d'utiliser des prévisions",
+        "d'être interdite"
+      ],
+      "bonne": 0,
+      "explication": "Un CA élevé avec de faibles marges est **surévalué**."
+    },
+    {
+      "id": "q7",
+      "question": "Le prix de cession d'un fonds :",
+      "choix": [
+        "est fixé par la loi",
+        "est toujours égal à la valeur calculée",
+        "résulte de la négociation entre vendeur et acheteur",
+        "est fixé par la banque"
+      ],
+      "bonne": 2,
+      "explication": "La valeur sert de **base** de négociation."
+    },
+    {
+      "id": "q8",
+      "question": "Un fonds est acheté 250 000 €. Droits d'enregistrement ?",
+      "choix": [
+        "7 810 €",
+        "12 500 €",
+        "5 310 €",
+        "7 500 €"
+      ],
+      "bonne": 0,
+      "explication": "177 000 × 3 % + 50 000 × 5 % = 5 310 + 2 500 = **7 810 €**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Le fonds du café « Le Balto »",
+      "contexte": "Le CA HT du Balto a été de 300 000 €, 310 000 € et 320 000 € sur les trois derniers exercices. Le barème professionnel retenu est de 80 % du CA HT moyen.",
+      "variables": {
+        "CA1": 300000,
+        "CA2": 310000,
+        "CA3": 320000,
+        "COEF": 0.8,
+        "S1": 23000,
+        "S2": 200000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le CA HT moyen.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(CA1 + CA2 + CA3) / 3",
+          "etapes": [
+            {
+              "texte": "(300 000 + 310 000 + 320 000) ÷ 3",
+              "expr": "(CA1 + CA2 + CA3) / 3",
+              "nom": "CAM",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez la valeur du fonds par la méthode statique.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(CA1 + CA2 + CA3) / 3 * COEF",
+          "etapes": [
+            {
+              "texte": "310 000 × 80 %",
+              "expr": "CAM * COEF",
+              "nom": "V",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez les droits d'enregistrement si le fonds est vendu à cette valeur.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(200000 - 23000) * 0.03 + ((CA1 + CA2 + CA3) / 3 * COEF - 200000) * 0.05",
+          "etapes": [
+            {
+              "texte": "Tranche 3 % : 177 000 × 3 %",
+              "expr": "(200000 - 23000) * 0.03",
+              "nom": "T1",
+              "unite": "€"
+            },
+            {
+              "texte": "Tranche 5 % : (248 000 − 200 000) × 5 %",
+              "expr": "(V - 200000) * 0.05",
+              "nom": "T2",
+              "unite": "€"
+            },
+            {
+              "texte": "Total = 5 310 + 2 400",
+              "expr": "T1 + T2",
+              "unite": "€"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Comptabiliser l'achat de la crêperie « Ty Breizh »",
+      "contexte": "La SARL Ty Breizh achète un fonds de crêperie 185 000 €. L'acte de cession évalue séparément : droit au bail 60 000 €, matériel 28 000 €, mobilier 14 000 €. Les honoraires de rédaction de l'acte s'élèvent à 4 500 €.",
+      "variables": {
+        "PRIX": 185000,
+        "BAIL": 60000,
+        "MAT": 28000,
+        "MOB": 14000,
+        "HON": 4500,
+        "S1": 23000,
+        "S2": 200000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le montant du fonds commercial (compte 207).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "PRIX - BAIL - MAT - MOB",
+          "etapes": [
+            {
+              "texte": "185 000 − 60 000 − 28 000 − 14 000",
+              "expr": "PRIX - BAIL - MAT - MOB",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez les droits d'enregistrement.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(PRIX - 23000) * 0.03",
+          "etapes": [
+            {
+              "texte": "(185 000 − 23 000) × 3 % (le prix ne dépasse pas 200 000 €)",
+              "expr": "(PRIX - 23000) * 0.03",
+              "nom": "DR",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le coût total d'acquisition à financer (prix + droits + honoraires).",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "PRIX + (PRIX - 23000) * 0.03 + HON",
+          "etapes": [
+            {
+              "texte": "185 000 + 4 860 + 4 500",
+              "expr": "PRIX + DR + HON",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Le fonds commercial et le matériel seront-ils amortis ?",
+          "type": "redaction",
+          "attendus": [
+            "Le matériel et le mobilier s'amortissent sur leur durée d'utilisation (chapitre A13).",
+            "Le fonds commercial est présumé à durée d'utilisation non limitée : il n'est pas amorti mais subit un test de dépréciation ; une petite entreprise peut choisir de l'amortir sur 10 ans.",
+            "Le droit au bail n'est en principe pas amorti non plus (point à vérifier avec le professeur)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : quel prix proposer pour l'Hôtel des Tilleuls ?",
+      "contexte": "Lucie veut racheter le fonds de l'Hôtel des Tilleuls (18 chambres avec petit-déjeuner), exploité en entreprise individuelle. CA HT : 540 000 €, 570 000 € et 600 000 € sur les trois derniers exercices. Barème retenu pour ce type d'hôtel : 90 % du CA HT moyen. EBE moyen : 165 000 € ; rémunération normale d'un directeur : 45 000 € ; multiple retenu : 4,5. Le cédant demande 560 000 €. Des travaux de mise aux normes de sécurité incendie sont estimés à 40 000 €.",
+      "variables": {
+        "CA1": 540000,
+        "CA2": 570000,
+        "CA3": 600000,
+        "COEF": 0.9,
+        "EBE": 165000,
+        "REM": 45000,
+        "MULT": 4.5,
+        "DEM": 560000,
+        "TRAV": 40000,
+        "S1": 23000,
+        "S2": 200000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Évaluez le fonds par la méthode statique.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(CA1 + CA2 + CA3) / 3 * COEF",
+          "etapes": [
+            {
+              "texte": "CA moyen = (540 000 + 570 000 + 600 000) ÷ 3",
+              "expr": "(CA1 + CA2 + CA3) / 3",
+              "nom": "CAM",
+              "unite": "€"
+            },
+            {
+              "texte": "Valeur = 570 000 × 90 %",
+              "expr": "CAM * COEF",
+              "nom": "V1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Évaluez le fonds par la méthode dynamique.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(EBE - REM) * MULT",
+          "etapes": [
+            {
+              "texte": "EBE retraité = 165 000 − 45 000",
+              "expr": "EBE - REM",
+              "nom": "EBER",
+              "unite": "€"
+            },
+            {
+              "texte": "Valeur = 120 000 × 4,5",
+              "expr": "EBER * MULT",
+              "nom": "V2",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la valeur moyenne, diminuée du coût des travaux.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "((CA1 + CA2 + CA3) / 3 * COEF + (EBE - REM) * MULT) / 2 - TRAV",
+          "etapes": [
+            {
+              "texte": "Moyenne = (513 000 + 540 000) ÷ 2",
+              "expr": "(V1 + V2) / 2",
+              "nom": "VM",
+              "unite": "€"
+            },
+            {
+              "texte": "Après travaux = 526 500 − 40 000",
+              "expr": "VM - TRAV",
+              "nom": "VT",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Calculez les droits d'enregistrement si le prix est de 486 500 €.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(200000 - 23000) * 0.03 + (((CA1 + CA2 + CA3) / 3 * COEF + (EBE - REM) * MULT) / 2 - TRAV - 200000) * 0.05",
+          "etapes": [
+            {
+              "texte": "177 000 × 3 % + (486 500 − 200 000) × 5 %",
+              "expr": "(200000 - 23000) * 0.03 + (VT - 200000) * 0.05",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "enonce": "Rédigez l'argumentation de Lucie pour négocier le prix.",
+          "type": "redaction",
+          "attendus": [
+            "Les deux méthodes donnent une fourchette de 513 000 € à 540 000 € : le prix demandé (560 000 €) est au-dessus des deux.",
+            "Les 40 000 € de travaux obligatoires de sécurité incendie doivent être déduits : Lucie peut proposer environ 486 500 €.",
+            "Arguments complémentaires : coût des droits d'enregistrement (19 635 € à ce prix) et des honoraires, bail et durée restante, accompagnement par le cédant.",
+            "Le prix final dépendra de la négociation (urgence du vendeur, autres acheteurs, conditions de paiement)."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-fonds-bareme",
+      "nom": "Valeur d'un fonds par la méthode statique (barème)",
+      "expression": "Valeur du fonds = CA HT moyen des 3 derniers exercices × coefficient du barème professionnel",
+      "termes": [
+        {
+          "symbole": "CA HT moyen",
+          "sens": "Moyenne des chiffres d'affaires hors taxes des trois derniers exercices",
+          "unite": "€"
+        },
+        {
+          "symbole": "Coefficient",
+          "sens": "Pourcentage d'usage dans la profession (selon l'activité et l'emplacement)",
+          "unite": "% (en décimal)"
+        }
+      ],
+      "role": "Donner une valeur de marché rapide fondée sur l'activité passée.",
+      "decision": "Fixer une première fourchette de prix pour une offre de rachat ou une mise en vente.",
+      "quand": "Reprise d'un fonds de commerce ; à croiser avec une méthode fondée sur la rentabilité.",
+      "interpretation": "Valeur fiable seulement si la rentabilité de l'affaire est normale pour la profession ; un CA élevé à faibles marges est surévalué.",
+      "exemple": {
+        "contexte": "CA HT moyen 650 000 € ; barème 70 %.",
+        "variables": {
+          "CAM": 650000,
+          "COEF": 0.7
+        },
+        "etapes": [
+          {
+            "texte": "650 000 × 70 %",
+            "expr": "CAM * COEF",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Utiliser le CA d'une seule année.",
+        "Mélanger CA HT et TTC selon le barème utilisé."
+      ],
+      "entrainement": {
+        "variables": {
+          "CAM": {
+            "min": 150000,
+            "max": 1500000,
+            "pas": 5000,
+            "unite": "€",
+            "libelle": "CA HT moyen"
+          },
+          "COEFP": {
+            "min": 40,
+            "max": 120,
+            "pas": 5,
+            "unite": "%",
+            "libelle": "Coefficient du barème"
+          }
+        },
+        "enonce": "Le CA HT moyen des trois derniers exercices d'un restaurant est de {CAM}. Le barème retenu est de {COEFP} du CA. Calculez la valeur du fonds.",
+        "etapes": [
+          {
+            "texte": "Valeur = CA moyen × coefficient",
+            "expr": "CAM * COEFP / 100",
+            "unite": "€"
+          }
+        ],
+        "reponse": "CAM * COEFP / 100",
+        "unite": "€"
+      },
+      "sources": [
+        "Keobiz, « Évaluer le prix d'un fonds de commerce » (barème appliqué au CA HT moyen des 3 derniers exercices)",
+        "Capifrance et Village de la justice, barèmes de restaurants (40 % à 120 % du CA)"
+      ]
+    },
+    {
+      "id": "f-fonds-ebe",
+      "nom": "Valeur d'un fonds par la méthode dynamique (EBE retraité)",
+      "expression": "Valeur du fonds = (EBE − retraitements, dont rémunération normale de l'exploitant) × coefficient multiplicateur",
+      "termes": [
+        {
+          "symbole": "EBE",
+          "sens": "Excédent brut d'exploitation moyen des derniers exercices",
+          "unite": "€"
+        },
+        {
+          "symbole": "Rémunération normale",
+          "sens": "Salaire qu'il faudrait verser à un gérant, si l'exploitant n'est pas rémunéré en charges",
+          "unite": "€"
+        },
+        {
+          "symbole": "Coefficient multiplicateur",
+          "sens": "Multiple observé sur le marché pour ce type d'affaire",
+          "unite": "nombre"
+        }
+      ],
+      "role": "Évaluer le fonds d'après ce qu'il rapporte réellement à un repreneur.",
+      "decision": "Fixer un prix compatible avec le remboursement de l'emprunt de rachat ; méthode privilégiée par les banques.",
+      "quand": "Reprise d'un hôtel ou d'un restaurant dont les comptes sont fiables.",
+      "interpretation": "Plus l'EBE retraité est élevé et durable, plus le fonds vaut cher ; le multiple traduit le risque et l'emplacement.",
+      "exemple": {
+        "contexte": "EBE 140 000 € ; rémunération normale 40 000 € ; multiple 4.",
+        "variables": {
+          "EBE": 140000,
+          "REM": 40000,
+          "MULT": 4
+        },
+        "etapes": [
+          {
+            "texte": "(140 000 − 40 000) × 4",
+            "expr": "(EBE - REM) * MULT",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier la rémunération de l'exploitant d'une entreprise individuelle.",
+        "Garder dans l'EBE des éléments exceptionnels ou propres au cédant."
+      ],
+      "entrainement": {
+        "variables": {
+          "EBE": {
+            "min": 40000,
+            "max": 400000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "EBE moyen"
+          },
+          "REM": {
+            "min": 25000,
+            "max": 60000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Rémunération normale de l'exploitant"
+          },
+          "MULT": {
+            "min": 2.5,
+            "max": 6,
+            "pas": 0.5,
+            "libelle": "Multiple"
+          }
+        },
+        "contraintes": [
+          "EBE - REM >= 10000"
+        ],
+        "enonce": "Un fonds dégage un EBE moyen de {EBE}. La rémunération normale de l'exploitant, non comptée en charges, est de {REM}. Le multiple retenu est {MULT}. Calculez la valeur du fonds.",
+        "etapes": [
+          {
+            "texte": "EBE retraité = EBE − rémunération",
+            "expr": "EBE - REM",
+            "nom": "R",
+            "unite": "€"
+          },
+          {
+            "texte": "Valeur = EBE retraité × multiple",
+            "expr": "R * MULT",
+            "unite": "€"
+          }
+        ],
+        "reponse": "(EBE - REM) * MULT",
+        "unite": "€"
+      },
+      "sources": [
+        "L'Hôtellerie-Restauration, « Estimer le fonds de commerce d'un hôtel avec l'EBE retraité »",
+        "Keobiz, « Valoriser un fonds de commerce » (méthode de la rentabilité)"
+      ]
+    },
+    {
+      "id": "f-droits-fonds",
+      "nom": "Droits d'enregistrement sur l'achat d'un fonds de commerce",
+      "expression": "Droits = 3 % × (part du prix comprise entre 23 000 € et 200 000 €) + 5 % × (part du prix au-delà de 200 000 €)",
+      "termes": [
+        {
+          "symbole": "Prix",
+          "sens": "Prix de cession du fonds (hors marchandises neuves)",
+          "unite": "€"
+        }
+      ],
+      "role": "Calculer le coût fiscal de l'acquisition, à la charge de l'acheteur en principe.",
+      "decision": "Intégrer ce coût au besoin de financement initial ; comparer avec le rachat de titres de société.",
+      "quand": "Tout achat de fonds de commerce.",
+      "interpretation": "Le taux moyen augmente avec le prix mais reste inférieur à 5 % grâce au calcul par tranches.",
+      "exemple": {
+        "contexte": "Prix de cession : 430 000 €.",
+        "variables": {
+          "P": 430000,
+          "S1": 23000,
+          "S2": 200000
+        },
+        "etapes": [
+          {
+            "texte": "Droits = 3 % × (200 000 − 23 000) + 5 % × (430 000 − 200 000)",
+            "expr": "0.03 * max(min(P, 200000) - 23000, 0) + 0.05 * max(P - 200000, 0)",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Appliquer le taux le plus élevé à tout le prix.",
+        "Oublier que la tranche jusqu'à 23 000 € est exonérée."
+      ],
+      "entrainement": {
+        "variables": {
+          "P": {
+            "min": 30000,
+            "max": 900000,
+            "pas": 1000,
+            "unite": "€",
+            "libelle": "Prix de cession"
+          }
+        },
+        "enonce": "Un fonds de commerce est acheté {P}. Calculez les droits d'enregistrement.",
+        "etapes": [
+          {
+            "texte": "Tranche à 3 % : de 23 000 € à min(prix ; 200 000 €)",
+            "expr": "0.03 * max(min(P, 200000) - 23000, 0)",
+            "nom": "T1",
+            "unite": "€"
+          },
+          {
+            "texte": "Tranche à 5 % : au-delà de 200 000 €",
+            "expr": "0.05 * max(P - 200000, 0)",
+            "nom": "T2",
+            "unite": "€"
+          },
+          {
+            "texte": "Total des droits",
+            "expr": "T1 + T2",
+            "unite": "€"
+          }
+        ],
+        "reponse": "0.03 * max(min(P, 200000) - 23000, 0) + 0.05 * max(P - 200000, 0)",
+        "unite": "€"
+      },
+      "sources": [
+        "Service-public, « Comment calculer les droits d'enregistrement lors d'une mutation de fonds de commerce ? » (F32581) et impots.gouv.fr",
+        "CCI Paris Île-de-France, « Acquisition d'un fonds de commerce : quelles conséquences fiscales ? »"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Fonds de commerce",
+      "definition": "Ensemble des biens corporels et incorporels réunis pour attirer et conserver une clientèle."
+    },
+    {
+      "terme": "Clientèle",
+      "definition": "Élément essentiel du fonds de commerce : personnes qui fréquentent l'établissement."
+    },
+    {
+      "terme": "Droit au bail",
+      "definition": "Droit du locataire commerçant de rester dans les locaux et d'obtenir le renouvellement de son bail ; il se cède avec le fonds."
+    },
+    {
+      "terme": "Fonds commercial",
+      "definition": "Éléments incorporels acquis du fonds de commerce non évalués séparément au bilan (compte 207)."
+    },
+    {
+      "terme": "Méthode statique",
+      "definition": "Évaluation fondée sur le passé : coefficient d'usage appliqué au CA moyen des derniers exercices."
+    },
+    {
+      "terme": "Méthode dynamique",
+      "definition": "Évaluation fondée sur la rentabilité : multiple appliqué à l'EBE retraité."
+    },
+    {
+      "terme": "EBE retraité",
+      "definition": "EBE corrigé pour refléter la rentabilité normale pour un repreneur (rémunération de l'exploitant, loyer, éléments exceptionnels)."
+    },
+    {
+      "terme": "Prix de cession",
+      "definition": "Prix réellement payé, résultat de la négociation."
+    },
+    {
+      "terme": "Droits d'enregistrement",
+      "definition": "Impôt payé lors de l'achat d'un fonds : 0 %, 3 % puis 5 % par tranches."
+    },
+    {
+      "terme": "Murs et fonds",
+      "definition": "Vente conjointe de l'immeuble et du fonds de commerce."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.1.2.1",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "BOFiP, éléments du fonds de commerce (articles L141-1 et L141-5 du Code de commerce)",
+      "url": "https://bofip.impots.gouv.fr/bofip/1661-PGP.html"
+    },
+    {
+      "titre": "CCI Paris Île-de-France, qu'est-ce que l'achat d'un fonds de commerce ?",
+      "url": "https://www.entreprises.cci-paris-idf.fr/web/reglementation/transmission-entreprise/vente-du-fonds/acheteur/qu-est-achat-fonds-commerce"
+    },
+    {
+      "titre": "Pennylane, compte 207 « Fonds commercial »",
+      "url": "https://www.pennylane.com/fr/fiches-pratiques/plan-comptable/compte-207-fonds-commercial"
+    },
+    {
+      "titre": "CMS, amortissement du fonds commercial (PCG art. 214-3)",
+      "url": "https://cms.law/fr/fra/legal-updates/Amortissement-du-fonds-commercial"
+    },
+    {
+      "titre": "Service-public, droits d'enregistrement d'une mutation de fonds de commerce (F32581)",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32581"
+    },
+    {
+      "titre": "CCI Paris Île-de-France, acquisition d'un fonds de commerce : conséquences fiscales",
+      "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/acquisition-dun-fonds-de-commerce-quelles-consequences-fiscales"
+    },
+    {
+      "titre": "Keobiz, évaluer le prix d'un fonds de commerce (restaurant, hôtel)",
+      "url": "https://www.keobiz.fr/fiches-pratiques/ouvrir-restaurant-hotel/evaluer-prix-fonds-commerce/"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, estimer le fonds d'un hôtel avec l'EBE retraité",
+      "url": "https://www.lhotellerie-restauration.fr/actualite/estimer-le-fonds-de-commerce-d-un-hotel-avec-l-ebe-retraite"
+    },
+    {
+      "titre": "L'Hôtellerie-Restauration, évaluer un hôtel : fonds, murs ou les deux ?",
+      "url": "https://www.lhotellerie-restauration.fr/sos-experts/evaluer-un-hotel-fonds-murs-ou-les-deux"
+    }
+  ]
+}

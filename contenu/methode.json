@@ -1,0 +1,117 @@
+{
+  "source": "Arrêté du 30 mars 2026 (annexe V, définition des épreuves E4 et E5), applicable à la session 2027",
+  "sourceUrl": "https://referentiels-professionnels.eduscol.education.fr/referentiels_BTS/BTS_Management_hotellerie_restauration2027.pdf",
+  "e4": {
+    "titre": "Épreuve E4 – Pilotage de la production de services en hôtellerie restauration",
+    "fiche": [
+      ["Forme", "Écrit ponctuel, étude de cas (pour tous les candidats)"],
+      ["Durée", "3 heures"],
+      ["Coefficient", "5 (le plus fort des épreuves écrites de gestion)"],
+      ["Compétences évaluées", "C4.1 Mettre en œuvre la politique générale de l'entreprise dans l'unité ; C4.2 Mesurer la performance de l'unité et sa contribution à la performance de l'entreprise"],
+      ["Structure du sujet", "Présentation du contexte ; énoncé des travaux demandés ; documentation économique, comptable, fiscale, juridique ; informations extraites du système d'information. Plusieurs parties, qui peuvent être indépendantes."],
+      ["Correcteurs", "Professeurs de MEHMS et d'EPEH de la section"]
+    ],
+    "criteres": [
+      "Qualité et pertinence de l'adaptation à la spécificité du contexte managérial présenté",
+      "Compréhension des techniques de traitement de l'information mercatique, financière et de gestion des ressources humaines",
+      "Qualité de l'analyse et efficacité de l'argumentation",
+      "Précision et rigueur dans l'utilisation des concepts et des savoirs",
+      "Pertinence et professionnalisme des solutions proposées"
+    ],
+    "methode": [
+      { "titre": "1. Lire le sujet en entier (15 min)", "md": "Lisez d'abord le **contexte** et **tous les travaux demandés**, puis les annexes. Surlignez les données chiffrées et les mots du commanditaire (« analysez », « proposez », « justifiez »). Repérez les dossiers indépendants : vous pourrez commencer par celui que vous maîtrisez le mieux." },
+      { "titre": "2. Répartir son temps", "md": "Répartissez les 3 h au prorata des points de chaque dossier, en gardant **15 min de relecture**. Exemple : 3 dossiers de 7, 7 et 6 points → environ 50, 50 et 45 minutes." },
+      { "titre": "3. Présenter les calculs", "md": "Pour chaque calcul : **formule littérale**, puis **application numérique**, puis **résultat avec l'unité**. Un résultat faux avec une démarche juste rapporte souvent une partie des points. Présentez les résultats dans un tableau quand il y en a plusieurs." },
+      { "titre": "4. Analyser, pas seulement calculer", "md": "Chaque résultat appelle une phrase : **comparer** (N-1, budget, repères), **expliquer** (causes), **conclure** (bon ou mauvais, pourquoi). Utilisez le vocabulaire du cours (marge sur coût principal, RBE, levier…)." },
+      { "titre": "5. Rédiger des recommandations professionnelles", "md": "Le jury évalue la « pertinence et le professionnalisme des solutions ». Proposez des actions **concrètes, réalistes et adaptées au contexte** (type d'établissement, clientèle, contraintes), si possible chiffrées, et hiérarchisées." },
+      { "titre": "6. Relire", "md": "Vérifiez les unités, les ordres de grandeur (un ratio matières de 320 % est forcément faux), les annexes à rendre avec la copie, et que chaque question a une réponse." }
+    ]
+  },
+  "e5": {
+    "titre": "Épreuve E5 – Projet d'entrepreneuriat en hôtellerie restauration",
+    "objectifs": [
+      "Décrire techniquement le contexte professionnel choisi comme cadre du projet",
+      "Synthétiser l'analyse du contexte économique, commercial, financier et juridique du projet",
+      "Effectuer les traitements et analyses de gestion pertinents appliqués au projet (comptable, financière, mercatique, management, ressources humaines)",
+      "Dégager une problématique entrepreneuriale ou technique et y apporter une solution concrète et réaliste",
+      "Formuler et rédiger des recommandations pertinentes pour éclairer une décision"
+    ],
+    "formes": {
+      "ccf": {
+        "libelle": "Contrôle en cours de formation (CCF)",
+        "fiche": [
+          ["Coefficient", "3"],
+          ["Situation 1 : conduite du projet", "60 % de la note. Travail individuel ou en petit groupe (3 ou 4). Dossier de synthèse de 20 pages hors annexes décrivant les travaux réalisés. Évaluée par le professeur de « Conduite du projet entrepreneurial »."],
+          ["Situation 2 : soutenance", "40 % de la note. Présentation de 15 minutes au maximum, puis entretien de 30 minutes au maximum sur les objectifs et la démarche. Organisée avant les épreuves écrites."],
+          ["Jury de soutenance", "Le professeur d'économie et gestion chargé de la conduite du projet, un professeur de STC ou STS selon l'option, éventuellement un professionnel"],
+          ["Important", "On évalue la capacité à mener la démarche et à utiliser les outils, pas les chances de succès du projet. La note n'est pas communiquée au candidat."]
+        ],
+        "presentationMinutes": 15,
+        "entretienMinutes": 30
+      },
+      "ponctuel": {
+        "libelle": "Épreuve ponctuelle orale",
+        "fiche": [
+          ["Coefficient", "3"],
+          ["Support", "Dossier de 20 pages maximum hors annexes, présentant le projet, remis selon la circulaire d'organisation. Sans dossier, pas d'interrogation : mention NV."],
+          ["Durée", "1 heure : présentation de 20 minutes maximum, puis questions de la commission pendant 40 minutes maximum"],
+          ["Jury", "Un professeur de « Conduite de projet entrepreneurial », un professeur d'hôtellerie-restauration, éventuellement un professionnel"],
+          ["Évaluation", "Grille en deux parties : la première sur le dossier (remplie avant l'oral), la seconde sur la soutenance"]
+        ],
+        "presentationMinutes": 20,
+        "entretienMinutes": 40
+      }
+    },
+    "criteres": [
+      "Qualité et efficacité de la démarche mise en œuvre dans la conduite de projet",
+      "Qualité et pertinence du travail écrit",
+      "Qualité de l'adaptation à la spécificité de la situation décrite",
+      "Précision et rigueur dans l'utilisation des concepts et des savoirs, et pertinence de leur mise en œuvre dans le contexte",
+      "Qualité de la soutenance du projet",
+      "Capacité à expliquer sa démarche et à répondre aux questions posées"
+    ],
+    "conseilsDossier": [
+      { "titre": "Une problématique claire", "md": "Formulez dès l'introduction la **question à laquelle le projet répond** (par exemple : « Comment reprendre ce restaurant et le rendre rentable en trois ans en ciblant la clientèle d'affaires ? »). Tout le dossier doit y répondre." },
+      { "titre": "Un plan suggéré (à adapter avec votre professeur)", "md": "1. Le porteur de projet et l'idée\n2. Le concept et l'offre de services\n3. L'étude de marché (demande, concurrence, emplacement)\n4. Les moyens : locaux, équipements, personnel\n5. Le choix du mode de gestion et de la forme juridique (avec régime fiscal et social)\n6. Le montage financier : investissements, financement, compte de résultat prévisionnel, BFR, plan de financement, budget de trésorerie\n7. La rentabilité et les risques : seuil de rentabilité, indicateurs, scénarios\n8. Conclusion : réponse à la problématique et prochaines étapes" },
+      { "titre": "Des chiffres justifiés", "md": "Chaque hypothèse (fréquentation, ticket moyen, ratio matières, salaires) doit être **justifiée** par une source : étude de marché, repères professionnels, devis, entretien avec un professionnel. Le jury questionne surtout les hypothèses." },
+      { "titre": "La démarche compte", "md": "Montrez les **étapes**, les difficultés rencontrées, les choix écartés et pourquoi. Le jury évalue la démarche, pas le succès du projet." }
+    ],
+    "conseilsSoutenance": [
+      "Ne relisez pas le dossier : le jury l'a lu. Présentez la problématique, les choix clés, les chiffres décisifs et la conclusion.",
+      "Préparez un support visuel sobre (5 à 8 diapositives) et respectez strictement la durée de présentation.",
+      "Connaissez vos chiffres par cœur : investissement total, financement, CA prévisionnel, seuil de rentabilité, point mort, BFR.",
+      "Face à une question difficile : reformulez, répondez avec le vocabulaire du cours, reconnaissez une limite plutôt que d'inventer, et proposez une piste d'amélioration.",
+      "En projet de groupe, chaque membre doit pouvoir répondre sur l'ensemble du projet."
+    ]
+  },
+  "questionsJury": [
+    { "id": "j1", "theme": "Projet et porteur", "question": "Pourquoi avoir choisi ce projet plutôt qu'un autre ? Qu'est-ce qui vous rend légitime pour le porter ?", "pistes": "Lien avec votre parcours et vos stages, compétences acquises, motivation, réseau. Rattacher aux facteurs de succès personnels (chapitre B7)." },
+    { "id": "j2", "theme": "Projet et porteur", "question": "Quelle est la problématique de votre projet, en une phrase ?", "pistes": "Une question précise à laquelle le dossier répond, qui contient un enjeu (rentabilité, clientèle, délai)." },
+    { "id": "j3", "theme": "Démarche", "question": "Quelles ont été les grandes étapes de votre démarche, et laquelle a été la plus difficile ?", "pistes": "Élaboration du projet (études), lancement (formalités, négociations), démarrage. Citer une difficulté réelle et comment vous l'avez surmontée (chapitre B2)." },
+    { "id": "j4", "theme": "Démarche", "question": "Si c'était à refaire, que changeriez-vous dans votre démarche ?", "pistes": "Réponse honnête et constructive : une étude à approfondir, un professionnel à rencontrer plus tôt, une hypothèse à tester." },
+    { "id": "j5", "theme": "Marché", "question": "Comment avez-vous estimé votre fréquentation et votre ticket moyen ?", "pistes": "Capacité × taux de remplissage × rotations × jours d'ouverture ; sources : concurrents observés, enquête, repères professionnels. Montrer la prudence des hypothèses." },
+    { "id": "j6", "theme": "Marché", "question": "Qui sont vos principaux concurrents et en quoi votre offre se distingue-t-elle ?", "pistes": "Concurrents directs et indirects, positionnement prix et concept, avantage concurrentiel durable." },
+    { "id": "j7", "theme": "Marché", "question": "Pourquoi cet emplacement ? Quels en sont les inconvénients ?", "pistes": "Flux, visibilité, accessibilité, stationnement, loyer, contraintes d'urbanisme ; reconnaître les limites." },
+    { "id": "j8", "theme": "Juridique", "question": "Pourquoi avez-vous choisi cette forme juridique ? Qu'auriez-vous perdu avec une entreprise individuelle ?", "pistes": "Responsabilité, nombre d'associés, crédibilité, régime fiscal (IR ou IS) et social du dirigeant, coût et formalisme (chapitres B5 et B6)." },
+    { "id": "j9", "theme": "Juridique", "question": "Quel sera le statut social du dirigeant, et quelles conséquences pour sa protection sociale ?", "pistes": "Assimilé salarié (président de SAS) ou travailleur non salarié (gérant majoritaire de SARL) : coût des cotisations, couverture (chapitre B6). Les taux sont à vérifier à la date de la soutenance." },
+    { "id": "j10", "theme": "Mode de gestion", "question": "Avez-vous envisagé la franchise ? Quels avantages et inconvénients dans votre cas ?", "pistes": "Notoriété, savoir-faire, assistance contre redevances et contraintes d'enseigne ; comparer avec l'indépendance (chapitre B4)." },
+    { "id": "j11", "theme": "Mode de gestion", "question": "Création, reprise ou location-gérance : pourquoi ce choix ?", "pistes": "Coût d'entrée, risque, clientèle existante, délai de démarrage, évaluation du fonds (chapitres B3 et B4)." },
+    { "id": "j12", "theme": "Fonds de commerce", "question": "Comment avez-vous évalué le prix du fonds de commerce ? Le prix demandé vous paraît-il justifié ?", "pistes": "Comparer deux méthodes (statique : barème appliqué au CA moyen ; dynamique : EBE retraité × multiple) ; ajouter les droits d'enregistrement (0 %, 3 %, 5 % par tranches) ; distinguer valeur et prix de cession ; marge de négociation (chapitre B3)." },
+    { "id": "j13", "theme": "Financement", "question": "Quel est le montant total de votre investissement et comment est-il financé ?", "pistes": "Connaître le chiffre exact ; apports personnels, emprunts, crédit-bail, aides ; cohérence avec le plan de financement (chapitres B9 et B12)." },
+    { "id": "j14", "theme": "Financement", "question": "Pourquoi le banquier vous prêterait-il cet argent ?", "pistes": "Apport personnel suffisant, capacité de remboursement (CAF prévisionnelle ≥ annuités), garanties, qualité du dossier, expérience." },
+    { "id": "j15", "theme": "Financement", "question": "Qu'est-ce que le BFR de votre projet ? Comment l'avez-vous calculé et financé ?", "pistes": "Stocks + créances − dettes fournisseurs, en jours de CA HT ; en restauration il est souvent faible voire négatif (clients payés comptant) ; financement par ressources stables (chapitre B11)." },
+    { "id": "j16", "theme": "Rentabilité", "question": "Quel est votre seuil de rentabilité et quand l'atteignez-vous ?", "pistes": "SR = charges fixes ÷ taux de MCV ; point mort ; marge et indice de sécurité. Connaître les chiffres sans notes (chapitres A12 et B14)." },
+    { "id": "j17", "theme": "Rentabilité", "question": "Que se passe-t-il si votre chiffre d'affaires est inférieur de 20 % à vos prévisions ?", "pistes": "Utiliser l'indice de sécurité et le levier opérationnel ; présenter un scénario pessimiste et les mesures prévues (réduction des charges, actions commerciales)." },
+    { "id": "j18", "theme": "Rentabilité", "question": "Votre projet est-il rentable ? Comment le démontrez-vous ?", "pistes": "Résultat prévisionnel, CAF, rentabilité financière, effet de levier, VAN ou délai de récupération selon ce qui a été étudié (chapitre B14)." },
+    { "id": "j19", "theme": "Trésorerie", "question": "Votre budget de trésorerie montre-t-il des mois difficiles ? Comment les gérez-vous ?", "pistes": "Saisonnalité, TVA à décaisser, remboursements d'emprunt ; solutions : découvert autorisé, report d'échéances, constitution d'une réserve (chapitre B13)." },
+    { "id": "j20", "theme": "Ressources humaines", "question": "Comment avez-vous dimensionné votre équipe ? Quel est votre ratio de charges de personnel ?", "pistes": "Postes, horaires, convention collective HCR, productivité cible ; ratio comparé aux repères (30 à 40 %)." },
+    { "id": "j21", "theme": "Ressources humaines", "question": "Quels contrats de travail allez-vous proposer, et pourquoi ?", "pistes": "CDI, CDD saisonnier, extras, apprentissage ; règles de recours au CDD (chapitres A1 et A4)." },
+    { "id": "j22", "theme": "Réglementation", "question": "Quelles autorisations et déclarations devez-vous obtenir avant l'ouverture ?", "pistes": "Immatriculation, déclaration à la DDPP (protection des populations, services vétérinaires) avant l'ouverture, déclaration en mairie 15 jours avant (Cerfa 11542), licence de débit de boissons et permis d'exploitation, sécurité incendie et ERP, accessibilité (fiche complémentaire B3 bis)." },
+    { "id": "j23", "theme": "Risques", "question": "Quel est le principal risque de votre projet et comment le limitez-vous ?", "pistes": "Identifier un risque réel (commercial, financier, humain, réglementaire) et une mesure de prévention ; mentionner les procédures en cas de difficulté (chapitre B8)." },
+    { "id": "j24", "theme": "Aides", "question": "Avez-vous sollicité des aides ou des accompagnements ? Lesquels ?", "pistes": "Réseaux d'accompagnement, prêts d'honneur, aides publiques, statut étudiant-entrepreneur, pépinières : vérifier les conditions en vigueur (chapitre B7)." },
+    { "id": "j25", "theme": "RSE", "question": "Quelle place donnez-vous au développement durable dans votre projet ?", "pistes": "Gestion des déchets (tri des biodéchets obligatoire depuis 2024) et du gaspillage, circuits courts, énergie ; obligations réglementaires et démarche volontaire ; indicateurs par couvert ou par nuitée (chapitres A15 et C1)." },
+    { "id": "j26", "theme": "Pilotage", "question": "Une fois l'établissement ouvert, quels indicateurs suivrez-vous chaque mois ?", "pistes": "Fréquentation, ticket moyen, ratio matières, ratio personnel, RBE, trésorerie ; tableau de bord (chapitres A7 et A12)." },
+    { "id": "j27", "theme": "Démarche", "question": "Quels professionnels avez-vous rencontrés, et qu'est-ce que cela a changé dans votre projet ?", "pistes": "Expert-comptable, banquier, restaurateur, chambre de commerce : citer un apport concret." },
+    { "id": "j28", "theme": "Projet et porteur", "question": "Dans cinq ans, où voyez-vous votre entreprise ?", "pistes": "Perspectives réalistes : développement, deuxième établissement, transmission ; lien avec la stratégie." }
+  ]
+}

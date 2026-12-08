@@ -1,0 +1,435 @@
+{
+  "id": "C1",
+  "livre": "C",
+  "theme": "Hors numérotation des manuels",
+  "numero": 1,
+  "titre": "Fiche complémentaire : la démarche RSE",
+  "annee": "1re et 2e années",
+  "epreuve": "E4 (performance globale) et E5 (projet responsable)",
+  "referentiel": [
+    {
+      "code": "S4.1.1.4",
+      "libelle": "Démarche RSE",
+      "notions": "Principes et enjeux de la RSE ; démarches écocitoyennes et réglementaires ; démarche éco-responsable volontaire et réglementaire dans l'unité (savoir enseigné surtout en sciences et technologies des services, utile en EPEH avec le chapitre A15)"
+    }
+  ],
+  "dureeEstimee": "1 h 30 de travail",
+  "objectifs": [
+    "Définir la **responsabilité sociétale des entreprises (RSE)** et ses fondements.",
+    "Connaître les **sept questions centrales** de la norme **ISO 26000**.",
+    "Connaître les apports de la **loi Pacte** (2019) : intérêt social élargi, **raison d'être**, **société à mission**.",
+    "Construire un **plan d'actions RSE** pour un hôtel ou un restaurant et le valoriser dans le dossier E5."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Qu'est-ce que la RSE ?",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Cette fiche ne figure pas dans la numérotation des manuels : elle complète le chapitre A15 (performance globale) et sert au **projet E5**."
+        },
+        {
+          "type": "definition",
+          "terme": "RSE (définition de la Commission européenne, 2011)",
+          "md": "La RSE est **« la responsabilité des entreprises vis-à-vis des effets qu'elles exercent sur la société »**. Elle suppose d'abord de **respecter la loi**, puis d'intégrer volontairement les préoccupations **sociales**, **environnementales**, **éthiques** et de **droits humains** dans la stratégie, en lien avec les **parties prenantes**."
+        },
+        {
+          "type": "tableau",
+          "titre": "Les sept questions centrales de la norme ISO 26000 (et des exemples en CHR)",
+          "entetes": [
+            "Question centrale",
+            "Exemple d'action"
+          ],
+          "lignes": [
+            [
+              "**Gouvernance** de l'organisation",
+              "Associer l'équipe aux décisions, fixer des objectifs RSE suivis en réunion"
+            ],
+            [
+              "**Droits de l'homme**",
+              "Non-discrimination à l'embauche, accessibilité"
+            ],
+            [
+              "**Relations et conditions de travail**",
+              "Plannings anticipés, formation, prévention des troubles musculosquelettiques"
+            ],
+            [
+              "**Environnement**",
+              "Économies d'énergie et d'eau, tri des biodéchets, lutte contre le gaspillage (chapitre A15)"
+            ],
+            [
+              "**Loyauté des pratiques**",
+              "Paiement des fournisseurs dans les délais, achats responsables, lutte contre la corruption"
+            ],
+            [
+              "**Questions relatives aux consommateurs**",
+              "Information claire (allergènes, origine des viandes, « fait maison »), protection des données des clients"
+            ],
+            [
+              "**Communautés et développement local**",
+              "Achats aux producteurs locaux, emploi local, partenariats avec des associations"
+            ]
+          ],
+          "note": "ISO 26000 (2010) est une norme de **lignes directrices** : elle **ne se certifie pas**. Sources : economie.gouv.fr (RSE), Banque de France (Eco Bref RSE)."
+        },
+        {
+          "type": "classement",
+          "titre": "Exercice interactif : à quelle question centrale ISO 26000 rattacher l'action ?",
+          "categories": [
+            "Environnement",
+            "Relations et conditions de travail",
+            "Communautés et développement local",
+            "Questions relatives aux consommateurs"
+          ],
+          "elements": [
+            {
+              "texte": "Installer des détecteurs de présence dans les couloirs",
+              "bonne": 0,
+              "explication": "Économie d'énergie."
+            },
+            {
+              "texte": "Proposer deux jours de repos consécutifs à toute l'équipe",
+              "bonne": 1,
+              "explication": "Conditions de travail."
+            },
+            {
+              "texte": "Acheter les fromages à une coopérative du département",
+              "bonne": 2,
+              "explication": "Développement économique local."
+            },
+            {
+              "texte": "Indiquer clairement les allergènes sur la carte",
+              "bonne": 3,
+              "explication": "Information et sécurité des consommateurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Le cadre juridique français",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "La loi Pacte (22 mai 2019) et la RSE",
+          "entetes": [
+            "Mesure",
+            "Contenu",
+            "Pour qui ?"
+          ],
+          "lignes": [
+            [
+              "**Intérêt social élargi** (art. 1833 du Code civil)",
+              "La société est gérée dans son **intérêt social**, en prenant en considération les **enjeux sociaux et environnementaux** de son activité",
+              "**Toutes** les sociétés"
+            ],
+            [
+              "**Raison d'être** (art. 1835)",
+              "Principes que la société se donne et pour lesquels elle entend affecter des moyens, inscrits dans les statuts",
+              "**Facultative**"
+            ],
+            [
+              "**Société à mission**",
+              "Raison d'être + **objectifs sociaux et environnementaux** dans les statuts + organe de suivi + **vérification** par un organisme indépendant",
+              "**Facultative**"
+            ]
+          ]
+        },
+        {
+          "type": "averifier",
+          "md": "Les obligations de **reporting de durabilité** (directive européenne dite CSRD) concernent surtout les grandes entreprises et leur calendrier a été modifié en 2025 : vérifiez la situation à jour si un sujet les évoque (voir aussi le chapitre A15)."
+        },
+        {
+          "type": "question",
+          "question": "Une petite SAS d'exploitation d'un restaurant doit-elle tenir compte des enjeux environnementaux ?",
+          "reponse": "Oui : depuis la loi Pacte, l'article 1833 du Code civil impose à **toutes les sociétés** d'être gérées en prenant en considération les **enjeux sociaux et environnementaux** de leur activité. Adopter une **raison d'être** ou devenir **société à mission** reste en revanche **facultatif**."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Construire une démarche RSE pour le projet E5",
+      "blocs": [
+        {
+          "type": "cascade",
+          "titre": "Schéma cliquable : la démarche en cinq étapes",
+          "niveaux": [
+            {
+              "libelle": "Diagnostic",
+              "signe": "1",
+              "explication": "Mesurer la situation de départ : consommations (kWh, eau, déchets par couvert ou par nuitée), conditions de travail, achats (chapitre A15)."
+            },
+            {
+              "libelle": "Dialogue avec les parties prenantes",
+              "signe": "2",
+              "explication": "Clients, salariés, fournisseurs, commune, associations : quelles sont leurs attentes ?"
+            },
+            {
+              "libelle": "Priorités et objectifs chiffrés",
+              "signe": "3",
+              "explication": "Par exemple : −15 % de déchets alimentaires par couvert en un an, 40 % d'achats locaux."
+            },
+            {
+              "libelle": "Plan d'actions",
+              "signe": "4",
+              "explication": "Actions, responsables, budget, calendrier ; investissements évalués par leur délai de récupération (chapitre A15)."
+            },
+            {
+              "libelle": "Suivi et communication",
+              "signe": "5",
+              "explication": "Indicateurs dans le tableau de bord, label éventuel (Clef Verte, Écolabel européen), communication honnête (pas d'« écoblanchiment »)."
+            }
+          ]
+        },
+        {
+          "type": "attention",
+          "md": "**Écoblanchiment** : présenter une démarche environnementale exagérée ou mensongère est une **pratique commerciale trompeuse** (chapitre B3 bis). Communiquez sur des **faits mesurés**."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**RSE** (Commission européenne, 2011) : responsabilité des entreprises **vis-à-vis des effets qu'elles exercent sur la société** ; elle commence par le respect de la loi.",
+    "**ISO 26000** : **7 questions centrales** (gouvernance, droits de l'homme, relations et conditions de travail, environnement, loyauté des pratiques, consommateurs, communautés et développement local) ; norme **non certifiable**.",
+    "**Loi Pacte (2019)** : intérêt social élargi aux **enjeux sociaux et environnementaux** pour **toutes** les sociétés ; **raison d'être** et **société à mission** facultatives.",
+    "Démarche : **diagnostic, parties prenantes, objectifs chiffrés, plan d'actions, suivi** ; éviter l'**écoblanchiment**."
+  ],
+  "pieges": [
+    {
+      "piege": "Réduire la RSE à l'environnement.",
+      "correction": "Elle couvre aussi le **social**, l'**éthique**, les **consommateurs** et le **territoire** (7 questions centrales)."
+    },
+    {
+      "piege": "Dire qu'un hôtel peut être « certifié ISO 26000 ».",
+      "correction": "ISO 26000 donne des **lignes directrices** : elle **ne se certifie pas**."
+    },
+    {
+      "piege": "Croire que la société à mission est obligatoire depuis la loi Pacte.",
+      "correction": "Elle est **facultative** ; seule la prise en considération des enjeux sociaux et environnementaux s'impose à toutes."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "Définition européenne de la RSE (2011)",
+      "verso": "Responsabilité des entreprises **vis-à-vis des effets qu'elles exercent sur la société**."
+    },
+    {
+      "id": "f2",
+      "recto": "Les 7 questions centrales d'ISO 26000",
+      "verso": "**Gouvernance, droits de l'homme, relations et conditions de travail, environnement, loyauté des pratiques, consommateurs, communautés et développement local.**"
+    },
+    {
+      "id": "f3",
+      "recto": "Loi Pacte : article 1833 du Code civil",
+      "verso": "Gestion dans l'intérêt social **en prenant en considération les enjeux sociaux et environnementaux** (toutes sociétés)."
+    },
+    {
+      "id": "f4",
+      "recto": "Société à mission",
+      "verso": "Raison d'être + **objectifs sociaux et environnementaux** statutaires + suivi + **vérification indépendante** (facultatif)."
+    },
+    {
+      "id": "f5",
+      "recto": "Écoblanchiment",
+      "verso": "Communication environnementale trompeuse : **pratique commerciale trompeuse**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "La norme ISO 26000 :",
+      "choix": [
+        "est obligatoire pour les hôtels",
+        "donne des lignes directrices et ne se certifie pas",
+        "remplace le Code du travail",
+        "ne concerne que l'environnement"
+      ],
+      "bonne": 1,
+      "explication": "Lignes directrices, **non certifiables**."
+    },
+    {
+      "id": "q2",
+      "question": "Depuis la loi Pacte, prendre en considération les enjeux sociaux et environnementaux s'impose :",
+      "choix": [
+        "aux seules sociétés cotées",
+        "à toutes les sociétés",
+        "aux seules sociétés à mission",
+        "aux seules associations"
+      ],
+      "bonne": 1,
+      "explication": "Article 1833 du Code civil : **toutes** les sociétés."
+    },
+    {
+      "id": "q3",
+      "question": "Acheter auprès des producteurs locaux relève surtout de la question centrale :",
+      "choix": [
+        "gouvernance",
+        "communautés et développement local",
+        "droits de l'homme",
+        "loyauté des pratiques"
+      ],
+      "bonne": 1,
+      "explication": "Impact sur le **territoire**."
+    },
+    {
+      "id": "q4",
+      "question": "Devenir société à mission est :",
+      "choix": [
+        "obligatoire au-delà de 50 salariés",
+        "facultatif",
+        "interdit pour les SAS",
+        "réservé aux associations"
+      ],
+      "bonne": 1,
+      "explication": "**Facultatif**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Classer les actions RSE de l'Auberge du Lavoir",
+      "contexte": "L'Auberge du Lavoir envisage : (1) un composteur pour les biodéchets ; (2) des menus enfants à base de produits de la ferme voisine ; (3) un planning remis 3 semaines à l'avance ; (4) un affichage clair des allergènes ; (5) un paiement des fournisseurs à 30 jours au plus.",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Rattachez chaque action à une question centrale d'ISO 26000.",
+          "type": "redaction",
+          "attendus": [
+            "(1) Environnement (et obligation de tri des biodéchets).",
+            "(2) Communautés et développement local (achats locaux), aussi consommateurs (alimentation saine).",
+            "(3) Relations et conditions de travail.",
+            "(4) Questions relatives aux consommateurs.",
+            "(5) Loyauté des pratiques."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Mesurer un objectif RSE",
+      "contexte": "Objectif : réduire de 15 % les déchets alimentaires par couvert. Situation de départ : 140 g par couvert. Après six mois : 21 000 couverts et 2 520 kg de déchets.",
+      "variables": {
+        "DEP": 140,
+        "OBJ": 0.15,
+        "COUV": 21000,
+        "DECH": 2520
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la cible en grammes par couvert.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "DEP * (1 - OBJ)",
+          "etapes": [
+            {
+              "texte": "140 × (1 − 15 %)",
+              "expr": "DEP * (1 - OBJ)",
+              "unite": "g"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez les déchets par couvert après six mois (en grammes).",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "DECH * 1000 / COUV",
+          "etapes": [
+            {
+              "texte": "2 520 × 1 000 ÷ 21 000",
+              "expr": "DECH * 1000 / COUV",
+              "unite": "g"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "L'objectif est-il atteint ? Comment communiquer ?",
+          "type": "redaction",
+          "attendus": [
+            "Résultat : 120 g par couvert contre une cible de 119 g, soit une baisse de 14,3 % : l'objectif est presque atteint, mais pas encore.",
+            "Poursuivre les actions (portions, plats du jour avec les surplus, pesée hebdomadaire).",
+            "Communiquer des chiffres réels et vérifiables, sans exagérer (éviter l'écoblanchiment)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : intégrer la RSE dans le projet E5",
+      "contexte": "Vous créez un bistrot de 50 places en centre-ville. Le jury vous demandera comment votre projet est « responsable ».",
+      "variables": {},
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Présentez une démarche RSE structurée et chiffrée pour votre projet.",
+          "type": "redaction",
+          "attendus": [
+            "Diagnostic et indicateurs : kWh et eau par couvert, déchets par couvert, part d'achats locaux, rotation du personnel (chapitres A10 et A15).",
+            "Engagements par question centrale : conditions de travail (plannings, formation), environnement (tri des biodéchets obligatoire, matériel économe, lutte anti-gaspillage), consommateurs (allergènes, fait maison réel), développement local (producteurs du département).",
+            "Objectifs chiffrés et plan d'actions avec budget ; investissements évalués (délai de récupération, chapitre A15).",
+            "Suivi dans le tableau de bord ; label éventuel ; communication sincère.",
+            "Lien avec la loi Pacte : obligation de prendre en considération les enjeux sociaux et environnementaux ; raison d'être facultative."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [],
+  "lexique": [
+    {
+      "terme": "Responsabilité sociétale des entreprises",
+      "definition": "Responsabilité des entreprises vis-à-vis des effets qu'elles exercent sur la société (Commission européenne, 2011)."
+    },
+    {
+      "terme": "ISO 26000",
+      "definition": "Norme internationale de lignes directrices sur la responsabilité sociétale, non certifiable, organisée en sept questions centrales."
+    },
+    {
+      "terme": "Raison d'être",
+      "definition": "Principes que la société se donne et inscrit, si elle le souhaite, dans ses statuts (loi Pacte)."
+    },
+    {
+      "terme": "Société à mission",
+      "definition": "Société qui inscrit dans ses statuts une raison d'être et des objectifs sociaux et environnementaux vérifiés par un organisme indépendant."
+    },
+    {
+      "terme": "Écoblanchiment",
+      "definition": "Communication qui exagère ou invente des engagements environnementaux."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Commission européenne, responsabilité sociale des entreprises (stratégie 2011)",
+      "url": "https://commission.europa.eu/business-economy-euro/doing-business-eu/corporate-social-responsibility-csr_fr"
+    },
+    {
+      "titre": "Ministère de la Transition écologique, responsabilité sociétale des entreprises",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/responsabilite-societale-entreprises"
+    },
+    {
+      "titre": "economie.gouv.fr, responsabilité sociétale des entreprises (ISO 26000)",
+      "url": "https://www.economie.gouv.fr/entreprises/responsabilite-societale-entreprises-rse"
+    },
+    {
+      "titre": "Banque de France, Eco Bref RSE (2025)",
+      "url": "https://banque-france.fr/system/files/2025-04/Eco_Bref_RSE.pdf"
+    },
+    {
+      "titre": "CCI Paris Île-de-France, intérêt social, raison d'être et entreprise à mission",
+      "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/rse-interet-social-raison-detre-et-entreprise-mission-quelles-differences"
+    },
+    {
+      "titre": "France Stratégie, l'entreprise à mission (2019)",
+      "url": "https://www.strategie.gouv.fr/files/2025-02/2019-05-02-actes-entreprise-a-mission-rse%20%281%29.pdf"
+    }
+  ]
+}

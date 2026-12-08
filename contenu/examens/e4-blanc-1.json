@@ -1,0 +1,395 @@
+{
+  "id": "e4-blanc-1",
+  "epreuve": "E4",
+  "titre": "Examen blanc E4 n° 1 – Hôtel-restaurant Le Grand Cerf",
+  "type": "Examen blanc complet (3 h) – chapitres A12, A13, A14, A15 et B14",
+  "dureeMinutes": 180,
+  "note": "Sujet original construit sur le modèle de l'épreuve E4 (étude de cas, dossiers indépendants, documentation en annexe). Toutes les données sont fictives. Les dossiers peuvent être traités dans l'ordre de votre choix.",
+  "variables": {
+    "CH": 40,
+    "J": 360,
+    "LOU": 10080,
+    "CAH": 1058400,
+    "LOU1": 9504,
+    "CAH1": 969408,
+    "COUV": 21600,
+    "CAR": 777600,
+    "MATR": 233280,
+    "COUV1": 20800,
+    "CAR1": 728000,
+    "MATR1": 211120,
+    "TCV": 0.3,
+    "CF": 1120000,
+    "INV": 180000,
+    "DUREE": 10,
+    "FNT": 34000,
+    "N": 8,
+    "T": 0.07,
+    "RS": 1450000,
+    "ES": 1320000,
+    "STK": 18000,
+    "CLI": 46000,
+    "DEXP": 104000,
+    "DISPO": 170000,
+    "EMP": 150000,
+    "TXE": 0.04,
+    "NE": 6,
+    "DF": 620000,
+    "CAF": 260000
+  },
+  "contexte": "Le **Grand Cerf** est un hôtel-restaurant indépendant de catégorie 3 étoiles situé dans une ville moyenne touristique (SAS, 28 salariés). Il compte **40 chambres**, ouvertes 360 jours par an, et un restaurant traditionnel de 80 places.\n\nM. et Mme Vasseur, dirigeants, préparent le conseil d'administration de leur groupe familial. Ils souhaitent un diagnostic de la performance de l'exercice N et un avis sur un projet de rénovation de dix chambres.\n\nVous êtes adjoint(e) de direction. Les quatre dossiers sont indépendants.",
+  "annexes": [
+    {
+      "titre": "Annexe 1 – Données d'activité",
+      "tableau": {
+        "entetes": [
+          "Élément",
+          "N-1",
+          "N"
+        ],
+        "lignes": [
+          [
+            "Chambres disponibles",
+            "14 400",
+            "14 400"
+          ],
+          [
+            "Chambres louées",
+            "9 504",
+            "10 080"
+          ],
+          [
+            "CA hébergement HT (€)",
+            "969 408",
+            "1 058 400"
+          ],
+          [
+            "Couverts servis",
+            "20 800",
+            "21 600"
+          ],
+          [
+            "CA restauration HT (€)",
+            "728 000",
+            "777 600"
+          ],
+          [
+            "Coût des matières consommées en restauration (€)",
+            "211 120",
+            "233 280"
+          ]
+        ]
+      }
+    },
+    {
+      "titre": "Annexe 2 – Charges de l'exercice N",
+      "md": "- Chiffre d'affaires total HT : 1 836 000 €.\n- Charges variables : 30 % du chiffre d'affaires HT.\n- Charges fixes (y compris coûts d'occupation) : 1 120 000 €.\n- Repères de la profession (hôtels-restaurants 3 étoiles de la région) : taux d'occupation 68 %, ratio matières 28 à 32 %."
+    },
+    {
+      "titre": "Annexe 3 – Projet de rénovation de dix chambres",
+      "md": "- Investissement : 180 000 € HT, amorti linéairement sur 10 ans.\n- Flux nets de trésorerie d'exploitation supplémentaires attendus : 34 000 € par an pendant 8 ans (hausse du prix moyen des chambres rénovées), sans valeur résiduelle.\n- Taux d'actualisation retenu par les dirigeants : 7 %.\n- Financement envisagé : emprunt de 150 000 € sur 6 ans au taux de 4 %, annuités constantes ; le solde sur la trésorerie."
+    },
+    {
+      "titre": "Annexe 4 – Extrait du bilan fonctionnel au 31/12/N (€)",
+      "tableau": {
+        "entetes": [
+          "Élément",
+          "Montant"
+        ],
+        "lignes": [
+          [
+            "Ressources stables",
+            "1 450 000"
+          ],
+          [
+            "Emplois stables",
+            "1 320 000"
+          ],
+          [
+            "Stocks",
+            "18 000"
+          ],
+          [
+            "Créances clients",
+            "46 000"
+          ],
+          [
+            "Dettes d'exploitation (fournisseurs, dettes fiscales et sociales, acomptes reçus des clients)",
+            "104 000"
+          ],
+          [
+            "Disponibilités (aucun concours bancaire courant)",
+            "170 000"
+          ],
+          [
+            "Dettes financières",
+            "620 000"
+          ],
+          [
+            "Capacité d'autofinancement de N",
+            "260 000"
+          ]
+        ]
+      }
+    }
+  ],
+  "dossiers": [
+    {
+      "titre": "Dossier 1 – Performance de l'hébergement et de la restauration (5 points)",
+      "questions": [
+        {
+          "id": "1.1",
+          "enonce": "Calculez, pour N, le taux d'occupation, le prix moyen par chambre louée et le RevPAR.",
+          "points": 2,
+          "calculs": [
+            {
+              "texte": "Chambres disponibles = 40 × 360",
+              "expr": "CH * J",
+              "nom": "DISP",
+              "unite": "chambres"
+            },
+            {
+              "texte": "Taux d'occupation N = 10 080 ÷ 14 400 × 100",
+              "expr": "LOU / DISP * 100",
+              "nom": "TO",
+              "unite": "%"
+            },
+            {
+              "texte": "Prix moyen N = 1 058 400 ÷ 10 080",
+              "expr": "CAH / LOU",
+              "nom": "PM",
+              "unite": "€"
+            },
+            {
+              "texte": "RevPAR N = 1 058 400 ÷ 14 400",
+              "expr": "CAH / DISP",
+              "nom": "RP",
+              "unite": "€"
+            },
+            {
+              "texte": "RevPAR N-1 = 969 408 ÷ 14 400",
+              "expr": "CAH1 / DISP",
+              "nom": "RP1",
+              "unite": "€"
+            }
+          ],
+          "corrige": "Barème : 0,5 point par indicateur juste (taux d'occupation, prix moyen, RevPAR N) et 0,5 point pour le RevPAR N-1 ou la comparaison."
+        },
+        {
+          "id": "1.2",
+          "enonce": "Calculez le ticket moyen et le ratio matières de la restauration en N-1 et en N.",
+          "points": 1.5,
+          "calculs": [
+            {
+              "texte": "Ticket moyen N-1 = 728 000 ÷ 20 800",
+              "expr": "CAR1 / COUV1",
+              "unite": "€"
+            },
+            {
+              "texte": "Ticket moyen N = 777 600 ÷ 21 600",
+              "expr": "CAR / COUV",
+              "unite": "€"
+            },
+            {
+              "texte": "Ratio matières N-1 = 211 120 ÷ 728 000 × 100",
+              "expr": "MATR1 / CAR1 * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Ratio matières N = 233 280 ÷ 777 600 × 100",
+              "expr": "MATR / CAR * 100",
+              "unite": "%"
+            }
+          ],
+          "corrige": "Barème : 0,25 point par résultat juste, 0,5 point pour la présentation et les unités."
+        },
+        {
+          "id": "1.3",
+          "enonce": "Analysez l'évolution de la performance commerciale et de la restauration.",
+          "points": 1.5,
+          "corrige": "Éléments attendus :\n- Hébergement : taux d'occupation de 66 % à 70 % (au-dessus du repère régional de 68 %) et prix moyen de 102 € à 105 € : le **RevPAR** progresse de 67,32 € à 73,50 € (+9,2 %), les deux leviers (volume et prix) jouent.\n- Restauration : ticket moyen stable (35 € à 36 €), couverts en hausse ; mais le **ratio matières** passe de 29 % à 30 % : à surveiller (fiches techniques, prix d'achat), il reste dans la fourchette de la profession.\n- Conclusion : bonne dynamique commerciale ; vigilance sur les coûts matières."
+        }
+      ]
+    },
+    {
+      "titre": "Dossier 2 – Seuil de rentabilité et sécurité (5 points)",
+      "questions": [
+        {
+          "id": "2.1",
+          "enonce": "Calculez la marge sur coût variable, le résultat et le seuil de rentabilité de N.",
+          "points": 2,
+          "calculs": [
+            {
+              "texte": "CA total = 1 058 400 + 777 600",
+              "expr": "CAH + CAR",
+              "nom": "CA",
+              "unite": "€"
+            },
+            {
+              "texte": "Marge sur coût variable = 1 836 000 × (1 − 30 %)",
+              "expr": "CA * (1 - TCV)",
+              "nom": "MCV",
+              "unite": "€"
+            },
+            {
+              "texte": "Résultat = 1 285 200 − 1 120 000",
+              "expr": "MCV - CF",
+              "nom": "RES",
+              "unite": "€"
+            },
+            {
+              "texte": "Seuil de rentabilité = 1 120 000 ÷ 0,70",
+              "expr": "CF / (1 - TCV)",
+              "nom": "SR",
+              "unite": "€"
+            }
+          ],
+          "corrige": "Barème : 0,5 point par résultat juste."
+        },
+        {
+          "id": "2.2",
+          "enonce": "Calculez la marge de sécurité, l'indice de sécurité et la date du point mort (année de 360 jours, activité régulière).",
+          "points": 1.5,
+          "calculs": [
+            {
+              "texte": "Marge de sécurité = 1 836 000 − 1 600 000",
+              "expr": "CA - SR",
+              "nom": "MS",
+              "unite": "€"
+            },
+            {
+              "texte": "Indice de sécurité = 236 000 ÷ 1 836 000 × 100",
+              "expr": "MS / CA * 100",
+              "unite": "%"
+            },
+            {
+              "texte": "Point mort = 1 600 000 ÷ 1 836 000 × 360",
+              "expr": "SR / CA * 360",
+              "unite": "jours"
+            }
+          ],
+          "corrige": "Barème : 0,5 point par résultat juste. Le point mort est atteint après environ 313,7 jours, soit vers le 14 novembre (10 mois complets de 30 jours = 300 jours ; 313,7 jours tombent le 14e jour du 11e mois)."
+        },
+        {
+          "id": "2.3",
+          "enonce": "Commentez la situation de l'établissement.",
+          "points": 1.5,
+          "corrige": "Éléments attendus :\n- L'établissement est rentable (résultat de 165 200 €), mais le seuil de rentabilité (1 600 000 €) est proche du CA : l'indice de sécurité n'est que d'environ 12,9 %.\n- Le point mort n'est atteint qu'en novembre : une baisse d'activité de 13 % suffirait à annuler le bénéfice.\n- Cause : poids des **charges fixes** (personnel permanent, coûts d'occupation) typique de l'hôtellerie.\n- Pistes : augmenter le RevPAR (revenue management), développer la restauration hors saison (séminaires), maîtriser les charges fixes, variabiliser une partie des coûts."
+        }
+      ]
+    },
+    {
+      "titre": "Dossier 3 – Le projet de rénovation (5 points)",
+      "questions": [
+        {
+          "id": "3.1",
+          "enonce": "Calculez la dotation annuelle aux amortissements de la rénovation.",
+          "points": 0.5,
+          "calculs": [
+            {
+              "texte": "180 000 ÷ 10",
+              "expr": "INV / DUREE",
+              "unite": "€"
+            }
+          ],
+          "corrige": "Amortissement linéaire : 18 000 € par an."
+        },
+        {
+          "id": "3.2",
+          "enonce": "Calculez la valeur actuelle nette du projet.",
+          "points": 2,
+          "calculs": [
+            {
+              "texte": "Flux actualisés = 34 000 × (1 − 1,07^−8) ÷ 0,07",
+              "expr": "FNT * (1 - (1 + T) ^ (-N)) / T",
+              "nom": "SA",
+              "unite": "€"
+            },
+            {
+              "texte": "VAN = somme des flux actualisés − 180 000",
+              "expr": "SA - INV",
+              "nom": "VAN",
+              "unite": "€"
+            }
+          ],
+          "corrige": "Barème : 1 point pour la somme des flux actualisés, 1 point pour la VAN."
+        },
+        {
+          "id": "3.3",
+          "enonce": "Calculez le délai de récupération simple.",
+          "points": 1,
+          "calculs": [
+            {
+              "texte": "180 000 ÷ 34 000",
+              "expr": "INV / FNT",
+              "unite": "ans"
+            }
+          ],
+          "corrige": "Environ 5,3 ans (5 ans et 3,5 mois) : inférieur à la durée de 8 ans."
+        },
+        {
+          "id": "3.4",
+          "enonce": "Le projet doit-il être réalisé ? Intégrez une dimension de performance globale.",
+          "points": 1.5,
+          "corrige": "Éléments attendus :\n- VAN positive (environ 23 024 €) au taux exigé de 7 % : le projet crée de la valeur ; délai de récupération de 5,3 ans, inférieur à la durée de 8 ans.\n- Risques : hypothèse de hausse du prix moyen à vérifier (concurrence, avis clients) ; VAN modeste au regard de l'investissement.\n- Performance globale : occasion d'améliorer l'efficacité énergétique (éclairage, isolation, régulation), le confort et les conditions de travail des femmes de chambre (ergonomie), ce qui peut améliorer la note des avis et la performance environnementale (chapitre A15).\n- Conclusion argumentée : projet acceptable, à condition de sécuriser les hypothèses de prix."
+        }
+      ]
+    },
+    {
+      "titre": "Dossier 4 – Équilibre financier et financement (5 points)",
+      "questions": [
+        {
+          "id": "4.1",
+          "enonce": "Calculez le fonds de roulement net global, le besoin en fonds de roulement et la trésorerie nette ; vérifiez la relation entre eux.",
+          "points": 2,
+          "calculs": [
+            {
+              "texte": "FRNG = 1 450 000 − 1 320 000",
+              "expr": "RS - ES",
+              "nom": "FRNG",
+              "unite": "€"
+            },
+            {
+              "texte": "BFR = 18 000 + 46 000 − 104 000",
+              "expr": "STK + CLI - DEXP",
+              "nom": "BFR",
+              "unite": "€"
+            },
+            {
+              "texte": "Trésorerie nette = FRNG − BFR = 130 000 − (−40 000)",
+              "expr": "FRNG - BFR",
+              "nom": "TN",
+              "unite": "€"
+            }
+          ],
+          "corrige": "Barème : 0,5 point par élément, 0,5 point pour la vérification (trésorerie nette = disponibilités = 170 000 €, aucun concours bancaire)."
+        },
+        {
+          "id": "4.2",
+          "enonce": "Calculez l'annuité constante de l'emprunt envisagé et la capacité de remboursement actuelle.",
+          "points": 1.5,
+          "calculs": [
+            {
+              "texte": "Annuité = 150 000 × 0,04 ÷ (1 − 1,04^−6)",
+              "expr": "EMP * TXE / (1 - (1 + TXE) ^ (-NE))",
+              "nom": "ANN",
+              "unite": "€"
+            },
+            {
+              "texte": "Capacité de remboursement = 620 000 ÷ 260 000",
+              "expr": "DF / CAF",
+              "unite": "ans"
+            }
+          ],
+          "corrige": "Barème : 1 point pour l'annuité, 0,5 point pour la capacité de remboursement (moins de 3 ans : bonne capacité)."
+        },
+        {
+          "id": "4.3",
+          "enonce": "Faut-il emprunter ou autofinancer la rénovation ? Argumentez.",
+          "points": 1.5,
+          "corrige": "Éléments attendus :\n- L'équilibre financier est solide : FRNG positif (130 000 €), BFR négatif (−40 000 €, clients qui versent des acomptes et paient rapidement), trésorerie de 170 000 €.\n- Autofinancement total : impossible sans vider la trésorerie (180 000 € d'investissement pour 170 000 € disponibles) ; trop risqué, car la trésorerie sert de sécurité (saisonnalité).\n- Emprunt de 150 000 € : annuité d'environ 28 614 €, faible au regard de la CAF (260 000 €) ; capacité de remboursement actuelle de 2,4 ans ; effet de levier favorable si la rentabilité du projet dépasse 4 %.\n- Recommandation : emprunter 150 000 € et financer 30 000 € sur la trésorerie, pour préserver la sécurité financière."
+        }
+      ]
+    }
+  ]
+}

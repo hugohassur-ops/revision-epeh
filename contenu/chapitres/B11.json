@@ -1,0 +1,812 @@
+{
+  "id": "B11",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 11,
+  "titre": "Déterminer le BFR prévisionnel",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    {
+      "code": "S5.2.3.3",
+      "libelle": "Détermination du BFR prévisionnel",
+      "notions": "Cycle d'exploitation ; ratios de rotation ; BFR prévisionnel"
+    }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Expliquer le **cycle d'exploitation** et l'origine du **besoin en fonds de roulement (BFR)**.",
+    "Calculer les **ratios de rotation** : durée de stockage, délai de paiement des clients, délai de paiement des fournisseurs.",
+    "Déterminer le **BFR prévisionnel** par la **méthode normative** (en jours de CA HT).",
+    "Estimer les **ressources** nécessaires pour couvrir le BFR et sa **variation** quand l'activité augmente."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Le cycle d'exploitation et le BFR",
+      "blocs": [
+        {
+          "type": "texte",
+          "md": "Le **cycle d'exploitation** va de l'achat des marchandises à l'encaissement des ventes. Pendant ce cycle, l'entreprise **avance** de l'argent : elle stocke (stocks à financer) et accorde parfois des délais à ses clients (créances), mais elle obtient aussi des délais de ses fournisseurs (dettes) qui la financent."
+        },
+        {
+          "type": "definition",
+          "terme": "Besoin en fonds de roulement d'exploitation (BFR)",
+          "md": "**BFR = stocks + créances clients − dettes fournisseurs** (et autres dettes d'exploitation). C'est le montant que l'entreprise doit financer **en permanence** pour faire tourner son exploitation (chapitre A14). Il doit être couvert par des ressources durables (le **fonds de roulement**) ou par la **trésorerie de départ** prévue au plan de financement initial."
+        },
+        {
+          "type": "tableau",
+          "titre": "Le BFR selon le type d'établissement",
+          "entetes": [
+            "Établissement",
+            "Stocks",
+            "Clients",
+            "Fournisseurs",
+            "BFR"
+          ],
+          "lignes": [
+            [
+              "Restaurant traditionnel, clientèle de particuliers",
+              "Faibles (denrées périssables)",
+              "Paient **comptant**",
+              "Paient à 30 jours",
+              "Souvent **faible ou négatif** : les fournisseurs financent l'exploitation"
+            ],
+            [
+              "Hôtel avec clientèle d'affaires ou d'agences",
+              "Faibles",
+              "Entreprises et agences payent **à terme**",
+              "30 jours",
+              "**Positif** : à financer"
+            ],
+            [
+              "Traiteur pour entreprises, cave à vins",
+              "Importants (vins, stocks d'événements)",
+              "À terme",
+              "30 jours",
+              "**Élevé**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les ratios de rotation",
+      "blocs": [
+        {
+          "type": "tableau",
+          "titre": "Les trois ratios (année commerciale de 360 jours)",
+          "entetes": [
+            "Ratio",
+            "Formule",
+            "Lecture"
+          ],
+          "lignes": [
+            [
+              "**Durée de stockage**",
+              "Stock moyen ÷ coût d'achat des marchandises consommées × 360",
+              "Nombre de jours pendant lesquels les marchandises restent en stock"
+            ],
+            [
+              "**Délai de paiement des clients**",
+              "Créances clients TTC ÷ CA TTC × 360",
+              "Nombre de jours de crédit accordés aux clients"
+            ],
+            [
+              "**Délai de paiement des fournisseurs**",
+              "Dettes fournisseurs TTC ÷ achats TTC × 360",
+              "Nombre de jours de crédit obtenus des fournisseurs"
+            ]
+          ]
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : délai clients de l'Hôtel du Parc",
+          "md": "CA TTC de l'année : 990 000 € ; créances clients au bilan : 41 250 €.",
+          "variables": {
+            "CATTC": 990000,
+            "CREA": 41250
+          },
+          "etapes": [
+            {
+              "texte": "Délai clients = 41 250 ÷ 990 000 × 360",
+              "expr": "CREA / CATTC * 360",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-delai-clients",
+          "titre": "Calculateur : délai de paiement des clients",
+          "valeurs": {
+            "CREA": 41250,
+            "CATTC": 990000
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Le BFR prévisionnel par la méthode normative",
+      "blocs": [
+        {
+          "type": "definition",
+          "terme": "Méthode normative",
+          "md": "On exprime chaque poste en **jours de CA HT** :\n**jours de CA HT = durée (délai) × coefficient de structure**, où le coefficient = flux concerné ÷ CA HT annuel :\n- stocks : durée de stockage × (achats HT ÷ CA HT) ;\n- clients : délai clients × (CA TTC ÷ CA HT) ;\n- fournisseurs : délai fournisseurs × (achats TTC ÷ CA HT).\n**BFR en jours = emplois (stocks + clients) − ressources (fournisseurs)** ; **BFR en euros = BFR en jours × CA HT ÷ 360**."
+        },
+        {
+          "type": "exemple",
+          "titre": "Exemple : BFR prévisionnel de l'Hôtel-Restaurant du Parc",
+          "md": "CA HT prévu : 720 000 €. Achats HT : 30 % du CA HT. TVA moyenne retenue : 10 % sur les ventes comme sur les achats. Stocks : 10 jours d'achats. Clients (entreprises et agences) : 15 jours de CA TTC. Fournisseurs : 30 jours d'achats TTC.",
+          "variables": {
+            "CA": 720000,
+            "TA": 0.3,
+            "TVA": 0.1,
+            "DS": 10,
+            "DC": 15,
+            "DF": 30
+          },
+          "etapes": [
+            {
+              "texte": "Stocks en jours de CA HT = 10 × 0,30",
+              "expr": "DS * TA",
+              "nom": "JS",
+              "unite": "jours"
+            },
+            {
+              "texte": "Clients en jours de CA HT = 15 × 1,10",
+              "expr": "DC * (1 + TVA)",
+              "nom": "JC",
+              "unite": "jours"
+            },
+            {
+              "texte": "Fournisseurs en jours de CA HT = 30 × 0,30 × 1,10",
+              "expr": "DF * TA * (1 + TVA)",
+              "nom": "JF",
+              "unite": "jours"
+            },
+            {
+              "texte": "BFR en jours de CA HT = 3 + 16,5 − 9,9",
+              "expr": "JS + JC - JF",
+              "nom": "BJ",
+              "unite": "jours"
+            },
+            {
+              "texte": "BFR en euros = 9,6 × 720 000 ÷ 360",
+              "expr": "BJ * CA / 360",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "type": "calculateur",
+          "formule": "f-bfr-normatif",
+          "titre": "Calculateur : BFR normatif",
+          "valeurs": {
+            "CA": 720000,
+            "TA": 30,
+            "DS": 10,
+            "DC": 15,
+            "DF": 30
+          }
+        },
+        {
+          "type": "texte",
+          "md": "**Quand l'activité augmente**, le BFR augmente **proportionnellement** au CA : **variation du BFR = BFR en jours × variation du CA HT ÷ 360**. Cette augmentation est un **besoin** à prévoir dans le plan de financement sur 3 ans (chapitre B12)."
+        },
+        {
+          "type": "averifier",
+          "md": "Les manuels n'utilisent pas tous les mêmes conventions (360 ou 365 jours, TVA détaillée par taux, autres postes comme la TVA à décaisser ou les dettes sociales). Appliquez celles de l'énoncé."
+        }
+      ]
+    }
+  ],
+  "essentiel": [
+    "**BFR = stocks + créances clients − dettes fournisseurs** (exploitation) : besoin **permanent** à financer.",
+    "Restaurant payé comptant : BFR souvent **faible ou négatif** ; hôtel avec clients professionnels : BFR **positif**.",
+    "**Durée de stockage** = stock moyen ÷ coût d'achat consommé × 360 ; **délai clients** = créances TTC ÷ CA TTC × 360 ; **délai fournisseurs** = dettes TTC ÷ achats TTC × 360.",
+    "Méthode normative : **jours de CA HT = délai × coefficient de structure** ; **BFR (€) = BFR (jours) × CA HT ÷ 360**.",
+    "**Variation du BFR = BFR en jours × variation du CA HT ÷ 360** : un besoin du plan de financement."
+  ],
+  "pieges": [
+    {
+      "piege": "Oublier la TVA dans les créances et les dettes.",
+      "correction": "Créances et dettes sont **TTC** : coefficient CA TTC ÷ CA HT, achats TTC ÷ CA HT."
+    },
+    {
+      "piege": "Additionner les délais en jours sans les pondérer.",
+      "correction": "Chaque délai est multiplié par son **coefficient de structure** pour être exprimé en jours de **CA HT**."
+    },
+    {
+      "piege": "Croire qu'un BFR négatif est un problème.",
+      "correction": "C'est une **ressource** : les fournisseurs financent l'exploitation (fréquent en restauration)."
+    },
+    {
+      "piege": "Considérer le BFR comme un besoin ponctuel.",
+      "correction": "Il est **permanent** et augmente avec l'activité."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f1",
+      "recto": "BFR d'exploitation",
+      "verso": "**Stocks + créances clients − dettes fournisseurs**"
+    },
+    {
+      "id": "f2",
+      "recto": "Délai de paiement des clients",
+      "verso": "**Créances clients TTC ÷ CA TTC × 360**"
+    },
+    {
+      "id": "f3",
+      "recto": "Durée de stockage",
+      "verso": "**Stock moyen ÷ coût d'achat consommé × 360**"
+    },
+    {
+      "id": "f4",
+      "recto": "Coefficient de structure des clients",
+      "verso": "**CA TTC ÷ CA HT** (1,10 si TVA à 10 %)."
+    },
+    {
+      "id": "f5",
+      "recto": "BFR en euros (méthode normative)",
+      "verso": "**BFR en jours de CA HT × CA HT ÷ 360**"
+    },
+    {
+      "id": "f6",
+      "recto": "Pourquoi le BFR d'un restaurant est-il souvent négatif ?",
+      "verso": "Clients payés **comptant**, stocks **faibles**, fournisseurs payés à **30 jours**."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Créances clients 22 000 € ; CA TTC 660 000 €. Délai clients ?",
+      "choix": [
+        "10 jours",
+        "12 jours",
+        "30 jours",
+        "3,3 jours"
+      ],
+      "bonne": 1,
+      "explication": "22 000 ÷ 660 000 × 360 = **12 jours**."
+    },
+    {
+      "id": "q2",
+      "question": "BFR de 12 jours de CA HT ; CA HT 900 000 €. BFR en euros ?",
+      "choix": [
+        "10 800 €",
+        "30 000 €",
+        "75 000 €",
+        "108 000 €"
+      ],
+      "bonne": 1,
+      "explication": "12 × 900 000 ÷ 360 = **30 000 €**."
+    },
+    {
+      "id": "q3",
+      "question": "Fournisseurs à 30 jours d'achats TTC ; achats HT = 25 % du CA HT ; TVA 10 %. Jours de CA HT ?",
+      "choix": [
+        "7,5",
+        "8,25",
+        "30",
+        "33"
+      ],
+      "bonne": 1,
+      "explication": "30 × 0,25 × 1,10 = **8,25 jours**."
+    },
+    {
+      "id": "q4",
+      "question": "Un BFR négatif signifie que :",
+      "choix": [
+        "l'entreprise est en faillite",
+        "l'exploitation dégage une ressource de financement",
+        "le CA est négatif",
+        "les stocks sont négatifs"
+      ],
+      "bonne": 1,
+      "explication": "Les dettes d'exploitation dépassent stocks + créances."
+    },
+    {
+      "id": "q5",
+      "question": "BFR de 10 jours de CA HT ; le CA HT augmente de 180 000 €. Augmentation du BFR ?",
+      "choix": [
+        "5 000 €",
+        "18 000 €",
+        "1 800 €",
+        "50 000 €"
+      ],
+      "bonne": 0,
+      "explication": "10 × 180 000 ÷ 360 = **5 000 €**."
+    }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "Les ratios de rotation de la Brasserie du Port",
+      "contexte": "Données annuelles : coût d'achat des marchandises consommées 216 000 € ; stock moyen 9 000 € ; CA TTC 792 000 € ; créances clients 4 400 € ; achats TTC 237 600 € ; dettes fournisseurs 19 800 €.",
+      "variables": {
+        "CAMC": 216000,
+        "SM": 9000,
+        "CATTC": 792000,
+        "CREA": 4400,
+        "ACH": 237600,
+        "FRS": 19800
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez la durée de stockage.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "SM / CAMC * 360",
+          "etapes": [
+            {
+              "texte": "9 000 ÷ 216 000 × 360",
+              "expr": "SM / CAMC * 360",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le délai de paiement des clients.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "CREA / CATTC * 360",
+          "etapes": [
+            {
+              "texte": "4 400 ÷ 792 000 × 360",
+              "expr": "CREA / CATTC * 360",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez le délai de paiement des fournisseurs.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "FRS / ACH * 360",
+          "etapes": [
+            {
+              "texte": "19 800 ÷ 237 600 × 360",
+              "expr": "FRS / ACH * 360",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Commentez.",
+          "type": "redaction",
+          "attendus": [
+            "Stocks de 15 jours et clients à 2 jours seulement (paiement comptant), fournisseurs à 30 jours.",
+            "La brasserie est payée bien avant de payer ses fournisseurs : son BFR est faible voire négatif, ce qui soulage sa trésorerie.",
+            "Attention : cette ressource disparaît si l'activité baisse (moins d'achats, donc moins de crédit fournisseur)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "Le BFR prévisionnel d'un traiteur pour entreprises",
+      "contexte": "Traiteur « Saveurs & Séminaires » : CA HT prévu 480 000 €. Achats HT : 40 % du CA HT. TVA retenue 10 % sur ventes et achats. Stocks : 12 jours d'achats. Clients : 45 jours de CA TTC. Fournisseurs : 30 jours d'achats TTC.",
+      "variables": {
+        "CA": 480000,
+        "TA": 0.4,
+        "TVA": 0.1,
+        "DS": 12,
+        "DC": 45,
+        "DF": 30,
+        "CA2": 600000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le BFR en jours de CA HT.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "DS * TA + DC * (1 + TVA) - DF * TA * (1 + TVA)",
+          "etapes": [
+            {
+              "texte": "Stocks = 12 × 0,40",
+              "expr": "DS * TA",
+              "nom": "JS",
+              "unite": "jours"
+            },
+            {
+              "texte": "Clients = 45 × 1,10",
+              "expr": "DC * (1 + TVA)",
+              "nom": "JC",
+              "unite": "jours"
+            },
+            {
+              "texte": "Fournisseurs = 30 × 0,40 × 1,10",
+              "expr": "DF * TA * (1 + TVA)",
+              "nom": "JF",
+              "unite": "jours"
+            },
+            {
+              "texte": "BFR = 4,8 + 49,5 − 13,2",
+              "expr": "JS + JC - JF",
+              "nom": "BJ",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le BFR en euros.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(DS * TA + DC * (1 + TVA) - DF * TA * (1 + TVA)) * CA / 360",
+          "etapes": [
+            {
+              "texte": "41,1 × 480 000 ÷ 360",
+              "expr": "BJ * CA / 360",
+              "nom": "BFR",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Le CA doit atteindre 600 000 € en année 2. Calculez l'augmentation du BFR.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(DS * TA + DC * (1 + TVA) - DF * TA * (1 + TVA)) * (CA2 - CA) / 360",
+          "etapes": [
+            {
+              "texte": "41,1 × (600 000 − 480 000) ÷ 360",
+              "expr": "BJ * (CA2 - CA) / 360",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "Proposez des solutions pour réduire ce BFR.",
+          "type": "redaction",
+          "attendus": [
+            "Le délai clients (45 jours) est le poste principal : demander des acomptes à la commande, facturer plus vite, relancer les retards.",
+            "Négocier des délais fournisseurs plus longs dans la limite légale ; réduire les stocks (achats au plus juste).",
+            "Prévoir le financement du BFR (54 800 € puis 13 700 € de plus) dans le plan de financement : ressources durables ou trésorerie de départ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : BFR et trésorerie de départ de l'Hôtel de la Gare",
+      "contexte": "Hôtel de la Gare : CA HT prévu 620 000 € en année 1, 700 000 € en année 2. Achats HT : 20 % du CA HT. TVA retenue 10 %. Stocks : 8 jours d'achats. Clients : 20 % du CA réalisé avec des agences qui paient à 30 jours, le reste comptant ; on retient donc 6 jours de CA TTC. Fournisseurs : 30 jours d'achats TTC. Le plan de financement initial prévoit 20 000 € de trésorerie de départ.",
+      "variables": {
+        "CA1": 620000,
+        "CA2": 700000,
+        "TA": 0.2,
+        "TVA": 0.1,
+        "DS": 8,
+        "DC": 6,
+        "DF": 30,
+        "TRE": 20000
+      },
+      "questions": [
+        {
+          "id": "a",
+          "enonce": "Calculez le BFR en jours de CA HT.",
+          "type": "nombre",
+          "unite": "",
+          "reponse": "DS * TA + DC * (1 + TVA) - DF * TA * (1 + TVA)",
+          "etapes": [
+            {
+              "texte": "Stocks = 8 × 0,20",
+              "expr": "DS * TA",
+              "nom": "JS",
+              "unite": "jours"
+            },
+            {
+              "texte": "Clients = 6 × 1,10",
+              "expr": "DC * (1 + TVA)",
+              "nom": "JC",
+              "unite": "jours"
+            },
+            {
+              "texte": "Fournisseurs = 30 × 0,20 × 1,10",
+              "expr": "DF * TA * (1 + TVA)",
+              "nom": "JF",
+              "unite": "jours"
+            },
+            {
+              "texte": "BFR = 1,6 + 6,6 − 6,6",
+              "expr": "JS + JC - JF",
+              "nom": "BJ",
+              "unite": "jours"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "enonce": "Calculez le BFR de l'année 1 en euros.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(DS * TA + DC * (1 + TVA) - DF * TA * (1 + TVA)) * CA1 / 360",
+          "etapes": [
+            {
+              "texte": "1,6 × 620 000 ÷ 360",
+              "expr": "BJ * CA1 / 360",
+              "nom": "B1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "enonce": "Calculez la variation du BFR en année 2.",
+          "type": "nombre",
+          "unite": "€",
+          "reponse": "(DS * TA + DC * (1 + TVA) - DF * TA * (1 + TVA)) * (CA2 - CA1) / 360",
+          "etapes": [
+            {
+              "texte": "1,6 × (700 000 − 620 000) ÷ 360",
+              "expr": "BJ * (CA2 - CA1) / 360",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "enonce": "La trésorerie de départ prévue est-elle suffisante ?",
+          "type": "redaction",
+          "attendus": [
+            "Le BFR normatif est très faible (1,6 jour de CA HT, soit environ 2 756 €) : clients surtout payés comptant et fournisseurs à 30 jours.",
+            "La trésorerie de départ de 20 000 € couvre largement ce BFR ; elle sert surtout à absorber les décalages saisonniers et les premières dépenses avant les recettes.",
+            "Le BFR moyen ne dit rien des mois creux : le budget de trésorerie mensuel (chapitre B13) est indispensable pour le vérifier."
+          ]
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-delai-clients",
+      "nom": "Délai de paiement des clients",
+      "expression": "Délai clients (jours) = Créances clients TTC ÷ CA TTC × 360",
+      "termes": [
+        {
+          "symbole": "Créances clients",
+          "sens": "Montant TTC dû par les clients à la date du bilan",
+          "unite": "€"
+        },
+        {
+          "symbole": "CA TTC",
+          "sens": "Chiffre d'affaires annuel toutes taxes comprises",
+          "unite": "€"
+        }
+      ],
+      "role": "Mesurer le crédit accordé aux clients.",
+      "decision": "Fixer des conditions de paiement, demander des acomptes, relancer.",
+      "quand": "Analyse du bilan, prévision du BFR.",
+      "interpretation": "Plus le délai est long, plus le BFR et le besoin de trésorerie augmentent.",
+      "exemple": {
+        "contexte": "Créances 41 250 € ; CA TTC 990 000 €.",
+        "variables": {
+          "CREA": 41250,
+          "CATTC": 990000
+        },
+        "etapes": [
+          {
+            "texte": "41 250 ÷ 990 000 × 360",
+            "expr": "CREA / CATTC * 360",
+            "unite": "jours"
+          }
+        ]
+      },
+      "pieges": [
+        "Rapporter des créances TTC à un CA HT.",
+        "Utiliser 365 jours quand l'énoncé retient 360."
+      ],
+      "entrainement": {
+        "variables": {
+          "CATTC": {
+            "min": 200000,
+            "max": 2000000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "CA TTC"
+          },
+          "k": {
+            "min": 1,
+            "max": 60,
+            "pas": 1,
+            "cache": true
+          },
+          "CREA": {
+            "expr": "arrondi(CATTC * k / 360, -2)",
+            "unite": "€",
+            "libelle": "Créances clients"
+          }
+        },
+        "enonce": "Un hôtel réalise un CA TTC de {CATTC} ; ses créances clients s'élèvent à {CREA}. Calculez le délai de paiement des clients (360 jours).",
+        "etapes": [
+          {
+            "texte": "Délai = créances ÷ CA TTC × 360",
+            "expr": "CREA / CATTC * 360",
+            "unite": "jours"
+          }
+        ],
+        "reponse": "CREA / CATTC * 360",
+        "unite": ""
+      },
+      "sources": [
+        "Bpifrance Création, le besoin en fonds de roulement (BFR)",
+        "Vuibert DCG, BFR normatif (créances en TTC, base 360 jours)"
+      ]
+    },
+    {
+      "id": "f-bfr-normatif",
+      "nom": "BFR normatif (en jours de CA HT puis en euros)",
+      "expression": "BFR (jours) = durée stockage × (achats HT ÷ CA HT) + délai clients × (CA TTC ÷ CA HT) − délai fournisseurs × (achats TTC ÷ CA HT) ; BFR (€) = BFR (jours) × CA HT ÷ 360",
+      "termes": [
+        {
+          "symbole": "Durées et délais",
+          "sens": "Durée de stockage (jours d'achats), délai clients (jours de CA TTC), délai fournisseurs (jours d'achats TTC)",
+          "unite": "jours"
+        },
+        {
+          "symbole": "Coefficients de structure",
+          "sens": "Flux concerné rapporté au CA HT",
+          "unite": "nombre"
+        },
+        {
+          "symbole": "CA HT",
+          "sens": "Chiffre d'affaires hors taxes annuel prévu",
+          "unite": "€"
+        }
+      ],
+      "role": "Estimer le besoin de financement permanent lié à l'exploitation, proportionnel à l'activité.",
+      "decision": "Dimensionner la trésorerie de départ et les besoins du plan de financement sur 3 ans.",
+      "quand": "Prévisionnel d'un projet ; prévision de la variation du BFR quand le CA augmente.",
+      "interpretation": "Un BFR en jours élevé signale un projet gourmand en trésorerie ; négatif, il dégage une ressource.",
+      "exemple": {
+        "contexte": "CA HT 720 000 € ; achats 30 % ; TVA 10 % ; stocks 10 j ; clients 15 j ; fournisseurs 30 j.",
+        "variables": {
+          "CA": 720000,
+          "TA": 30,
+          "DS": 10,
+          "DC": 15,
+          "DF": 30
+        },
+        "etapes": [
+          {
+            "texte": "BFR en jours = 10 × 0,30 + 15 × 1,10 − 30 × 0,30 × 1,10",
+            "expr": "DS * TA / 100 + DC * 1.1 - DF * TA / 100 * 1.1",
+            "nom": "BJ",
+            "unite": "jours"
+          },
+          {
+            "texte": "BFR en euros = 9,6 × 720 000 ÷ 360",
+            "expr": "BJ * CA / 360",
+            "unite": "€"
+          }
+        ]
+      },
+      "pieges": [
+        "Oublier les coefficients de structure.",
+        "Oublier la TVA sur les postes clients et fournisseurs."
+      ],
+      "entrainement": {
+        "variables": {
+          "CA": {
+            "min": 200000,
+            "max": 1500000,
+            "pas": 10000,
+            "unite": "€",
+            "libelle": "CA HT"
+          },
+          "TA": {
+            "min": 15,
+            "max": 45,
+            "pas": 1,
+            "unite": "%",
+            "libelle": "Achats HT en % du CA HT"
+          },
+          "DS": {
+            "min": 3,
+            "max": 30,
+            "pas": 1,
+            "libelle": "Durée de stockage (jours d'achats)"
+          },
+          "DC": {
+            "min": 0,
+            "max": 45,
+            "pas": 1,
+            "libelle": "Délai clients (jours de CA TTC)"
+          },
+          "DF": {
+            "min": 15,
+            "max": 60,
+            "pas": 5,
+            "libelle": "Délai fournisseurs (jours d'achats TTC)"
+          }
+        },
+        "enonce": "CA HT prévu {CA} ; achats HT = {TA} du CA HT ; TVA de 10 % sur ventes et achats ; stocks {DS} jours d'achats ; clients {DC} jours de CA TTC ; fournisseurs {DF} jours d'achats TTC. Calculez le BFR en euros (année de 360 jours).",
+        "etapes": [
+          {
+            "texte": "BFR en jours de CA HT",
+            "expr": "DS * TA / 100 + DC * 1.1 - DF * TA / 100 * 1.1",
+            "nom": "BJ",
+            "unite": "jours"
+          },
+          {
+            "texte": "BFR en euros = jours × CA HT ÷ 360",
+            "expr": "BJ * CA / 360",
+            "unite": "€"
+          }
+        ],
+        "reponse": "(DS * TA / 100 + DC * 1.1 - DF * TA / 100 * 1.1) * CA / 360",
+        "unite": "€"
+      },
+      "sources": [
+        "Vuibert DCG, BFR normatif : coefficients de structure, base 360 jours",
+        "Compteo et Agicap, BFR normatif : définition, calcul et usage prévisionnel"
+      ]
+    }
+  ],
+  "lexique": [
+    {
+      "terme": "Cycle d'exploitation",
+      "definition": "Ensemble des opérations de l'achat des marchandises à l'encaissement des ventes."
+    },
+    {
+      "terme": "BFR",
+      "definition": "Besoin en fonds de roulement : stocks + créances d'exploitation − dettes d'exploitation."
+    },
+    {
+      "terme": "Ratio de rotation",
+      "definition": "Durée moyenne de stockage ou délai moyen de paiement, exprimé en jours."
+    },
+    {
+      "terme": "Méthode normative",
+      "definition": "Calcul du BFR prévisionnel à partir de durées normales exprimées en jours de CA HT."
+    },
+    {
+      "terme": "Coefficient de structure",
+      "definition": "Rapport entre le flux annuel d'un poste et le CA HT annuel."
+    },
+    {
+      "terme": "Jours de CA HT",
+      "definition": "Unité qui exprime un montant en nombre de jours de chiffre d'affaires hors taxes."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.3.3",
+      "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795"
+    },
+    {
+      "titre": "Bpifrance Création, le besoin en fonds de roulement (BFR)",
+      "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/besoin-fonds-roulement"
+    },
+    {
+      "titre": "Vuibert DCG, BFR normatif (extrait)",
+      "url": "https://dcg.vuibert.fr/system/files/atomix/9782311414455/9782311414455-pdf-28.pdf"
+    },
+    {
+      "titre": "Compteo, BFR normatif : définition, calcul, usage prévisionnel",
+      "url": "https://www.compteo.fr/blog/bfr-normatif-definition-calcul-usage-previsionnel"
+    },
+    {
+      "titre": "Agicap, BFR normatif",
+      "url": "https://agicap.com/fr/article/bfr-normatif/"
+    },
+    {
+      "titre": "Académie de Guyane, cycle d'exploitation et trésorerie en hôtellerie (BFR négatif)",
+      "url": "https://eco-gestion-hotellerie-lgt.dis.ac-guyane.fr/IMG/pdf/partie_2_cycle_exploitation_et_tresorerie.pdf"
+    }
+  ]
+}

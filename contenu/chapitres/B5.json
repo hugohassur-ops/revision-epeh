@@ -1,0 +1,207 @@
+{
+  "id": "B5",
+  "livre": "B",
+  "theme": "Thème 2 – Évaluer la faisabilité du projet entrepreneurial",
+  "numero": 5,
+  "titre": "Les formes juridiques",
+  "annee": "2e année",
+  "epreuve": "E5 – Projet entrepreneurial (coef. 3)",
+  "referentiel": [
+    { "code": "S5.2.1.2", "libelle": "Les formes juridiques", "notions": "Entreprise individuelle, auto-entrepreneur, micro-entreprise ; sociétés (EURL, EIRL, SARL, SA, SAS, SASU, SCI, SCOP) ; personnalité juridique" }
+  ],
+  "dureeEstimee": "2 h 30 de travail",
+  "objectifs": [
+    "Montrer les enjeux de la création d'une **personne morale** distincte de l'entrepreneur.",
+    "Identifier les caractéristiques de l'**entreprise individuelle** (et de la **micro-entreprise**).",
+    "Identifier les caractéristiques et règles de fonctionnement des **sociétés** : EURL, SARL, SASU, SAS, SA, SCI, SCOP (et la situation de l'EIRL).",
+    "Choisir une forme juridique adaptée à un projet d'hôtellerie-restauration."
+  ],
+  "cours": [
+    {
+      "id": "c1",
+      "titre": "1. Entreprise individuelle ou société : la personnalité juridique",
+      "blocs": [
+        { "type": "definition", "terme": "Personnalité juridique", "md": "Aptitude à avoir des **droits** et des **obligations**. Une **personne physique** (l'être humain) l'a toujours. Une **société** immatriculée devient une **personne morale** : elle a son **nom** (dénomination), son **siège**, son **patrimoine**, elle signe des contrats, emprunte, embauche et peut être poursuivie, **distinctement de ses associés**." },
+        { "type": "tableau", "titre": "Ce que change la création d'une personne morale", "entetes": ["Entreprise individuelle (EI)", "Société"], "lignes": [
+          ["L'entreprise **se confond** avec l'entrepreneur (pas de personne morale)", "La société est une **personne distincte** des associés"],
+          ["Seul aux commandes", "Possibilité de **s'associer**, d'accueillir des investisseurs"],
+          ["Formalités et coûts réduits", "Statuts, capital, formalités et comptabilité plus lourds"],
+          ["Transmission délicate (on cède le fonds)", "Transmission facilitée (on cède des **parts** ou des **actions**)"],
+          ["Patrimoine professionnel séparé depuis 2022 (voir ci-dessous)", "Responsabilité des associés **limitée aux apports** (SARL, SAS, SA)"]
+        ] },
+        { "type": "definition", "terme": "Statut unique de l'entrepreneur individuel (depuis le 15 mai 2022)", "md": "Depuis la loi du 14 février 2022, entrée en vigueur le **15 mai 2022**, le patrimoine **professionnel** de l'entrepreneur individuel est **automatiquement séparé** de son patrimoine **personnel** : ses créanciers professionnels ne peuvent saisir que les biens utiles à l'activité (sauf renonciation écrite, souvent demandée par les banques, ou fraude). L'**EIRL** a été **supprimée** : on ne peut plus en créer depuis février 2022 ; les EIRL existantes continuent." },
+        { "type": "definition", "terme": "Micro-entreprise (auto-entrepreneur)", "md": "Ce n'est **pas une forme juridique** mais un **régime** simplifié (fiscal et social) ouvert à l'entrepreneur individuel dont le chiffre d'affaires ne dépasse pas certains seuils (chapitre B6). Cotisations et impôt sont calculés sur le **chiffre d'affaires**, sans comptabilité complète." }
+      ]
+    },
+    {
+      "id": "c2",
+      "titre": "2. Les sociétés commerciales : SARL, EURL, SAS, SASU, SA",
+      "blocs": [
+        { "type": "tableau", "titre": "Comparatif des sociétés (Bpifrance Création, 2026)", "entetes": ["", "EURL / SARL", "SASU / SAS", "SA"], "lignes": [
+          ["Associés", "EURL : **1** ; SARL : **2 à 100**", "SASU : **1** ; SAS : **2** au moins, sans maximum", "**2** au moins (7 si cotée)"],
+          ["Capital minimum", "**Libre** ; 20 % des apports en espèces versés à la création, le reste dans les 5 ans", "**Libre** ; 50 % des apports en espèces versés à la création, le reste dans les 5 ans", "**37 000 €** ; 50 % versés à la création"],
+          ["Responsabilité des associés", "Limitée aux **apports**", "Limitée aux **apports**", "Limitée aux **apports**"],
+          ["Dirigeant", "Un ou plusieurs **gérants**, personnes physiques", "Un **président** (personne physique ou morale), éventuellement des directeurs généraux", "Conseil d'administration (3 à 18 membres), président, directeur général"],
+          ["Titres", "**Parts sociales**", "**Actions**", "**Actions**"],
+          ["Fonctionnement", "Encadré par la loi", "**Très libre** : les **statuts** fixent les règles", "Lourd, adapté aux grandes entreprises"],
+          ["Impôt sur les bénéfices", "SARL : IS (option IR possible sous conditions) ; EURL d'une personne physique : IR (option IS)", "IS (option IR possible les 5 premières années, sous conditions)", "IS"],
+          ["Régime social du dirigeant", "Gérant **majoritaire** : **travailleur non salarié (TNS)** ; gérant minoritaire, égalitaire ou non associé : **assimilé salarié**", "Président : **assimilé salarié**", "Président, DG : assimilés salariés"]
+        ] },
+        { "type": "attention", "md": "**Responsabilité limitée ne veut pas dire risque nul** : la banque demande souvent une **caution personnelle** du dirigeant, et le gérant ou le président reste responsable de ses **fautes de gestion**." },
+        { "type": "averifier", "md": "Pour savoir si un gérant de SARL est **majoritaire**, on additionne en principe ses parts et celles de son conjoint (ou partenaire de PACS) et de ses enfants mineurs. Règle non vérifiée dans deux sources : à confirmer avec le professeur." },
+        { "type": "exemple", "titre": "Exemple : répartition du capital de la SARL « Les Saveurs du Port »", "md": "Trois associés apportent en espèces : Marie 24 000 €, Thomas 12 000 €, Inès 4 000 €. Marie est gérante.", "variables": { "M": 24000, "T": 12000, "I": 4000 }, "etapes": [
+          { "texte": "Capital social = 24 000 + 12 000 + 4 000", "expr": "M + T + I", "nom": "K", "unite": "€" },
+          { "texte": "Part de Marie = 24 000 ÷ 40 000 × 100", "expr": "M / K * 100", "unite": "%" },
+          { "texte": "Montant minimum à verser dès la création (20 %) = 40 000 × 20 %", "expr": "K * 0.2", "unite": "€" }
+        ] },
+        { "type": "question", "question": "Marie détient 60 % des parts et dirige la SARL. Quel est son régime social ? Et si la société était une SAS dont elle est présidente ?", "reponse": "En SARL, gérante **majoritaire** : **travailleuse non salariée** (Sécurité sociale des indépendants). En SAS, présidente : **assimilée salariée** (régime général, sans assurance chômage), quelle que soit sa part du capital." }
+      ]
+    },
+    {
+      "id": "c3",
+      "titre": "3. Deux sociétés particulières : SCI et SCOP",
+      "blocs": [
+        { "type": "definition", "terme": "SCI (société civile immobilière)", "md": "Société **civile** qui détient et gère des **immeubles**. En hôtellerie-restauration, elle sert souvent à **séparer les murs** (détenus par la SCI) de l'**exploitation** (assurée par une société commerciale qui loue les murs à la SCI). Avantages : protéger et transmettre plus facilement le patrimoine immobilier. Attention : les associés de société civile répondent des dettes **indéfiniment**, en proportion de leurs parts." },
+        { "type": "definition", "terme": "SCOP (société coopérative et participative)", "md": "Société commerciale (SARL, SAS ou SA) dont les **salariés** sont les **associés majoritaires** : chacun dispose d'**une voix**, quel que soit son apport (« une personne, une voix »). Une partie importante des bénéfices revient aux salariés et aux réserves de l'entreprise. Elle permet par exemple la **reprise d'un restaurant par ses salariés**." },
+        { "type": "averifier", "md": "Seuils précis de la SCOP (part du capital et des droits de vote détenus par les salariés, répartition des bénéfices) : le site de la confédération des SCOP n'a pas pu être consulté. À vérifier avec le professeur." },
+        { "type": "classement", "titre": "Exercice interactif : quelle forme juridique ?", "categories": ["Entreprise individuelle", "SARL ou EURL", "SAS ou SASU", "SCI"], "elements": [
+          { "texte": "Lucas, seul, lance un food-truck pour tester son concept avec un minimum de formalités.", "bonne": 0, "explication": "Activité modeste, seul : EI (éventuellement au régime micro)." },
+          { "texte": "Trois amis veulent un cadre légal bien encadré, avec une gérante majoritaire qui accepte le statut de TNS.", "bonne": 1, "explication": "SARL : fonctionnement encadré par la loi." },
+          { "texte": "Un chef veut accueillir plus tard des investisseurs et rédiger des statuts sur mesure.", "bonne": 2, "explication": "SAS : grande liberté statutaire, entrée d'investisseurs facile." },
+          { "texte": "Un couple achète les murs de son futur hôtel pour les louer à sa société d'exploitation.", "bonne": 3, "explication": "La SCI détient l'immobilier." }
+        ] }
+      ]
+    },
+    {
+      "id": "c4",
+      "titre": "4. Choisir sa forme juridique",
+      "blocs": [
+        { "type": "tableau", "titre": "Les critères de choix", "entetes": ["Critère", "Questions à se poser"], "lignes": [
+          ["Nombre de porteurs", "Seul ou à plusieurs ? Faut-il accueillir des investisseurs ?"],
+          ["Risque et patrimoine", "Quels montants sont engagés ? Faut-il protéger un patrimoine (murs, maison) ?"],
+          ["Besoins de financement", "Montant de l'investissement : la banque exige-t-elle des fonds propres, une société ?"],
+          ["Régime fiscal", "IR ou IS ? (chapitre B6)"],
+          ["Protection sociale", "TNS (cotisations plus faibles, protection moindre) ou assimilé salarié (plus coûteux, mieux protégé) ? (chapitre B6)"],
+          ["Simplicité et coûts", "Formalités, comptabilité, frais de fonctionnement"],
+          ["Avenir", "Croissance, ouverture d'autres établissements, transmission"]
+        ] },
+        { "type": "texte", "md": "Il n'y a **pas de forme idéale** : on choisit en fonction du **projet** et de la **situation personnelle** des créateurs. Dans votre dossier E5, **justifiez** votre choix par ces critères." }
+      ]
+    }
+  ],
+  "essentiel": [
+    "Une **société** est une **personne morale** distincte des associés ; l'**entreprise individuelle** n'en est pas une.",
+    "**EI** : depuis le **15 mai 2022**, patrimoine professionnel **séparé automatiquement** du patrimoine personnel ; **EIRL** supprimée pour les nouvelles créations.",
+    "**Micro-entreprise** : un **régime** fiscal et social simplifié, pas une forme juridique.",
+    "**SARL** : 2 à 100 associés (EURL : 1), capital libre, **parts sociales**, **gérant** ; gérant majoritaire **TNS**.",
+    "**SAS** : 2 associés au moins (SASU : 1), capital libre, **actions**, **président** **assimilé salarié**, statuts très libres.",
+    "**SA** : 2 actionnaires au moins (7 si cotée), capital **37 000 €** minimum, conseil d'administration.",
+    "Responsabilité des associés de SARL, SAS, SA **limitée aux apports** (mais cautions personnelles fréquentes).",
+    "**SCI** : détient les **murs** ; **SCOP** : salariés associés majoritaires, « une personne, une voix »."
+  ],
+  "pieges": [
+    { "piege": "Présenter la micro-entreprise comme une forme juridique.", "correction": "C'est un **régime** de l'entrepreneur individuel." },
+    { "piege": "Proposer une EIRL dans un projet de création.", "correction": "Elle n'est **plus possible** depuis 2022 : l'EI bénéficie désormais de la séparation des patrimoines." },
+    { "piege": "Dire que le président de SAS est TNS.", "correction": "Il est **assimilé salarié** ; c'est le **gérant majoritaire de SARL** qui est TNS." },
+    { "piege": "Croire qu'en société le dirigeant ne risque jamais ses biens personnels.", "correction": "**Cautions personnelles** et **fautes de gestion** engagent son patrimoine." },
+    { "piege": "Oublier que la SA exige 37 000 € de capital.", "correction": "SARL et SAS : capital **libre** ; SA : **37 000 €** minimum." }
+  ],
+  "flashcards": [
+    { "id": "f1", "recto": "Personne morale", "verso": "Groupement doté de la **personnalité juridique** (société immatriculée), distinct de ses membres." },
+    { "id": "f2", "recto": "Depuis quand le patrimoine de l'entrepreneur individuel est-il séparé ?", "verso": "Depuis le **15 mai 2022** (loi du 14 février 2022)." },
+    { "id": "f3", "recto": "SARL : associés, capital, titres, dirigeant", "verso": "**2 à 100**, capital **libre**, **parts sociales**, **gérant** personne physique." },
+    { "id": "f4", "recto": "SAS : associés, capital, titres, dirigeant", "verso": "**2 au moins**, capital **libre**, **actions**, **président** (personne physique ou morale)." },
+    { "id": "f5", "recto": "SA : associés et capital minimum", "verso": "**2** actionnaires au moins (7 si cotée), **37 000 €**." },
+    { "id": "f6", "recto": "Régime social : gérant majoritaire de SARL / président de SAS", "verso": "**TNS** / **assimilé salarié**." },
+    { "id": "f7", "recto": "Rôle d'une SCI en hôtellerie", "verso": "Détenir les **murs** et les louer à la société d'exploitation." },
+    { "id": "f8", "recto": "SCOP", "verso": "Société dont les **salariés** sont associés majoritaires ; **une personne, une voix**." },
+    { "id": "f9", "recto": "Part minimale des apports en espèces versée à la création", "verso": "**20 %** en SARL et EURL ; **50 %** en SAS, SASU et SA (solde dans les 5 ans)." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Combien d'associés au maximum dans une SARL ?", "choix": ["7", "50", "100", "Illimité"], "bonne": 2, "explication": "**100** associés." },
+    { "id": "q2", "question": "Le président d'une SAS rémunéré relève :", "choix": ["de la Sécurité sociale des indépendants", "du régime général (assimilé salarié)", "d'aucun régime", "du régime agricole"], "bonne": 1, "explication": "Il est **assimilé salarié**." },
+    { "id": "q3", "question": "Capital minimum d'une SA :", "choix": ["1 €", "7 500 €", "37 000 €", "225 000 €"], "bonne": 2, "explication": "**37 000 €**." },
+    { "id": "q4", "question": "La micro-entreprise est :", "choix": ["une forme de société", "un régime simplifié de l'entrepreneur individuel", "une SARL à capital réduit", "une coopérative"], "bonne": 1, "explication": "C'est un **régime**." },
+    { "id": "q5", "question": "Depuis 2022, peut-on créer une nouvelle EIRL ?", "choix": ["Oui", "Non", "Seulement en restauration", "Seulement à deux"], "bonne": 1, "explication": "L'EIRL a été **supprimée** pour les nouvelles créations." },
+    { "id": "q6", "question": "Apports en espèces de 50 000 € dans une SAS. Montant minimum à verser à la création ?", "choix": ["10 000 €", "25 000 €", "50 000 €", "37 000 €"], "bonne": 1, "explication": "50 % × 50 000 = **25 000 €**." },
+    { "id": "q7", "question": "Une famille veut séparer la propriété des murs de l'exploitation de son hôtel. Elle crée :", "choix": ["une SCOP", "une SCI pour les murs", "une EIRL", "une micro-entreprise"], "bonne": 1, "explication": "La **SCI** détient les murs." },
+    { "id": "q8", "question": "Dans une SCOP, chaque associé dispose :", "choix": ["de voix proportionnelles à son capital", "d'une voix, quel que soit son apport", "d'aucune voix", "de deux voix s'il est salarié"], "bonne": 1, "explication": "« **Une personne, une voix** »." }
+  ],
+  "exercices": [
+    {
+      "id": "e1",
+      "niveau": "facile",
+      "titre": "La SARL « Le Comptoir des Halles »",
+      "contexte": "Quatre associés créent une SARL : Paul apporte 18 000 € en espèces, Léa 15 000 €, Sam 9 000 € et Zoé 3 000 €. Paul sera gérant.",
+      "variables": { "P": 18000, "L": 15000, "S": 9000, "Z": 3000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le capital social.", "type": "nombre", "unite": "€", "reponse": "P + L + S + Z", "etapes": [ { "texte": "18 000 + 15 000 + 9 000 + 3 000", "expr": "P + L + S + Z", "nom": "K", "unite": "€" } ] },
+        { "id": "b", "enonce": "Calculez le pourcentage du capital détenu par Paul.", "type": "nombre", "unite": "%", "reponse": "P / (P + L + S + Z) * 100", "etapes": [ { "texte": "18 000 ÷ 45 000 × 100", "expr": "P / K * 100", "unite": "%" } ] },
+        { "id": "c", "enonce": "Calculez le montant minimum à verser à la création.", "type": "nombre", "unite": "€", "reponse": "(P + L + S + Z) * 0.2", "etapes": [ { "texte": "45 000 × 20 %", "expr": "K * 0.2", "unite": "€" } ] },
+        { "id": "d", "enonce": "Quel est le régime social de Paul ?", "type": "redaction", "attendus": [ "Paul détient 40 % des parts : il est gérant minoritaire (si son conjoint et ses enfants mineurs ne détiennent pas de parts).", "Il relève donc du régime des assimilés salariés (régime général), comme un président de SAS.", "S'il détenait plus de 50 % des parts, il serait travailleur non salarié." ] }
+      ]
+    },
+    {
+      "id": "e2",
+      "niveau": "moyen",
+      "titre": "EI ou société pour le bistrot de Manon ?",
+      "contexte": "Manon ouvre seule un bistrot. Investissement : 140 000 €, financé par un emprunt bancaire de 110 000 € et 30 000 € d'économies. Elle possède un appartement. Elle envisage d'ouvrir un second établissement dans 3 ans avec un associé investisseur.",
+      "variables": { "INV": 140000, "EMP": 110000, "APP": 30000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez la part de l'investissement financée par l'emprunt.", "type": "nombre", "unite": "%", "reponse": "EMP / INV * 100", "etapes": [ { "texte": "110 000 ÷ 140 000 × 100", "expr": "EMP / INV * 100", "unite": "%" } ] },
+        { "id": "b", "enonce": "Comparez l'EI et la SASU pour Manon et conseillez-la.", "type": "redaction", "attendus": [ "EI : simple et peu coûteuse ; patrimoine personnel (appartement) protégé par la séparation des patrimoines depuis 2022, sauf si la banque obtient une renonciation ou une caution.", "SASU : personne morale distincte, responsabilité limitée aux apports ; présidente assimilée salariée (mieux protégée mais plus coûteuse) ; formalités et comptabilité plus lourdes.", "Le projet d'accueillir un investisseur dans 3 ans plaide pour la SASU, qui deviendra une SAS en vendant des actions, avec des statuts adaptés.", "Dans les deux cas, la banque demandera probablement une caution personnelle : la protection de l'appartement n'est pas totale." ] }
+      ]
+    },
+    {
+      "id": "e3",
+      "niveau": "examen",
+      "titre": "Type examen : structurer la reprise de l'Hôtel des Remparts",
+      "contexte": "Antoine et Clémence reprennent l'Hôtel des Remparts : les murs (600 000 €) et le fonds (450 000 €) sont vendus ensemble. Antoine apporte 120 000 €, Clémence 80 000 € ; un investisseur, ami de la famille, apporterait 100 000 € sans participer à la gestion. Ils souhaitent tous deux diriger l'hôtel.",
+      "variables": { "MURS": 600000, "FONDS": 450000, "A": 120000, "C": 80000, "INVS": 100000 },
+      "questions": [
+        { "id": "a", "enonce": "Calculez le montant total à financer et les apports réunis.", "type": "nombre", "unite": "€", "reponse": "MURS + FONDS - (A + C + INVS)", "etapes": [ { "texte": "Prix total = 600 000 + 450 000", "expr": "MURS + FONDS", "nom": "TOT", "unite": "€" }, { "texte": "Apports = 120 000 + 80 000 + 100 000", "expr": "A + C + INVS", "nom": "APP", "unite": "€" }, { "texte": "Reste à financer par emprunt = 1 050 000 − 300 000", "expr": "TOT - APP", "unite": "€" } ] },
+        { "id": "b", "enonce": "Proposez une organisation juridique et justifiez-la.", "type": "redaction", "attendus": [ "Une SCI pour les murs (détention et transmission du patrimoine immobilier), qui loue les murs à la société d'exploitation : le loyer finance en partie l'emprunt immobilier.", "Une SAS d'exploitation pour le fonds : accueil facile de l'investisseur (actions, clauses statutaires d'agrément et de sortie), responsabilité limitée aux apports.", "Antoine président et Clémence directrice générale : tous deux assimilés salariés ; l'investisseur reste simple associé sans fonction de direction.", "Alternative : SARL avec cogérance ; un gérant majoritaire serait TNS. À comparer sur le coût social et la protection (chapitre B6)." ] },
+        { "id": "c", "enonce": "Montrez les risques qui subsistent pour les créateurs malgré ce montage.", "type": "redaction", "attendus": [ "Les banques demanderont des cautions personnelles sur les emprunts : patrimoine personnel engagé.", "Dans la SCI, les associés répondent indéfiniment des dettes, en proportion de leurs parts.", "Fautes de gestion du dirigeant : responsabilité personnelle." ] }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "id": "f-liberation",
+      "nom": "Montant minimum des apports en espèces à verser à la création",
+      "expression": "Montant minimum versé = Apports en espèces × 20 % (SARL, EURL) ou × 50 % (SAS, SASU, SA) ; le solde dans les 5 ans",
+      "termes": [ { "symbole": "Apports en espèces", "sens": "Sommes d'argent promises par les associés au capital", "unite": "€" }, { "symbole": "Taux", "sens": "20 % pour les SARL et EURL, 50 % pour les SAS, SASU et SA", "unite": "%" } ],
+      "role": "Savoir quelle somme doit être déposée dès la constitution de la société.",
+      "decision": "Organiser la trésorerie des associés et le plan de financement initial (chapitre B9).",
+      "quand": "Création d'une société avec des apports en numéraire.",
+      "interpretation": "Le capital non encore versé reste dû par les associés : c'est une créance de la société sur eux.",
+      "exemple": { "contexte": "SARL : apports en espèces de 40 000 €.", "variables": { "APPORT": 40000, "TAUXL": 20 }, "etapes": [ { "texte": "40 000 × 20 %", "expr": "APPORT * TAUXL / 100", "unite": "€" } ] },
+      "pieges": [ "Appliquer 20 % à une SAS.", "Appliquer la règle aux apports en nature (biens), qui sont apportés en totalité." ],
+      "entrainement": { "variables": { "APPORT": { "min": 1000, "max": 300000, "pas": 500, "unite": "€", "libelle": "Apports en espèces" }, "FORME": { "min": 0, "max": 1, "pas": 1, "cache": true }, "TAUXL": { "expr": "20 + 30 * FORME", "unite": "%", "libelle": "Taux minimum à verser" } }, "enonce": "Des associés promettent {APPORT} d'apports en espèces. La forme choisie impose de verser au moins {TAUXL} à la création. Calculez ce montant minimum.", "etapes": [ { "texte": "Montant minimum = apports × taux", "expr": "APPORT * TAUXL / 100", "unite": "€" } ], "reponse": "APPORT * TAUXL / 100", "unite": "€" },
+      "sources": ["Bpifrance Création, « Structures juridiques : comparaison rapide » (juillet 2026)", "Bpifrance Création, « Comparatif des structures pluripersonnelles » (juin 2026)"]
+    }
+  ],
+  "lexique": [
+    { "terme": "Personne morale", "definition": "Groupement doté de la personnalité juridique, distinct des personnes qui le composent." },
+    { "terme": "Entrepreneur individuel", "definition": "Personne physique qui exerce en son nom propre ; son patrimoine professionnel est séparé de son patrimoine personnel depuis 2022." },
+    { "terme": "EIRL", "definition": "Entrepreneur individuel à responsabilité limitée : statut supprimé pour les nouvelles créations depuis 2022." },
+    { "terme": "Capital social", "definition": "Total des apports des associés, inscrit dans les statuts." },
+    { "terme": "Parts sociales", "definition": "Titres représentant le capital d'une SARL ou d'une société civile." },
+    { "terme": "Actions", "definition": "Titres représentant le capital d'une SAS ou d'une SA." },
+    { "terme": "Statuts", "definition": "Acte écrit qui crée la société et fixe ses règles de fonctionnement." },
+    { "terme": "TNS", "definition": "Travailleur non salarié : statut social de l'entrepreneur individuel et du gérant majoritaire de SARL." },
+    { "terme": "Assimilé salarié", "definition": "Dirigeant affilié au régime général sans assurance chômage (président de SAS, gérant minoritaire de SARL)." },
+    { "terme": "SCI", "definition": "Société civile immobilière : détient et gère des immeubles." },
+    { "terme": "SCOP", "definition": "Société coopérative dont les salariés sont associés majoritaires, avec une voix par personne." }
+  ],
+  "sources": [
+    { "titre": "Référentiel BTS MHR (2018), partie B, savoir S5.2.1.2", "url": "https://certifpro.francecompetences.fr/api/fiches/refActivity/20891/208795" },
+    { "titre": "Bpifrance Création, structures juridiques : comparaison rapide (juillet 2026)", "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/choix-du-statut-generalites/structures-juridiques-comparaison" },
+    { "titre": "Bpifrance Création, comparatif des structures pluripersonnelles (juin 2026)", "url": "https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-a-plusieurs/comparatif-structures-pluripersonnelles" },
+    { "titre": "impots.gouv.fr, statut unique de l'entrepreneur individuel", "url": "https://www.impots.gouv.fr/professionnel/questions/quest-ce-que-le-statut-unique-de-lentrepreneur-individuel" },
+    { "titre": "Service-public, est-il toujours possible d'exercer en EIRL ? (F31538)", "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31538" },
+    { "titre": "DGE, l'entrepreneur individuel, un statut simple et protecteur", "url": "https://www.entreprises.gouv.fr/fr/entrepreneuriat/l-entrepreneur-individuel-statut-simple-et-protecteur" },
+    { "titre": "CCI Paris Île-de-France, comparatif des principales structures juridiques", "url": "https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/entreprendre-plusieurs-comparatif-des-principales-structures-juridiques" },
+    { "titre": "Les SCOP, tableau comparatif des statuts (2015)", "url": "https://www.les-scop.coop/interface-pedagogique/docs/tableaux-comparatif-2015.pdf" }
+  ]
+}
